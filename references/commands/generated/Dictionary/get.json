@@ -1,0 +1,703 @@
+{
+ "package": "Dictionary",
+ "command": "get",
+ "versoes": [
+  "3.2.0-20210118-185020",
+  "3.3.0-20210227-025441",
+  "3.3.0-20210504-152817",
+  "3.3.0-20210722-143810",
+  "3.8.0-20220505-214608",
+  "3.12.0",
+  "3.14.0",
+  "3.15.0",
+  "3.16.2"
+ ],
+ "versaoMaisRecente": "3.16.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.2.0-20210118-185020": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Customer.AllDetails",
+      "Customer.Summary",
+      "Customer.SummaryCurrency",
+      "Holding.AllDetails",
+      "Holding.Summary",
+      "Holding.SummaryCurrency"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 46,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "2ad2725f-c9ee-439f-ad28-85ea6c271410",
+    "commandName": "get",
+    "packageName": "Dictionary",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vConfigData-Dic"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "string": "Global - PtP - Invoice Changes - Success Email Address"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vTemp-String"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.2.0-20210118-185020/get.20261105-154202-170.json"
+  },
+  "3.3.0-20210227-025441": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BAU.body",
+      "BAU.subject",
+      "BRE.body",
+      "BRE.subject",
+      "FileName",
+      "GeneratedOtherLevel",
+      "Holding",
+      "IgnoreDeletionFlag",
+      "RealBRE"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 10,
+   "ocorrencias": 12,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "9790c5b2-d37a-4acf-b370-4846cc1a9c00",
+    "commandName": "get",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "WorkItemToProcess"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "string": "Unique Key"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ItemData_UniqueKey"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.3.0-20210227-025441/get.20261105-155140-593.json"
+  },
+  "3.3.0-20210504-152817": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AncillaryInvoicing",
+      "CashApplicationsOver250k"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 38,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "9eb6f5c6-1fbc-4406-abea-7ce1d9d7bbb3",
+    "commandName": "get",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "Configuration_MAP_ApproverEmail_BUNDLE"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "string": "CashApplicationsOver250k"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Configuration_MAP_APPROVERMAIL"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.3.0-20210504-152817/get.20261105-155134-387.json"
+  },
+  "3.3.0-20210722-143810": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BRE",
+      "COMPLETED",
+      "DONE",
+      "SE",
+      "START"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 10,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "8b64a646-0328-4eb5-bf87-8cfb8cbc31c8",
+    "commandName": "get",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "SubjectTemplates"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "string": "BRE"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Subject"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.3.0-20210722-143810/get.20261105-155137-664.json"
+  },
+  "3.8.0-20220505-214608": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "GeneratedOtherLevel",
+      "IgnoreDeletionFlag",
+      "RealBRE"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "6c33edd7-9d3e-4345-9a9c-40476c39211e",
+    "commandName": "get",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ICustomerForm"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "expression": "Customer Form - LATAM - Argentina - Distribution Type-$vCompanyCode$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vDistributionType"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.8.0-20220505-214608/get.20261105-155124-526.json"
+  },
+  "3.12.0": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CurrentMonthReportPath",
+      "Global_Report_EmailBody",
+      "PreviousMonthReportPath",
+      "WebPageBaseURL",
+      "active"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 17,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "054eea87-1065-4e93-86e5-36c7be97ea77",
+    "commandName": "get",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ReportDownloadDetail"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "string": "CurrentMonthReportPath"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "CurrentMonthReportPath"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.12.0/get.20261105-154246-324.json"
+  },
+  "3.14.0": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Body",
+      "Cost_Center__r",
+      "Email_BonusTargetHigh",
+      "Email_BonusTargetLow",
+      "Email_Bonus_Plan",
+      "Email_Bonus_Target_Type",
+      "Email_Brand",
+      "Email_Business_Unit",
+      "Email_CaseNumber",
+      "Email_Company",
+      "Email_CostCenter",
+      "Email_CriticalHiringId",
+      "Email_CurrencyCode",
+      "Email_Department",
+      "Email_Division",
+      "Email_DottedLineManager",
+      "Email_Employee_Class",
+      "Email_Employment_Type",
+      "Email_ExistingPositionId",
+      "Email_FLSA_Status",
+      "Email_FulltimeORParttime",
+      "Email_FundingSource",
+      "Email_HRBP",
+      "Email_JobCode"
+     ],
+     "valoresObservadosTruncados": 60
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 64,
+   "ocorrencias": 101,
+   "botsDistintos": 17,
+   "exemplo": {
+    "uid": "6b4bbf85-975b-4305-a383-770ee99b0916",
+    "commandName": "get",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "FileAttributes"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "expression": "$KeyName$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "KeyValue"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.14.0/get.json"
+  },
+  "3.15.0": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AIStatus",
+      "Body",
+      "Created",
+      "EndDate_ReportDownload",
+      "Message",
+      "Response",
+      "StartDate_ReportDownload",
+      "Title",
+      "custom_fields",
+      "fields",
+      "function",
+      "name",
+      "ritm_number",
+      "rows",
+      "sc_task_number",
+      "subservice_organizations",
+      "text_value"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 23,
+   "ocorrencias": 126,
+   "botsDistintos": 26,
+   "exemplo": {
+    "uid": "58aa2a9a-7e24-4384-8b6e-d0d0a1ff38d5",
+    "commandName": "get",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "AuditTitle"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "string": "Audit Title"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "StrTest"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.15.0/get.json"
+  },
+  "3.16.2": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Response",
+      "emailFrom",
+      "enabled",
+      "location",
+      "offset"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 16,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "5c5fc6cc-de39-4c58-a590-61300d8a0925",
+    "commandName": "get",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "dictBodyOfResponse"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "string": "data[0].email"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "strEmailAddressOfReportedFor"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.16.2/get.20261105-154806-882.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.2.0-20210118-185020",
+   "para": "3.3.0-20210227-025441",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "key +['BAU.body', 'BAU.subject', 'BRE.body', 'BRE.subject', 'FileName', 'GeneratedOtherLevel', 'Holding', 'IgnoreDeletionFlag', 'RealBRE']"
+   ]
+  },
+  {
+   "de": "3.3.0-20210227-025441",
+   "para": "3.3.0-20210504-152817",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "key +['AncillaryInvoicing', 'CashApplicationsOver250k']"
+   ]
+  },
+  {
+   "de": "3.3.0-20210504-152817",
+   "para": "3.3.0-20210722-143810",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "key +['BRE', 'COMPLETED', 'DONE', 'SE', 'START']"
+   ]
+  },
+  {
+   "de": "3.3.0-20210722-143810",
+   "para": "3.8.0-20220505-214608",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "key +['GeneratedOtherLevel', 'IgnoreDeletionFlag', 'RealBRE']"
+   ]
+  },
+  {
+   "de": "3.8.0-20220505-214608",
+   "para": "3.12.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "key +['CurrentMonthReportPath', 'Global_Report_EmailBody', 'PreviousMonthReportPath', 'WebPageBaseURL', 'active']"
+   ]
+  },
+  {
+   "de": "3.12.0",
+   "para": "3.14.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "key +['Body', 'Cost_Center__r', 'Email_BonusTargetHigh', 'Email_BonusTargetLow', 'Email_Bonus_Plan', 'Email_Bonus_Target_Type', 'Email_Brand', 'Email_Business_Unit', 'Email_CaseNumber', 'Email_Company', 'Email_CostCenter', 'Email_CriticalHiringId', 'Email_CurrencyCode', 'Email_Department', 'Email_Division', 'Email_DottedLineManager', 'Email_Employee_Class', 'Email_Employment_Type', 'Email_ExistingPositionId', 'Email_FLSA_Status', 'Email_FulltimeORParttime', 'Email_FundingSource', 'Email_HRBP', 'Email_JobCode']"
+   ]
+  },
+  {
+   "de": "3.14.0",
+   "para": "3.15.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "key +['AIStatus', 'Created', 'EndDate_ReportDownload', 'Message', 'Response', 'StartDate_ReportDownload', 'Title', 'custom_fields', 'fields', 'function', 'name', 'ritm_number', 'rows', 'sc_task_number', 'subservice_organizations', 'text_value']"
+   ]
+  },
+  {
+   "de": "3.15.0",
+   "para": "3.16.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "key +['emailFrom', 'enabled', 'location', 'offset']"
+   ]
+  }
+ ]
+}

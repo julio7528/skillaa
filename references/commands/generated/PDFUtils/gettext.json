@@ -1,0 +1,126 @@
+{
+ "package": "PDFUtils",
+ "command": "gettext",
+ "versoes": [
+  "2.0.0-20200501-103223",
+  "2.0.3-20200726-133905"
+ ],
+ "versaoMaisRecente": "2.0.3-20200726-133905",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.0.0-20200501-103223": {
+   "atributos": {
+    "file": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "password": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "71d9b5de-2eac-4045-ad22-a4fe1d5236f3",
+    "commandName": "gettext",
+    "packageName": "PDFUtils",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "file",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$IPDFFilePath$"
+      }
+     },
+     {
+      "name": "password",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "",
+        "lockerName": "",
+        "attributeName": ""
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vPDFText"
+    }
+   },
+   "exemploArquivo": "PDFUtils/2.0.0-20200501-103223/gettext.20261105-154549-153.json"
+  },
+  "2.0.3-20200726-133905": {
+   "atributos": {
+    "file": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "e915c7b7-66d2-4048-8ca7-c7c45373ff93",
+    "commandName": "gettext",
+    "packageName": "PDFUtils",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "file",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$PDFFilePath$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "PDFText"
+    }
+   },
+   "exemploArquivo": "PDFUtils/2.0.3-20200726-133905/gettext.20261105-145843-611.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.0.0-20200501-103223",
+   "para": "2.0.3-20200726-133905",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "password"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

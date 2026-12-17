@@ -1,0 +1,533 @@
+{
+ "package": "Mouse",
+ "command": "mouseScroll",
+ "versoes": [
+  "2.2.0-20210118-185327",
+  "2.9.1-20220428-010139",
+  "2.12.4-20221021-043050",
+  "2.15.0",
+  "2.17.1",
+  "2.19.4",
+  "2.20.0"
+ ],
+ "versaoMaisRecente": "2.20.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20210118-185327": {
+   "atributos": {
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "iteratation": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "mouseScrollDirection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DOWN"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "57c2a80e-9bd2-4317-906b-35ed906cf5dd",
+    "commandName": "mouseScroll",
+    "packageName": "Mouse",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "mouseScrollDirection",
+      "value": {
+       "type": "STRING",
+       "string": "DOWN"
+      }
+     },
+     {
+      "name": "iteratation",
+      "value": {
+       "type": "NUMBER",
+       "number": "4"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "300"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Mouse/2.2.0-20210118-185327/mouseScroll.json"
+  },
+  "2.9.1-20220428-010139": {
+   "atributos": {
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "iteratation": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "mouseScrollDirection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DOWN",
+      "UP"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "95cb1375-6d7e-4641-af03-a819f9fcb7e6",
+    "commandName": "mouseScroll",
+    "packageName": "Mouse",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "mouseScrollDirection",
+      "value": {
+       "type": "STRING",
+       "string": "DOWN"
+      }
+     },
+     {
+      "name": "iteratation",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Mouse/2.9.1-20220428-010139/mouseScroll.20261105-155148-198.json"
+  },
+  "2.12.4-20221021-043050": {
+   "atributos": {
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "iteratation": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "mouseScrollDirection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DOWN"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "30c2c883-edb6-4e70-8cde-06682f16fceb",
+    "commandName": "mouseScroll",
+    "packageName": "Mouse",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "mouseScrollDirection",
+      "value": {
+       "type": "STRING",
+       "string": "DOWN"
+      }
+     },
+     {
+      "name": "iteratation",
+      "value": {
+       "type": "NUMBER",
+       "number": "5"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "500"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Mouse/2.12.4-20221021-043050/mouseScroll.20261105-154225-789.json"
+  },
+  "2.15.0": {
+   "atributos": {
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "iteratation": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "mouseScrollDirection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UP"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "9f711efb-0817-49ef-b916-e9f0e9a2ede8",
+    "commandName": "mouseScroll",
+    "packageName": "Mouse",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "mouseScrollDirection",
+      "value": {
+       "type": "STRING",
+       "string": "UP"
+      }
+     },
+     {
+      "name": "iteratation",
+      "value": {
+       "type": "NUMBER",
+       "number": "5"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Mouse/2.15.0/mouseScroll.20261105-155336-437.json"
+  },
+  "2.17.1": {
+   "atributos": {
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "iteratation": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "mouseScrollDirection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DOWN",
+      "UP"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 24,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "979d0998-ec64-4028-929f-7cbf01368df2",
+    "commandName": "mouseScroll",
+    "packageName": "Mouse",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "mouseScrollDirection",
+      "value": {
+       "type": "STRING",
+       "string": "DOWN"
+      }
+     },
+     {
+      "name": "iteratation",
+      "value": {
+       "type": "NUMBER",
+       "number": "4"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "100"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Mouse/2.17.1/mouseScroll.json"
+  },
+  "2.19.4": {
+   "atributos": {
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "iteratation": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "mouseScrollDirection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DOWN",
+      "UP"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 21,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "60b8e727-41c8-41ec-96d6-27f64996b92c",
+    "commandName": "mouseScroll",
+    "packageName": "Mouse",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "mouseScrollDirection",
+      "value": {
+       "type": "STRING",
+       "string": "DOWN"
+      }
+     },
+     {
+      "name": "iteratation",
+      "value": {
+       "type": "NUMBER",
+       "number": "2"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Mouse/2.19.4/mouseScroll.json"
+  },
+  "2.20.0": {
+   "atributos": {
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "iteratation": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "mouseScrollDirection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DOWN",
+      "UP"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 132,
+   "botsDistintos": 43,
+   "exemplo": {
+    "uid": "c53ce2f3-9d26-4ba9-abb2-ec147fec09c4",
+    "commandName": "mouseScroll",
+    "packageName": "Mouse",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "mouseScrollDirection",
+      "value": {
+       "type": "STRING",
+       "string": "DOWN"
+      }
+     },
+     {
+      "name": "iteratation",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "30"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Mouse/2.20.0/mouseScroll.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.2.0-20210118-185327",
+   "para": "2.9.1-20220428-010139",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "mouseScrollDirection +['UP']"
+   ]
+  },
+  {
+   "de": "2.12.4-20221021-043050",
+   "para": "2.15.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "mouseScrollDirection +['UP']"
+   ]
+  },
+  {
+   "de": "2.15.0",
+   "para": "2.17.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "mouseScrollDirection +['DOWN']"
+   ]
+  }
+ ]
+}

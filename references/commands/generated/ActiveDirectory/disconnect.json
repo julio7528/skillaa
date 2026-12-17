@@ -1,0 +1,51 @@
+{
+ "package": "ActiveDirectory",
+ "command": "disconnect",
+ "versoes": [
+  "3.9.0"
+ ],
+ "versaoMaisRecente": "3.9.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.9.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "mtvn"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 7,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "3b25caf5-663f-42ee-a2f3-520e21230300",
+    "commandName": "disconnect",
+    "packageName": "ActiveDirectory",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "mtvn"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ActiveDirectory/3.9.0/disconnect.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

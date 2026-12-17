@@ -1,0 +1,313 @@
+{
+ "package": "SharePoint",
+ "command": "CreateFolder",
+ "versoes": [
+  "2.6.0",
+  "2.13.2",
+  "2.14.0"
+ ],
+ "versaoMaisRecente": "2.14.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.6.0": {
+   "atributos": {
+    "folderName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "parentPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "siteType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b935e61e-f3cb-4e43-b853-524248fbd4b3",
+    "commandName": "CreateFolder",
+    "packageName": "SharePoint",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "siteType",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "parentPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$FolderCheckPath$"
+      }
+     },
+     {
+      "name": "folderName",
+      "value": {
+       "type": "STRING",
+       "expression": "$SampleString$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "InvoicesUpload"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SampleString2"
+    }
+   },
+   "exemploArquivo": "SharePoint/2.6.0/CreateFolder.json"
+  },
+  "2.13.2": {
+   "atributos": {
+    "folderName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Completed",
+      "Exception",
+      "Output"
+     ]
+    },
+    "parentPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "siteType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 14,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "efceef8d-993d-4f88-a30f-0afebf994998",
+    "commandName": "CreateFolder",
+    "packageName": "SharePoint",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "siteType",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "parentPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$Configuration{SharePointBundleFolderPath}$"
+      }
+     },
+     {
+      "name": "folderName",
+      "value": {
+       "type": "STRING",
+       "string": "Completed"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "TempFolderPath"
+    }
+   },
+   "exemploArquivo": "SharePoint/2.13.2/CreateFolder.json"
+  },
+  "2.14.0": {
+   "atributos": {
+    "folderName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Completed"
+     ]
+    },
+    "parentPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "siteType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "c633e4c3-abe9-4b0b-81a2-ef9938a35da3",
+    "commandName": "CreateFolder",
+    "packageName": "SharePoint",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "siteType",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "parentPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$strSPRootFolderPath$"
+      }
+     },
+     {
+      "name": "folderName",
+      "value": {
+       "type": "STRING",
+       "expression": "$strYear$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "strSPFolderPath"
+    }
+   },
+   "exemploArquivo": "SharePoint/2.14.0/CreateFolder.20261105-154617-751.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.6.0",
+   "para": "2.13.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "folderName +['Completed', 'Exception', 'Output']"
+   ]
+  }
+ ]
+}

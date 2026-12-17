@@ -1,0 +1,171 @@
+{
+ "package": "Excel_MS",
+ "command": "HideRowsColumnsInSelection",
+ "versoes": [
+  "6.19.1",
+  "6.21.7"
+ ],
+ "versaoMaisRecente": "6.21.7",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "6.19.1": {
+   "atributos": {
+    "colsRange": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "hideRowsSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "9160b373-18f6-471a-b54f-bf6fcf237346",
+    "commandName": "HideRowsColumnsInSelection",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "hideRowsSelected",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "colsRange",
+      "value": {
+       "type": "STRING",
+       "string": "C:C"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.19.1/HideRowsColumnsInSelection.20261105-154842-220.json"
+  },
+  "6.21.7": {
+   "atributos": {
+    "hideRowsSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "rowsRange": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "c64ded3d-5e21-4afc-b3bc-466d4e263563",
+    "commandName": "HideRowsColumnsInSelection",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "hideRowsSelected",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "rowsRange",
+      "value": {
+       "type": "STRING",
+       "string": "1:1"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "WorkingFile"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.21.7/HideRowsColumnsInSelection.20261105-154655-841.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "6.19.1",
+   "para": "6.21.7",
+   "atributosNovos": [
+    "rowsRange"
+   ],
+   "atributosAusentes": [
+    "colsRange"
+   ],
+   "valoresNovos": [
+    "hideRowsSelected +['true']"
+   ]
+  }
+ ]
+}

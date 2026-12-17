@@ -1,0 +1,359 @@
+{
+ "package": "List",
+ "command": "listRemove",
+ "versoes": [
+  "2.3.0-20210504-152938",
+  "2.8.0-20220118-153952",
+  "2.9.2-20220919-103920",
+  "2.11.0",
+  "2.13.0",
+  "2.15.0"
+ ],
+ "versaoMaisRecente": "2.15.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.3.0-20210504-152938": {
+   "atributos": {
+    "itemPositionNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "7bb178c3-b890-44d1-9f9a-95d8613b0af7",
+    "commandName": "listRemove",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vAribaDocumentNumbers"
+      }
+     },
+     {
+      "name": "itemPositionNumber",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vTempValue"
+    }
+   },
+   "exemploArquivo": "List/2.3.0-20210504-152938/listRemove.20261105-154553-639.json"
+  },
+  "2.8.0-20220118-153952": {
+   "atributos": {
+    "itemPositionNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "e7438539-c999-44ad-94b2-c13b9766983f",
+    "commandName": "listRemove",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vList_StatementFile_NamewithPath"
+      }
+     },
+     {
+      "name": "itemPositionNumber",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$vCounter$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vStatementFileName_WithoutPath"
+    }
+   },
+   "exemploArquivo": "List/2.8.0-20220118-153952/listRemove.20261105-155143-111.json"
+  },
+  "2.9.2-20220919-103920": {
+   "atributos": {
+    "itemPositionNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "aca37e21-b5ac-4d75-8af2-a90493ac9e1c",
+    "commandName": "listRemove",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "SplittedCustomerNumber"
+      }
+     },
+     {
+      "name": "itemPositionNumber",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$SizeofList$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "dummy"
+    }
+   },
+   "exemploArquivo": "List/2.9.2-20220919-103920/listRemove.20261105-150048-645.json"
+  },
+  "2.11.0": {
+   "atributos": {
+    "itemPositionNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "c6d2013a-cea0-4d5d-bfb1-cec3016cdb73",
+    "commandName": "listRemove",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "B2BFileList"
+      }
+     },
+     {
+      "name": "itemPositionNumber",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "BatchItem"
+    }
+   },
+   "exemploArquivo": "List/2.11.0/listRemove.20261105-154703-294.json"
+  },
+  "2.13.0": {
+   "atributos": {
+    "itemPositionNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 14,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "497ba8ed-205e-4b96-925b-cfff22a6022a",
+    "commandName": "listRemove",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "Service_List"
+      }
+     },
+     {
+      "name": "itemPositionNumber",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "junk_string"
+    }
+   },
+   "exemploArquivo": "List/2.13.0/listRemove.json"
+  },
+  "2.15.0": {
+   "atributos": {
+    "itemPositionNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "7ace3886-c9cf-4166-9a3c-06cc9efb9627",
+    "commandName": "listRemove",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "lstUnMatchedPhrases"
+      }
+     },
+     {
+      "name": "itemPositionNumber",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$numIndex$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "anyExcludeItem"
+    }
+   },
+   "exemploArquivo": "List/2.15.0/listRemove.20261105-154957-100.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

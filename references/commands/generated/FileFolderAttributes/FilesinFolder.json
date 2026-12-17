@@ -1,0 +1,73 @@
+{
+ "package": "FileFolderAttributes",
+ "command": "FilesinFolder",
+ "versoes": [
+  "2.1.0-20211018-153636"
+ ],
+ "versaoMaisRecente": "2.1.0-20211018-153636",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0-20211018-153636": {
+   "atributos": {
+    "inputFolderPath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sortFolderBy": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "bydatedesc",
+      "bynameasc"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 8,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "a8c2183d-8a82-45cf-a144-e10bee8c985a",
+    "commandName": "FilesinFolder",
+    "packageName": "FileFolderAttributes",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "inputFolderPath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$TemporaryFolder$/TempAI/Images"
+      }
+     },
+     {
+      "name": "sortFolderBy",
+      "value": {
+       "type": "STRING",
+       "string": "bynameasc"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ListofFiles"
+    }
+   },
+   "exemploArquivo": "FileFolderAttributes/2.1.0-20211018-153636/FilesinFolder.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

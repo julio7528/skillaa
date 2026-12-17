@@ -1,0 +1,50 @@
+{
+  "modelVersion": "1.0",
+  "platform": {
+    "name": "AutomationAnywhere",
+    "product": "Automation360",
+    "botCodeVersion": "7"
+  },
+  "metadata": {
+    "name": "ExamplePlan",
+    "description": "Internal planning representation only"
+  },
+  "dependencies": [
+    {
+      "package": "String",
+      "version": "5.12.6"
+    }
+  ],
+  "variables": [
+    {
+      "name": "message",
+      "type": "STRING",
+      "input": false,
+      "output": false
+    }
+  ],
+  "flow": {
+    "type": "SEQUENCE",
+    "nodes": [
+      {
+        "id": "plan-node-1",
+        "type": "ACTION",
+        "package": "String",
+        "command": "assign",
+        "inputs": {
+          "sourceString": {
+            "type": "STRING",
+            "value": "Hello"
+          }
+        },
+        "outputs": {
+          "returnTo": {
+            "type": "VARIABLE",
+            "name": "message"
+          }
+        }
+      }
+    ]
+  },
+  "properties": {}
+}

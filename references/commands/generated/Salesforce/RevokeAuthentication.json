@@ -1,0 +1,91 @@
+{
+ "package": "Salesforce",
+ "command": "RevokeAuthentication",
+ "versoes": [
+  "2.7.0",
+  "2.8.0"
+ ],
+ "versaoMaisRecente": "2.8.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.7.0": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "3537e601-c65c-4c56-aa2d-68e3bcf8fd07",
+    "commandName": "RevokeAuthentication",
+    "packageName": "Salesforce",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Salesforce/2.7.0/RevokeAuthentication.20261105-154905-407.json"
+  },
+  "2.8.0": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "0745f61d-e0d6-43c7-913e-a839b542b540",
+    "commandName": "RevokeAuthentication",
+    "packageName": "Salesforce",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Salesforce/2.8.0/RevokeAuthentication.20261105-154905-097.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,117 @@
+{
+ "package": "Salesforce",
+ "command": "Download_File_Attachment",
+ "versoes": [
+  "2.1.0"
+ ],
+ "versaoMaisRecente": "2.1.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0": {
+   "atributos": {
+    "filterByFileExtension": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "pdf"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "option": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FileExtension"
+     ]
+    },
+    "recordID": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "95db4ce3-824c-40f6-b093-f7011e9e95c6",
+    "commandName": "Download_File_Attachment",
+    "packageName": "Salesforce",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "recordID",
+      "value": {
+       "type": "STRING",
+       "expression": "$strAgreementId$"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$strSOWDirectory$"
+      }
+     },
+     {
+      "name": "option",
+      "value": {
+       "type": "STRING",
+       "string": "FileExtension"
+      }
+     },
+     {
+      "name": "filterByFileExtension",
+      "value": {
+       "type": "STRING",
+       "string": "pdf"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Salesforce/2.1.0/Download_File_Attachment.20261105-154949-017.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

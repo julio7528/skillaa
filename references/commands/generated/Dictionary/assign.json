@@ -1,0 +1,615 @@
+{
+ "package": "Dictionary",
+ "command": "assign",
+ "versoes": [
+  "3.2.0-20201126-165138",
+  "3.2.0-20210118-185020",
+  "3.3.0-20210227-025441",
+  "3.3.0-20210504-152817",
+  "3.3.0-20210722-143810",
+  "3.4.0-20211011-141701",
+  "3.7.0-20220118-153717",
+  "3.8.0-20220505-214608",
+  "3.10.0-20220929-153817",
+  "3.11.1-20230104-114813",
+  "3.12.0",
+  "3.14.0",
+  "3.15.0",
+  "3.16.2"
+ ],
+ "versaoMaisRecente": "3.16.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.2.0-20201126-165138": {
+   "atributos": {
+    "sourceDictionary": {
+     "tipos": [
+      "DICTIONARY"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 13,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "86e3cecf-49c3-4ce0-9cb7-1650bdf86a6d",
+    "commandName": "assign",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceDictionary",
+      "value": {
+       "type": "DICTIONARY",
+       "expression": "$vConfig{VConfigDict}$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vConfigData"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.2.0-20201126-165138/assign.20261105-154156-181.json"
+  },
+  "3.2.0-20210118-185020": {
+   "atributos": {
+    "sourceDictionary": {
+     "tipos": [
+      "DICTIONARY"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 5,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "009bef57-1d12-493b-a6e5-f2cffad8417b",
+    "commandName": "assign",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceDictionary",
+      "value": {
+       "type": "DICTIONARY",
+       "expression": "$temp_ParsedJsonConfigurationAll$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "I_ParsedJsonDictionaryAllEnvironment"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.2.0-20210118-185020/assign.20261105-155138-970.json"
+  },
+  "3.3.0-20210227-025441": {
+   "atributos": {
+    "sourceDictionary": {
+     "tipos": [
+      "DICTIONARY"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 36,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "564e8a4d-5aa7-40be-9142-ac75a1b874ef",
+    "commandName": "assign",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceDictionary",
+      "value": {
+       "type": "DICTIONARY",
+       "expression": "$WorkItemData_reset$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "WorkItemData"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.3.0-20210227-025441/assign.20261105-155132-935.json"
+  },
+  "3.3.0-20210504-152817": {
+   "atributos": {
+    "sourceDictionary": {
+     "tipos": [
+      "DICTIONARY"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 9,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "0e2481ba-65dc-4fb7-85b5-6d166cc85873",
+    "commandName": "assign",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceDictionary",
+      "value": {
+       "type": "DICTIONARY",
+       "expression": "$vConfig{VConfigDict}$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vConfigData"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.3.0-20210504-152817/assign.20261105-154124-580.json"
+  },
+  "3.3.0-20210722-143810": {
+   "atributos": {
+    "sourceDictionary": {
+     "tipos": [
+      "DICTIONARY"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "5f59d754-640d-487c-a0fd-f884b3408b0a",
+    "commandName": "assign",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceDictionary",
+      "value": {
+       "type": "DICTIONARY",
+       "expression": "$vEmptyDictionary$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vCustomerFormData"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.3.0-20210722-143810/assign.20261105-155122-747.json"
+  },
+  "3.4.0-20211011-141701": {
+   "atributos": {
+    "sourceDictionary": {
+     "tipos": [
+      "DICTIONARY"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "bc1c343e-b55f-4a69-9b6c-9ddc68be666b",
+    "commandName": "assign",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceDictionary",
+      "value": {
+       "type": "DICTIONARY",
+       "expression": "$vConfig{oConfigDict}$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vConfigData"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.4.0-20211011-141701/assign.20261105-145755-062.json"
+  },
+  "3.7.0-20220118-153717": {
+   "atributos": {
+    "sourceDictionary": {
+     "tipos": [
+      "DICTIONARY"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "2cd9a912-9798-4701-8096-6ea40b4dea6c",
+    "commandName": "assign",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceDictionary",
+      "value": {
+       "type": "DICTIONARY",
+       "expression": "$vConfig{oConfigDict}$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vConfigData"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.7.0-20220118-153717/assign.20261105-150017-415.json"
+  },
+  "3.8.0-20220505-214608": {
+   "atributos": {
+    "sourceDictionary": {
+     "tipos": [
+      "DICTIONARY"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 14,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "fd1d4431-82b4-46e6-9d89-3eddfd8f1b6c",
+    "commandName": "assign",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceDictionary",
+      "value": {
+       "type": "DICTIONARY",
+       "expression": "$TempConfig$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Configuration"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.8.0-20220505-214608/assign.20261105-145856-943.json"
+  },
+  "3.10.0-20220929-153817": {
+   "atributos": {
+    "sourceDictionary": {
+     "tipos": [
+      "DICTIONARY"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 7,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "2591f93f-5183-4457-a2f8-8e309c391c05",
+    "commandName": "assign",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceDictionary",
+      "value": {
+       "type": "DICTIONARY",
+       "expression": "$vConfig{oConfigDict}$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vConfigData"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.10.0-20220929-153817/assign.20261105-154221-081.json"
+  },
+  "3.11.1-20230104-114813": {
+   "atributos": {
+    "sourceDictionary": {
+     "tipos": [
+      "DICTIONARY"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 115,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "2ba8b4dd-3953-46d7-9fb9-3cd87c426a90",
+    "commandName": "assign",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceDictionary",
+      "value": {
+       "type": "DICTIONARY",
+       "expression": "$sSnowAllDataListItem$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "dSnowData"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.11.1-20230104-114813/assign.json"
+  },
+  "3.12.0": {
+   "atributos": {
+    "sourceDictionary": {
+     "tipos": [
+      "DICTIONARY"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 26,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "03accd29-6a95-47ce-8a52-ac32b39fd548",
+    "commandName": "assign",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceDictionary",
+      "value": {
+       "type": "DICTIONARY",
+       "expression": "$TempConfig$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Configuration"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.12.0/assign.json"
+  },
+  "3.14.0": {
+   "atributos": {
+    "sourceDictionary": {
+     "tipos": [
+      "DICTIONARY"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 91,
+   "botsDistintos": 91,
+   "exemplo": {
+    "uid": "cf4324b1-78ed-4676-976b-bb1c9fcab303",
+    "commandName": "assign",
+    "packageName": "Dictionary",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceDictionary",
+      "value": {
+       "type": "DICTIONARY",
+       "expression": "$TempConfig{Configuration}$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Configuration"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.14.0/assign.json"
+  },
+  "3.15.0": {
+   "atributos": {
+    "sourceDictionary": {
+     "tipos": [
+      "DICTIONARY"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 27,
+   "botsDistintos": 21,
+   "exemplo": {
+    "uid": "c661dc01-8514-44e2-b4d0-0f9f09e5a570",
+    "commandName": "assign",
+    "packageName": "Dictionary",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceDictionary",
+      "value": {
+       "type": "DICTIONARY",
+       "expression": "$TempConfig{Configuration}$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Configuration"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.15.0/assign.json"
+  },
+  "3.16.2": {
+   "atributos": {
+    "sourceDictionary": {
+     "tipos": [
+      "DICTIONARY"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 27,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "e68c9cfe-ca26-420c-962a-525e3c242dc1",
+    "commandName": "assign",
+    "packageName": "Dictionary",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceDictionary",
+      "value": {
+       "type": "DICTIONARY",
+       "expression": "$TempConfig{Configuration}$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Configuration"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.16.2/assign.20261105-154442-688.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

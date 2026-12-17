@@ -1,0 +1,82 @@
+{
+ "package": "MSWordPackage",
+ "command": "Bookmark",
+ "versoes": [
+  "1.0.11-20200503-114430"
+ ],
+ "versaoMaisRecente": "1.0.11-20200503-114430",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.11-20200503-114430": {
+   "atributos": {
+    "bookmarkName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HashTag",
+      "StyleJobDesc"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "insertText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 12,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "ff40e7f5-c810-4e5a-93c3-46506dba29e7",
+    "commandName": "Bookmark",
+    "packageName": "MSWordPackage",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file:///C:/01_Files/RPA/HR%20AI/Streaming/Output/Version%201%20-%20$FilesInFolder{name}$.docx"
+      }
+     },
+     {
+      "name": "bookmarkName",
+      "value": {
+       "type": "STRING",
+       "string": "StyleJobDesc"
+      }
+     },
+     {
+      "name": "insertText",
+      "value": {
+       "type": "STRING",
+       "expression": "$AIResponse$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "MSWordPackage/1.0.11-20200503-114430/Bookmark.20261105-154837-570.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

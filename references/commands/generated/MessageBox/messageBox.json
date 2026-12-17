@@ -1,0 +1,1566 @@
+{
+ "package": "MessageBox",
+ "command": "messageBox",
+ "versoes": [
+  "2.1.0-20200831-031541",
+  "2.1.0-20201014-042808",
+  "2.1.0-20201126-165430",
+  "2.1.0-20210118-185321",
+  "2.1.0-20210227-025722",
+  "3.0.0-20210504-152941",
+  "3.0.0-20210722-144335",
+  "3.1.0-20211011-141813",
+  "3.3.0-20220118-133818",
+  "3.4.0-20220416-233919",
+  "3.5.0-20221223-065722",
+  "3.6.0",
+  "3.7.0",
+  "3.8.1"
+ ],
+ "versaoMaisRecente": "3.8.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0-20200831-031541": {
+   "atributos": {
+    "closeMsgBox": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "content": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "scrollLines": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 17,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "24a35bc2-e2d1-4e45-b0bb-82cfe1b2961b",
+    "commandName": "messageBox",
+    "packageName": "MessageBox",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "Automation Anywhere Enterprise Client"
+      }
+     },
+     {
+      "name": "content",
+      "value": {
+       "type": "STRING",
+       "string": "Comp Folder Not Found"
+      }
+     },
+     {
+      "name": "scrollLines",
+      "value": {
+       "type": "NUMBER",
+       "number": "30"
+      }
+     },
+     {
+      "name": "closeMsgBox",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "timeOut",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "MessageBox/2.1.0-20200831-031541/messageBox.json"
+  },
+  "2.1.0-20201014-042808": {
+   "atributos": {
+    "closeMsgBox": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "content": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "scrollLines": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 46,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "8225e09d-81c1-44f6-b9a5-576dc30e3569",
+    "commandName": "messageBox",
+    "packageName": "MessageBox",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "Automation Anywhere Enterprise Client"
+      }
+     },
+     {
+      "name": "content",
+      "value": {
+       "type": "STRING",
+       "expression": "Valu- $v_Username$"
+      }
+     },
+     {
+      "name": "scrollLines",
+      "value": {
+       "type": "NUMBER",
+       "number": "30"
+      }
+     },
+     {
+      "name": "closeMsgBox",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "timeOut",
+      "value": {
+       "type": "NUMBER",
+       "number": "5"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "MessageBox/2.1.0-20201014-042808/messageBox.json"
+  },
+  "2.1.0-20201126-165430": {
+   "atributos": {
+    "closeMsgBox": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "content": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "uploading"
+     ]
+    },
+    "scrollLines": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CleanupTask"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 31,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "16d20e1b-6de0-45a2-840a-487153650988",
+    "commandName": "messageBox",
+    "packageName": "MessageBox",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "Automation Anywhere Enterprise Client"
+      }
+     },
+     {
+      "name": "content",
+      "value": {
+       "type": "STRING",
+       "expression": "DERIVE GENERAL COUNSEL. RECEIVED\n$v_div$"
+      }
+     },
+     {
+      "name": "scrollLines",
+      "value": {
+       "type": "NUMBER",
+       "number": "30"
+      }
+     },
+     {
+      "name": "closeMsgBox",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "MessageBox/2.1.0-20201126-165430/messageBox.json"
+  },
+  "2.1.0-20210118-185321": {
+   "atributos": {
+    "closeMsgBox": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "content": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "scrollLines": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ConfigTask"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 68,
+   "botsDistintos": 26,
+   "exemplo": {
+    "uid": "6a9d5183-45af-429d-b0c0-0a41e7af93c7",
+    "commandName": "messageBox",
+    "packageName": "MessageBox",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "Automation Anywhere Enterprise Client"
+      }
+     },
+     {
+      "name": "content",
+      "value": {
+       "type": "STRING",
+       "expression": "$l_response$"
+      }
+     },
+     {
+      "name": "scrollLines",
+      "value": {
+       "type": "NUMBER",
+       "number": "30"
+      }
+     },
+     {
+      "name": "closeMsgBox",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "timeOut",
+      "value": {
+       "type": "NUMBER",
+       "number": "5"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "MessageBox/2.1.0-20210118-185321/messageBox.json"
+  },
+  "2.1.0-20210227-025722": {
+   "atributos": {
+    "closeMsgBox": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "content": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Empty",
+      "Test",
+      "check"
+     ]
+    },
+    "scrollLines": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FBL1N-Vendor-Line-Items",
+      "MIR7-Operation"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 10,
+   "ocorrencias": 127,
+   "botsDistintos": 25,
+   "exemplo": {
+    "uid": "175f8e92-696a-45e7-ba93-f0675822eefc",
+    "commandName": "messageBox",
+    "packageName": "MessageBox",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "Automation Anywhere Enterprise Client"
+      }
+     },
+     {
+      "name": "content",
+      "value": {
+       "type": "STRING",
+       "string": "Error in line 5 of extract"
+      }
+     },
+     {
+      "name": "scrollLines",
+      "value": {
+       "type": "NUMBER",
+       "number": "30"
+      }
+     },
+     {
+      "name": "closeMsgBox",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "timeOut",
+      "value": {
+       "type": "NUMBER",
+       "number": "3"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "MessageBox/2.1.0-20210227-025722/messageBox.json"
+  },
+  "3.0.0-20210504-152941": {
+   "atributos": {
+    "closeMsgBox": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "content": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Error",
+      "IE",
+      "Msg4",
+      "Problem",
+      "check",
+      "hi",
+      "testing"
+     ]
+    },
+    "scrollLines": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ConfigTask",
+      "Get_Unique_Key",
+      "Get_Update_Sql_Query",
+      "MIR7-Operation",
+      "Market",
+      "Navigate_OrignalDocument",
+      "P2P_Main",
+      "P2P_Reversal_Invoice",
+      "SAP_Login",
+      "SAP_Transection",
+      "move_mail",
+      "read_outlook"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 28,
+   "ocorrencias": 421,
+   "botsDistintos": 88,
+   "exemplo": {
+    "uid": "f91bb443-f3c2-438e-829a-c4673c7a7921",
+    "commandName": "messageBox",
+    "packageName": "MessageBox",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "Prism Return Variables"
+      }
+     },
+     {
+      "name": "content",
+      "value": {
+       "type": "STRING",
+       "expression": "$prism_ret_code_chr$-$errorMessage$"
+      }
+     },
+     {
+      "name": "scrollLines",
+      "value": {
+       "type": "NUMBER",
+       "number": "30"
+      }
+     },
+     {
+      "name": "closeMsgBox",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "MessageBox/3.0.0-20210504-152941/messageBox.json"
+  },
+  "3.0.0-20210722-144335": {
+   "atributos": {
+    "closeMsgBox": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "content": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "hi"
+     ]
+    },
+    "scrollLines": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DB-Update"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 62,
+   "botsDistintos": 20,
+   "exemplo": {
+    "uid": "d1475a48-6fbe-4c0b-9806-46988e0c0219",
+    "commandName": "messageBox",
+    "packageName": "MessageBox",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "Automation Anywhere Enterprise Client"
+      }
+     },
+     {
+      "name": "content",
+      "value": {
+       "type": "STRING",
+       "string": "Please Validate and Update Records"
+      }
+     },
+     {
+      "name": "scrollLines",
+      "value": {
+       "type": "NUMBER",
+       "number": "30"
+      }
+     },
+     {
+      "name": "closeMsgBox",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "MessageBox/3.0.0-20210722-144335/messageBox.20261105-154436-249.json"
+  },
+  "3.1.0-20211011-141813": {
+   "atributos": {
+    "closeMsgBox": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "content": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "scrollLines": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 42,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "63e0ac2f-21d0-4442-a46f-b043623a6a54",
+    "commandName": "messageBox",
+    "packageName": "MessageBox",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "Automation Anywhere Enterprise Client"
+      }
+     },
+     {
+      "name": "content",
+      "value": {
+       "type": "STRING",
+       "string": "Exported to CSV file"
+      }
+     },
+     {
+      "name": "scrollLines",
+      "value": {
+       "type": "NUMBER",
+       "number": "30"
+      }
+     },
+     {
+      "name": "closeMsgBox",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "timeOut",
+      "value": {
+       "type": "NUMBER",
+       "number": "5"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "MessageBox/3.1.0-20211011-141813/messageBox.json"
+  },
+  "3.3.0-20220118-133818": {
+   "atributos": {
+    "closeMsgBox": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "content": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "pdf"
+     ]
+    },
+    "scrollLines": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 17,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "09e1493c-d0e1-4817-9eae-5e808c0e0714",
+    "commandName": "messageBox",
+    "packageName": "MessageBox",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "Automation Anywhere Enterprise Client"
+      }
+     },
+     {
+      "name": "content",
+      "value": {
+       "type": "STRING",
+       "string": "Demo: Once a Week Activity: All Employee IDs are retrieved"
+      }
+     },
+     {
+      "name": "scrollLines",
+      "value": {
+       "type": "NUMBER",
+       "number": "30"
+      }
+     },
+     {
+      "name": "closeMsgBox",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "timeOut",
+      "value": {
+       "type": "NUMBER",
+       "number": "5"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "MessageBox/3.3.0-20220118-133818/messageBox.json"
+  },
+  "3.4.0-20220416-233919": {
+   "atributos": {
+    "closeMsgBox": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "content": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Check",
+      "Test",
+      "check",
+      "communicate",
+      "complete",
+      "hello",
+      "hi",
+      "match",
+      "test"
+     ]
+    },
+    "scrollLines": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 19,
+   "ocorrencias": 451,
+   "botsDistintos": 122,
+   "exemplo": {
+    "uid": "3ec0e492-41e7-4e19-8aa2-160c3fe77e6e",
+    "commandName": "messageBox",
+    "packageName": "MessageBox",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "Automation Anywhere Enterprise Client"
+      }
+     },
+     {
+      "name": "content",
+      "value": {
+       "type": "STRING",
+       "expression": "$SampleString$"
+      }
+     },
+     {
+      "name": "scrollLines",
+      "value": {
+       "type": "NUMBER",
+       "number": "30"
+      }
+     },
+     {
+      "name": "closeMsgBox",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "MessageBox/3.4.0-20220416-233919/messageBox.json"
+  },
+  "3.5.0-20221223-065722": {
+   "atributos": {
+    "closeMsgBox": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "content": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Matching",
+      "check",
+      "expoorted",
+      "heyy",
+      "hi"
+     ]
+    },
+    "scrollLines": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 9,
+   "ocorrencias": 134,
+   "botsDistintos": 36,
+   "exemplo": {
+    "uid": "5f8574d6-2333-40f9-aa40-f93200d87d3b",
+    "commandName": "messageBox",
+    "packageName": "MessageBox",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "Automation Anywhere Enterprise Client"
+      }
+     },
+     {
+      "name": "content",
+      "value": {
+       "type": "STRING",
+       "expression": "$NumberofRows.Number:toString$"
+      }
+     },
+     {
+      "name": "scrollLines",
+      "value": {
+       "type": "NUMBER",
+       "number": "30"
+      }
+     },
+     {
+      "name": "closeMsgBox",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "MessageBox/3.5.0-20221223-065722/messageBox.json"
+  },
+  "3.6.0": {
+   "atributos": {
+    "closeMsgBox": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "content": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Token",
+      "asdfasdf",
+      "check",
+      "completed",
+      "fdsa",
+      "hi",
+      "submitting"
+     ]
+    },
+    "scrollLines": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 13,
+   "ocorrencias": 257,
+   "botsDistintos": 83,
+   "exemplo": {
+    "uid": "b2877668-63d4-49ac-840c-58a60cedc224",
+    "commandName": "messageBox",
+    "packageName": "MessageBox",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "Automation Anywhere Enterprise Client"
+      }
+     },
+     {
+      "name": "content",
+      "value": {
+       "type": "STRING",
+       "expression": "$Response{Body}$"
+      }
+     },
+     {
+      "name": "scrollLines",
+      "value": {
+       "type": "NUMBER",
+       "number": "30"
+      }
+     },
+     {
+      "name": "closeMsgBox",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "MessageBox/3.6.0/messageBox.json"
+  },
+  "3.7.0": {
+   "atributos": {
+    "closeMsgBox": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "content": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "AAAAAAAAAA",
+      "Append",
+      "Azure",
+      "C1",
+      "C2",
+      "Check",
+      "Check1",
+      "Check2",
+      "Completed",
+      "Converted",
+      "Delay",
+      "Development",
+      "Done",
+      "Exists",
+      "Hi",
+      "Matched",
+      "Production",
+      "START",
+      "STOP",
+      "Saved",
+      "Success",
+      "Test",
+      "Yay",
+      "aud"
+     ],
+     "valoresObservadosTruncados": 46
+    },
+    "scrollLines": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 72,
+   "ocorrencias": 2804,
+   "botsDistintos": 476,
+   "exemplo": {
+    "uid": "6d6d1f09-79d4-4e75-a8f6-f9c521e6c3d5",
+    "commandName": "messageBox",
+    "packageName": "MessageBox",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "Automation Anywhere Enterprise Client"
+      }
+     },
+     {
+      "name": "content",
+      "value": {
+       "type": "STRING",
+       "expression": "ProcessID- $ProcessID$\nPrcessName- $ProcessName$\nLocalFolder-$LocalFolder$"
+      }
+     },
+     {
+      "name": "scrollLines",
+      "value": {
+       "type": "NUMBER",
+       "number": "30"
+      }
+     },
+     {
+      "name": "closeMsgBox",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "MessageBox/3.7.0/messageBox.json"
+  },
+  "3.8.1": {
+   "atributos": {
+    "closeMsgBox": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "content": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "C",
+      "C1",
+      "C2",
+      "CHECK",
+      "Check",
+      "Completed",
+      "Connected",
+      "Done",
+      "Hold",
+      "PASS",
+      "PLAN2",
+      "SSRS",
+      "Started",
+      "Stop",
+      "Test",
+      "Un-Checked",
+      "Uploaded",
+      "Wait",
+      "XXXXXXXXXXX",
+      "checj",
+      "check",
+      "chnaged",
+      "com",
+      "competed"
+     ],
+     "valoresObservadosTruncados": 36
+    },
+    "scrollLines": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 60,
+   "ocorrencias": 2721,
+   "botsDistintos": 326,
+   "exemplo": {
+    "uid": "3958c41b-e8d5-45f7-9311-76072273b36b",
+    "commandName": "messageBox",
+    "packageName": "MessageBox",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "Automation Anywhere Enterprise Client"
+      }
+     },
+     {
+      "name": "content",
+      "value": {
+       "type": "STRING",
+       "expression": "$ErrorLineNumber.Number:toString$ - $ErrorMessage$\n\n { \n        \"assignment_group\": \"DESKTOP Hollywood\",\n        \"description\": \"$TaskDescription$\",\n        \"urgency\": \"2\",\n        \"impact\": \"2\",\n        \"short_description\": \"$TaskName$\"\n}\n\n\n\n\n"
+      }
+     },
+     {
+      "name": "scrollLines",
+      "value": {
+       "type": "NUMBER",
+       "number": "30"
+      }
+     },
+     {
+      "name": "closeMsgBox",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "timeOut",
+      "value": {
+       "type": "NUMBER",
+       "number": "2"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "MessageBox/3.8.1/messageBox.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.1.0-20201014-042808",
+   "para": "2.1.0-20201126-165430",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "content +['uploading']",
+    "title +['CleanupTask']"
+   ]
+  },
+  {
+   "de": "2.1.0-20201126-165430",
+   "para": "2.1.0-20210118-185321",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "title +['ConfigTask']"
+   ]
+  },
+  {
+   "de": "2.1.0-20210118-185321",
+   "para": "2.1.0-20210227-025722",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "content +['Empty', 'Test', 'check']",
+    "title +['FBL1N-Vendor-Line-Items', 'MIR7-Operation']"
+   ]
+  },
+  {
+   "de": "2.1.0-20210227-025722",
+   "para": "3.0.0-20210504-152941",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "content +['Error', 'IE', 'Msg4', 'Problem', 'hi', 'testing']",
+    "title +['ConfigTask', 'Get_Unique_Key', 'Get_Update_Sql_Query', 'Market', 'Navigate_OrignalDocument', 'P2P_Main', 'P2P_Reversal_Invoice', 'SAP_Login', 'SAP_Transection', 'move_mail', 'read_outlook']"
+   ]
+  },
+  {
+   "de": "3.0.0-20210504-152941",
+   "para": "3.0.0-20210722-144335",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "title +['DB-Update']"
+   ]
+  },
+  {
+   "de": "3.1.0-20211011-141813",
+   "para": "3.3.0-20220118-133818",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "content +['pdf']"
+   ]
+  },
+  {
+   "de": "3.3.0-20220118-133818",
+   "para": "3.4.0-20220416-233919",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "content +['Check', 'Test', 'check', 'communicate', 'complete', 'hello', 'hi', 'match', 'test']"
+   ]
+  },
+  {
+   "de": "3.4.0-20220416-233919",
+   "para": "3.5.0-20221223-065722",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "content +['Matching', 'expoorted', 'heyy']"
+   ]
+  },
+  {
+   "de": "3.5.0-20221223-065722",
+   "para": "3.6.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "content +['Token', 'asdfasdf', 'completed', 'fdsa', 'submitting']"
+   ]
+  },
+  {
+   "de": "3.6.0",
+   "para": "3.7.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "content +['AAAAAAAAAA', 'Append', 'Azure', 'C1', 'C2', 'Check', 'Check1', 'Check2', 'Completed', 'Converted', 'Delay', 'Development', 'Done', 'Exists', 'Hi', 'Matched', 'Production', 'START', 'STOP', 'Saved', 'Success', 'Test', 'Yay', 'aud']"
+   ]
+  },
+  {
+   "de": "3.7.0",
+   "para": "3.8.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "content +['C', 'CHECK', 'Connected', 'Hold', 'PASS', 'PLAN2', 'SSRS', 'Started', 'Stop', 'Un-Checked', 'Uploaded', 'Wait', 'XXXXXXXXXXX', 'checj', 'check', 'chnaged', 'com', 'competed']"
+   ]
+  }
+ ]
+}

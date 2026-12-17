@@ -1,0 +1,51 @@
+{
+ "package": "GenerativeAI",
+ "command": "Disconnect",
+ "versoes": [
+  "1.18.1"
+ ],
+ "versaoMaisRecente": "1.18.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.18.1": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "fb406294-474c-4894-951f-1f93a8f15c0f",
+    "commandName": "Disconnect",
+    "packageName": "GenerativeAI",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "GenerativeAI/1.18.1/Disconnect.20261105-145731-843.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

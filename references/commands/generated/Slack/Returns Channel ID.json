@@ -1,0 +1,75 @@
+{
+ "package": "Slack",
+ "command": "Returns Channel ID",
+ "versoes": [
+  "1.0.0-20210824-093750"
+ ],
+ "versaoMaisRecente": "1.0.0-20210824-093750",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.0-20210824-093750": {
+   "atributos": {
+    "channel": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "rpacoe"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "dcead38a-9ab6-4f58-8cf2-e43feb4f7442",
+    "commandName": "Returns Channel ID",
+    "packageName": "Slack",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "channel",
+      "value": {
+       "type": "STRING",
+       "string": "rpacoe"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ChannelID"
+    }
+   },
+   "exemploArquivo": "Slack/1.0.0-20210824-093750/Returns Channel ID.20261105-154851-660.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

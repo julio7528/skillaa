@@ -1,0 +1,1323 @@
+{
+ "package": "Wait",
+ "command": "waitForWindow",
+ "versoes": [
+  "3.1.0-20201014-043117",
+  "3.1.0-20201126-165922",
+  "3.1.0-20210118-185841",
+  "3.1.0-20210227-030057",
+  "4.0.0-20210504-153512",
+  "4.1.0-20210722-144829",
+  "4.2.0-20211011-142218",
+  "4.4.0-20220118-134951",
+  "4.5.0-20220416-235041",
+  "4.7.0-20221003-160840",
+  "4.8.1-20230105-092655",
+  "4.9.0",
+  "4.10.1",
+  "4.11.0",
+  "4.15.0"
+ ],
+ "versaoMaisRecente": "4.15.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.1.0-20201014-043117": {
+   "atributos": {
+    "isThrowException": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "waitType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "OPEN"
+     ]
+    },
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 90,
+   "botsDistintos": 59,
+   "exemplo": {
+    "uid": "86e7272f-90f3-4266-907e-3e6974abc09f",
+    "commandName": "waitForWindow",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "waitTimeout",
+      "value": {
+       "type": "NUMBER",
+       "number": "20"
+      }
+     },
+     {
+      "name": "waitType",
+      "value": {
+       "type": "STRING",
+       "string": "OPEN"
+      }
+     },
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-10-1-1-1-1$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/3.1.0-20201014-043117/waitForWindow.json"
+  },
+  "3.1.0-20201126-165922": {
+   "atributos": {
+    "isThrowException": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "waitType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "OPEN"
+     ]
+    },
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 130,
+   "botsDistintos": 98,
+   "exemplo": {
+    "uid": "caa741eb-35e5-415b-ba55-1dd8a448c90c",
+    "commandName": "waitForWindow",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "waitType",
+      "value": {
+       "type": "STRING",
+       "string": "OPEN"
+      }
+     },
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-1$"
+      }
+     },
+     {
+      "name": "waitTimeout",
+      "value": {
+       "type": "NUMBER",
+       "number": "5"
+      }
+     },
+     {
+      "name": "isThrowException",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/3.1.0-20201126-165922/waitForWindow.20261105-154142-127.json"
+  },
+  "3.1.0-20210118-185841": {
+   "atributos": {
+    "isThrowException": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "waitType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "OPEN"
+     ]
+    },
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 28,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "6fb337d5-e1a6-4c69-9d8d-0a874495b7d3",
+    "commandName": "waitForWindow",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "waitType",
+      "value": {
+       "type": "STRING",
+       "string": "OPEN"
+      }
+     },
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-3$"
+      }
+     },
+     {
+      "name": "waitTimeout",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$vHighDelay.String:toNumber$"
+      }
+     },
+     {
+      "name": "isThrowException",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/3.1.0-20210118-185841/waitForWindow.json"
+  },
+  "3.1.0-20210227-030057": {
+   "atributos": {
+    "isThrowException": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "waitType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CLOSE",
+      "OPEN"
+     ]
+    },
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 85,
+   "botsDistintos": 32,
+   "exemplo": {
+    "uid": "e832897f-1c10-4fc0-8e2e-0ebb9e22860e",
+    "commandName": "waitForWindow",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "waitType",
+      "value": {
+       "type": "STRING",
+       "string": "OPEN"
+      }
+     },
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-3$"
+      }
+     },
+     {
+      "name": "waitTimeout",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$IWaitTime$"
+      }
+     },
+     {
+      "name": "isThrowException",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/3.1.0-20210227-030057/waitForWindow.json"
+  },
+  "4.0.0-20210504-153512": {
+   "atributos": {
+    "isThrowException": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "waitType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CLOSE",
+      "OPEN"
+     ]
+    },
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 22,
+   "botsDistintos": 15,
+   "exemplo": {
+    "uid": "47ee38f2-b5e2-447e-b217-aae884ea376f",
+    "commandName": "waitForWindow",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "waitType",
+      "value": {
+       "type": "STRING",
+       "string": "OPEN"
+      }
+     },
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-5$"
+      }
+     },
+     {
+      "name": "waitTimeout",
+      "value": {
+       "type": "NUMBER",
+       "number": "60"
+      }
+     },
+     {
+      "name": "isThrowException",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.0.0-20210504-153512/waitForWindow.json"
+  },
+  "4.1.0-20210722-144829": {
+   "atributos": {
+    "isThrowException": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "waitType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CLOSE",
+      "OPEN"
+     ]
+    },
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 26,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "72c4a783-e0ec-46dd-a764-b2cfb0e92c26",
+    "commandName": "waitForWindow",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "waitType",
+      "value": {
+       "type": "STRING",
+       "string": "OPEN"
+      }
+     },
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-1$"
+      }
+     },
+     {
+      "name": "waitTimeout",
+      "value": {
+       "type": "NUMBER",
+       "number": "60"
+      }
+     },
+     {
+      "name": "isThrowException",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.1.0-20210722-144829/waitForWindow.20261105-154002-790.json"
+  },
+  "4.2.0-20211011-142218": {
+   "atributos": {
+    "isThrowException": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "waitType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CLOSE",
+      "OPEN"
+     ]
+    },
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 56,
+   "botsDistintos": 35,
+   "exemplo": {
+    "uid": "1ffd61b3-0d74-4c80-ae8f-60e10a9a56a8",
+    "commandName": "waitForWindow",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "waitType",
+      "value": {
+       "type": "STRING",
+       "string": "OPEN"
+      }
+     },
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-4$"
+      }
+     },
+     {
+      "name": "waitTimeout",
+      "value": {
+       "type": "NUMBER",
+       "number": "120"
+      }
+     },
+     {
+      "name": "isThrowException",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.2.0-20211011-142218/waitForWindow.20261105-154013-471.json"
+  },
+  "4.4.0-20220118-134951": {
+   "atributos": {
+    "isThrowException": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "waitType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CLOSE",
+      "OPEN"
+     ]
+    },
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 30,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "1dad7c18-9b2f-47b3-b727-b68bf9d89159",
+    "commandName": "waitForWindow",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "waitType",
+      "value": {
+       "type": "STRING",
+       "string": "OPEN"
+      }
+     },
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-2$"
+      }
+     },
+     {
+      "name": "waitTimeout",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$vNumWaitTime$"
+      }
+     },
+     {
+      "name": "isThrowException",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.4.0-20220118-134951/waitForWindow.json"
+  },
+  "4.5.0-20220416-235041": {
+   "atributos": {
+    "isThrowException": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "waitType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CLOSE",
+      "OPEN"
+     ]
+    },
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 69,
+   "botsDistintos": 43,
+   "exemplo": {
+    "uid": "979983da-ba32-4ba1-b93d-f8f3b3ce63d7",
+    "commandName": "waitForWindow",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "waitType",
+      "value": {
+       "type": "STRING",
+       "string": "OPEN"
+      }
+     },
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-1$"
+      }
+     },
+     {
+      "name": "waitTimeout",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$IDelay$"
+      }
+     },
+     {
+      "name": "isThrowException",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.5.0-20220416-235041/waitForWindow.json"
+  },
+  "4.7.0-20221003-160840": {
+   "atributos": {
+    "isThrowException": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "waitType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "OPEN"
+     ]
+    },
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 18,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "902a6261-73e0-4995-a1f2-aa702876a59d",
+    "commandName": "waitForWindow",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "waitType",
+      "value": {
+       "type": "STRING",
+       "string": "OPEN"
+      }
+     },
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window2$"
+      }
+     },
+     {
+      "name": "waitTimeout",
+      "value": {
+       "type": "NUMBER",
+       "number": "5"
+      }
+     },
+     {
+      "name": "isThrowException",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.7.0-20221003-160840/waitForWindow.20261105-145851-685.json"
+  },
+  "4.8.1-20230105-092655": {
+   "atributos": {
+    "isThrowException": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "waitType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CLOSE",
+      "OPEN"
+     ]
+    },
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 33,
+   "botsDistintos": 20,
+   "exemplo": {
+    "uid": "80101756-14df-4732-a964-a7d993eb59d7",
+    "commandName": "waitForWindow",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "waitType",
+      "value": {
+       "type": "STRING",
+       "string": "OPEN"
+      }
+     },
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window1$"
+      }
+     },
+     {
+      "name": "waitTimeout",
+      "value": {
+       "type": "NUMBER",
+       "number": "5"
+      }
+     },
+     {
+      "name": "isThrowException",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.8.1-20230105-092655/waitForWindow.json"
+  },
+  "4.9.0": {
+   "atributos": {
+    "isThrowException": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "waitType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "OPEN"
+     ]
+    },
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 63,
+   "botsDistintos": 26,
+   "exemplo": {
+    "uid": "2bef777e-2f89-4fd7-82a5-53f0dc5e36e5",
+    "commandName": "waitForWindow",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "waitType",
+      "value": {
+       "type": "STRING",
+       "string": "OPEN"
+      }
+     },
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window8$"
+      }
+     },
+     {
+      "name": "waitTimeout",
+      "value": {
+       "type": "NUMBER",
+       "number": "60"
+      }
+     },
+     {
+      "name": "isThrowException",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.9.0/waitForWindow.json"
+  },
+  "4.10.1": {
+   "atributos": {
+    "isThrowException": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "waitType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CLOSE",
+      "OPEN"
+     ]
+    },
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 193,
+   "botsDistintos": 124,
+   "exemplo": {
+    "uid": "d3a71cd0-b2b0-4b97-abfe-b3a7b53a461a",
+    "commandName": "waitForWindow",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "waitType",
+      "value": {
+       "type": "STRING",
+       "string": "OPEN"
+      }
+     },
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window13$"
+      }
+     },
+     {
+      "name": "waitTimeout",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     },
+     {
+      "name": "isThrowException",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.10.1/waitForWindow.json"
+  },
+  "4.11.0": {
+   "atributos": {
+    "isThrowException": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "waitType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CLOSE",
+      "OPEN"
+     ]
+    },
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 428,
+   "botsDistintos": 138,
+   "exemplo": {
+    "uid": "25ab7057-fd22-43bc-b341-545e407cb7ae",
+    "commandName": "waitForWindow",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "waitType",
+      "value": {
+       "type": "STRING",
+       "string": "OPEN"
+      }
+     },
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$WOAdvertisersMainScreen$"
+      }
+     },
+     {
+      "name": "waitTimeout",
+      "value": {
+       "type": "NUMBER",
+       "number": "5"
+      }
+     },
+     {
+      "name": "isThrowException",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.11.0/waitForWindow.json"
+  },
+  "4.15.0": {
+   "atributos": {
+    "isThrowException": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "waitType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CLOSE",
+      "OPEN"
+     ]
+    },
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 158,
+   "botsDistintos": 89,
+   "exemplo": {
+    "uid": "21ab77bb-4f0b-483c-a205-28acefb07b79",
+    "commandName": "waitForWindow",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "waitType",
+      "value": {
+       "type": "STRING",
+       "string": "OPEN"
+      }
+     },
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$WOMaterialsMainScreen$"
+      }
+     },
+     {
+      "name": "waitTimeout",
+      "value": {
+       "type": "NUMBER",
+       "number": "5"
+      }
+     },
+     {
+      "name": "isThrowException",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.15.0/waitForWindow.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.1.0-20210118-185841",
+   "para": "3.1.0-20210227-030057",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "waitType +['CLOSE']"
+   ]
+  },
+  {
+   "de": "4.7.0-20221003-160840",
+   "para": "4.8.1-20230105-092655",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "waitType +['CLOSE']"
+   ]
+  },
+  {
+   "de": "4.9.0",
+   "para": "4.10.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "waitType +['CLOSE']"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "package": "msword",
+ "command": "findAndReplaceText",
+ "versoes": [
+  "1.3.0"
+ ],
+ "versaoMaisRecente": "1.3.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.3.0": {
+   "atributos": {
+    "isReplaceReqiored": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "occurrence": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "pageNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "range": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "textToFind": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Approved_Date__c",
+      "Location_Name__c",
+      "Production_Plan_Owner__c"
+     ]
+    },
+    "textToReplace": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "wholeWords": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 14,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "1e8c68d5-5371-4735-840a-440b7c2a424f",
+    "commandName": "findAndReplaceText",
+    "packageName": "msword",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     },
+     {
+      "name": "textToFind",
+      "value": {
+       "type": "STRING",
+       "string": "Assessment_Period_Start_Date__c"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "wholeWords",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "range",
+      "value": {
+       "type": "STRING",
+       "string": "Page number"
+      }
+     },
+     {
+      "name": "pageNumber",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "isReplaceReqiored",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "textToReplace",
+      "value": {
+       "type": "STRING",
+       "expression": "$strAssessment_Period_Start_Date__c$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "msword/1.3.0/findAndReplaceText.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,192 @@
+{
+ "package": "Excel",
+ "command": "Replace",
+ "versoes": [
+  "6.23.0"
+ ],
+ "versaoMaisRecente": "6.23.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "6.23.0": {
+   "atributos": {
+    "findText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SPECIFICCELL"
+     ]
+    },
+    "fromSpecificCellText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "matchEntireCell": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "replaceText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Dollar"
+     ]
+    },
+    "replaceWith": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "searchOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "till": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SPECIFICCELL"
+     ]
+    },
+    "tillSpecificCellText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "P7"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "e326499e-57cd-416f-b63e-48f828735a32",
+    "commandName": "Replace",
+    "packageName": "Excel",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "from",
+      "value": {
+       "type": "STRING",
+       "string": "SPECIFICCELL"
+      }
+     },
+     {
+      "name": "fromSpecificCellText",
+      "value": {
+       "type": "STRING",
+       "expression": "$vFoundCellAddress[0]$"
+      }
+     },
+     {
+      "name": "till",
+      "value": {
+       "type": "STRING",
+       "string": "SPECIFICCELL"
+      }
+     },
+     {
+      "name": "tillSpecificCellText",
+      "value": {
+       "type": "STRING",
+       "string": "P7"
+      }
+     },
+     {
+      "name": "findText",
+      "value": {
+       "type": "STRING",
+       "string": "$"
+      }
+     },
+     {
+      "name": "searchOptions",
+      "value": {
+       "type": "STRING",
+       "string": "BYROWS"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "matchEntireCell",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel/6.23.0/Replace.20261105-154127-969.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

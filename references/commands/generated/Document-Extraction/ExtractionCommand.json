@@ -1,0 +1,123 @@
+{
+ "package": "Document-Extraction",
+ "command": "ExtractionCommand",
+ "versoes": [
+  "3.34.7"
+ ],
+ "versaoMaisRecente": "3.34.7",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.34.7": {
+   "atributos": {
+    "SelectLearningInstance": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FROM_TEXT"
+     ]
+    },
+    "additionalSetting": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "None"
+     ]
+    },
+    "inputFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "learningInstanceFromText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "outputMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "OUTPUT_MODE_SERVER"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "3dc323f4-d04a-4d64-a0c5-84d5b21bb6a5",
+    "commandName": "ExtractionCommand",
+    "packageName": "Document-Extraction",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "inputFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "$InputFilePath$"
+      }
+     },
+     {
+      "name": "SelectLearningInstance",
+      "value": {
+       "type": "STRING",
+       "string": "FROM_TEXT"
+      }
+     },
+     {
+      "name": "learningInstanceFromText",
+      "value": {
+       "type": "STRING",
+       "expression": "$LearningInstanceName$"
+      }
+     },
+     {
+      "name": "outputMode",
+      "value": {
+       "type": "STRING",
+       "string": "OUTPUT_MODE_SERVER"
+      }
+     },
+     {
+      "name": "additionalSetting",
+      "value": {
+       "type": "STRING",
+       "string": "None"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExtractionBotOutput"
+    }
+   },
+   "exemploArquivo": "Document-Extraction/3.34.7/ExtractionCommand.20261105-145732-890.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

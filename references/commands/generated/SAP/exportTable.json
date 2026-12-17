@@ -1,0 +1,461 @@
+{
+ "package": "SAP",
+ "command": "exportTable",
+ "versoes": [
+  "2.4.0-20210504-153434",
+  "3.5.1-20220207-165620",
+  "3.6.0-20220505-215935",
+  "3.12.1",
+  "3.13.0"
+ ],
+ "versaoMaisRecente": "3.13.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.4.0-20210504-153434": {
+   "atributos": {
+    "exportAs": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Datatable"
+     ]
+    },
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SAPConnect"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "33002f3e-f1c7-40da-8d10-35da35cc60cb",
+    "commandName": "exportTable",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "SAPConnect"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[0]/usr/subSUB0:SAPLMEGUI:0019/subSUB3:SAPLMEVIEWS:1100/subSUB2:SAPLMEVIEWS:1200/subSUB1:SAPLMEGUI:1301/subSUB2:SAPLMEGUI:1303/tabsITEM_DETAIL/tabpTABIDT13/ssubTABSTRIPCONTROL1SUB:SAPLMEVIEWS:1106/ssubSUB2:SAPLMEGUI:1316/ssubPO_HISTORY:SAPLMMHIPO:0100/cntlMEALV_GRID_CONTROL_MMHIPO/shellcont/shell"
+      }
+     },
+     {
+      "name": "exportAs",
+      "value": {
+       "type": "STRING",
+       "string": "Datatable"
+      }
+     },
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vCapturedTableData"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/2.4.0-20210504-153434/exportTable.20261105-154204-199.json"
+  },
+  "3.5.1-20220207-165620": {
+   "atributos": {
+    "exportAs": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Datatable"
+     ]
+    },
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SAPConnect"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "107225a1-1687-44fe-84c1-3db54d5ee916",
+    "commandName": "exportTable",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "SAPConnect"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[0]/usr/subSUB0:SAPLMEGUI:0019/subSUB3:SAPLMEVIEWS:1100/subSUB2:SAPLMEVIEWS:1200/subSUB1:SAPLMEGUI:1301/subSUB2:SAPLMEGUI:1303/tabsITEM_DETAIL/tabpTABIDT15/ssubTABSTRIPCONTROL1SUB:SAPLMEGUI:1316/ssubPO_HISTORY:SAPLMMHIPO:0100/cntlMEALV_GRID_CONTROL_MMHIPO/shellcont/shell"
+      }
+     },
+     {
+      "name": "exportAs",
+      "value": {
+       "type": "STRING",
+       "string": "Datatable"
+      }
+     },
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vInvoiceListTable"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.5.1-20220207-165620/exportTable.20261105-154011-053.json"
+  },
+  "3.6.0-20220505-215935": {
+   "atributos": {
+    "exportAs": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Datatable"
+     ]
+    },
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SAPConnect"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "bba19b4f-bb39-4541-8dfe-c26ea8f60c4c",
+    "commandName": "exportTable",
+    "packageName": "SAP",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "SAPConnect"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[0]/usr/subSUB0:SAPLMEGUI:0019/subSUB3:SAPLMEVIEWS:1100/subSUB2:SAPLMEVIEWS:1200/subSUB1:SAPLMEGUI:1301/subSUB2:SAPLMEGUI:1303/tabsITEM_DETAIL/tabpTABIDT13/ssubTABSTRIPCONTROL1SUB:SAPLMEVIEWS:1106/ssubSUB2:SAPLMEGUI:1316/ssubPO_HISTORY:SAPLMMHIPO:0100/cntlMEALV_GRID_CONTROL_MMHIPO/shellcont/shell"
+      }
+     },
+     {
+      "name": "exportAs",
+      "value": {
+       "type": "STRING",
+       "string": "Datatable"
+      }
+     },
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vCapturedTableData"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.6.0-20220505-215935/exportTable.20261105-154009-836.json"
+  },
+  "3.12.1": {
+   "atributos": {
+    "exportAs": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Datatable"
+     ]
+    },
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "15f5e27a-b62f-4705-8d8b-f1ace6400eb9",
+    "commandName": "exportTable",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[0]/usr/cntlGRID1/shellcont/shell/shellcont[1]/shell"
+      }
+     },
+     {
+      "name": "exportAs",
+      "value": {
+       "type": "STRING",
+       "string": "Datatable"
+      }
+     },
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "TableInvoiceStatus"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.12.1/exportTable.20261105-154029-783.json"
+  },
+  "3.13.0": {
+   "atributos": {
+    "exportAs": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Datatable"
+     ]
+    },
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "0ddbf1ab-7057-476e-bf25-48eedbb806c4",
+    "commandName": "exportTable",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[1]/usr/tblSAPLRKMATC_DYNPRO200"
+      }
+     },
+     {
+      "name": "exportAs",
+      "value": {
+       "type": "STRING",
+       "string": "Datatable"
+      }
+     },
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "TimeFrame_Table"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.13.0/exportTable.20261105-154009-337.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.6.0-20220505-215935",
+   "para": "3.12.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['Default']"
+   ]
+  }
+ ]
+}

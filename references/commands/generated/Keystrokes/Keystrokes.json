@@ -1,0 +1,1790 @@
+{
+ "package": "Keystrokes",
+ "command": "Keystrokes",
+ "versoes": [
+  "2.3.0-20200901-093759",
+  "2.4.0-20201021-163833",
+  "2.5.0-20201112-223902",
+  "2.7.0-20210123-225248",
+  "2.8.0-20210215-070218",
+  "3.0.0-20210503-135702",
+  "3.1.0-20210727-181151",
+  "3.3.0-20211006-193548",
+  "3.5.1-20220207-165048",
+  "3.6.1-20220428-010115",
+  "3.8.0-20220502-072356",
+  "3.9.2-20220620-185233",
+  "4.0.1-20221021-090235",
+  "4.1.1-20230105-145653",
+  "4.2.0",
+  "4.3.0",
+  "4.6.1",
+  "4.7.0"
+ ],
+ "versaoMaisRecente": "4.7.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.3.0-20200901-093759": {
+   "atributos": {
+    "cvToType": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "stringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "typeOfInputStringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CREDENTIAL",
+      "VALUE"
+     ]
+    },
+    "windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 15,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "cbbdd091-ab08-4deb-8075-5dbfff19c710",
+    "commandName": "Keystrokes",
+    "packageName": "Keystrokes",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-11$"
+      }
+     },
+     {
+      "name": "typeOfInputStringToType",
+      "value": {
+       "type": "STRING",
+       "string": "VALUE"
+      }
+     },
+     {
+      "name": "stringToType",
+      "value": {
+       "type": "STRING",
+       "expression": "$l_username$[ENTER]"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Keystrokes/2.3.0-20200901-093759/Keystrokes.json"
+  },
+  "2.4.0-20201021-163833": {
+   "atributos": {
+    "cvToType": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "stringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "c"
+     ]
+    },
+    "typeOfInputStringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CREDENTIAL",
+      "VALUE"
+     ]
+    },
+    "windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 67,
+   "botsDistintos": 23,
+   "exemplo": {
+    "uid": "139087a9-c4b2-422b-bf89-d55fe425b5ce",
+    "commandName": "Keystrokes",
+    "packageName": "Keystrokes",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-2$"
+      }
+     },
+     {
+      "name": "typeOfInputStringToType",
+      "value": {
+       "type": "STRING",
+       "string": "VALUE"
+      }
+     },
+     {
+      "name": "stringToType",
+      "value": {
+       "type": "STRING",
+       "string": "[TAB]"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Keystrokes/2.4.0-20201021-163833/Keystrokes.json"
+  },
+  "2.5.0-20201112-223902": {
+   "atributos": {
+    "cvToType": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "stringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "typeOfInputStringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CREDENTIAL",
+      "VALUE"
+     ]
+    },
+    "windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 155,
+   "botsDistintos": 28,
+   "exemplo": {
+    "uid": "0b7c5b6e-1753-42d5-badc-cbf32e7e1a7d",
+    "commandName": "Keystrokes",
+    "packageName": "Keystrokes",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$browser-1$"
+      }
+     },
+     {
+      "name": "typeOfInputStringToType",
+      "value": {
+       "type": "STRING",
+       "string": "VALUE"
+      }
+     },
+     {
+      "name": "stringToType",
+      "value": {
+       "type": "STRING",
+       "string": "[CTRL DOWN]s[CTRL UP]"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Keystrokes/2.5.0-20201112-223902/Keystrokes.json"
+  },
+  "2.7.0-20210123-225248": {
+   "atributos": {
+    "cvToType": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "stringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "typeOfInputStringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CREDENTIAL",
+      "VALUE"
+     ]
+    },
+    "windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression",
+      "windowResize"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 275,
+   "botsDistintos": 46,
+   "exemplo": {
+    "uid": "5b19b49e-dd1c-49ea-a561-430b54a55ef0",
+    "commandName": "Keystrokes",
+    "packageName": "Keystrokes",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-9-1-1-1-1$"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "2"
+      }
+     },
+     {
+      "name": "stringToType",
+      "value": {
+       "type": "STRING",
+       "string": "[ALT DOWN][F4][ALT UP]"
+      }
+     },
+     {
+      "name": "typeOfInputStringToType",
+      "value": {
+       "type": "STRING",
+       "string": "VALUE"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Keystrokes/2.7.0-20210123-225248/Keystrokes.json"
+  },
+  "2.8.0-20210215-070218": {
+   "atributos": {
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "stringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "o",
+      "v",
+      "xao"
+     ]
+    },
+    "typeOfInputStringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "VALUE"
+     ]
+    },
+    "windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 69,
+   "botsDistintos": 22,
+   "exemplo": {
+    "uid": "032bd4d4-f765-48c1-a4a1-3d021c715dc1",
+    "commandName": "Keystrokes",
+    "packageName": "Keystrokes",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-1$"
+      }
+     },
+     {
+      "name": "typeOfInputStringToType",
+      "value": {
+       "type": "STRING",
+       "string": "VALUE"
+      }
+     },
+     {
+      "name": "stringToType",
+      "value": {
+       "type": "STRING",
+       "string": "[UP-ARROW][ENTER]"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$IDelaySmall$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Keystrokes/2.8.0-20210215-070218/Keystrokes.json"
+  },
+  "3.0.0-20210503-135702": {
+   "atributos": {
+    "cvToType": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "stringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "h",
+      "o",
+      "v",
+      "xao"
+     ]
+    },
+    "typeOfInputStringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CREDENTIAL",
+      "VALUE"
+     ]
+    },
+    "windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 9,
+   "ocorrencias": 430,
+   "botsDistintos": 83,
+   "exemplo": {
+    "uid": "36c1f4cc-4fff-4ecb-8f38-05d5d7f6519a",
+    "commandName": "Keystrokes",
+    "packageName": "Keystrokes",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-2$"
+      }
+     },
+     {
+      "name": "typeOfInputStringToType",
+      "value": {
+       "type": "STRING",
+       "string": "VALUE"
+      }
+     },
+     {
+      "name": "stringToType",
+      "value": {
+       "type": "STRING",
+       "string": "[CTRL DOWN]P[CTRL UP]"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Keystrokes/3.0.0-20210503-135702/Keystrokes.json"
+  },
+  "3.1.0-20210727-181151": {
+   "atributos": {
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "stringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "typeOfInputStringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "VALUE"
+     ]
+    },
+    "windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 69,
+   "botsDistintos": 15,
+   "exemplo": {
+    "uid": "48433a84-d2f7-420e-8b88-069d45d4553d",
+    "commandName": "Keystrokes",
+    "packageName": "Keystrokes",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-4$"
+      }
+     },
+     {
+      "name": "typeOfInputStringToType",
+      "value": {
+       "type": "STRING",
+       "string": "VALUE"
+      }
+     },
+     {
+      "name": "stringToType",
+      "value": {
+       "type": "STRING",
+       "string": "[ESC]"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Keystrokes/3.1.0-20210727-181151/Keystrokes.json"
+  },
+  "3.3.0-20211006-193548": {
+   "atributos": {
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "stringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CBS"
+     ]
+    },
+    "typeOfInputStringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "VALUE"
+     ]
+    },
+    "windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression",
+      "window"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 65,
+   "botsDistintos": 25,
+   "exemplo": {
+    "uid": "27d54ff3-55ee-4570-a4a1-a9446b42b098",
+    "commandName": "Keystrokes",
+    "packageName": "Keystrokes",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-1$"
+      }
+     },
+     {
+      "name": "typeOfInputStringToType",
+      "value": {
+       "type": "STRING",
+       "string": "VALUE"
+      }
+     },
+     {
+      "name": "stringToType",
+      "value": {
+       "type": "STRING",
+       "string": "[CTRL DOWN]b[CTRL UP]"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Keystrokes/3.3.0-20211006-193548/Keystrokes.json"
+  },
+  "3.5.1-20220207-165048": {
+   "atributos": {
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "stringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "typeOfInputStringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "VALUE"
+     ]
+    },
+    "windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 10,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "f12767e4-0325-409e-adba-23e6034bebac",
+    "commandName": "Keystrokes",
+    "packageName": "Keystrokes",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-1$"
+      }
+     },
+     {
+      "name": "typeOfInputStringToType",
+      "value": {
+       "type": "STRING",
+       "string": "VALUE"
+      }
+     },
+     {
+      "name": "stringToType",
+      "value": {
+       "type": "STRING",
+       "string": "[SHIFT DOWN][TAB][TAB][TAB][SHIFT UP]"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Keystrokes/3.5.1-20220207-165048/Keystrokes.20261105-155152-860.json"
+  },
+  "3.6.1-20220428-010115": {
+   "atributos": {
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "stringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "typeOfInputStringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "VALUE"
+     ]
+    },
+    "windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 23,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "97512197-4d18-4ceb-bda0-6795138ee4a6",
+    "commandName": "Keystrokes",
+    "packageName": "Keystrokes",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-1$"
+      }
+     },
+     {
+      "name": "typeOfInputStringToType",
+      "value": {
+       "type": "STRING",
+       "string": "VALUE"
+      }
+     },
+     {
+      "name": "stringToType",
+      "value": {
+       "type": "STRING",
+       "string": "[TAB][TAB]"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "500"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Keystrokes/3.6.1-20220428-010115/Keystrokes.20261105-150017-470.json"
+  },
+  "3.8.0-20220502-072356": {
+   "atributos": {
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "stringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "typeOfInputStringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "VALUE"
+     ]
+    },
+    "windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 50,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "eb5c2afe-aa3d-48d8-82d3-be00ef74ac24",
+    "commandName": "Keystrokes",
+    "packageName": "Keystrokes",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "windowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window1$"
+      }
+     },
+     {
+      "name": "typeOfInputStringToType",
+      "value": {
+       "type": "STRING",
+       "string": "VALUE"
+      }
+     },
+     {
+      "name": "stringToType",
+      "value": {
+       "type": "STRING",
+       "string": "[CTRL DOWN]p[CTRL UP]"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Keystrokes/3.8.0-20220502-072356/Keystrokes.json"
+  },
+  "3.9.2-20220620-185233": {
+   "atributos": {
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "stringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "typeOfInputStringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "VALUE"
+     ]
+    },
+    "windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 39,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "b9313f84-dcaa-46fe-9593-8ab7d3bb3a94",
+    "commandName": "Keystrokes",
+    "packageName": "Keystrokes",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-5$"
+      }
+     },
+     {
+      "name": "typeOfInputStringToType",
+      "value": {
+       "type": "STRING",
+       "string": "VALUE"
+      }
+     },
+     {
+      "name": "stringToType",
+      "value": {
+       "type": "STRING",
+       "string": "[ALT DOWN]+1[ALT UP]"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Keystrokes/3.9.2-20220620-185233/Keystrokes.20261105-150011-183.json"
+  },
+  "4.0.1-20221021-090235": {
+   "atributos": {
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "stringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "No",
+      "Test",
+      "s"
+     ]
+    },
+    "typeOfInputStringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "VALUE"
+     ]
+    },
+    "windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression",
+      "window"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 69,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "50959b24-f5a3-43e7-b4b7-1c462307ecf7",
+    "commandName": "Keystrokes",
+    "packageName": "Keystrokes",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window1$"
+      }
+     },
+     {
+      "name": "typeOfInputStringToType",
+      "value": {
+       "type": "STRING",
+       "string": "VALUE"
+      }
+     },
+     {
+      "name": "stringToType",
+      "value": {
+       "type": "STRING",
+       "string": "ID[DOWN-ARROW][NUM-ENTER]"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Keystrokes/4.0.1-20221021-090235/Keystrokes.json"
+  },
+  "4.1.1-20230105-145653": {
+   "atributos": {
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "stringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A",
+      "F",
+      "O",
+      "a",
+      "c",
+      "e",
+      "s",
+      "v",
+      "w"
+     ]
+    },
+    "typeOfInputStringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "VALUE"
+     ]
+    },
+    "windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 12,
+   "ocorrencias": 148,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "5b281de5-20dc-4c63-90b6-ee422aea416a",
+    "commandName": "Keystrokes",
+    "packageName": "Keystrokes",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window2$"
+      }
+     },
+     {
+      "name": "typeOfInputStringToType",
+      "value": {
+       "type": "STRING",
+       "string": "VALUE"
+      }
+     },
+     {
+      "name": "stringToType",
+      "value": {
+       "type": "STRING",
+       "string": "[DOWN-ARROW][DOWN-ARROW][DOWN-ARROW][DOWN-ARROW][DOWN-ARROW]"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Keystrokes/4.1.1-20230105-145653/Keystrokes.json"
+  },
+  "4.2.0": {
+   "atributos": {
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "stringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "po"
+     ]
+    },
+    "typeOfInputStringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "VALUE"
+     ]
+    },
+    "windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 70,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "3e30b94c-0081-46f4-aba9-7dd2bd7843f7",
+    "commandName": "Keystrokes",
+    "packageName": "Keystrokes",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window1$"
+      }
+     },
+     {
+      "name": "typeOfInputStringToType",
+      "value": {
+       "type": "STRING",
+       "string": "VALUE"
+      }
+     },
+     {
+      "name": "stringToType",
+      "value": {
+       "type": "STRING",
+       "string": "[ALT DOWN]hcppp[ALT UP]"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "150"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Keystrokes/4.2.0/Keystrokes.json"
+  },
+  "4.3.0": {
+   "atributos": {
+    "cvToType": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "stringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A",
+      "M",
+      "Program_NEW",
+      "SA",
+      "SS",
+      "Singapore",
+      "Text",
+      "Time_NEW",
+      "VVVVVVVVVVVVVVVV",
+      "Workpapers",
+      "a",
+      "b",
+      "ba",
+      "c",
+      "f",
+      "hsc",
+      "hsf",
+      "p",
+      "v",
+      "w"
+     ]
+    },
+    "typeOfInputStringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CREDENTIAL",
+      "VALUE"
+     ]
+    },
+    "windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression",
+      "window"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 32,
+   "ocorrencias": 2686,
+   "botsDistintos": 264,
+   "exemplo": {
+    "uid": "6e9f6289-9942-4e7b-9f1f-a84c4b841d20",
+    "commandName": "Keystrokes",
+    "packageName": "Keystrokes",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$WindowStationRTR$"
+      }
+     },
+     {
+      "name": "typeOfInputStringToType",
+      "value": {
+       "type": "STRING",
+       "string": "VALUE"
+      }
+     },
+     {
+      "name": "stringToType",
+      "value": {
+       "type": "STRING",
+       "string": "[DOWN-ARROW]"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Keystrokes/4.3.0/Keystrokes.json"
+  },
+  "4.6.1": {
+   "atributos": {
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "stringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "typeOfInputStringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "VALUE"
+     ]
+    },
+    "windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 25,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "9d6c68fd-90e3-4a41-a71b-1dee29613f66",
+    "commandName": "Keystrokes",
+    "packageName": "Keystrokes",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window1$"
+      }
+     },
+     {
+      "name": "typeOfInputStringToType",
+      "value": {
+       "type": "STRING",
+       "string": "VALUE"
+      }
+     },
+     {
+      "name": "stringToType",
+      "value": {
+       "type": "STRING",
+       "string": "[ESC]"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Keystrokes/4.6.1/Keystrokes.json"
+  },
+  "4.7.0": {
+   "atributos": {
+    "cvToType": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential",
+      "expression"
+     ]
+    },
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "stringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AABOTQA02",
+      "Kavitha",
+      "Newspath",
+      "Public",
+      "Vishwas",
+      "x"
+     ]
+    },
+    "typeOfInputStringToType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CREDENTIAL",
+      "VALUE"
+     ]
+    },
+    "windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 11,
+   "ocorrencias": 847,
+   "botsDistintos": 114,
+   "exemplo": {
+    "uid": "fdc4a9d4-6838-43f6-925f-7bc74e53eac2",
+    "commandName": "Keystrokes",
+    "packageName": "Keystrokes",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window2$"
+      }
+     },
+     {
+      "name": "typeOfInputStringToType",
+      "value": {
+       "type": "STRING",
+       "string": "VALUE"
+      }
+     },
+     {
+      "name": "stringToType",
+      "value": {
+       "type": "STRING",
+       "string": "[NUM-ENTER]"
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "100"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Keystrokes/4.7.0/Keystrokes.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.3.0-20200901-093759",
+   "para": "2.4.0-20201021-163833",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "stringToType +['c']"
+   ]
+  },
+  {
+   "de": "2.7.0-20210123-225248",
+   "para": "2.8.0-20210215-070218",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "cvToType"
+   ],
+   "valoresNovos": [
+    "stringToType +['o', 'v', 'xao']"
+   ]
+  },
+  {
+   "de": "2.8.0-20210215-070218",
+   "para": "3.0.0-20210503-135702",
+   "atributosNovos": [
+    "cvToType"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "stringToType +['h']",
+    "typeOfInputStringToType +['CREDENTIAL']"
+   ]
+  },
+  {
+   "de": "3.0.0-20210503-135702",
+   "para": "3.1.0-20210727-181151",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "cvToType"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.1.0-20210727-181151",
+   "para": "3.3.0-20211006-193548",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "stringToType +['CBS']"
+   ]
+  },
+  {
+   "de": "3.9.2-20220620-185233",
+   "para": "4.0.1-20221021-090235",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "stringToType +['No', 'Test', 's']"
+   ]
+  },
+  {
+   "de": "4.0.1-20221021-090235",
+   "para": "4.1.1-20230105-145653",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "stringToType +['A', 'F', 'O', 'a', 'c', 'e', 'v', 'w']"
+   ]
+  },
+  {
+   "de": "4.1.1-20230105-145653",
+   "para": "4.2.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "stringToType +['po']"
+   ]
+  },
+  {
+   "de": "4.2.0",
+   "para": "4.3.0",
+   "atributosNovos": [
+    "cvToType"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "stringToType +['A', 'M', 'Program_NEW', 'SA', 'SS', 'Singapore', 'Text', 'Time_NEW', 'VVVVVVVVVVVVVVVV', 'Workpapers', 'a', 'b', 'ba', 'c', 'f', 'hsc', 'hsf', 'p', 'v', 'w']",
+    "typeOfInputStringToType +['CREDENTIAL']"
+   ]
+  },
+  {
+   "de": "4.3.0",
+   "para": "4.6.1",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "cvToType"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "4.6.1",
+   "para": "4.7.0",
+   "atributosNovos": [
+    "cvToType"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "stringToType +['AABOTQA02', 'Kavitha', 'Newspath', 'Public', 'Vishwas', 'x']",
+    "typeOfInputStringToType +['CREDENTIAL']"
+   ]
+  }
+ ]
+}

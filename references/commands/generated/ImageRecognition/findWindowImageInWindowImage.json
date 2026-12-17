@@ -1,0 +1,1039 @@
+{
+ "package": "ImageRecognition",
+ "command": "findWindowImageInWindowImage",
+ "versoes": [
+  "2.2.0-20210227-025503",
+  "3.0.0-20210504-152847",
+  "3.21.1",
+  "3.24.0"
+ ],
+ "versaoMaisRecente": "3.24.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20210227-025503": {
+   "atributos": {
+    "actionType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Leftclick"
+     ]
+    },
+    "compareMode": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "hasRepeatOptionSet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isMigratedBot": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "matchPercentage": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "occurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "repeatTimes": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "selectClickOrOffsetMatch": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ClickMatch"
+     ]
+    },
+    "sourceWindowArea": {
+     "tipos": [
+      "REGION"
+     ],
+     "payload": [
+      "region"
+     ]
+    },
+    "targetImage": {
+     "tipos": [
+      "IMAGE"
+     ],
+     "payload": [
+      "screenshotMetadataPath",
+      "thumbnailMetadataPath",
+      "window"
+     ]
+    },
+    "threshold": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "tolerance": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "waitBeforeCapture": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "waitBetweenRepeats": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b06b63d9-6926-4428-9406-2157f938de0f",
+    "commandName": "findWindowImageInWindowImage",
+    "packageName": "ImageRecognition",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-2-1-1-1-1$"
+      }
+     },
+     {
+      "name": "sourceWindowArea",
+      "value": {
+       "type": "REGION",
+       "region": {
+        "x": {
+         "type": "NUMBER",
+         "number": "15"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "8"
+        },
+        "width": {
+         "type": "NUMBER",
+         "number": "1359"
+        },
+        "height": {
+         "type": "NUMBER",
+         "number": "641"
+        },
+        "capture": {
+         "thumbnailMetadataPath": "8df0579f-ce0e-43db-a4a9-9392e28357f1.png",
+         "screenshotMetadataPath": "63e07cda-fe15-49f4-adeb-371fdad562ec.png",
+         "screenshotRectangle": {
+          "x": 15,
+          "y": 8,
+          "width": 1359,
+          "height": 641
+         },
+         "thumbnailRectangle": {
+          "x": 3,
+          "y": 2,
+          "width": 257,
+          "height": 121
+         },
+         "securelyRecorded": false
+        }
+       }
+      }
+     },
+     {
+      "name": "waitBeforeCapture",
+      "value": {
+       "type": "NUMBER",
+       "number": "300"
+      }
+     },
+     {
+      "name": "targetImage",
+      "value": {
+       "type": "IMAGE",
+       "screenshotMetadataPath": "9658a063-7061-4aba-b0bf-a316428c33a9.png",
+       "thumbnailMetadataPath": "e6e62083-1d36-4943-9c3e-f0aab5d091e1.png",
+       "window": {
+        "name": "$vEntitycode$",
+        "path": "C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe",
+        "class": "Chrome_WidgetWin_1",
+        "handle": "3543452",
+        "isChild": false,
+        "location": {
+         "top": -8,
+         "left": -8
+        },
+        "size": {
+         "height": 655,
+         "width": 1382
+        },
+        "presetType": "NONE",
+        "windowType": "NATIVE",
+        "browserTabUrl": ""
+       }
+      }
+     },
+     {
+      "name": "occurrence",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "matchPercentage",
+      "value": {
+       "type": "NUMBER",
+       "number": "70"
+      }
+     },
+     {
+      "name": "selectClickOrOffsetMatch",
+      "value": {
+       "type": "STRING",
+       "string": "ClickMatch"
+      }
+     },
+     {
+      "name": "actionType",
+      "value": {
+       "type": "STRING",
+       "string": "Leftclick"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ImageRecognition/2.2.0-20210227-025503/findWindowImageInWindowImage.json"
+  },
+  "3.0.0-20210504-152847": {
+   "atributos": {
+    "actionType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Leftclick"
+     ]
+    },
+    "compareMode": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "hasRepeatOptionSet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isMigratedBot": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "matchPercentage": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "occurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "repeatTimes": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "selectClickOrOffsetMatch": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ClickMatch"
+     ]
+    },
+    "sourceWindowArea": {
+     "tipos": [
+      "REGION"
+     ],
+     "payload": [
+      "region"
+     ]
+    },
+    "targetImage": {
+     "tipos": [
+      "IMAGE"
+     ],
+     "payload": [
+      "screenshotMetadataPath",
+      "thumbnailMetadataPath",
+      "window"
+     ]
+    },
+    "threshold": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "tolerance": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "waitBeforeCapture": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "waitBetweenRepeats": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 7,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "1753ca11-088c-45bf-9e71-aef6cb2bf2d8",
+    "commandName": "findWindowImageInWindowImage",
+    "packageName": "ImageRecognition",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-1$"
+      }
+     },
+     {
+      "name": "sourceWindowArea",
+      "value": {
+       "type": "REGION",
+       "region": {
+        "x": {
+         "type": "NUMBER",
+         "expression": ""
+        },
+        "y": {
+         "type": "NUMBER",
+         "expression": ""
+        },
+        "width": {
+         "type": "NUMBER",
+         "expression": ""
+        },
+        "height": {
+         "type": "NUMBER",
+         "expression": ""
+        }
+       }
+      }
+     },
+     {
+      "name": "waitBeforeCapture",
+      "value": {
+       "type": "NUMBER",
+       "number": "300"
+      }
+     },
+     {
+      "name": "targetImage",
+      "value": {
+       "type": "IMAGE",
+       "screenshotMetadataPath": "48796268-6df7-4f72-a6fa-05d65022b481.png",
+       "thumbnailMetadataPath": "53a547c7-1a68-44bd-9cfc-abd4ac086482.png",
+       "window": {
+        "name": "Ariba Spend Management*",
+        "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+        "class": "Chrome_WidgetWin_1",
+        "handle": "3474990",
+        "isChild": false,
+        "location": {
+         "top": -8,
+         "left": -8
+        },
+        "size": {
+         "height": 0,
+         "width": 0
+        },
+        "presetType": "NONE",
+        "windowType": "NATIVE",
+        "browserTabUrl": "",
+        "browserTabOpenNewWindow": false
+       }
+      }
+     },
+     {
+      "name": "occurrence",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "matchPercentage",
+      "value": {
+       "type": "NUMBER",
+       "number": "95"
+      }
+     },
+     {
+      "name": "selectClickOrOffsetMatch",
+      "value": {
+       "type": "STRING",
+       "string": "ClickMatch"
+      }
+     },
+     {
+      "name": "actionType",
+      "value": {
+       "type": "STRING",
+       "string": "Leftclick"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ImageRecognition/3.0.0-20210504-152847/findWindowImageInWindowImage.20261105-154124-599.json"
+  },
+  "3.21.1": {
+   "atributos": {
+    "actionType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Leftclick"
+     ]
+    },
+    "compareMode": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "hasRepeatOptionSet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isMigratedBot": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "matchPercentage": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "occurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "repeatTimes": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "selectClickOrOffsetMatch": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ClickMatch"
+     ]
+    },
+    "sourceWindowArea": {
+     "tipos": [
+      "REGION"
+     ],
+     "payload": [
+      "region"
+     ]
+    },
+    "targetImage": {
+     "tipos": [
+      "IMAGE"
+     ],
+     "payload": [
+      "screenshotMetadataPath",
+      "securelyRecorded",
+      "thumbnailMetadataPath",
+      "unsavedSecurelyRecorded",
+      "window"
+     ]
+    },
+    "threshold": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "tolerance": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "waitBeforeCapture": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "waitBetweenRepeats": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "693518f8-65cb-42c3-85f9-40d0def27d38",
+    "commandName": "findWindowImageInWindowImage",
+    "packageName": "ImageRecognition",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "targetImage",
+      "value": {
+       "type": "IMAGE",
+       "screenshotMetadataPath": "18decaa8-2845-456c-99ab-ec672e90ca4f.png",
+       "thumbnailMetadataPath": "a5e8713a-de26-4b8e-8724-0cd845805e7c.png",
+       "securelyRecorded": false,
+       "unsavedSecurelyRecorded": false,
+       "window": {
+        "name": "[MiniDM]Royalty Bot*",
+        "path": "",
+        "class": "Chrome_WidgetWin_",
+        "handle": "0",
+        "isChild": false,
+        "presetType": "NONE",
+        "windowType": "BROWSER_CHROME",
+        "browserTabUrl": "http://mssqlp2016ue304/Reports/report/LEGAL/CP/License%20Maestro/MiniDM/%5BMiniDM%5DRoyalty%20Bot",
+        "browserTabOpenNewWindow": false,
+        "nameCaseInsensitive": false,
+        "virtualType": "VIRTUAL_TYPE_NONE",
+        "virtualPath": ""
+       }
+      }
+     },
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Browser1$"
+      }
+     },
+     {
+      "name": "sourceWindowArea",
+      "value": {
+       "type": "REGION",
+       "region": {
+        "x": {
+         "type": "NUMBER",
+         "number": "8"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "94"
+        },
+        "width": {
+         "type": "NUMBER",
+         "number": "1366"
+        },
+        "height": {
+         "type": "NUMBER",
+         "number": "634"
+        },
+        "capture": {
+         "thumbnailMetadataPath": "373f7142-1663-4fad-b75b-f707655135b2.png",
+         "screenshotMetadataPath": "1c4cf1b9-6db6-4033-9da9-4b6cd4abcd68.png",
+         "screenshotRectangle": {
+          "x": 8,
+          "y": 94,
+          "width": 1366,
+          "height": 634
+         },
+         "thumbnailRectangle": {
+          "x": 2,
+          "y": 18,
+          "width": 261,
+          "height": 121
+         },
+         "securelyRecorded": false
+        }
+       }
+      }
+     },
+     {
+      "name": "waitBeforeCapture",
+      "value": {
+       "type": "NUMBER",
+       "number": "300"
+      }
+     },
+     {
+      "name": "hasRepeatOptionSet",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "repeatTimes",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     },
+     {
+      "name": "waitBetweenRepeats",
+      "value": {
+       "type": "NUMBER",
+       "number": "300"
+      }
+     },
+     {
+      "name": "matchPercentage",
+      "value": {
+       "type": "NUMBER",
+       "number": "95"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ImageRecognition/3.21.1/findWindowImageInWindowImage.20261105-145757-015.json"
+  },
+  "3.24.0": {
+   "atributos": {
+    "actionType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Leftclick"
+     ]
+    },
+    "compareMode": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "hasRepeatOptionSet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isMigratedBot": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "matchPercentage": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "occurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "repeatTimes": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "selectClickOrOffsetMatch": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ClickMatch"
+     ]
+    },
+    "sourceWindowArea": {
+     "tipos": [
+      "REGION"
+     ],
+     "payload": [
+      "region"
+     ]
+    },
+    "targetImage": {
+     "tipos": [
+      "IMAGE"
+     ],
+     "payload": [
+      "screenshotMetadataPath",
+      "securelyRecorded",
+      "thumbnailMetadataPath",
+      "unsavedSecurelyRecorded",
+      "window"
+     ]
+    },
+    "threshold": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "tolerance": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "waitBeforeCapture": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "waitBetweenRepeats": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 12,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "477b6b15-4135-4903-8dc6-46064018659b",
+    "commandName": "findWindowImageInWindowImage",
+    "packageName": "ImageRecognition",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "targetImage",
+      "value": {
+       "type": "IMAGE",
+       "screenshotMetadataPath": "776db353-7635-4e99-aaa6-ae17a5ccc323.png",
+       "thumbnailMetadataPath": "2d09d4d7-86e1-4350-a594-c5c94961d59d.png",
+       "securelyRecorded": false,
+       "unsavedSecurelyRecorded": false,
+       "window": {
+        "name": "License Maestro *",
+        "path": "C:\\Users\\VermaK0321\\Downloads\\LicenseMaestro\\LicenseMaestro\\CMS.exe",
+        "class": "TfrmCMSMain",
+        "handle": "131556",
+        "isChild": false,
+        "location": {
+         "top": -8,
+         "left": -8
+        },
+        "size": {
+         "height": 0,
+         "width": 0
+        },
+        "presetType": "NONE",
+        "windowType": "NATIVE",
+        "browserTabUrl": "",
+        "browserTabOpenNewWindow": false,
+        "nameCaseInsensitive": true,
+        "virtualType": "VIRTUAL_TYPE_NONE",
+        "virtualPath": ""
+       }
+      }
+     },
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$winSalesLoad$"
+      }
+     },
+     {
+      "name": "sourceWindowArea",
+      "value": {
+       "type": "REGION",
+       "region": {
+        "x": {
+         "type": "NUMBER",
+         "number": "9"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "9"
+        },
+        "width": {
+         "type": "NUMBER",
+         "number": "1358"
+        },
+        "height": {
+         "type": "NUMBER",
+         "number": "724"
+        },
+        "capture": {
+         "thumbnailMetadataPath": "073503ea-bc36-4823-9abe-1930365daccf.png",
+         "screenshotMetadataPath": "653d2e95-55db-44c6-8eb8-c6d417dba6fd.png",
+         "screenshotRectangle": {
+          "x": 9,
+          "y": 9,
+          "width": 1358,
+          "height": 724
+         },
+         "thumbnailRectangle": {
+          "x": 2,
+          "y": 2,
+          "width": 231,
+          "height": 123
+         },
+         "securelyRecorded": false
+        }
+       }
+      }
+     },
+     {
+      "name": "waitBeforeCapture",
+      "value": {
+       "type": "NUMBER",
+       "number": "300"
+      }
+     },
+     {
+      "name": "hasRepeatOptionSet",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "repeatTimes",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     },
+     {
+      "name": "waitBetweenRepeats",
+      "value": {
+       "type": "NUMBER",
+       "number": "300"
+      }
+     },
+     {
+      "name": "matchPercentage",
+      "value": {
+       "type": "NUMBER",
+       "number": "95"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ImageRecognition/3.24.0/findWindowImageInWindowImage.20261105-154955-617.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

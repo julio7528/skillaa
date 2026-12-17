@@ -1,0 +1,54 @@
+{
+ "package": "JSONParser",
+ "command": "jsontodict",
+ "versoes": [
+  "1.1.0-20200606-131428"
+ ],
+ "versaoMaisRecente": "1.1.0-20200606-131428",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.1.0-20200606-131428": {
+   "atributos": {
+    "jsonstring": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 10,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "9c907c83-d284-458e-96bf-94aca1b10ce1",
+    "commandName": "jsontodict",
+    "packageName": "JSONParser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "jsonstring",
+      "value": {
+       "type": "STRING",
+       "expression": "$GetResponseData{\"Body\"}$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ParseJSON"
+    }
+   },
+   "exemploArquivo": "JSONParser/1.1.0-20200606-131428/jsontodict.20261105-154532-608.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

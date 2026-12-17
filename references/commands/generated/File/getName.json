@@ -1,0 +1,140 @@
+{
+ "package": "File",
+ "command": "getName",
+ "versoes": [
+  "6.10.1",
+  "6.11.0",
+  "6.15.0"
+ ],
+ "versaoMaisRecente": "6.15.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "6.10.1": {
+   "atributos": {
+    "sourceFile": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b8fd74fc-eff1-4dbf-bc0d-c34c2b46e970",
+    "commandName": "getName",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFile",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$MainReport_FullPath$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "OldReportName"
+    }
+   },
+   "exemploArquivo": "File/6.10.1/getName.20261105-145905-098.json"
+  },
+  "6.11.0": {
+   "atributos": {
+    "sourceFile": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "ca03d848-f642-426e-82ad-a4827596a9d8",
+    "commandName": "getName",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFile",
+      "value": {
+       "type": "FILE",
+       "string": "file:///C:/Users/morenoa0304/Paramount/CTS_Sales_Political%20-%20COMPETITIVE/2025/zz_OrderNotification/WO%20Order%20Connect_%20A%20New%20Cash%20Order%20WOC15325687%20from%20Technicolor%20Political%20LLC%20for%20WBZ-TV-TV.TXT"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "WOCOrderEmailTitle"
+    }
+   },
+   "exemploArquivo": "File/6.11.0/getName.json"
+  },
+  "6.15.0": {
+   "atributos": {
+    "sourceFile": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "d6f66ef2-0446-4b71-920c-9a64d0882aaa",
+    "commandName": "getName",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFile",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$I_FullPathWithFileName$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "strAccessFileNameiInWorkingFolder"
+    }
+   },
+   "exemploArquivo": "File/6.15.0/getName.20261105-155139-468.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,69 @@
+{
+ "package": "Prompt",
+ "command": "ForFile",
+ "versoes": [
+  "2.6.0-20220118-154257"
+ ],
+ "versaoMaisRecente": "2.6.0-20220118-154257",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.6.0-20220118-154257": {
+   "atributos": {
+    "promptCaption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "promptMessage": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 10,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "5eaea349-dfc1-4640-8454-95dfeca0cfe3",
+    "commandName": "ForFile",
+    "packageName": "Prompt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "promptCaption",
+      "value": {
+       "type": "STRING",
+       "string": "HR-04 DEI RPA Bot"
+      }
+     },
+     {
+      "name": "promptMessage",
+      "value": {
+       "type": "STRING",
+       "string": "Select Input File - Cast & Crew"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "InputFiles"
+    }
+   },
+   "exemploArquivo": "Prompt/2.6.0-20220118-154257/ForFile.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

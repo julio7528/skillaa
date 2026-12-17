@@ -1,0 +1,271 @@
+{
+ "package": "File",
+ "command": "openFile",
+ "versoes": [
+  "4.0.0-20210504-152837",
+  "5.2.0-20211011-141723",
+  "6.6.1-20230105-072958",
+  "6.7.0",
+  "6.10.1",
+  "6.11.0",
+  "6.13.0"
+ ],
+ "versaoMaisRecente": "6.13.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "4.0.0-20210504-152837": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 13,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "19c3473b-4a18-4cb8-9290-0cd0a7005a40",
+    "commandName": "openFile",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$iSaved_Email_Path$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/4.0.0-20210504-152837/openFile.20261105-155214-412.json"
+  },
+  "5.2.0-20211011-141723": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "fe54e8aa-61e6-402a-bea5-dbd8c75ecf51",
+    "commandName": "openFile",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vStrVendorTrainingFile$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/5.2.0-20211011-141723/openFile.20261105-154436-474.json"
+  },
+  "6.6.1-20230105-072958": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "fdc9ef2b-a7c1-4074-8ce2-5732a27ee881",
+    "commandName": "openFile",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$AttachmentFolderPath$/$FileName$.$Fileextension$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.6.1-20230105-072958/openFile.20261105-154446-505.json"
+  },
+  "6.7.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "852ec5bd-9c7d-4f6e-b275-ce3dee9508b0",
+    "commandName": "openFile",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$Final_Template$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.7.0/openFile.20261105-145815-488.json"
+  },
+  "6.10.1": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "cf957116-8604-4226-b157-1e8fd9c3ff1d",
+    "commandName": "openFile",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///D:/PPC%20Earnings%20Deck/Output/PPCDeck.pptx"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.10.1/openFile.20261105-150046-824.json"
+  },
+  "6.11.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 11,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "9cd73614-fb8c-4577-92a1-c169dab03abc",
+    "commandName": "openFile",
+    "packageName": "File",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$WOCOrderPDFSaveLocation$WOC$WOCOrderAltNumberFromEmail$.pdf"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.11.0/openFile.json"
+  },
+  "6.13.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "33054ebb-f66e-4688-af17-28d31e104d6e",
+    "commandName": "openFile",
+    "packageName": "File",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$ProcessFolder$/LastBotRunDate.txt"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.13.0/openFile.20261105-154826-835.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

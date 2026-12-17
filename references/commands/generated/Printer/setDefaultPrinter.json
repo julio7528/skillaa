@@ -1,0 +1,85 @@
+{
+ "package": "Printer",
+ "command": "setDefaultPrinter",
+ "versoes": [
+  "2.1.0-20210112-035039",
+  "2.1.0-20210504-153135"
+ ],
+ "versaoMaisRecente": "2.1.0-20210504-153135",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0-20210112-035039": {
+   "atributos": {
+    "printerName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "36816688-6a0d-4ce8-8aa6-a736d051c8ed",
+    "commandName": "setDefaultPrinter",
+    "packageName": "Printer",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "printerName",
+      "value": {
+       "type": "STRING",
+       "string": "Adobe PDF"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Printer/2.1.0-20210112-035039/setDefaultPrinter.json"
+  },
+  "2.1.0-20210504-153135": {
+   "atributos": {
+    "printerName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "2b031cd5-71fc-4521-af58-d92f77600673",
+    "commandName": "setDefaultPrinter",
+    "packageName": "Printer",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "printerName",
+      "value": {
+       "type": "STRING",
+       "string": "Microsoft Print to PDF"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Printer/2.1.0-20210504-153135/setDefaultPrinter.20261105-150052-632.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

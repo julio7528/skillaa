@@ -1,0 +1,144 @@
+{
+ "package": "Google Sheets v1",
+ "command": "connect",
+ "versoes": [
+  "2.18.1"
+ ],
+ "versaoMaisRecente": "2.18.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.18.1": {
+   "atributos": {
+    "authenticationMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AuthCodeConnection"
+     ]
+    },
+    "clientId": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "clientSecret": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "redirectURI": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "timeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "userEmailAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 7,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "f578bdbb-d499-4b0d-be15-850e5b78bf57",
+    "commandName": "connect",
+    "packageName": "Google Sheets v1",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "userEmailAddress",
+      "value": {
+       "type": "STRING",
+       "string": "svc.rpagapps@paramount.com"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "authenticationMode",
+      "value": {
+       "type": "STRING",
+       "string": "AuthCodeConnection"
+      }
+     },
+     {
+      "name": "clientId",
+      "value": {
+       "type": "STRING",
+       "string": "YOUR_GOOGLE_CLIENT_ID"
+      }
+     },
+     {
+      "name": "redirectURI",
+      "value": {
+       "type": "STRING",
+       "string": "http://localhost:8888/Callback"
+      }
+     },
+     {
+      "name": "clientSecret",
+      "value": {
+       "type": "STRING",
+       "string": "YOUR_GOOGLE_CLIENT_SECRET"
+      }
+     },
+     {
+      "name": "timeout",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Google Sheets v1/2.18.1/connect.20261105-154215-102.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

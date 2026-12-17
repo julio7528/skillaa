@@ -1,0 +1,1995 @@
+{
+ "package": "Excel_MS",
+ "command": "getNumberOfRows",
+ "versoes": [
+  "5.1.1-20201126-171913",
+  "5.3.0-20201208-090251",
+  "5.7.0-20210419-191213",
+  "6.3.0-20211028-055115",
+  "6.10.4-20220714-144826",
+  "6.11.0-20220919-135308",
+  "6.14.0-20221221-171419",
+  "6.15.1",
+  "6.16.4",
+  "6.19.1",
+  "6.20.0",
+  "6.21.7",
+  "6.23.1",
+  "6.23.2",
+  "6.23.7",
+  "6.23.12",
+  "6.23.16",
+  "6.23.20"
+ ],
+ "versaoMaisRecente": "6.23.20",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.1.1-20201126-171913": {
+   "atributos": {
+    "fetchRowsType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NONEMPTY"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYINDEX"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "ecb170c2-d8cf-4536-9428-09a0a64afe50",
+    "commandName": "getNumberOfRows",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Open2"
+       }
+      }
+     },
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYINDEX"
+      }
+     },
+     {
+      "name": "sheetIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "fetchRowsType",
+      "value": {
+       "type": "STRING",
+       "string": "NONEMPTY"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "v_Rows"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.1.1-20201126-171913/getNumberOfRows.json"
+  },
+  "5.3.0-20201208-090251": {
+   "atributos": {
+    "fetchRowsType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NONEMPTY",
+      "TOTALROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYNAME"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 11,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "035baa47-54af-4fd6-b187-7228221e9395",
+    "commandName": "getNumberOfRows",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYNAME"
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "expression": "$ICRevenueSheet1Name$"
+      }
+     },
+     {
+      "name": "fetchRowsType",
+      "value": {
+       "type": "STRING",
+       "string": "NONEMPTY"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ICRevReportSession$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "RowsBWSheet"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.3.0-20201208-090251/getNumberOfRows.20261105-155258-938.json"
+  },
+  "5.7.0-20210419-191213": {
+   "atributos": {
+    "fetchRowsType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NONEMPTY",
+      "TOTALROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYNAME"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 25,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "22b0280f-a70f-48be-9b5d-78b2d043d07c",
+    "commandName": "getNumberOfRows",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYNAME"
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "expression": "$inICARsheet$"
+      }
+     },
+     {
+      "name": "fetchRowsType",
+      "value": {
+       "type": "STRING",
+       "string": "TOTALROWS"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$inExcelSession$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vTotalRowsCount"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.7.0-20210419-191213/getNumberOfRows.20261105-155317-135.json"
+  },
+  "6.3.0-20211028-055115": {
+   "atributos": {
+    "fetchRowsType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "TOTALROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYINDEX"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "a51e146a-ef88-4256-a649-d8ff53baa3ba",
+    "commandName": "getNumberOfRows",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYINDEX"
+      }
+     },
+     {
+      "name": "sheetIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "fetchRowsType",
+      "value": {
+       "type": "STRING",
+       "string": "TOTALROWS"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "SWNXLAll"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SWNRowsCount"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.3.0-20211028-055115/getNumberOfRows.20261105-150018-168.json"
+  },
+  "6.10.4-20220714-144826": {
+   "atributos": {
+    "fetchRowsType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NONEMPTY"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYINDEX"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "e510d2d2-c70b-4316-bcc8-ae8338e5601e",
+    "commandName": "getNumberOfRows",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYINDEX"
+      }
+     },
+     {
+      "name": "sheetIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "fetchRowsType",
+      "value": {
+       "type": "STRING",
+       "string": "NONEMPTY"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "expression": "$vAuditItemExcelSession$"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vAuditItemExcelRowCount"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.10.4-20220714-144826/getNumberOfRows.20261105-155302-383.json"
+  },
+  "6.11.0-20220919-135308": {
+   "atributos": {
+    "fetchRowsType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "TOTALROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYNAME"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 10,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "55f5da94-f88e-44c9-ac66-41d26fc3c1e3",
+    "commandName": "getNumberOfRows",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYNAME"
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "string": "Mapping Validations"
+      }
+     },
+     {
+      "name": "fetchRowsType",
+      "value": {
+       "type": "STRING",
+       "string": "TOTALROWS"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "NewLeaseRows"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.11.0-20220919-135308/getNumberOfRows.20261105-154540-039.json"
+  },
+  "6.14.0-20221221-171419": {
+   "atributos": {
+    "fetchRowsType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "TOTALROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYINDEX"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "0bec6084-0c98-4db4-b38f-90336f9aa70c",
+    "commandName": "getNumberOfRows",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYINDEX"
+      }
+     },
+     {
+      "name": "sheetIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "fetchRowsType",
+      "value": {
+       "type": "STRING",
+       "string": "TOTALROWS"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelRowsCount"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.14.0-20221221-171419/getNumberOfRows.20261105-154758-962.json"
+  },
+  "6.15.1": {
+   "atributos": {
+    "fetchRowsType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "TOTALROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYNAME"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "0e472d00-d884-4508-a280-3dcf426bee57",
+    "commandName": "getNumberOfRows",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYNAME"
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "expression": "$InputFileSheetName$"
+      }
+     },
+     {
+      "name": "fetchRowsType",
+      "value": {
+       "type": "STRING",
+       "string": "TOTALROWS"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelTotalRowsCount"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.15.1/getNumberOfRows.20261105-154600-079.json"
+  },
+  "6.16.4": {
+   "atributos": {
+    "fetchRowsType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NONEMPTY"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYNAME"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b9455a55-bdc1-4515-ba7b-042e7b250733",
+    "commandName": "getNumberOfRows",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYNAME"
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "expression": "$WorksheetOfInterest$"
+      }
+     },
+     {
+      "name": "fetchRowsType",
+      "value": {
+       "type": "STRING",
+       "string": "NONEMPTY"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelRowsCount"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.16.4/getNumberOfRows.20261105-154431-123.json"
+  },
+  "6.19.1": {
+   "atributos": {
+    "fetchRowsType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NONEMPTY",
+      "TOTALROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "sheetIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "AllTasks",
+      "Data",
+      "QueueFile",
+      "ReadEmailData",
+      "Summary",
+      "Tasks"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYINDEX",
+      "BYNAME"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 18,
+   "ocorrencias": 55,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "b11b6aaf-ae3b-43fb-b429-04fe4a8b2a0f",
+    "commandName": "getNumberOfRows",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYNAME"
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "string": "Tasks"
+      }
+     },
+     {
+      "name": "fetchRowsType",
+      "value": {
+       "type": "STRING",
+       "string": "TOTALROWS"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "CriticalRows"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.19.1/getNumberOfRows.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "fetchRowsType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NONEMPTY",
+      "TOTALROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYINDEX",
+      "BYNAME"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 11,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "dce2785a-cb7f-4818-be8e-5bcbb928e4e9",
+    "commandName": "getNumberOfRows",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYNAME"
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "expression": "$WorkSheet$"
+      }
+     },
+     {
+      "name": "fetchRowsType",
+      "value": {
+       "type": "STRING",
+       "string": "TOTALROWS"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "RowCount_iManage"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.20.0/getNumberOfRows.json"
+  },
+  "6.21.7": {
+   "atributos": {
+    "fetchRowsType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NONEMPTY",
+      "TOTALROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Feb",
+      "MASTER"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYINDEX",
+      "BYNAME"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 135,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "50e51243-6c42-4af0-80c1-1a6f7b2e8aef",
+    "commandName": "getNumberOfRows",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYINDEX"
+      }
+     },
+     {
+      "name": "sheetIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "fetchRowsType",
+      "value": {
+       "type": "STRING",
+       "string": "TOTALROWS"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "nIndividualIncidentExcelRowsCount"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.21.7/getNumberOfRows.json"
+  },
+  "6.23.1": {
+   "atributos": {
+    "fetchRowsType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NONEMPTY",
+      "TOTALROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Sheet1"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYNAME"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "fe34ab7b-e8b9-4203-ba75-77d3f340ced4",
+    "commandName": "getNumberOfRows",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYNAME"
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "string": "Sheet1"
+      }
+     },
+     {
+      "name": "fetchRowsType",
+      "value": {
+       "type": "STRING",
+       "string": "TOTALROWS"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "GetMappingFilerows"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "nMappingExcelRowsCount"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.1/getNumberOfRows.20261105-154805-848.json"
+  },
+  "6.23.2": {
+   "atributos": {
+    "fetchRowsType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "TOTALROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sheetIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYINDEX"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "ea411ae3-7a60-4b0c-9de8-ca1ecdd1d62a",
+    "commandName": "getNumberOfRows",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYINDEX"
+      }
+     },
+     {
+      "name": "sheetIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "fetchRowsType",
+      "value": {
+       "type": "STRING",
+       "string": "TOTALROWS"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$AcceptablePhraseSession$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "numXLAPLstRow"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.2/getNumberOfRows.20261105-154957-085.json"
+  },
+  "6.23.7": {
+   "atributos": {
+    "fetchRowsType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NONEMPTY"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYINDEX"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "42e24f55-4a8f-46ef-9c84-c1dbc6edcfe0",
+    "commandName": "getNumberOfRows",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYINDEX"
+      }
+     },
+     {
+      "name": "sheetIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "fetchRowsType",
+      "value": {
+       "type": "STRING",
+       "string": "NONEMPTY"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "TotalRows"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.7/getNumberOfRows.20261105-154926-186.json"
+  },
+  "6.23.12": {
+   "atributos": {
+    "fetchRowsType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "TOTALROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Analysis"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYNAME"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "09bdf847-d23b-44c0-b7e6-987b16846572",
+    "commandName": "getNumberOfRows",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYNAME"
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "string": "Analysis"
+      }
+     },
+     {
+      "name": "fetchRowsType",
+      "value": {
+       "type": "STRING",
+       "string": "TOTALROWS"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "ExtractRecords"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Row_count"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.12/getNumberOfRows.20261105-150020-692.json"
+  },
+  "6.23.16": {
+   "atributos": {
+    "fetchRowsType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NONEMPTY"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYINDEX"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b6638459-4bea-4308-98dc-658da6f90a01",
+    "commandName": "getNumberOfRows",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYINDEX"
+      }
+     },
+     {
+      "name": "sheetIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "fetchRowsType",
+      "value": {
+       "type": "STRING",
+       "string": "NONEMPTY"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "S1"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelRowsCount"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.16/getNumberOfRows.20261105-155114-186.json"
+  },
+  "6.23.20": {
+   "atributos": {
+    "fetchRowsType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NONEMPTY",
+      "TOTALROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYINDEX",
+      "BYNAME"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "be5a0e62-4f2d-4ab3-9c22-33b6874cddc1",
+    "commandName": "getNumberOfRows",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYNAME"
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "expression": "$MasterListItem$"
+      }
+     },
+     {
+      "name": "fetchRowsType",
+      "value": {
+       "type": "STRING",
+       "string": "TOTALROWS"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "MasterExcelSession"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vNumMasterExcelRowsCount"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.20/getNumberOfRows.20261105-154128-016.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "5.1.1-20201126-171913",
+   "para": "5.3.0-20201208-090251",
+   "atributosNovos": [
+    "sheetName"
+   ],
+   "atributosAusentes": [
+    "sheetIndex"
+   ],
+   "valoresNovos": [
+    "fetchRowsType +['TOTALROWS']",
+    "sheetOption +['BYNAME']"
+   ]
+  },
+  {
+   "de": "5.7.0-20210419-191213",
+   "para": "6.3.0-20211028-055115",
+   "atributosNovos": [
+    "sheetIndex"
+   ],
+   "atributosAusentes": [
+    "sheetName"
+   ],
+   "valoresNovos": [
+    "sheetOption +['BYINDEX']"
+   ]
+  },
+  {
+   "de": "6.3.0-20211028-055115",
+   "para": "6.10.4-20220714-144826",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "fetchRowsType +['NONEMPTY']"
+   ]
+  },
+  {
+   "de": "6.10.4-20220714-144826",
+   "para": "6.11.0-20220919-135308",
+   "atributosNovos": [
+    "sheetName"
+   ],
+   "atributosAusentes": [
+    "sheetIndex"
+   ],
+   "valoresNovos": [
+    "fetchRowsType +['TOTALROWS']",
+    "sheetOption +['BYNAME']"
+   ]
+  },
+  {
+   "de": "6.11.0-20220919-135308",
+   "para": "6.14.0-20221221-171419",
+   "atributosNovos": [
+    "sheetIndex"
+   ],
+   "atributosAusentes": [
+    "sheetName"
+   ],
+   "valoresNovos": [
+    "sheetOption +['BYINDEX']"
+   ]
+  },
+  {
+   "de": "6.14.0-20221221-171419",
+   "para": "6.15.1",
+   "atributosNovos": [
+    "sheetName"
+   ],
+   "atributosAusentes": [
+    "sheetIndex"
+   ],
+   "valoresNovos": [
+    "sheetOption +['BYNAME']"
+   ]
+  },
+  {
+   "de": "6.15.1",
+   "para": "6.16.4",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "fetchRowsType +['NONEMPTY']"
+   ]
+  },
+  {
+   "de": "6.16.4",
+   "para": "6.19.1",
+   "atributosNovos": [
+    "sheetIndex"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "fetchRowsType +['TOTALROWS']",
+    "sheetName +['AllTasks', 'Data', 'QueueFile', 'ReadEmailData', 'Summary', 'Tasks']",
+    "sheetOption +['BYINDEX']"
+   ]
+  },
+  {
+   "de": "6.20.0",
+   "para": "6.21.7",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sheetName +['Feb', 'MASTER']"
+   ]
+  },
+  {
+   "de": "6.21.7",
+   "para": "6.23.1",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "sheetIndex"
+   ],
+   "valoresNovos": [
+    "sheetName +['Sheet1']"
+   ]
+  },
+  {
+   "de": "6.23.1",
+   "para": "6.23.2",
+   "atributosNovos": [
+    "sheetIndex"
+   ],
+   "atributosAusentes": [
+    "sheetName"
+   ],
+   "valoresNovos": [
+    "sheetOption +['BYINDEX']"
+   ]
+  },
+  {
+   "de": "6.23.2",
+   "para": "6.23.7",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "fetchRowsType +['NONEMPTY']"
+   ]
+  },
+  {
+   "de": "6.23.7",
+   "para": "6.23.12",
+   "atributosNovos": [
+    "sheetName"
+   ],
+   "atributosAusentes": [
+    "sheetIndex"
+   ],
+   "valoresNovos": [
+    "fetchRowsType +['TOTALROWS']",
+    "sheetOption +['BYNAME']"
+   ]
+  },
+  {
+   "de": "6.23.12",
+   "para": "6.23.16",
+   "atributosNovos": [
+    "sheetIndex"
+   ],
+   "atributosAusentes": [
+    "sheetName"
+   ],
+   "valoresNovos": [
+    "fetchRowsType +['NONEMPTY']",
+    "sheetOption +['BYINDEX']"
+   ]
+  },
+  {
+   "de": "6.23.16",
+   "para": "6.23.20",
+   "atributosNovos": [
+    "sheetName"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "fetchRowsType +['TOTALROWS']",
+    "sheetOption +['BYNAME']"
+   ]
+  }
+ ]
+}

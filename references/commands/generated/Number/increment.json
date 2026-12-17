@@ -1,0 +1,997 @@
+{
+ "package": "Number",
+ "command": "increment",
+ "versoes": [
+  "2.1.0-20200831-031551",
+  "2.1.0-20201014-042823",
+  "2.1.0-20201126-165444",
+  "2.3.0-20210118-185335",
+  "2.3.0-20210227-025737",
+  "3.0.0-20210504-153002",
+  "3.1.1-20210821-042642",
+  "3.2.0-20211011-141826",
+  "3.4.0-20220118-133837",
+  "3.5.0-20220416-233938",
+  "3.6.0-20220928-104414",
+  "3.7.1-20230105-092807",
+  "3.8.0",
+  "3.9.1",
+  "3.10.0",
+  "3.11.3",
+  "3.11.5"
+ ],
+ "versaoMaisRecente": "3.11.5",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0-20200831-031551": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 13,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "d29c4cc7-218d-4883-a9d3-d7415075cba6",
+    "commandName": "increment",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$l_mst_row_cnt$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "l_mst_row_cnt"
+    }
+   },
+   "exemploArquivo": "Number/2.1.0-20200831-031551/increment.json"
+  },
+  "2.1.0-20201014-042823": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 9,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "7d6b27b6-4647-4cdc-a38e-c30aed52fda8",
+    "commandName": "increment",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$v_Cnt$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "v_Cnt"
+    }
+   },
+   "exemploArquivo": "Number/2.1.0-20201014-042823/increment.json"
+  },
+  "2.1.0-20201126-165444": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 47,
+   "botsDistintos": 23,
+   "exemplo": {
+    "uid": "88ad36e9-f148-427e-9a48-f053b6bcfb43",
+    "commandName": "increment",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$v_Error_Count$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "v_Error_Count"
+    }
+   },
+   "exemploArquivo": "Number/2.1.0-20201126-165444/increment.json"
+  },
+  "2.3.0-20210118-185335": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 25,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "0028814d-7a73-4dbb-91f9-77ffdfd71d16",
+    "commandName": "increment",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$l_row_count$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "l_row_count"
+    }
+   },
+   "exemploArquivo": "Number/2.3.0-20210118-185335/increment.json"
+  },
+  "2.3.0-20210227-025737": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 51,
+   "botsDistintos": 22,
+   "exemplo": {
+    "uid": "07c52447-a7bf-42e4-8fcf-10b1c4bb00f4",
+    "commandName": "increment",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$l_row_cnt$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "l_row_cnt"
+    }
+   },
+   "exemploArquivo": "Number/2.3.0-20210227-025737/increment.json"
+  },
+  "3.0.0-20210504-153002": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 235,
+   "botsDistintos": 71,
+   "exemplo": {
+    "uid": "285e1129-4f6e-49f4-8ad5-0dc9687350d0",
+    "commandName": "increment",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$hyp_cnt$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "hyp_cnt"
+    }
+   },
+   "exemploArquivo": "Number/3.0.0-20210504-153002/increment.json"
+  },
+  "3.1.1-20210821-042642": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 10,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "03ee0960-d16a-4b24-a97b-f3e6088cfd7c",
+    "commandName": "increment",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$vAttempt.String:toNumber$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vAttemptCount"
+    }
+   },
+   "exemploArquivo": "Number/3.1.1-20210821-042642/increment.20261105-145737-581.json"
+  },
+  "3.2.0-20211011-141826": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 49,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "1d585710-a9ea-4c71-af58-8e76f072d230",
+    "commandName": "increment",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$vLoopCount$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vLoopCount"
+    }
+   },
+   "exemploArquivo": "Number/3.2.0-20211011-141826/increment.20261105-154013-448.json"
+  },
+  "3.4.0-20220118-133837": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 18,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "3fd455af-7d32-474f-85cb-e468d4cd0930",
+    "commandName": "increment",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$vNumRowCount$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vNumRowCount"
+    }
+   },
+   "exemploArquivo": "Number/3.4.0-20220118-133837/increment.json"
+  },
+  "3.5.0-20220416-233938": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 118,
+   "botsDistintos": 31,
+   "exemplo": {
+    "uid": "0f23a494-0dca-4a13-9bde-11a2d99298dc",
+    "commandName": "increment",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$vCurrentRetry$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vCurrentRetry"
+    }
+   },
+   "exemploArquivo": "Number/3.5.0-20220416-233938/increment.20261105-153927-580.json"
+  },
+  "3.6.0-20220928-104414": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 130,
+   "botsDistintos": 39,
+   "exemplo": {
+    "uid": "69cf8df6-c10a-4663-bb65-0f32599ccf6b",
+    "commandName": "increment",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$row_cunter$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "row_cunter"
+    }
+   },
+   "exemploArquivo": "Number/3.6.0-20220928-104414/increment.json"
+  },
+  "3.7.1-20230105-092807": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 32,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "72f61594-7f95-4ee3-afcb-7769dce51d3a",
+    "commandName": "increment",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$NameCell_count$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "NameCell_count"
+    }
+   },
+   "exemploArquivo": "Number/3.7.1-20230105-092807/increment.json"
+  },
+  "3.8.0": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 148,
+   "botsDistintos": 35,
+   "exemplo": {
+    "uid": "d7d67993-7c4f-49c6-899b-bb6324916160",
+    "commandName": "increment",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$AgreeCount$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "AgreeCount"
+    }
+   },
+   "exemploArquivo": "Number/3.8.0/increment.json"
+  },
+  "3.9.1": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 830,
+   "botsDistintos": 191,
+   "exemplo": {
+    "uid": "479b248e-bbe9-4d65-9da4-4f2c1d5d3a17",
+    "commandName": "increment",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$Incrementer$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Incrementer"
+    }
+   },
+   "exemploArquivo": "Number/3.9.1/increment.json"
+  },
+  "3.10.0": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 246,
+   "botsDistintos": 107,
+   "exemplo": {
+    "uid": "4af106a6-5b4c-4ff6-8db5-99241472d285",
+    "commandName": "increment",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$TempRowIndex$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "TempRowIndex"
+    }
+   },
+   "exemploArquivo": "Number/3.10.0/increment.json"
+  },
+  "3.11.3": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 41,
+   "botsDistintos": 17,
+   "exemplo": {
+    "uid": "1c1139c7-4e5b-48e8-9916-01c24f5d4e56",
+    "commandName": "increment",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$TotalReocrdProcessed$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "TotalReocrdProcessed"
+    }
+   },
+   "exemploArquivo": "Number/3.11.3/increment.json"
+  },
+  "3.11.5": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 72,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "e773dea8-f0d6-4ac8-b460-07aa2d1d9737",
+    "commandName": "increment",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$sub$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "sub"
+    }
+   },
+   "exemploArquivo": "Number/3.11.5/increment.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

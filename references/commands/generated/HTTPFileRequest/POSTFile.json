@@ -1,0 +1,146 @@
+{
+ "package": "HTTPFileRequest",
+ "command": "POSTFile",
+ "versoes": [
+  "2.0.0-20210916-210902"
+ ],
+ "versaoMaisRecente": "2.0.0-20210916-210902",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.0.0-20210916-210902": {
+   "atributos": {
+    "bodyKeyValue": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "customHeaders": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "inputFile": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "file"
+     ]
+    },
+    "uri": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "95fa3810-b43e-4277-8606-22a48fde54ca",
+    "commandName": "POSTFile",
+    "packageName": "HTTPFileRequest",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "uri",
+      "value": {
+       "type": "STRING",
+       "string": "https://amlg-strm-tech-poc-oai-inst.openai.azure.com/openai/files?api-version=2024-10-21"
+      }
+     },
+     {
+      "name": "customHeaders",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "bodyKeyValue",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "string": "file"
+      }
+     },
+     {
+      "name": "inputFile",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$ProcessFolder$/Temp/$CurrentVendorName$/Source/$FilesInFolder1{name}$.$FilesInFolder1{extension}$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "AIResponse"
+    }
+   },
+   "exemploArquivo": "HTTPFileRequest/2.0.0-20210916-210902/POSTFile.20261105-145911-662.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

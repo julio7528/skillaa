@@ -1,0 +1,432 @@
+{
+ "package": "Excel_MS",
+ "command": "setSessionVariable",
+ "versoes": [
+  "5.1.1-20201126-171913",
+  "5.3.0-20201208-090251",
+  "5.4.0-20210117-080101",
+  "5.7.0-20210419-191213",
+  "6.3.0-20211028-055115",
+  "6.11.0-20220919-135308",
+  "6.19.1",
+  "6.20.0"
+ ],
+ "versaoMaisRecente": "6.20.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.1.1-20201126-171913": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Payfactor",
+      "Read"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "82fa199c-4834-4627-9ccb-0e366fece6ff",
+    "commandName": "setSessionVariable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Read"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "m-excel-session-1"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.1.1-20201126-171913/setSessionVariable.2.json"
+  },
+  "5.3.0-20201208-090251": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "S1"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "7d3c6bed-948f-48bd-a8f0-4c25a468c220",
+    "commandName": "setSessionVariable",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "S1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ICRevReportSession"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.3.0-20201208-090251/setSessionVariable.20261105-155258-834.json"
+  },
+  "5.4.0-20210117-080101": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EFTLog",
+      "MasterRead",
+      "Read",
+      "TemplateWrite",
+      "Upload"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 8,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "996abe65-a159-4c8f-b4cc-1965d6a57c2c",
+    "commandName": "setSessionVariable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Read"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "m-excel-session-1"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.4.0-20210117-080101/setSessionVariable.json"
+  },
+  "5.7.0-20210419-191213": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "S1"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 10,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "a91b136d-b1c8-4174-832a-4d94710638ce",
+    "commandName": "setSessionVariable",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "S1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "inExcelSession"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.7.0-20210419-191213/setSessionVariable.20261105-155317-141.json"
+  },
+  "6.3.0-20211028-055115": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "S1"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "9f737b2d-9da6-480d-bdbb-a3e96237ddfb",
+    "commandName": "setSessionVariable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "S1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "OExcelSession"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.3.0-20211028-055115/setSessionVariable.20261105-150056-179.json"
+  },
+  "6.11.0-20220919-135308": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "S1"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "d300eb2f-9a57-48c3-af46-5b46fbc30e32",
+    "commandName": "setSessionVariable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "S1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "OExcelSession"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.11.0-20220919-135308/setSessionVariable.20261105-154540-307.json"
+  },
+  "6.19.1": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "S1",
+      "S5"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 7,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "2e3e3bb7-8585-4af1-8b20-45b2c755685d",
+    "commandName": "setSessionVariable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Final report"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vSession_Final_Report"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.19.1/setSessionVariable.20261105-155341-726.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MasterRead",
+      "TemplateWrite"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "00b71d49-55e8-468d-8adb-534590ec285c",
+    "commandName": "setSessionVariable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "TemplateWrite"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SessionTemplate"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.20.0/setSessionVariable.20261105-154546-397.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "5.1.1-20201126-171913",
+   "para": "5.3.0-20201208-090251",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['S1']"
+   ]
+  },
+  {
+   "de": "5.3.0-20201208-090251",
+   "para": "5.4.0-20210117-080101",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['EFTLog', 'MasterRead', 'Read', 'TemplateWrite', 'Upload']"
+   ]
+  },
+  {
+   "de": "5.4.0-20210117-080101",
+   "para": "5.7.0-20210419-191213",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['S1']"
+   ]
+  },
+  {
+   "de": "6.11.0-20220919-135308",
+   "para": "6.19.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['S5']"
+   ]
+  },
+  {
+   "de": "6.19.1",
+   "para": "6.20.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['MasterRead', 'TemplateWrite']"
+   ]
+  }
+ ]
+}

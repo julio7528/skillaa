@@ -1,0 +1,2673 @@
+{
+ "package": "Excel_MS",
+ "command": "getWorksheetAsDataTable",
+ "versoes": [
+  "5.3.0-20201208-090251",
+  "5.4.0-20210117-080101",
+  "5.5.1-20210421-144038",
+  "5.7.0-20210419-191213",
+  "6.3.0-20211028-055115",
+  "6.7.0-20220120-073818",
+  "6.8.0-20220409-020138",
+  "6.10.4-20220714-144826",
+  "6.11.0-20220919-135308",
+  "6.16.4",
+  "6.19.1",
+  "6.20.0",
+  "6.21.7",
+  "6.23.0",
+  "6.23.1",
+  "6.23.2",
+  "6.23.5",
+  "6.23.7",
+  "6.23.14",
+  "6.23.16",
+  "6.23.20"
+ ],
+ "versaoMaisRecente": "6.23.20",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.3.0-20201208-090251": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SpecificSheet"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "58a6925d-3587-4929-acc9-37ec14a839ff",
+    "commandName": "getWorksheetAsDataTable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "SpecificSheet"
+      }
+     },
+     {
+      "name": "fromSpecificSheet",
+      "value": {
+       "type": "STRING",
+       "expression": "$ConfigSheetName$"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "readOption_readCellText_Help",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ConfigData-Table"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.3.0-20201208-090251/getWorksheetAsDataTable.20261105-155258-708.json"
+  },
+  "5.4.0-20210117-080101": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SpecificSheet"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "cbdb6128-4590-427e-a683-b3a0c8da9eb6",
+    "commandName": "getWorksheetAsDataTable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "SpecificSheet"
+      }
+     },
+     {
+      "name": "fromSpecificSheet",
+      "value": {
+       "type": "STRING",
+       "expression": "$vSpecific_Worksheet$"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "readOption_readCellText_Help",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "DefaultConfig"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ConfigData-Table"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.4.0-20210117-080101/getWorksheetAsDataTable.20261105-154202-205.json"
+  },
+  "5.5.1-20210421-144038": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "c8d74f8e-9cfa-4535-bcb0-148324d9daad",
+    "commandName": "getWorksheetAsDataTable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ActiveWorksheet"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "readOption_readCellText_Help",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "expression": "$vXMLExcelSession$"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vXMLExcelData"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.5.1-20210421-144038/getWorksheetAsDataTable.20261105-155301-964.json"
+  },
+  "5.7.0-20210419-191213": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "readOption_readCellValue_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 15,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "6d05f7bf-0616-4a03-a4bc-0bf4a4be6374",
+    "commandName": "getWorksheetAsDataTable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ActiveWorksheet"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "readOption_readCellText_Help",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vInputExcelData"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.7.0-20210419-191213/getWorksheetAsDataTable.20261105-155102-352.json"
+  },
+  "6.3.0-20211028-055115": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "a35977b9-2a48-401d-b7b3-8e7931c2367b",
+    "commandName": "getWorksheetAsDataTable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ActiveWorksheet"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Config"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "CompanyCountryMapTable"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.3.0-20211028-055115/getWorksheetAsDataTable.20261105-155334-536.json"
+  },
+  "6.7.0-20220120-073818": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "20a9d8f2-220b-4c77-a677-db2fadb5405f",
+    "commandName": "getWorksheetAsDataTable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ActiveWorksheet"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "readOption_readCellText_Help",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "oTableReconcileItems"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.7.0-20220120-073818/getWorksheetAsDataTable.20261105-155336-134.json"
+  },
+  "6.8.0-20220409-020138": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "58a6925d-3587-4929-acc9-37ec14a839ff",
+    "commandName": "getWorksheetAsDataTable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "SpecificSheet"
+      }
+     },
+     {
+      "name": "fromSpecificSheet",
+      "value": {
+       "type": "STRING",
+       "expression": "$ConfigSheetName$"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "readOption_readCellText_Help",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ConfigData-Table"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.8.0-20220409-020138/getWorksheetAsDataTable.json"
+  },
+  "6.10.4-20220714-144826": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Report",
+      "Sheet1",
+      "Whitelist"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "readOption_readCellValue_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 16,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "4406a3f6-33fd-4102-b3cc-73e1a828ba16",
+    "commandName": "getWorksheetAsDataTable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ActiveWorksheet"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_VALUE"
+      }
+     },
+     {
+      "name": "readOption_readCellValue_Help",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "ExcelSession"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SuccessFactorsData"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.10.4-20220714-144826/getWorksheetAsDataTable.20261105-154620-125.json"
+  },
+  "6.11.0-20220919-135308": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Brand",
+      "Sheet1",
+      "mapping"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "readOption_readCellValue_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 12,
+   "ocorrencias": 40,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "96bce792-ae12-4cf2-87c6-193d8be3a859",
+    "commandName": "getWorksheetAsDataTable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "SpecificSheet"
+      }
+     },
+     {
+      "name": "fromSpecificSheet",
+      "value": {
+       "type": "STRING",
+       "string": "Gender Mapping"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "readOption_readCellText_Help",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Gender_Data"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.11.0-20220919-135308/getWorksheetAsDataTable.json"
+  },
+  "6.16.4": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Log",
+      "Sheet1",
+      "ShowIndex",
+      "Temp"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 13,
+   "ocorrencias": 25,
+   "botsDistintos": 17,
+   "exemplo": {
+    "uid": "6fd91293-b330-4d64-b0a5-a6e58590e251",
+    "commandName": "getWorksheetAsDataTable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "SpecificSheet"
+      }
+     },
+     {
+      "name": "fromSpecificSheet",
+      "value": {
+       "type": "STRING",
+       "string": "Temp"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "FinalSpreadsheet"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelWorksheetMigration"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.16.4/getWorksheetAsDataTable.20261105-154702-134.json"
+  },
+  "6.19.1": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "CCC_SEU",
+      "Cause_of_Change_NET",
+      "Config-Formula",
+      "Config-Teams",
+      "CurrentYear",
+      "Data",
+      "Format",
+      "Location",
+      "OrientationTime",
+      "PreviousYear",
+      "ReadEmailData",
+      "Report",
+      "SM_CBSN",
+      "Sheet1",
+      "Summary",
+      "SummaryData",
+      "Tasks",
+      "TechGroup"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "readOption_readCellValue_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 39,
+   "ocorrencias": 68,
+   "botsDistintos": 28,
+   "exemplo": {
+    "uid": "5f8cdb46-b803-4df9-a850-2c4fc3359585",
+    "commandName": "getWorksheetAsDataTable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "SpecificSheet"
+      }
+     },
+     {
+      "name": "fromSpecificSheet",
+      "value": {
+       "type": "STRING",
+       "string": "MailingEFiling Instr"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "CoverSheetValidation"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "MailingEFilingDataTable"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.19.1/getWorksheetAsDataTable.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Bundle",
+      "CA-Single",
+      "Single",
+      "US-Single"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 11,
+   "ocorrencias": 48,
+   "botsDistintos": 33,
+   "exemplo": {
+    "uid": "d5a9c570-66c3-44d6-a5cb-7c10481528dc",
+    "commandName": "getWorksheetAsDataTable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ActiveWorksheet"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "PromoReportAppend"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelPromoReportCopy"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.20.0/getWorksheetAsDataTable.json"
+  },
+  "6.21.7": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 15,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "898e507b-b41b-4347-8443-9486ff0f442d",
+    "commandName": "getWorksheetAsDataTable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "SpecificSheet"
+      }
+     },
+     {
+      "name": "fromSpecificSheet",
+      "value": {
+       "type": "STRING",
+       "string": "iManage Reporting"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "iManageData"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.21.7/getWorksheetAsDataTable.json"
+  },
+  "6.23.0": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 12,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "1ce9d765-702a-44e4-830e-1341529ad021",
+    "commandName": "getWorksheetAsDataTable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ActiveWorksheet"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$WOAdvertisersList$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "CurrentWOPOLAdvertisers"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.0/getWorksheetAsDataTable.json"
+  },
+  "6.23.1": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "SAP_Layouts"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 14,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "3d65b003-6547-4718-809d-efa042eb16b0",
+    "commandName": "getWorksheetAsDataTable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "SpecificSheet"
+      }
+     },
+     {
+      "name": "fromSpecificSheet",
+      "value": {
+       "type": "STRING",
+       "expression": "$Configuration{\"NamingConvention_NonSports_SheetName\"}$"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "NonSports_NamingConvention_Table"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.1/getWorksheetAsDataTable.json"
+  },
+  "6.23.2": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 8,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "cda8f4f8-326f-448b-ac86-1d4184836b04",
+    "commandName": "getWorksheetAsDataTable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "SpecificSheet"
+      }
+     },
+     {
+      "name": "fromSpecificSheet",
+      "value": {
+       "type": "STRING",
+       "string": "Snowflake_EDIDS_Column_Names"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ExcelAdvancedSession$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Snowflake_EDIDS_Columns_Table"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.2/getWorksheetAsDataTable.20261105-155019-354.json"
+  },
+  "6.23.5": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "936e1793-4d3f-4490-a366-f5410dc95a15",
+    "commandName": "getWorksheetAsDataTable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ActiveWorksheet"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$sessionSKUManager$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "dtComment"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.5/getWorksheetAsDataTable.20261105-154954-993.json"
+  },
+  "6.23.7": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "f92e3c31-0803-4c5e-be14-c1b18d078221",
+    "commandName": "getWorksheetAsDataTable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "SpecificSheet"
+      }
+     },
+     {
+      "name": "fromSpecificSheet",
+      "value": {
+       "type": "STRING",
+       "string": "Campaign Master"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ExcelAdvancedSession$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "CampaignMasterTable"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.7/getWorksheetAsDataTable.20261105-154110-254.json"
+  },
+  "6.23.14": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Sheet1"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 6,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "03732ff6-67a9-475d-aa7a-6b27a5f73b22",
+    "commandName": "getWorksheetAsDataTable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ActiveWorksheet"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "USedtypedata"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.14/getWorksheetAsDataTable.2.json"
+  },
+  "6.23.16": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Headers"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "86c4adc8-4a76-4db8-b3a8-f07e1876c809",
+    "commandName": "getWorksheetAsDataTable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ActiveWorksheet"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$InputExcelSession$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelSheetData"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.16/getWorksheetAsDataTable.20261105-154920-547-1.json"
+  },
+  "6.23.20": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Titles"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "ce0ce5d5-3a58-4be1-957f-b2ea4d5a07c9",
+    "commandName": "getWorksheetAsDataTable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "SpecificSheet"
+      }
+     },
+     {
+      "name": "fromSpecificSheet",
+      "value": {
+       "type": "STRING",
+       "string": "Titles"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "SnowflakeExcel"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "tTitlesWorksheetTableExcel"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.20/getWorksheetAsDataTable.20261105-155042-713.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "5.4.0-20210117-080101",
+   "para": "5.5.1-20210421-144038",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "fromSpecificSheet"
+   ],
+   "valoresNovos": [
+    "sheetSelection +['ActiveWorksheet']"
+   ]
+  },
+  {
+   "de": "5.5.1-20210421-144038",
+   "para": "5.7.0-20210419-191213",
+   "atributosNovos": [
+    "fromSpecificSheet",
+    "readOption_readCellValue_Help"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "readOption +['READ_CELL_VALUE']",
+    "sheetSelection +['SpecificSheet']"
+   ]
+  },
+  {
+   "de": "5.7.0-20210419-191213",
+   "para": "6.3.0-20211028-055115",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "fromSpecificSheet",
+    "readOption_readCellText_Help",
+    "readOption_readCellValue_Help"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.3.0-20211028-055115",
+   "para": "6.7.0-20220120-073818",
+   "atributosNovos": [
+    "fromSpecificSheet",
+    "readOption_readCellText_Help"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sheetSelection +['SpecificSheet']"
+   ]
+  },
+  {
+   "de": "6.8.0-20220409-020138",
+   "para": "6.10.4-20220714-144826",
+   "atributosNovos": [
+    "readOption_readCellValue_Help"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "fromSpecificSheet +['Report', 'Sheet1', 'Whitelist']",
+    "readOption +['READ_CELL_VALUE']"
+   ]
+  },
+  {
+   "de": "6.10.4-20220714-144826",
+   "para": "6.11.0-20220919-135308",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "fromSpecificSheet +['Brand', 'mapping']"
+   ]
+  },
+  {
+   "de": "6.11.0-20220919-135308",
+   "para": "6.16.4",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "readOption_readCellText_Help",
+    "readOption_readCellValue_Help"
+   ],
+   "valoresNovos": [
+    "fromSpecificSheet +['Log', 'ShowIndex', 'Temp']"
+   ]
+  },
+  {
+   "de": "6.16.4",
+   "para": "6.19.1",
+   "atributosNovos": [
+    "readOption_readCellText_Help",
+    "readOption_readCellValue_Help"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "fromSpecificSheet +['CCC_SEU', 'Cause_of_Change_NET', 'Config-Formula', 'Config-Teams', 'CurrentYear', 'Data', 'Format', 'Location', 'OrientationTime', 'PreviousYear', 'ReadEmailData', 'Report', 'SM_CBSN', 'Summary', 'SummaryData', 'Tasks', 'TechGroup']"
+   ]
+  },
+  {
+   "de": "6.19.1",
+   "para": "6.20.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "readOption_readCellText_Help",
+    "readOption_readCellValue_Help"
+   ],
+   "valoresNovos": [
+    "fromSpecificSheet +['Bundle', 'CA-Single', 'Single', 'US-Single']"
+   ]
+  },
+  {
+   "de": "6.20.0",
+   "para": "6.21.7",
+   "atributosNovos": [
+    "readOption_readCellText_Help"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.23.0",
+   "para": "6.23.1",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "readOption_readCellText_Help"
+   ],
+   "valoresNovos": [
+    "fromSpecificSheet +['SAP_Layouts']"
+   ]
+  },
+  {
+   "de": "6.23.1",
+   "para": "6.23.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "readOption +['READ_CELL_VALUE']"
+   ]
+  },
+  {
+   "de": "6.23.2",
+   "para": "6.23.5",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "fromSpecificSheet"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.23.5",
+   "para": "6.23.7",
+   "atributosNovos": [
+    "fromSpecificSheet"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sheetSelection +['SpecificSheet']"
+   ]
+  },
+  {
+   "de": "6.23.7",
+   "para": "6.23.14",
+   "atributosNovos": [
+    "readOption_readCellText_Help"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "fromSpecificSheet +['Sheet1']"
+   ]
+  },
+  {
+   "de": "6.23.14",
+   "para": "6.23.16",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "readOption_readCellText_Help"
+   ],
+   "valoresNovos": [
+    "fromSpecificSheet +['Headers']"
+   ]
+  },
+  {
+   "de": "6.23.16",
+   "para": "6.23.20",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "fromSpecificSheet +['Titles']"
+   ]
+  }
+ ]
+}

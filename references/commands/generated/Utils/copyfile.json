@@ -1,0 +1,63 @@
+{
+ "package": "Utils",
+ "command": "copyfile",
+ "versoes": [
+  "1.0.4-20200329-180246"
+ ],
+ "versaoMaisRecente": "1.0.4-20200329-180246",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.4-20200329-180246": {
+   "atributos": {
+    "dest": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "adf089b4-d067-4a07-aad9-ddf7a441b906",
+    "commandName": "copyfile",
+    "packageName": "Utils",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "FILE",
+       "expression": "$QueueReplaceFile$"
+      }
+     },
+     {
+      "name": "dest",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$TargetSharePointPath$/Queue/$QueueFileName$.$QueueFileExtension$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Utils/1.0.4-20200329-180246/copyfile.20261105-145948-440.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

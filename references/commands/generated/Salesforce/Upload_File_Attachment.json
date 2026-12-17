@@ -1,0 +1,377 @@
+{
+ "package": "Salesforce",
+ "command": "Upload_File_Attachment",
+ "versoes": [
+  "2.1.0",
+  "2.7.0",
+  "2.8.0"
+ ],
+ "versaoMaisRecente": "2.8.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0": {
+   "atributos": {
+    "displayName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "documentContentRecordID": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "fileLocation": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "recordID": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "visibility": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AllUsers"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "8c694e1a-3f94-4165-823f-91e080939061",
+    "commandName": "Upload_File_Attachment",
+    "packageName": "Salesforce",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "recordID",
+      "value": {
+       "type": "STRING",
+       "expression": "$dictionaryStaging{Id}$"
+      }
+     },
+     {
+      "name": "documentContentRecordID",
+      "value": {
+       "type": "STRING",
+       "expression": "$strContentId$"
+      }
+     },
+     {
+      "name": "fileLocation",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$strTempPDFPath$/$strApprovalExternalId$.pdf"
+      }
+     },
+     {
+      "name": "displayName",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "visibility",
+      "value": {
+       "type": "STRING",
+       "string": "AllUsers"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Salesforce/2.1.0/Upload_File_Attachment.20261105-155005-888.json"
+  },
+  "2.7.0": {
+   "atributos": {
+    "displayName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "documentContentRecordID": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "fileLocation": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "recordID": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "visibility": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AllUsers"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "ebaf667f-63e2-423c-9a73-32707910aec0",
+    "commandName": "Upload_File_Attachment",
+    "packageName": "Salesforce",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "recordID",
+      "value": {
+       "type": "STRING",
+       "expression": "$SalesforceResponse$"
+      }
+     },
+     {
+      "name": "documentContentRecordID",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "fileLocation",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$ProcessFolder$/Attachments/$Request_Number$/$SnowCaseAttachmentData{sys_id}$/$FilesInFolder{name}$.$FilesInFolder{extension}$"
+      }
+     },
+     {
+      "name": "displayName",
+      "value": {
+       "type": "STRING",
+       "expression": "$FilePropertiesDict{file_name}$"
+      }
+     },
+     {
+      "name": "visibility",
+      "value": {
+       "type": "STRING",
+       "string": "AllUsers"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ContentVersionID"
+    }
+   },
+   "exemploArquivo": "Salesforce/2.7.0/Upload_File_Attachment.20261105-154905-415.json"
+  },
+  "2.8.0": {
+   "atributos": {
+    "displayName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "documentContentRecordID": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "fileLocation": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "recordID": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "visibility": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AllUsers"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "3fd0d8b8-75af-4072-88ac-bf407bd9fd28",
+    "commandName": "Upload_File_Attachment",
+    "packageName": "Salesforce",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "recordID",
+      "value": {
+       "type": "STRING",
+       "expression": "$SF_CaseID$"
+      }
+     },
+     {
+      "name": "documentContentRecordID",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "fileLocation",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$ProcessFolder$/Temp/$TempFrom$/$FilesInFolder{name}$.$FilesInFolder{extension}$"
+      }
+     },
+     {
+      "name": "displayName",
+      "value": {
+       "type": "STRING",
+       "expression": "$FilePropertiesDict{file_name}$"
+      }
+     },
+     {
+      "name": "visibility",
+      "value": {
+       "type": "STRING",
+       "string": "AllUsers"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ContentVersionID"
+    }
+   },
+   "exemploArquivo": "Salesforce/2.8.0/Upload_File_Attachment.20261105-154905-113.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

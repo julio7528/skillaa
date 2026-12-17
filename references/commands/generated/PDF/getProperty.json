@@ -1,0 +1,72 @@
+{
+ "package": "PDF",
+ "command": "getProperty",
+ "versoes": [
+  "3.2.0-20211011-142006"
+ ],
+ "versaoMaisRecente": "3.2.0-20211011-142006",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.2.0-20211011-142006": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isPdfProtected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NO"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "76249d61-fb81-4ff0-8a6d-eb67ad853a2b",
+    "commandName": "getProperty",
+    "packageName": "PDF",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file:///C:/Users/apasciucco/OneDrive%20-%20ViacomCBS/Documents/Automation%20Anywhere%20Files/Challenge%204%20PO%20Examples/$VFilesinFolder{name}$.pdf"
+      }
+     },
+     {
+      "name": "isPdfProtected",
+      "value": {
+       "type": "STRING",
+       "string": "NO"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "dFields"
+    }
+   },
+   "exemploArquivo": "PDF/3.2.0-20211011-142006/getProperty.20261105-145741-591.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

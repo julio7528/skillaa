@@ -1,0 +1,74 @@
+{
+ "package": "Datetime",
+ "command": "get",
+ "versoes": [
+  "2.16.1"
+ ],
+ "versaoMaisRecente": "2.16.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.16.1": {
+   "atributos": {
+    "getOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DAYOFMONTH",
+      "MONTH",
+      "YEAR"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 14,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "99179d95-d0b2-4907-acb7-3309e69eccf7",
+    "commandName": "get",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "DATETIME",
+       "expression": "$dtperiod$"
+      }
+     },
+     {
+      "name": "getOptions",
+      "value": {
+       "type": "STRING",
+       "string": "DAYOFMONTH"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "NumPeriodDay"
+    }
+   },
+   "exemploArquivo": "Datetime/2.16.1/get.20261105-154955-525.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

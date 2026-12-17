@@ -1,0 +1,215 @@
+{
+ "package": "Salesforce",
+ "command": "Get_Record",
+ "versoes": [
+  "1.0.4-20220921-170743",
+  "2.1.0"
+ ],
+ "versaoMaisRecente": "2.1.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.4-20220921-170743": {
+   "atributos": {
+    "objectType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "contact"
+     ]
+    },
+    "options": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "RecordId"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "764658e2-d260-4551-af6f-cd324116bfb5",
+    "commandName": "Get_Record",
+    "packageName": "Salesforce",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "objectType",
+      "value": {
+       "type": "STRING",
+       "string": "contact"
+      }
+     },
+     {
+      "name": "options",
+      "value": {
+       "type": "STRING",
+       "string": "RecordId"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Data"
+    }
+   },
+   "exemploArquivo": "Salesforce/1.0.4-20220921-170743/Get_Record.20261105-150052-681.json"
+  },
+  "2.1.0": {
+   "atributos": {
+    "objectType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Asana_Staging__c",
+      "CostCenter__c",
+      "Opportunity",
+      "Story__c"
+     ]
+    },
+    "options": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "RecordId"
+     ]
+    },
+    "recordId": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 5,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "3fcdb503-7f77-489d-837b-2387477cbfe2",
+    "commandName": "Get_Record",
+    "packageName": "Salesforce",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "objectType",
+      "value": {
+       "type": "STRING",
+       "string": "Story__c"
+      }
+     },
+     {
+      "name": "options",
+      "value": {
+       "type": "STRING",
+       "string": "RecordId"
+      }
+     },
+     {
+      "name": "recordId",
+      "value": {
+       "type": "STRING",
+       "expression": "$ListItemSF{\"Story__r\"}$"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "DICTIONARY",
+     "dictionary": [
+      {
+       "key": "Name",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "story_Name"
+       }
+      }
+     ]
+    }
+   },
+   "exemploArquivo": "Salesforce/2.1.0/Get_Record.2.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "1.0.4-20220921-170743",
+   "para": "2.1.0",
+   "atributosNovos": [
+    "recordId"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "objectType +['Asana_Staging__c', 'CostCenter__c', 'Opportunity', 'Story__c']"
+   ]
+  }
+ ]
+}

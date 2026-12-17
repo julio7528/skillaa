@@ -1,0 +1,815 @@
+{
+ "package": "Excel_MS",
+ "command": "readExcelRow",
+ "versoes": [
+  "5.4.0-20210117-080101",
+  "5.7.0-20210419-191213",
+  "6.19.1",
+  "6.20.0",
+  "6.21.7",
+  "6.23.0",
+  "6.23.2"
+ ],
+ "versaoMaisRecente": "6.23.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.4.0-20210117-080101": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A1"
+     ]
+    },
+    "readFullRow": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "5d5339f6-b838-496d-bd1c-a5004297f89f",
+    "commandName": "readExcelRow",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cellAddress",
+      "value": {
+       "type": "STRING",
+       "string": "A1"
+      }
+     },
+     {
+      "name": "readFullRow",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "readOption_readCellText_Help",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "O_Headers"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.4.0-20210117-080101/readExcelRow.20261105-155139-368.json"
+  },
+  "5.7.0-20210419-191213": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "readFullRow": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "8d9bfdcc-0ad7-48a1-be98-b425881d1fd7",
+    "commandName": "readExcelRow",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cellAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "$vExcelCellAddresses[0]$"
+      }
+     },
+     {
+      "name": "readFullRow",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "readOption_readCellText_Help",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "ReadExcel"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "OExcelRowData"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.7.0-20210419-191213/readExcelRow.20261105-155131-794.json"
+  },
+  "6.19.1": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "readFullRow": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "d4197bd8-b93f-4851-8385-0dbf0bd15855",
+    "commandName": "readExcelRow",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "readFullRow",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "expression": "$excel_session$"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelRowData"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.19.1/readExcelRow.20261105-150131-179.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "readFullRow": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "41dcd1c1-d5d6-4bcc-a532-21d86e0e916a",
+    "commandName": "readExcelRow",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "readFullRow",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ExcelReportDatesSession$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelDates"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.20.0/readExcelRow.2.json"
+  },
+  "6.21.7": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "readFullRow": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "32726a75-9a72-4f3c-9c8d-57a792e67103",
+    "commandName": "readExcelRow",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cellAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "$ExcelYesActiveOrder$"
+      }
+     },
+     {
+      "name": "readFullRow",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ExcelMasterList$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelContactValues"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.21.7/readExcelRow.20261105-145743-620.json"
+  },
+  "6.23.0": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "readFullRow": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 8,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "5817f4ff-3555-4d48-922d-9b2d5b9a1144",
+    "commandName": "readExcelRow",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "readFullRow",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$WOCOrderPrintOutConvert$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "WOCExcelAdvertiserRow"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.0/readExcelRow.json"
+  },
+  "6.23.2": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "C2"
+     ]
+    },
+    "readFullRow": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "de0db5da-9f6c-43c2-b042-e4dbb5206a4b",
+    "commandName": "readExcelRow",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cellAddress",
+      "value": {
+       "type": "STRING",
+       "string": "C2"
+      }
+     },
+     {
+      "name": "readFullRow",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$AcceptablePhraseSession$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "lstAllPhrases"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.2/readExcelRow.20261105-154957-092.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "5.7.0-20210419-191213",
+   "para": "6.19.1",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "cellAddress",
+    "readOption_readCellText_Help"
+   ],
+   "valoresNovos": [
+    "activeCell +['true']"
+   ]
+  },
+  {
+   "de": "6.20.0",
+   "para": "6.21.7",
+   "atributosNovos": [
+    "cellAddress"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "activeCell +['false']"
+   ]
+  },
+  {
+   "de": "6.21.7",
+   "para": "6.23.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "cellAddress"
+   ],
+   "valoresNovos": [
+    "activeCell +['true']"
+   ]
+  },
+  {
+   "de": "6.23.0",
+   "para": "6.23.2",
+   "atributosNovos": [
+    "cellAddress"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "activeCell +['false']"
+   ]
+  }
+ ]
+}

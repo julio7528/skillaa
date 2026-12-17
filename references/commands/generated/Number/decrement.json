@@ -1,0 +1,707 @@
+{
+ "package": "Number",
+ "command": "decrement",
+ "versoes": [
+  "2.1.0-20201126-165444",
+  "2.3.0-20210118-185335",
+  "3.0.0-20210504-153002",
+  "3.2.0-20211011-141826",
+  "3.5.0-20220416-233938",
+  "3.6.0-20220928-104414",
+  "3.7.1-20230105-092807",
+  "3.8.0",
+  "3.9.1",
+  "3.10.0",
+  "3.11.3",
+  "3.11.5"
+ ],
+ "versaoMaisRecente": "3.11.5",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0-20201126-165444": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 8,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "d626445f-362e-4c10-96a0-37b46fe3cab0",
+    "commandName": "decrement",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$vPathCount$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vPathCount"
+    }
+   },
+   "exemploArquivo": "Number/2.1.0-20201126-165444/decrement.20261105-154143-795.json"
+  },
+  "2.3.0-20210118-185335": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 7,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "74ef17c4-97f6-487a-b9ed-d35a17573bc1",
+    "commandName": "decrement",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$l_length$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "l_length"
+    }
+   },
+   "exemploArquivo": "Number/2.3.0-20210118-185335/decrement.json"
+  },
+  "3.0.0-20210504-153002": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 18,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "e2b53272-ca07-4865-958f-ed3e84f58f66",
+    "commandName": "decrement",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$vListsize$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vListsize"
+    }
+   },
+   "exemploArquivo": "Number/3.0.0-20210504-153002/decrement.20261105-150017-811.json"
+  },
+  "3.2.0-20211011-141826": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "3004c375-b4d3-46e0-b16b-77ff2eedd97a",
+    "commandName": "decrement",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$vNumberOfRows$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vNumberOfRows"
+    }
+   },
+   "exemploArquivo": "Number/3.2.0-20211011-141826/decrement.20261105-155100-284.json"
+  },
+  "3.5.0-20220416-233938": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 13,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "53fd88f6-ebc1-4efe-8f73-b1be7c266c92",
+    "commandName": "decrement",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$vFiscalyear.String:toNumber$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vFiscalYear1"
+    }
+   },
+   "exemploArquivo": "Number/3.5.0-20220416-233938/decrement.20261105-154012-533.json"
+  },
+  "3.6.0-20220928-104414": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 13,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "458c41e7-ffc0-4a04-9d24-a070688555a4",
+    "commandName": "decrement",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$SizeofList$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SizeofList"
+    }
+   },
+   "exemploArquivo": "Number/3.6.0-20220928-104414/decrement.json"
+  },
+  "3.7.1-20230105-092807": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "59201487-916a-4858-90e2-8d15e8de8942",
+    "commandName": "decrement",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$titleLoopCounter$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "titleIndex"
+    }
+   },
+   "exemploArquivo": "Number/3.7.1-20230105-092807/decrement.20261105-150054-548.json"
+  },
+  "3.8.0": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 15,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "d94d8bf0-96ad-4250-b324-c30d6e3971c6",
+    "commandName": "decrement",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$LastRow.String:toNumber$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "LastRowNumber"
+    }
+   },
+   "exemploArquivo": "Number/3.8.0/decrement.json"
+  },
+  "3.9.1": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 48,
+   "botsDistintos": 30,
+   "exemplo": {
+    "uid": "8eca0770-fa1f-4b66-bc45-2b9fa2d6cc70",
+    "commandName": "decrement",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$MachineCount$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "MachineCount"
+    }
+   },
+   "exemploArquivo": "Number/3.9.1/decrement.json"
+  },
+  "3.10.0": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 34,
+   "botsDistintos": 19,
+   "exemplo": {
+    "uid": "a9297b52-ade3-4925-91ea-ae57365b6d1e",
+    "commandName": "decrement",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$CurrentRowNo$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "TempNum"
+    }
+   },
+   "exemploArquivo": "Number/3.10.0/decrement.json"
+  },
+  "3.11.3": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "a3e9cae4-8182-459d-a7c5-f7d243d61225",
+    "commandName": "decrement",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$nCustomerFileNameFormatCount$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "nCustomerFileNameFormatCount"
+    }
+   },
+   "exemploArquivo": "Number/3.11.3/decrement.20261105-154313-599.json"
+  },
+  "3.11.5": {
+   "atributos": {
+    "by": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "d94d8bf0-96ad-4250-b324-c30d6e3971c6",
+    "commandName": "decrement",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$LastRow.String:toNumber$"
+      }
+     },
+     {
+      "name": "by",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "LastRowNumber"
+    }
+   },
+   "exemploArquivo": "Number/3.11.5/decrement.20261105-154132-541.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,31 @@
+{
+ "package": "GenAIRAGGooglePackage",
+ "command": "SyncDataStoreWithGcsBucket",
+ "versoes": [
+  "1.0.1-20240424-180701"
+ ],
+ "versaoMaisRecente": "1.0.1-20240424-180701",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.1-20240424-180701": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "f43e5453-13af-404e-8a67-5e6f25c22512",
+    "commandName": "SyncDataStoreWithGcsBucket",
+    "packageName": "GenAIRAGGooglePackage",
+    "disabled": true,
+    "attributes": []
+   },
+   "exemploArquivo": "GenAIRAGGooglePackage/1.0.1-20240424-180701/SyncDataStoreWithGcsBucket.20261105-145731-813.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

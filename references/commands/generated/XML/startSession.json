@@ -1,0 +1,1067 @@
+{
+ "package": "XML",
+ "command": "startSession",
+ "versoes": [
+  "2.1.0-20201014-043121",
+  "2.2.0-20210118-185847",
+  "2.3.0-20210227-030102",
+  "3.1.0-20210504-153517",
+  "3.1.0-20210722-144834",
+  "3.2.0-20211011-142223",
+  "3.4.0-20220118-154804",
+  "3.6.0-20220530-054638",
+  "3.12.0",
+  "3.13.0",
+  "3.14.2",
+  "3.15.0"
+ ],
+ "versaoMaisRecente": "3.15.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0-20201014-043121": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "inputType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "file"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ConfigRead",
+      "Default",
+      "ErrorLookUp"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 12,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "be948f73-857f-4550-87e2-85dd8e91d527",
+    "commandName": "startSession",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "ErrorLookUp"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vErrorLookupPath$"
+      }
+     },
+     {
+      "name": "inputType",
+      "value": {
+       "type": "STRING",
+       "string": "file"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "XML/2.1.0-20201014-043121/startSession.json"
+  },
+  "2.2.0-20210118-185847": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "inputType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "file"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ConfigRead",
+      "ErrorLookUp"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 7,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "ca8a29e9-5936-4484-96c6-b427ecfc2a7e",
+    "commandName": "startSession",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "ConfigRead"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vConfigPath$"
+      }
+     },
+     {
+      "name": "inputType",
+      "value": {
+       "type": "STRING",
+       "string": "file"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "XML/2.2.0-20210118-185847/startSession.json"
+  },
+  "2.3.0-20210227-030102": {
+   "atributos": {
+    "data": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "inputType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "file",
+      "text"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 5,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "ca56196e-64f4-44cb-985c-8f801d9ad490",
+    "commandName": "startSession",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "XML Session"
+      }
+     },
+     {
+      "name": "inputType",
+      "value": {
+       "type": "STRING",
+       "string": "file"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$IAbbyyOutputFilePath$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "XML/2.3.0-20210227-030102/startSession.20261105-154116-586.json"
+  },
+  "3.1.0-20210504-153517": {
+   "atributos": {
+    "data": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "inputType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "176eef80-12ec-4415-a37a-181d51a2703f",
+    "commandName": "startSession",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "XML Session"
+      }
+     },
+     {
+      "name": "inputType",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "data",
+      "value": {
+       "type": "STRING",
+       "expression": "$vItemData$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "XML/3.1.0-20210504-153517/startSession.20261105-154117-171.json"
+  },
+  "3.1.0-20210722-144834": {
+   "atributos": {
+    "data": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "inputType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "1d60ee55-9ed8-4f3a-998f-29863f4a9cd3",
+    "commandName": "startSession",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "XML Session"
+      }
+     },
+     {
+      "name": "inputType",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "data",
+      "value": {
+       "type": "STRING",
+       "expression": "$QueueCurrentRow{ItemData}$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "XML/3.1.0-20210722-144834/startSession.20261105-154220-479.json"
+  },
+  "3.2.0-20211011-142223": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "inputType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "file"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "cf009f03-a08b-4945-b39a-f8dcfb284b10",
+    "commandName": "startSession",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "inputType",
+      "value": {
+       "type": "STRING",
+       "string": "file"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vLookupFilepath$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "XML/3.2.0-20211011-142223/startSession.20261105-150052-387.json"
+  },
+  "3.4.0-20220118-154804": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "inputType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "file"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "XML"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "78bc30a5-a1be-466b-9996-e58677062619",
+    "commandName": "startSession",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "XML"
+      }
+     },
+     {
+      "name": "inputType",
+      "value": {
+       "type": "STRING",
+       "string": "file"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vStrOperativeOneCacheFolder$/$FilesInFolder{\"name\"}$.$FilesInFolder{\"extension\"}$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "XML/3.4.0-20220118-154804/startSession.20261105-154756-121.json"
+  },
+  "3.6.0-20220530-054638": {
+   "atributos": {
+    "data": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "inputType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "3831ed5b-b33e-41a6-8e22-240ae9882a6b",
+    "commandName": "startSession",
+    "packageName": "XML",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "expression": "$vXMLSession$"
+      }
+     },
+     {
+      "name": "inputType",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "data",
+      "value": {
+       "type": "STRING",
+       "expression": "$vXMLResponse$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "XML/3.6.0-20220530-054638/startSession.20261105-155302-401.json"
+  },
+  "3.12.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "inputType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "file"
+     ]
+    },
+    "removeBlankTextNodes": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "2db96ff7-7067-4eb2-a83f-6c9d7ea6efd2",
+    "commandName": "startSession",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "inputType",
+      "value": {
+       "type": "STRING",
+       "string": "file"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vStrVendorFileName$"
+      }
+     },
+     {
+      "name": "removeBlankTextNodes",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "XML/3.12.0/startSession.20261105-154440-352.json"
+  },
+  "3.13.0": {
+   "atributos": {
+    "data": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "inputType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "file",
+      "text"
+     ]
+    },
+    "removeBlankTextNodes": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ConfigRead",
+      "getItemDataXML"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 7,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "de21e16c-561b-431c-986a-adad70f7439e",
+    "commandName": "startSession",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "getItemDataXML"
+      }
+     },
+     {
+      "name": "inputType",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "data",
+      "value": {
+       "type": "STRING",
+       "expression": "$sWLMExcelItemData$"
+      }
+     },
+     {
+      "name": "removeBlankTextNodes",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "XML/3.13.0/startSession.20261105-150013-331.json"
+  },
+  "3.14.2": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "inputType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "file"
+     ]
+    },
+    "removeBlankTextNodes": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "daac4ab0-bf72-4869-ad84-2bc98eea0e24",
+    "commandName": "startSession",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "inputType",
+      "value": {
+       "type": "STRING",
+       "string": "file"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$LocalFolder$/Temp/Input/$TableRow[23]$%20-%20Copy.xml"
+      }
+     },
+     {
+      "name": "removeBlankTextNodes",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "XML/3.14.2/startSession.json"
+  },
+  "3.15.0": {
+   "atributos": {
+    "data": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "inputType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "removeBlankTextNodes": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 8,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "3e4ce3c5-e5f9-468c-b65f-b3c19c2e8bb7",
+    "commandName": "startSession",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "inputType",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "data",
+      "value": {
+       "type": "STRING",
+       "expression": "$PythonFunctionOutput$"
+      }
+     },
+     {
+      "name": "removeBlankTextNodes",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "XML/3.15.0/startSession.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.2.0-20210118-185847",
+   "para": "2.3.0-20210227-030102",
+   "atributosNovos": [
+    "data"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "inputType +['text']"
+   ]
+  },
+  {
+   "de": "2.3.0-20210227-030102",
+   "para": "3.1.0-20210504-153517",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "filePath"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.1.0-20210722-144834",
+   "para": "3.2.0-20211011-142223",
+   "atributosNovos": [
+    "filePath"
+   ],
+   "atributosAusentes": [
+    "data"
+   ],
+   "valoresNovos": [
+    "inputType +['file']",
+    "sessionName +['Default']"
+   ]
+  },
+  {
+   "de": "3.2.0-20211011-142223",
+   "para": "3.4.0-20220118-154804",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['XML']"
+   ]
+  },
+  {
+   "de": "3.4.0-20220118-154804",
+   "para": "3.6.0-20220530-054638",
+   "atributosNovos": [
+    "data"
+   ],
+   "atributosAusentes": [
+    "filePath"
+   ],
+   "valoresNovos": [
+    "inputType +['text']"
+   ]
+  },
+  {
+   "de": "3.6.0-20220530-054638",
+   "para": "3.12.0",
+   "atributosNovos": [
+    "filePath",
+    "removeBlankTextNodes"
+   ],
+   "atributosAusentes": [
+    "data"
+   ],
+   "valoresNovos": [
+    "inputType +['file']",
+    "sessionName +['Default']"
+   ]
+  },
+  {
+   "de": "3.12.0",
+   "para": "3.13.0",
+   "atributosNovos": [
+    "data"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "inputType +['text']",
+    "sessionName +['ConfigRead', 'getItemDataXML']"
+   ]
+  },
+  {
+   "de": "3.13.0",
+   "para": "3.14.2",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "data"
+   ],
+   "valoresNovos": [
+    "sessionName +['Default']"
+   ]
+  },
+  {
+   "de": "3.14.2",
+   "para": "3.15.0",
+   "atributosNovos": [
+    "data"
+   ],
+   "atributosAusentes": [
+    "filePath"
+   ],
+   "valoresNovos": [
+    "inputType +['text']"
+   ]
+  }
+ ]
+}

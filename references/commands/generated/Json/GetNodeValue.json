@@ -1,0 +1,529 @@
+{
+ "package": "Json",
+ "command": "GetNodeValue",
+ "versoes": [
+  "1.4.1",
+  "1.6.0",
+  "1.8.0",
+  "1.9.1",
+  "1.10.2",
+  "1.11.0"
+ ],
+ "versaoMaisRecente": "1.11.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.4.1": {
+   "atributos": {
+    "nodePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "data.getStatusReportUrl"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 13,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "210e8eec-aead-479f-8eff-82bc3229f1a9",
+    "commandName": "GetNodeValue",
+    "packageName": "Json",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "nodePath",
+      "value": {
+       "type": "STRING",
+       "expression": "titles[$titleIndex.Number:toString$].mscUuid"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "mscUuid"
+    }
+   },
+   "exemploArquivo": "Json/1.4.1/GetNodeValue.json"
+  },
+  "1.6.0": {
+   "atributos": {
+    "nodePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Agreement_Name__c",
+      "Agreement_Start_Date__c",
+      "Agreement_Status__c",
+      "Annualized_Savings__c",
+      "Asana_Task_ID__c",
+      "Audit_Log__c",
+      "BU__c",
+      "Corp_SME__c",
+      "DTC_SME__c",
+      "Deal_Summary_Link__c",
+      "Due_Date__c",
+      "High_Level_Initiative__c",
+      "Initiative_Category__c",
+      "Initiative_Stage__c",
+      "Initiative_Status__c",
+      "Initiative_Tower__c",
+      "Name",
+      "RPA_Stamp__c",
+      "Record_State__c",
+      "Record_Type__c",
+      "Studios_SME__c",
+      "TVM_SME__c",
+      "Vendor_Text__c",
+      "WC_Amount__c"
+     ],
+     "valoresObservadosTruncados": 165
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 205,
+   "ocorrencias": 441,
+   "botsDistintos": 40,
+   "exemplo": {
+    "uid": "ab9c07a1-cdad-4f64-acbb-5e79772bb8b9",
+    "commandName": "GetNodeValue",
+    "packageName": "Json",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "nodePath",
+      "value": {
+       "type": "STRING",
+       "string": "u_new_manager_position_number.value"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "getLoopkupTableValues"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "sPositionSysID"
+    }
+   },
+   "exemploArquivo": "Json/1.6.0/GetNodeValue.json"
+  },
+  "1.8.0": {
+   "atributos": {
+    "nodePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "access_token",
+      "completed",
+      "custom_fields",
+      "due_on",
+      "fields.customfield_12263",
+      "fields.customfield_12856",
+      "fields.customfield_12971",
+      "fields.customfield_22546",
+      "fields.customfield_22547",
+      "fields.customfield_22548",
+      "gid",
+      "id",
+      "key",
+      "name",
+      "nextPageToken",
+      "next_page.offset",
+      "refresh_token",
+      "total"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 26,
+   "ocorrencias": 95,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "000a8c31-1436-48b6-bbee-41849c2f4cb0",
+    "commandName": "GetNodeValue",
+    "packageName": "Json",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "nodePath",
+      "value": {
+       "type": "STRING",
+       "string": "next_page.offset"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "GetGidTaskName"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "sAsanaOffset"
+    }
+   },
+   "exemploArquivo": "Json/1.8.0/GetNodeValue.json"
+  },
+  "1.9.1": {
+   "atributos": {
+    "nodePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "CompanyInfo",
+      "Rate",
+      "Type",
+      "analyzeResult.content",
+      "city",
+      "country",
+      "created_at",
+      "created_by",
+      "display_value",
+      "due_at",
+      "due_on",
+      "employee_number",
+      "first_name",
+      "gid",
+      "id",
+      "name",
+      "next_page.offset",
+      "notes",
+      "number",
+      "result.number",
+      "state",
+      "sys_id",
+      "text",
+      "u_full_domain"
+     ],
+     "valoresObservadosTruncados": 27
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 45,
+   "ocorrencias": 175,
+   "botsDistintos": 26,
+   "exemplo": {
+    "uid": "d1f25f67-67fd-432b-bfd1-482986d0655c",
+    "commandName": "GetNodeValue",
+    "packageName": "Json",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "nodePath",
+      "value": {
+       "type": "STRING",
+       "string": "id"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$JsonBodySession1$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "sVectorStoreId"
+    }
+   },
+   "exemploArquivo": "Json/1.9.1/GetNodeValue.json"
+  },
+  "1.10.2": {
+   "atributos": {
+    "nodePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "category.display_value",
+      "cmdb_ci.display_value",
+      "cmdb_ci.value",
+      "data.gid",
+      "id",
+      "number.display_value",
+      "result.cmdb_ci.value",
+      "sys_id.display_value",
+      "text"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 17,
+   "ocorrencias": 54,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "53d82cf9-f1fe-43e5-9d86-46bb21857c7e",
+    "commandName": "GetNodeValue",
+    "packageName": "Json",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "nodePath",
+      "value": {
+       "type": "STRING",
+       "string": "short_description.display_value"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "CurrentListItem"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Snow_ShortDesc"
+    }
+   },
+   "exemploArquivo": "Json/1.10.2/GetNodeValue.json"
+  },
+  "1.11.0": {
+   "atributos": {
+    "nodePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Body",
+      "Title",
+      "access_token",
+      "displayName",
+      "email",
+      "groups",
+      "messages",
+      "result",
+      "uri",
+      "userId",
+      "userName",
+      "userStatus"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 22,
+   "ocorrencias": 77,
+   "botsDistintos": 19,
+   "exemplo": {
+    "uid": "e444cc54-3ae7-4b1f-a4fa-1f669d3c4997",
+    "commandName": "GetNodeValue",
+    "packageName": "Json",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     },
+     {
+      "name": "nodePath",
+      "value": {
+       "type": "STRING",
+       "expression": "result[$SampleNumber.Number:toString$].number.value"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "strKBnum"
+    }
+   },
+   "exemploArquivo": "Json/1.11.0/GetNodeValue.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "1.4.1",
+   "para": "1.6.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "nodePath +['Agreement_Name__c', 'Agreement_Start_Date__c', 'Agreement_Status__c', 'Annualized_Savings__c', 'Asana_Task_ID__c', 'Audit_Log__c', 'BU__c', 'Corp_SME__c', 'DTC_SME__c', 'Deal_Summary_Link__c', 'Due_Date__c', 'High_Level_Initiative__c', 'Initiative_Category__c', 'Initiative_Stage__c', 'Initiative_Status__c', 'Initiative_Tower__c', 'Name', 'RPA_Stamp__c', 'Record_State__c', 'Record_Type__c', 'Studios_SME__c', 'TVM_SME__c', 'Vendor_Text__c', 'WC_Amount__c']"
+   ]
+  },
+  {
+   "de": "1.6.0",
+   "para": "1.8.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "nodePath +['access_token', 'completed', 'custom_fields', 'due_on', 'fields.customfield_12263', 'fields.customfield_12856', 'fields.customfield_12971', 'fields.customfield_22546', 'fields.customfield_22547', 'fields.customfield_22548', 'gid', 'id', 'key', 'name', 'nextPageToken', 'next_page.offset', 'refresh_token', 'total']"
+   ]
+  },
+  {
+   "de": "1.8.0",
+   "para": "1.9.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "nodePath +['CompanyInfo', 'Rate', 'Type', 'analyzeResult.content', 'city', 'country', 'created_at', 'created_by', 'display_value', 'due_at', 'employee_number', 'first_name', 'notes', 'number', 'result.number', 'state', 'sys_id', 'text', 'u_full_domain']"
+   ]
+  },
+  {
+   "de": "1.9.1",
+   "para": "1.10.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "nodePath +['category.display_value', 'cmdb_ci.display_value', 'cmdb_ci.value', 'data.gid', 'number.display_value', 'result.cmdb_ci.value', 'sys_id.display_value']"
+   ]
+  },
+  {
+   "de": "1.10.2",
+   "para": "1.11.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "nodePath +['Body', 'Title', 'access_token', 'displayName', 'email', 'groups', 'messages', 'result', 'uri', 'userId', 'userName', 'userStatus']"
+   ]
+  }
+ ]
+}

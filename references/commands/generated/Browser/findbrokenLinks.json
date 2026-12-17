@@ -1,0 +1,159 @@
+{
+ "package": "Browser",
+ "command": "findbrokenLinks",
+ "versoes": [
+  "3.8.4-20230118-065250"
+ ],
+ "versaoMaisRecente": "3.8.4-20230118-065250",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.8.4-20230118-065250": {
+   "atributos": {
+    "appendToExistingFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ansi"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "parallelThreads": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "scope": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "onlyThisPage"
+     ]
+    },
+    "timeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "6d64e274-c65e-4519-8ce0-c86a3f05a7b4",
+    "commandName": "findbrokenLinks",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "expression": "$ExtractedCsvUrl$"
+      }
+     },
+     {
+      "name": "scope",
+      "value": {
+       "type": "STRING",
+       "string": "onlyThisPage"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$ProcessingFolderPath$/BrokenLinkReport/$DLLExtractedUrlFilename$.csv"
+      }
+     },
+     {
+      "name": "appendToExistingFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "ansi"
+      }
+     },
+     {
+      "name": "parallelThreads",
+      "value": {
+       "type": "NUMBER",
+       "number": "99"
+      }
+     },
+     {
+      "name": "timeout",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.8.4-20230118-065250/findbrokenLinks.20261105-145753-520.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

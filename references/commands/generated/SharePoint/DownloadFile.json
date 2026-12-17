@@ -1,0 +1,321 @@
+{
+ "package": "SharePoint",
+ "command": "DownloadFile",
+ "versoes": [
+  "2.6.0",
+  "2.13.2",
+  "2.14.0"
+ ],
+ "versaoMaisRecente": "2.14.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.6.0": {
+   "atributos": {
+    "destinationFolder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "siteType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 71,
+   "botsDistintos": 19,
+   "exemplo": {
+    "uid": "61cfd8c6-6f2e-4a3e-9404-0b985d370d14",
+    "commandName": "DownloadFile",
+    "packageName": "SharePoint",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "siteType",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "STRING",
+       "string": "Shared Documents/USD AI Earnings Analyzer Share/EarningsMasterTracker.xlsx"
+      }
+     },
+     {
+      "name": "destinationFolder",
+      "value": {
+       "type": "STRING",
+       "expression": "$ProcessFolder$\\Temp"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Files"
+    }
+   },
+   "exemploArquivo": "SharePoint/2.6.0/DownloadFile.json"
+  },
+  "2.13.2": {
+   "atributos": {
+    "destinationFolder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "siteType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 38,
+   "botsDistintos": 24,
+   "exemplo": {
+    "uid": "96882c26-ec9c-4244-a7fa-66f71e2d3a8d",
+    "commandName": "DownloadFile",
+    "packageName": "SharePoint",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "siteType",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "STRING",
+       "string": "Shared Documents/Legal/DocuSign Account Compliance/Oracle_Raid.xlsx"
+      }
+     },
+     {
+      "name": "destinationFolder",
+      "value": {
+       "type": "STRING",
+       "string": "D:\\ViaParCBS\\Compliance\\LEG-03 DocuSign Account Compliance\\Configuration"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "filedetails"
+    }
+   },
+   "exemploArquivo": "SharePoint/2.13.2/DownloadFile.json"
+  },
+  "2.14.0": {
+   "atributos": {
+    "destinationFolder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "siteName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "siteType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "Other"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 13,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "e4743112-f53e-4550-b29b-fd59a7817747",
+    "commandName": "DownloadFile",
+    "packageName": "SharePoint",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "siteType",
+      "value": {
+       "type": "STRING",
+       "string": "Other"
+      }
+     },
+     {
+      "name": "siteName",
+      "value": {
+       "type": "STRING",
+       "expression": "$sSharePointSiteName$"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "STRING",
+       "expression": "$sInputFilePath$$aSharePointInputFileDesc{name}$"
+      }
+     },
+     {
+      "name": "destinationFolder",
+      "value": {
+       "type": "STRING",
+       "expression": "$sInputFolderPath$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$BusinessSharepointSession$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "dTempFileDict"
+    }
+   },
+   "exemploArquivo": "SharePoint/2.14.0/DownloadFile.20261105-154849-692.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.13.2",
+   "para": "2.14.0",
+   "atributosNovos": [
+    "siteName"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "siteType +['Other']"
+   ]
+  }
+ ]
+}

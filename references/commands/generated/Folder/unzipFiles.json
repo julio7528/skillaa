@@ -1,0 +1,327 @@
+{
+ "package": "Folder",
+ "command": "unzipFiles",
+ "versoes": [
+  "3.2.0-20210227-025456",
+  "4.0.0-20210504-152839",
+  "6.6.0-20221227-142432",
+  "6.10.1"
+ ],
+ "versaoMaisRecente": "6.10.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.2.0-20210227-025456": {
+   "atributos": {
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "password": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "sourcePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "targetPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "542074c3-2ab0-4237-bd2a-e458b3c8bf69",
+    "commandName": "unzipFiles",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourcePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$l_download_path$"
+      }
+     },
+     {
+      "name": "targetPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$extract_path$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "password",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "",
+        "lockerName": "",
+        "attributeName": ""
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/3.2.0-20210227-025456/unzipFiles.20261105-154248-394.json"
+  },
+  "4.0.0-20210504-152839": {
+   "atributos": {
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "password": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "sourcePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "targetPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "ac3e83b0-c3af-4420-9970-e945718f84f0",
+    "commandName": "unzipFiles",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourcePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vTempZipFilesLocation$/$vAribaReportZipFileName$.zip"
+      }
+     },
+     {
+      "name": "targetPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vTempUnZipFilesLocation$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "password",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "",
+        "lockerName": "",
+        "attributeName": ""
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/4.0.0-20210504-152839/unzipFiles.20261105-154553-609.json"
+  },
+  "6.6.0-20221227-142432": {
+   "atributos": {
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourcePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "targetPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "c21a646a-6a2f-4c23-ba28-353db5f502dc",
+    "commandName": "unzipFiles",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourcePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$LocalFolder$/Temp/$FilesInFolder{name}$.$FilesInFolder{extension}$"
+      }
+     },
+     {
+      "name": "targetPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$LocalFolder$\\Input"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.6.0-20221227-142432/unzipFiles.20261105-154451-859.json"
+  },
+  "6.10.1": {
+   "atributos": {
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourcePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "targetPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "d9053b33-25eb-4fde-8fed-55008e579c87",
+    "commandName": "unzipFiles",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourcePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$ProcessFolder$/RecordAudio/RecordAudio.zip"
+      }
+     },
+     {
+      "name": "targetPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$ProcessFolder$\\RecordAudio"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.10.1/unzipFiles.20261105-154838-935.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "4.0.0-20210504-152839",
+   "para": "6.6.0-20221227-142432",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "password"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

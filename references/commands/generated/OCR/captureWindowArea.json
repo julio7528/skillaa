@@ -1,0 +1,181 @@
+{
+ "package": "OCR",
+ "command": "captureWindowArea",
+ "versoes": [
+  "2.16.3"
+ ],
+ "versaoMaisRecente": "2.16.3",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.16.3": {
+   "atributos": {
+    "checkFilterText": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "checkTrimText": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "loadProfile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "ocrLocale": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "English"
+     ]
+    },
+    "waitBeforeCapture": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "windowArea": {
+     "tipos": [
+      "REGION"
+     ],
+     "payload": [
+      "region"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 8,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "ad93b66e-313c-4f33-8af8-9499c4bf3cf7",
+    "commandName": "captureWindowArea",
+    "packageName": "OCR",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$WOCOrderPrinttoPDFScreen$"
+      }
+     },
+     {
+      "name": "windowArea",
+      "value": {
+       "type": "REGION",
+       "region": {
+        "x": {
+         "type": "NUMBER",
+         "number": "8"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "307"
+        },
+        "width": {
+         "type": "NUMBER",
+         "number": "1365"
+        },
+        "height": {
+         "type": "NUMBER",
+         "number": "139"
+        },
+        "capture": {
+         "thumbnailMetadataPath": "e3ac5730-cd21-42c2-9f7d-d5310fcee50b.png",
+         "screenshotMetadataPath": "424f9dff-e2be-44a0-aef6-1a7fb2630d2b.png",
+         "screenshotRectangle": {
+          "x": 8,
+          "y": 307,
+          "width": 1365,
+          "height": 139
+         },
+         "thumbnailRectangle": {
+          "x": 4,
+          "y": 160,
+          "width": 708,
+          "height": 72
+         },
+         "securelyRecorded": false
+        }
+       }
+      }
+     },
+     {
+      "name": "waitBeforeCapture",
+      "value": {
+       "type": "NUMBER",
+       "number": "300"
+      }
+     },
+     {
+      "name": "checkFilterText",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "checkTrimText",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "loadProfile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "ocrLocale",
+      "value": {
+       "type": "STRING",
+       "string": "English"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "WOCOrderDetailsExtract"
+    }
+   },
+   "exemploArquivo": "OCR/2.16.3/captureWindowArea.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,801 @@
+{
+ "package": "Excel_MS",
+ "command": "GetSingleCellAddress",
+ "versoes": [
+  "5.3.0-20201208-090251",
+  "5.4.0-20210117-080101",
+  "6.3.0-20211028-055115",
+  "6.7.0-20220120-073818",
+  "6.11.0-20220919-135308",
+  "6.19.1",
+  "6.20.0",
+  "6.23.0",
+  "6.23.1",
+  "6.23.2",
+  "6.23.7",
+  "6.23.16"
+ ],
+ "versaoMaisRecente": "6.23.16",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.3.0-20201208-090251": {
+   "atributos": {
+    "cellOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ACTIVE_CELL"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "409d1d20-13c6-48c5-9188-8061c1e98292",
+    "commandName": "GetSingleCellAddress",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "cellOption",
+      "value": {
+       "type": "STRING",
+       "string": "ACTIVE_CELL"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ICRevReportSession$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "EndCell"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.3.0-20201208-090251/GetSingleCellAddress.20261105-155258-984.json"
+  },
+  "5.4.0-20210117-080101": {
+   "atributos": {
+    "cellOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ACTIVE_CELL"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "a7c47b2c-a956-4623-a9c5-c5b6e5d6bef7",
+    "commandName": "GetSingleCellAddress",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$SessionMaster$"
+      }
+     },
+     {
+      "name": "cellOption",
+      "value": {
+       "type": "STRING",
+       "string": "ACTIVE_CELL"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelColumn"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.4.0-20210117-080101/GetSingleCellAddress.json"
+  },
+  "6.3.0-20211028-055115": {
+   "atributos": {
+    "cellOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ACTIVE_CELL"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 12,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "5440be31-19ba-4f20-8b4a-cbba02e72ee3",
+    "commandName": "GetSingleCellAddress",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "cellOption",
+      "value": {
+       "type": "STRING",
+       "string": "ACTIVE_CELL"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ExcelDATASession$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "StartCellAddress"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.3.0-20211028-055115/GetSingleCellAddress.20261105-155334-445.json"
+  },
+  "6.7.0-20220120-073818": {
+   "atributos": {
+    "cellOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ACTIVE_CELL",
+      "SPECIFIC_CELL"
+     ]
+    },
+    "cellPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "columnTitle": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 8,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "d6a952f0-f2aa-48a2-907b-284936ef4d10",
+    "commandName": "GetSingleCellAddress",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "cellOption",
+      "value": {
+       "type": "STRING",
+       "string": "ACTIVE_CELL"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Rerun"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vExcelCellAddress"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.7.0-20220120-073818/GetSingleCellAddress.json"
+  },
+  "6.11.0-20220919-135308": {
+   "atributos": {
+    "cellOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ACTIVE_CELL"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 14,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "15f42090-d667-44ff-83cb-efbed2f2e024",
+    "commandName": "GetSingleCellAddress",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "cellOption",
+      "value": {
+       "type": "STRING",
+       "string": "ACTIVE_CELL"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "S1"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelCellAddress"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.11.0-20220919-135308/GetSingleCellAddress.json"
+  },
+  "6.19.1": {
+   "atributos": {
+    "cellOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ACTIVE_CELL"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "e20c2283-e5e1-4ffc-97a1-77b557ea4c8b",
+    "commandName": "GetSingleCellAddress",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "cellOption",
+      "value": {
+       "type": "STRING",
+       "string": "ACTIVE_CELL"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "MaintenanceWeeklyFinancial"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "PreviousWeek_TempCellAddress"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.19.1/GetSingleCellAddress.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "cellOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ACTIVE_CELL"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 22,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "3fe6f208-e462-4b86-a5ba-714dc441b127",
+    "commandName": "GetSingleCellAddress",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$SessionMaster$"
+      }
+     },
+     {
+      "name": "cellOption",
+      "value": {
+       "type": "STRING",
+       "string": "ACTIVE_CELL"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelColumn"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.20.0/GetSingleCellAddress.20261105-154545-914.json"
+  },
+  "6.23.0": {
+   "atributos": {
+    "cellOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ACTIVE_CELL"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 13,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "5591f821-1bb3-46ce-b8da-08b73d89d3d8",
+    "commandName": "GetSingleCellAddress",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "cellOption",
+      "value": {
+       "type": "STRING",
+       "string": "ACTIVE_CELL"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$OrderEmailSendDetails$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelAdvertiserColumn"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.0/GetSingleCellAddress.json"
+  },
+  "6.23.1": {
+   "atributos": {
+    "cellOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ACTIVE_CELL"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "70b25d75-4baf-4a5f-976b-6d67895a045a",
+    "commandName": "GetSingleCellAddress",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "cellOption",
+      "value": {
+       "type": "STRING",
+       "string": "ACTIVE_CELL"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "901Report"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelCellAddress"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.1/GetSingleCellAddress.20261105-154943-866.json"
+  },
+  "6.23.2": {
+   "atributos": {
+    "cellOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ACTIVE_CELL"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "e189f675-93e3-421d-841f-680a6dfe98ad",
+    "commandName": "GetSingleCellAddress",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "cellOption",
+      "value": {
+       "type": "STRING",
+       "string": "ACTIVE_CELL"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "LineItemCellAddress"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.2/GetSingleCellAddress.20261105-153947-865.json"
+  },
+  "6.23.7": {
+   "atributos": {
+    "cellOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ACTIVE_CELL"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "5a114336-b127-43dd-8ff0-8b58afd75131",
+    "commandName": "GetSingleCellAddress",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "cellOption",
+      "value": {
+       "type": "STRING",
+       "string": "ACTIVE_CELL"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ExcelAdvancedSession$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelCellAddress"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.7/GetSingleCellAddress.20261105-154110-132.json"
+  },
+  "6.23.16": {
+   "atributos": {
+    "cellOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ACTIVE_CELL"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "07569212-dff8-4162-8763-9315840e4a17",
+    "commandName": "GetSingleCellAddress",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "cellOption",
+      "value": {
+       "type": "STRING",
+       "string": "ACTIVE_CELL"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelCellAddress"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.16/GetSingleCellAddress.20261105-154920-488.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "6.3.0-20211028-055115",
+   "para": "6.7.0-20220120-073818",
+   "atributosNovos": [
+    "cellPosition",
+    "columnTitle"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "cellOption +['SPECIFIC_CELL']"
+   ]
+  },
+  {
+   "de": "6.7.0-20220120-073818",
+   "para": "6.11.0-20220919-135308",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "cellPosition",
+    "columnTitle"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

@@ -1,0 +1,603 @@
+{
+ "package": "DataTable",
+ "command": "clearContent",
+ "versoes": [
+  "2.5.0-20201201-130615",
+  "2.7.0-20210227-030044",
+  "2.8.0-20210504-153459",
+  "4.0.0-20211011-142205",
+  "4.5.1-20220509-073253",
+  "4.6.0-20220920-155212",
+  "4.7.2-20230106-071425",
+  "4.8.0",
+  "4.10.0",
+  "4.11.0",
+  "4.12.1",
+  "4.14.0",
+  "4.15.2",
+  "4.17.0",
+  "4.18.0",
+  "4.18.1"
+ ],
+ "versaoMaisRecente": "4.18.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.5.0-20201201-130615": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "34239dae-395b-4e71-b1c8-3f0054d9dd40",
+    "commandName": "clearContent",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "DT_Temp"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/2.5.0-20201201-130615/clearContent.20261105-155258-766.json"
+  },
+  "2.7.0-20210227-030044": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "6a8a8eb6-2b32-41c6-ad90-6782bcc88480",
+    "commandName": "clearContent",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "statement_SummarySheet"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/2.7.0-20210227-030044/clearContent.20261105-155132-922.json"
+  },
+  "2.8.0-20210504-153459": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "8149bae6-c984-48d5-9b13-66f9e52b3f97",
+    "commandName": "clearContent",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "pStrCountResult"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/2.8.0-20210504-153459/clearContent.20261105-154436-803.json"
+  },
+  "4.0.0-20211011-142205": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "a5dbbeec-91ce-40da-9cb9-4c29abe1ccbc",
+    "commandName": "clearContent",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ContentionResult"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.0.0-20211011-142205/clearContent.json"
+  },
+  "4.5.1-20220509-073253": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 7,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "c789a7b5-0048-4e0a-bf78-0057fdafb0e1",
+    "commandName": "clearContent",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "TempTechManagerLookupResult"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.5.1-20220509-073253/clearContent.20261105-154620-026.json"
+  },
+  "4.6.0-20220920-155212": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "a4d011fb-1975-4c2a-a033-2d3d6c1b457d",
+    "commandName": "clearContent",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "QueryRecords"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.6.0-20220920-155212/clearContent.20261105-154223-030.json"
+  },
+  "4.7.2-20230106-071425": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 7,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "856e7701-b1fd-4b5d-a4e2-647cb32773da",
+    "commandName": "clearContent",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "CapturedTableData"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.7.2-20230106-071425/clearContent.20261105-145847-974.json"
+  },
+  "4.8.0": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 9,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "84508bd7-cffb-4173-abd0-b89040153f77",
+    "commandName": "clearContent",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "tempInvData"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.8.0/clearContent.20261105-150204-843.json"
+  },
+  "4.10.0": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 24,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "08cb8ad3-4116-4400-bcfe-1bf5dba3664b",
+    "commandName": "clearContent",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "AsanaBodyData"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.10.0/clearContent.20261105-154803-997.json"
+  },
+  "4.11.0": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 25,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "be89b273-0385-497f-8ae8-cdf659297b2d",
+    "commandName": "clearContent",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vItem_DataTable"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.11.0/clearContent.20261105-154118-450.json"
+  },
+  "4.12.1": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 21,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "d9dfaad1-ce78-496c-bb6a-a346d76afbeb",
+    "commandName": "clearContent",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "VendorTable"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.12.1/clearContent.20261105-154108-919.json"
+  },
+  "4.14.0": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "9c3472cf-07f2-46a7-9931-f34f7dd7cb57",
+    "commandName": "clearContent",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "IrisData"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.14.0/clearContent.20261105-154853-896.json"
+  },
+  "4.15.2": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 15,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "a2363a9f-7aa2-4e78-9808-c3d95d69c198",
+    "commandName": "clearContent",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "APIResponseTable"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.15.2/clearContent.json"
+  },
+  "4.17.0": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "98234cd8-079c-41cb-9b37-db2353bc5456",
+    "commandName": "clearContent",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "AIResponseinTable"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.17.0/clearContent.20261105-154905-338.json"
+  },
+  "4.18.0": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 7,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "9c3472cf-07f2-46a7-9931-f34f7dd7cb57",
+    "commandName": "clearContent",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "IrisData"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.18.0/clearContent.20261105-154854-072.json"
+  },
+  "4.18.1": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "98234cd8-079c-41cb-9b37-db2353bc5456",
+    "commandName": "clearContent",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "AIResponseinTable"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.18.1/clearContent.20261105-154905-241.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

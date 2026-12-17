@@ -1,0 +1,833 @@
+{
+ "package": "Comment",
+ "command": "Comment",
+ "versoes": [
+  "2.2.0-20201014-042520",
+  "2.3.0-20201126-165125",
+  "2.4.0-20210118-185007",
+  "2.5.0-20210227-025428",
+  "2.6.0-20210504-152804",
+  "2.7.0-20210722-143743",
+  "2.8.0-20211011-141641",
+  "2.10.0-20220118-153626",
+  "2.11.0-20220419-061753",
+  "2.12.0",
+  "2.13.2",
+  "2.14.0",
+  "2.16.0",
+  "2.17.0"
+ ],
+ "versaoMaisRecente": "2.17.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20201014-042520": {
+   "atributos": {
+    "comment": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Workpaper\n",
+      "Year"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 481,
+   "botsDistintos": 19,
+   "exemplo": {
+    "uid": "9eaed5d0-4936-4116-8bff-6daac9034e1f",
+    "commandName": "Comment",
+    "packageName": "Comment",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "comment",
+      "value": {
+       "type": "STRING",
+       "string": "====================================="
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Comment/2.2.0-20201014-042520/Comment.json"
+  },
+  "2.3.0-20201126-165125": {
+   "atributos": {
+    "comment": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Initaliazation",
+      "Logger",
+      "Paramount",
+      "Viacom"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 1127,
+   "botsDistintos": 208,
+   "exemplo": {
+    "uid": "86987490-ff9d-4c0e-9713-3171f6e0db5b",
+    "commandName": "Comment",
+    "packageName": "Comment",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "comment",
+      "value": {
+       "type": "STRING",
+       "string": "Get the task name & assign to variable"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Comment/2.3.0-20201126-165125/Comment.json"
+  },
+  "2.4.0-20210118-185007": {
+   "atributos": {
+    "comment": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BOTSettingsSheet",
+      "ControlSheet",
+      "Defaults",
+      "Delay",
+      "Email",
+      "EndIf",
+      "EntitiesSheet",
+      "FolderDB",
+      "FolderNavigation",
+      "Folders",
+      "LogHeader",
+      "ReportsSheet",
+      "StartApplication",
+      "Workpaper\n",
+      "a",
+      "folderstest",
+      "jo"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 19,
+   "ocorrencias": 1597,
+   "botsDistintos": 81,
+   "exemplo": {
+    "uid": "89896c23-9659-437c-95fd-e81f94178a06",
+    "commandName": "Comment",
+    "packageName": "Comment",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "comment",
+      "value": {
+       "type": "STRING",
+       "string": "REQUIRED: Fill in the Bot Name and Vendor Name fields in the lines below . These values are used for logging purposes."
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Comment/2.4.0-20210118-185007/Comment.json"
+  },
+  "2.5.0-20210227-025428": {
+   "atributos": {
+    "comment": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Creating_FinalAuditList",
+      "Pause",
+      "RETIRE",
+      "logger",
+      "safd"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 303,
+   "botsDistintos": 62,
+   "exemplo": {
+    "uid": "a34b9277-cb9d-4173-aa15-c69a377503ee",
+    "commandName": "Comment",
+    "packageName": "Comment",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "comment",
+      "value": {
+       "type": "STRING",
+       "string": "============================================================================================"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Comment/2.5.0-20210227-025428/Comment.json"
+  },
+  "2.6.0-20210504-152804": {
+   "atributos": {
+    "comment": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Action",
+      "BRE",
+      "Breakpoint",
+      "CP",
+      "Configuration",
+      "Creating_FinalAuditList",
+      "DLL",
+      "DONE",
+      "Deffault",
+      "End",
+      "GetUniqueFileName",
+      "GetUniqueFileTable",
+      "HOLDING",
+      "Launch",
+      "Prod",
+      "Save_Move_OutlookEmail",
+      "Seprator",
+      "StartApplication",
+      "Stop",
+      "Sub_Steps_Reversal",
+      "TODO",
+      "TaskBot",
+      "Tes",
+      "Update_Exception_Report"
+     ],
+     "valoresObservadosTruncados": 28
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 36,
+   "ocorrencias": 1030,
+   "botsDistintos": 201,
+   "exemplo": {
+    "uid": "d8a27c2f-52f5-4d66-b423-6fa7f56e3a22",
+    "commandName": "Comment",
+    "packageName": "Comment",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "comment",
+      "value": {
+       "type": "STRING",
+       "string": "Extraction \"Id\" is pending\n"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Comment/2.6.0-20210504-152804/Comment.json"
+  },
+  "2.7.0-20210722-143743": {
+   "atributos": {
+    "comment": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Account",
+      "BREAKPINT",
+      "BREAKPOINT",
+      "Currency",
+      "CustomerSetup",
+      "Initaliazation",
+      "Period",
+      "Reconsilation",
+      "SUCCESS",
+      "Saved",
+      "Success",
+      "szar"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 13,
+   "ocorrencias": 151,
+   "botsDistintos": 34,
+   "exemplo": {
+    "uid": "6f108cb2-eeaa-4a15-82ac-77deb5534d43",
+    "commandName": "Comment",
+    "packageName": "Comment",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "comment",
+      "value": {
+       "type": "STRING",
+       "string": "Initaliazation"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Comment/2.7.0-20210722-143743/Comment.20261105-155336-674.json"
+  },
+  "2.8.0-20211011-141641": {
+   "atributos": {
+    "comment": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "API",
+      "AddTelephone",
+      "Re-recorded",
+      "Re-recorder"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 1093,
+   "botsDistintos": 109,
+   "exemplo": {
+    "uid": "9a9eed79-65eb-4cb7-99a6-97fbe8525776",
+    "commandName": "Comment",
+    "packageName": "Comment",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "comment",
+      "value": {
+       "type": "STRING",
+       "string": "Extract Fields Not Updating to New Line for Each Entry"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Comment/2.8.0-20211011-141641/Comment.json"
+  },
+  "2.10.0-20220118-153626": {
+   "atributos": {
+    "comment": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Initaliazation"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 409,
+   "botsDistintos": 27,
+   "exemplo": {
+    "uid": "35471d22-6df9-45f5-9bc2-bd4f29bf3634",
+    "commandName": "Comment",
+    "packageName": "Comment",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "comment",
+      "value": {
+       "type": "STRING",
+       "string": "Task Name : EAC02-Login FreeWheel"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Comment/2.10.0-20220118-153626/Comment.json"
+  },
+  "2.11.0-20220419-061753": {
+   "atributos": {
+    "comment": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Continue",
+      "Create_Folder",
+      "Currency",
+      "Fail",
+      "Handle_Excel_Popup",
+      "Navigate_Modify_a_Person",
+      "Profile",
+      "Set_Job_Information_Tab",
+      "Set_RI_Biographical_Name",
+      "Set_RI_Compensation",
+      "Set_RI_Current_Addresses",
+      "Start",
+      "Status",
+      "Success",
+      "check_Get_Popup_Message",
+      "wait"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 19,
+   "ocorrencias": 1449,
+   "botsDistintos": 129,
+   "exemplo": {
+    "uid": "5e020209-007f-40c5-9c15-d24f9b2a0551",
+    "commandName": "Comment",
+    "packageName": "Comment",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "comment",
+      "value": {
+       "type": "STRING",
+       "string": "Get the task name & assign to variable"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Comment/2.11.0-20220419-061753/Comment.json"
+  },
+  "2.12.0": {
+   "atributos": {
+    "comment": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MappingTitle",
+      "OLD",
+      "PROD",
+      "Test",
+      "test"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 9,
+   "ocorrencias": 600,
+   "botsDistintos": 72,
+   "exemplo": {
+    "uid": "5e7d1060-660d-4597-ac6c-74fca99f5292",
+    "commandName": "Comment",
+    "packageName": "Comment",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "comment",
+      "value": {
+       "type": "STRING",
+       "string": "get mapping data"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Comment/2.12.0/Comment.json"
+  },
+  "2.13.2": {
+   "atributos": {
+    "comment": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Body",
+      "PROd",
+      "Subject",
+      "Test",
+      "ignore",
+      "test"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 10,
+   "ocorrencias": 493,
+   "botsDistintos": 67,
+   "exemplo": {
+    "uid": "4dbf8cd3-4276-4632-bc98-c4b02722d59d",
+    "commandName": "Comment",
+    "packageName": "Comment",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "comment",
+      "value": {
+       "type": "STRING",
+       "string": "Read csv file from unique Url folder"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Comment/2.13.2/Comment.json"
+  },
+  "2.14.0": {
+   "atributos": {
+    "comment": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Actor",
+      "Character",
+      "City",
+      "Description",
+      "IGNORE",
+      "Log",
+      "Logs",
+      "Owner",
+      "Recipient",
+      "Year",
+      "retry"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 14,
+   "ocorrencias": 939,
+   "botsDistintos": 86,
+   "exemplo": {
+    "uid": "29c2abf4-e72d-44b1-a923-d120d62d0e18",
+    "commandName": "Comment",
+    "packageName": "Comment",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "comment",
+      "value": {
+       "type": "STRING",
+       "string": "--- Start Up End ---"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Comment/2.14.0/Comment.json"
+  },
+  "2.16.0": {
+   "atributos": {
+    "comment": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Add",
+      "AuditLog",
+      "Bi-Monthly",
+      "CarryOverReleaseTotal",
+      "ConnectionString",
+      "Continue",
+      "DEV",
+      "EVENTS",
+      "End",
+      "Error",
+      "ExcludingStrikeImpactTot",
+      "Feb14",
+      "Half-Yearly",
+      "Histroy",
+      "IMPORTANT",
+      "Licensing",
+      "Loging",
+      "Logs",
+      "Monthly",
+      "NEWS",
+      "NickStudios",
+      "OIBDA",
+      "Other",
+      "PAUSE"
+     ],
+     "valoresObservadosTruncados": 45
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 66,
+   "ocorrencias": 9198,
+   "botsDistintos": 542,
+   "exemplo": {
+    "uid": "5ef90a53-8a96-4b70-9dd7-1fcf775b6907",
+    "commandName": "Comment",
+    "packageName": "Comment",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "comment",
+      "value": {
+       "type": "STRING",
+       "string": "Get Current Run Environment - DEV/UAT/PROD"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Comment/2.16.0/Comment.json"
+  },
+  "2.17.0": {
+   "atributos": {
+    "comment": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AuditLog",
+      "BRE",
+      "Breakfix",
+      "Campaign",
+      "ChatGPT",
+      "Claude",
+      "Click",
+      "Continue",
+      "Country-Pdf",
+      "Creating_FinalAuditList",
+      "Credentials",
+      "CustomerName-Pdf",
+      "DEV",
+      "Digital",
+      "End",
+      "Filename",
+      "International",
+      "InvoiceReference-Pdf",
+      "K_Disabled",
+      "LocalCurrency-Pdf",
+      "LocalCurrencyAmount-Pdf",
+      "Logpath",
+      "MMMMMMMMMM",
+      "POC"
+     ],
+     "valoresObservadosTruncados": 40
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 46,
+   "ocorrencias": 6360,
+   "botsDistintos": 439,
+   "exemplo": {
+    "uid": "8bf7ec6f-7d02-4e7d-97a8-082883c397f0",
+    "commandName": "Comment",
+    "packageName": "Comment",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "comment",
+      "value": {
+       "type": "STRING",
+       "string": "Get Current Run Environment - DEV/UAT/PROD"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Comment/2.17.0/Comment.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.2.0-20201014-042520",
+   "para": "2.3.0-20201126-165125",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "comment +['Initaliazation', 'Logger', 'Paramount', 'Viacom']"
+   ]
+  },
+  {
+   "de": "2.3.0-20201126-165125",
+   "para": "2.4.0-20210118-185007",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "comment +['BOTSettingsSheet', 'ControlSheet', 'Defaults', 'Delay', 'Email', 'EndIf', 'EntitiesSheet', 'FolderDB', 'FolderNavigation', 'Folders', 'LogHeader', 'ReportsSheet', 'StartApplication', 'Workpaper\\n', 'a', 'folderstest', 'jo']"
+   ]
+  },
+  {
+   "de": "2.4.0-20210118-185007",
+   "para": "2.5.0-20210227-025428",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "comment +['Creating_FinalAuditList', 'Pause', 'RETIRE', 'logger', 'safd']"
+   ]
+  },
+  {
+   "de": "2.5.0-20210227-025428",
+   "para": "2.6.0-20210504-152804",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "comment +['Action', 'BRE', 'Breakpoint', 'CP', 'Configuration', 'DLL', 'DONE', 'Deffault', 'End', 'GetUniqueFileName', 'GetUniqueFileTable', 'HOLDING', 'Launch', 'Prod', 'Save_Move_OutlookEmail', 'Seprator', 'StartApplication', 'Stop', 'Sub_Steps_Reversal', 'TODO', 'TaskBot', 'Tes', 'Update_Exception_Report']"
+   ]
+  },
+  {
+   "de": "2.6.0-20210504-152804",
+   "para": "2.7.0-20210722-143743",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "comment +['Account', 'BREAKPINT', 'BREAKPOINT', 'Currency', 'CustomerSetup', 'Initaliazation', 'Period', 'Reconsilation', 'SUCCESS', 'Saved', 'Success', 'szar']"
+   ]
+  },
+  {
+   "de": "2.7.0-20210722-143743",
+   "para": "2.8.0-20211011-141641",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "comment +['API', 'AddTelephone', 'Re-recorded', 'Re-recorder']"
+   ]
+  },
+  {
+   "de": "2.8.0-20211011-141641",
+   "para": "2.10.0-20220118-153626",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "comment +['Initaliazation']"
+   ]
+  },
+  {
+   "de": "2.10.0-20220118-153626",
+   "para": "2.11.0-20220419-061753",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "comment +['Continue', 'Create_Folder', 'Currency', 'Fail', 'Handle_Excel_Popup', 'Navigate_Modify_a_Person', 'Profile', 'Set_Job_Information_Tab', 'Set_RI_Biographical_Name', 'Set_RI_Compensation', 'Set_RI_Current_Addresses', 'Start', 'Status', 'Success', 'check_Get_Popup_Message', 'wait']"
+   ]
+  },
+  {
+   "de": "2.11.0-20220419-061753",
+   "para": "2.12.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "comment +['MappingTitle', 'OLD', 'PROD', 'Test', 'test']"
+   ]
+  },
+  {
+   "de": "2.12.0",
+   "para": "2.13.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "comment +['Body', 'PROd', 'Subject', 'ignore']"
+   ]
+  },
+  {
+   "de": "2.13.2",
+   "para": "2.14.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "comment +['Actor', 'Character', 'City', 'Description', 'IGNORE', 'Log', 'Logs', 'Owner', 'Recipient', 'Year', 'retry']"
+   ]
+  },
+  {
+   "de": "2.14.0",
+   "para": "2.16.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "comment +['Add', 'AuditLog', 'Bi-Monthly', 'CarryOverReleaseTotal', 'ConnectionString', 'Continue', 'DEV', 'EVENTS', 'End', 'Error', 'ExcludingStrikeImpactTot', 'Feb14', 'Half-Yearly', 'Histroy', 'IMPORTANT', 'Licensing', 'Loging', 'Monthly', 'NEWS', 'NickStudios', 'OIBDA', 'Other', 'PAUSE']"
+   ]
+  },
+  {
+   "de": "2.16.0",
+   "para": "2.17.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "comment +['BRE', 'Breakfix', 'Campaign', 'ChatGPT', 'Claude', 'Click', 'Country-Pdf', 'Creating_FinalAuditList', 'Credentials', 'CustomerName-Pdf', 'Digital', 'Filename', 'International', 'InvoiceReference-Pdf', 'K_Disabled', 'LocalCurrency-Pdf', 'LocalCurrencyAmount-Pdf', 'Logpath', 'MMMMMMMMMM', 'POC']"
+   ]
+  }
+ ]
+}

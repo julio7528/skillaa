@@ -1,0 +1,31 @@
+{
+ "package": "GenAIRAGGooglePackage",
+ "command": "CreateGoogleBucket",
+ "versoes": [
+  "1.0.1-20240424-180701"
+ ],
+ "versaoMaisRecente": "1.0.1-20240424-180701",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.1-20240424-180701": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "2258bd3c-a4c2-41ef-a83d-3fa61fa102c3",
+    "commandName": "CreateGoogleBucket",
+    "packageName": "GenAIRAGGooglePackage",
+    "disabled": true,
+    "attributes": []
+   },
+   "exemploArquivo": "GenAIRAGGooglePackage/1.0.1-20240424-180701/CreateGoogleBucket.20261105-145731-803.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

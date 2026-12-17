@@ -1,0 +1,1179 @@
+{
+ "package": "String",
+ "command": "trim",
+ "versoes": [
+  "3.1.0-20201014-043052",
+  "3.1.0-20201126-165909",
+  "3.2.0-20210118-185827",
+  "3.3.0-20210227-030040",
+  "4.1.0-20210427-194725",
+  "4.3.0-20210722-144812",
+  "5.0.0-20211011-142159",
+  "5.3.0-20220118-134628",
+  "5.4.2-20220412-134724",
+  "5.5.2-20221006-094641",
+  "5.7.1",
+  "5.8.0",
+  "5.9.0",
+  "5.11.3",
+  "5.12.2",
+  "5.12.6"
+ ],
+ "versaoMaisRecente": "5.12.6",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.1.0-20201014-043052": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimAtBeginning": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 65,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "8ed9c979-6cfa-4a54-bfe7-4b58a22ec869",
+    "commandName": "trim",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vTempColumnValue$"
+      }
+     },
+     {
+      "name": "trimAtBeginning",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "trimAtEnd",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vTempColumnValue"
+    }
+   },
+   "exemploArquivo": "String/3.1.0-20201014-043052/trim.json"
+  },
+  "3.1.0-20201126-165909": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimAtBeginning": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 59,
+   "botsDistintos": 21,
+   "exemplo": {
+    "uid": "b36e0796-841d-4833-a8d3-5e9e4ecfeca5",
+    "commandName": "trim",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$Division$"
+      }
+     },
+     {
+      "name": "trimAtBeginning",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "trimAtEnd",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Division"
+    }
+   },
+   "exemploArquivo": "String/3.1.0-20201126-165909/trim.json"
+  },
+  "3.2.0-20210118-185827": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimAtBeginning": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 42,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "d632c9eb-9266-498f-854b-05223965225d",
+    "commandName": "trim",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vCTXEntityCode$"
+      }
+     },
+     {
+      "name": "trimAtBeginning",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "trimAtEnd",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vCTXEntityCode"
+    }
+   },
+   "exemploArquivo": "String/3.2.0-20210118-185827/trim.json"
+  },
+  "3.3.0-20210227-030040": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimAtBeginning": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 46,
+   "botsDistintos": 17,
+   "exemplo": {
+    "uid": "656e4e69-5fc6-4114-8ae5-0468a228df5c",
+    "commandName": "trim",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vTempShiptoTableValue$"
+      }
+     },
+     {
+      "name": "trimAtBeginning",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "trimAtEnd",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vTempShiptoTableValue"
+    }
+   },
+   "exemploArquivo": "String/3.3.0-20210227-030040/trim.json"
+  },
+  "4.1.0-20210427-194725": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimAtBeginning": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 200,
+   "botsDistintos": 45,
+   "exemplo": {
+    "uid": "164736d6-6118-4844-a586-c5034c695a17",
+    "commandName": "trim",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vExcelCellValue$"
+      }
+     },
+     {
+      "name": "trimAtBeginning",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "trimAtEnd",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vExcelCellValue"
+    }
+   },
+   "exemploArquivo": "String/4.1.0-20210427-194725/trim.20261105-154013-197.json"
+  },
+  "4.3.0-20210722-144812": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimAtBeginning": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 15,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "9384c78c-61a9-4498-b97c-3c569c410fcb",
+    "commandName": "trim",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$O_NotAssignedAmount$"
+      }
+     },
+     {
+      "name": "trimAtBeginning",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "trimAtEnd",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "O_NotAssignedAmount"
+    }
+   },
+   "exemploArquivo": "String/4.3.0-20210722-144812/trim.20261105-153952-417.json"
+  },
+  "5.0.0-20211011-142159": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimAtBeginning": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 8,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "da5420dd-262b-4f39-95d0-41457d67406e",
+    "commandName": "trim",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vReportErrorMsg$"
+      }
+     },
+     {
+      "name": "trimAtBeginning",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "trimAtEnd",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vReportErrorMsg"
+    }
+   },
+   "exemploArquivo": "String/5.0.0-20211011-142159/trim.json"
+  },
+  "5.3.0-20220118-134628": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimAtBeginning": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 13,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "e9a34c79-aeb0-474a-a517-e875a71268ec",
+    "commandName": "trim",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vCurrentValue$"
+      }
+     },
+     {
+      "name": "trimAtBeginning",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "trimAtEnd",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vCurrentValue"
+    }
+   },
+   "exemploArquivo": "String/5.3.0-20220118-134628/trim.20261105-154011-071.json"
+  },
+  "5.4.2-20220412-134724": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimAtBeginning": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 214,
+   "botsDistintos": 31,
+   "exemplo": {
+    "uid": "df6e0399-2b32-49a4-ad79-583ed5d633d7",
+    "commandName": "trim",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$Daypart$"
+      }
+     },
+     {
+      "name": "trimAtBeginning",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "trimAtEnd",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Daypart"
+    }
+   },
+   "exemploArquivo": "String/5.4.2-20220412-134724/trim.json"
+  },
+  "5.5.2-20221006-094641": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimAtBeginning": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 58,
+   "botsDistintos": 27,
+   "exemplo": {
+    "uid": "a1e970dc-f0d8-46e9-909a-e07c6322588d",
+    "commandName": "trim",
+    "packageName": "String",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vString$"
+      }
+     },
+     {
+      "name": "trimAtBeginning",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "trimAtEnd",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vString"
+    }
+   },
+   "exemploArquivo": "String/5.5.2-20221006-094641/trim.json"
+  },
+  "5.7.1": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimAtBeginning": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 145,
+   "botsDistintos": 22,
+   "exemplo": {
+    "uid": "6c111d4f-07b9-4e10-9498-a90874ba6856",
+    "commandName": "trim",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$List_ColumnName$"
+      }
+     },
+     {
+      "name": "trimAtBeginning",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "trimAtEnd",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "List_ColumnName"
+    }
+   },
+   "exemploArquivo": "String/5.7.1/trim.20261105-154158-446.json"
+  },
+  "5.8.0": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimAtBeginning": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 15,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "23828b83-395a-4eee-a3f4-45973f31482f",
+    "commandName": "trim",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$Vendor_Number$"
+      }
+     },
+     {
+      "name": "trimAtBeginning",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "trimAtEnd",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Vendor_Number"
+    }
+   },
+   "exemploArquivo": "String/5.8.0/trim.json"
+  },
+  "5.9.0": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimAtBeginning": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 1234,
+   "botsDistintos": 89,
+   "exemplo": {
+    "uid": "1af6c36e-b433-41fd-bde1-821df448c072",
+    "commandName": "trim",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$sHour$"
+      }
+     },
+     {
+      "name": "trimAtBeginning",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "trimAtEnd",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "sHour"
+    }
+   },
+   "exemploArquivo": "String/5.9.0/trim.json"
+  },
+  "5.11.3": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimAtBeginning": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 267,
+   "botsDistintos": 88,
+   "exemplo": {
+    "uid": "0be87012-c33e-492a-ac24-9c238f1b4b85",
+    "commandName": "trim",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$ExcelRow{Ticker}$"
+      }
+     },
+     {
+      "name": "trimAtBeginning",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "trimAtEnd",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Ticker"
+    }
+   },
+   "exemploArquivo": "String/5.11.3/trim.json"
+  },
+  "5.12.2": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimAtBeginning": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 30,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "aaa5c1e4-5474-4c5c-9eea-9fdd411ed0aa",
+    "commandName": "trim",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$SubjectFolderName$"
+      }
+     },
+     {
+      "name": "trimAtBeginning",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "trimAtEnd",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SubjectFolderName"
+    }
+   },
+   "exemploArquivo": "String/5.12.2/trim.json"
+  },
+  "5.12.6": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimAtBeginning": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 24,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "3b25bc38-5a4e-4a43-a8b0-be559c9b7019",
+    "commandName": "trim",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$Email$"
+      }
+     },
+     {
+      "name": "trimAtBeginning",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "trimAtEnd",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Email"
+    }
+   },
+   "exemploArquivo": "String/5.12.6/trim.20261105-154222-500.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

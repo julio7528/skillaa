@@ -1,0 +1,90 @@
+{
+ "package": "HTMLParser",
+ "command": "regexsearch",
+ "versoes": [
+  "1.0.3-20200730-170850"
+ ],
+ "versaoMaisRecente": "1.0.3-20200730-170850",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.3-20200730-170850": {
+   "atributos": {
+    "attrname": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "td"
+     ]
+    },
+    "html": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "searchtype": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "TEXT"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "e94d0453-9dcd-43ce-b870-87e42f006cbc",
+    "commandName": "regexsearch",
+    "packageName": "HTMLParser",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "html",
+      "value": {
+       "type": "STRING",
+       "expression": "$prompt-assignment$"
+      }
+     },
+     {
+      "name": "attrname",
+      "value": {
+       "type": "STRING",
+       "string": "td"
+      }
+     },
+     {
+      "name": "searchtype",
+      "value": {
+       "type": "STRING",
+       "string": "TEXT"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Values"
+    }
+   },
+   "exemploArquivo": "HTMLParser/1.0.3-20200730-170850/regexsearch.20261105-150051-957.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

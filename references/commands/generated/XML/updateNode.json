@@ -1,0 +1,109 @@
+{
+ "package": "XML",
+ "command": "updateNode",
+ "versoes": [
+  "3.14.2"
+ ],
+ "versaoMaisRecente": "3.14.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.14.2": {
+   "atributos": {
+    "attributes": {
+     "tipos": [
+      "DICTIONARY"
+     ],
+     "payload": [
+      "dictionary"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "updateAttribute": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Hello",
+      "true"
+     ]
+    },
+    "xPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 29,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "0848412e-760b-405d-a87a-f90ac07522ae",
+    "commandName": "updateNode",
+    "packageName": "XML",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "xPath",
+      "value": {
+       "type": "STRING",
+       "string": "//package/video/assets/asset/data_file[@role='source']"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "STRING",
+       "expression": "$TableRow{\"VENDOR ID\"}$.mov"
+      }
+     },
+     {
+      "name": "updateAttribute",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "XML/3.14.2/updateNode.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

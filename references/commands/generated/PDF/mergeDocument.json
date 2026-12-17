@@ -1,0 +1,338 @@
+{
+ "package": "PDF",
+ "command": "mergeDocument",
+ "versoes": [
+  "2.8.0-20210118-185443",
+  "3.0.0-20210504-153115",
+  "3.11.0"
+ ],
+ "versaoMaisRecente": "3.11.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.8.0-20210118-185443": {
+   "atributos": {
+    "outputFile": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "overwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "pdfDocumentList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "f0a34e2f-957f-49f1-afb8-b2fad947451c",
+    "commandName": "mergeDocument",
+    "packageName": "PDF",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "outputFile",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vMergedPDF$"
+      }
+     },
+     {
+      "name": "pdfDocumentList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "overwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "PDF/2.8.0-20210118-185443/mergeDocument.json"
+  },
+  "3.0.0-20210504-153115": {
+   "atributos": {
+    "outputFile": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "overwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "pdfDocumentList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "65662a1f-dc28-4b77-a1e7-9d5e71a98028",
+    "commandName": "mergeDocument",
+    "packageName": "PDF",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "pdfDocumentList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "outputFile",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$IMergedFilePath$"
+      }
+     },
+     {
+      "name": "overwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "PDF/3.0.0-20210504-153115/mergeDocument.20261105-154553-056.json"
+  },
+  "3.11.0": {
+   "atributos": {
+    "outputFile": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "overwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "pdfDocumentList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "faeef8ce-c1ed-4c27-a2b1-21a6de6b2acb",
+    "commandName": "mergeDocument",
+    "packageName": "PDF",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "pdfDocumentList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "outputFile",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$strSharePointFolder$/Input/Final%20PDF%20Report/$strContractDetails$_$NumPeriodYear.Number:toString$_$NumPeriodMonth.Number:toString$.pdf"
+      }
+     },
+     {
+      "name": "overwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "PDF/3.11.0/mergeDocument.20261105-155000-627.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

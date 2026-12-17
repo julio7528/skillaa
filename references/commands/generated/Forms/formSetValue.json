@@ -1,0 +1,459 @@
+{
+ "package": "Forms",
+ "command": "formSetValue",
+ "versoes": [
+  "2.22.3-20210831-203722",
+  "2.23.6-20211115-062705",
+  "2.29.1-20230403-101855",
+  "3.0.0",
+  "4.4.5"
+ ],
+ "versaoMaisRecente": "4.4.5",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.22.3-20210831-203722": {
+   "atributos": {
+    "appendText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "formElementId": {
+     "tipos": [
+      "FORMELEMENT"
+     ],
+     "payload": [
+      "formElementId",
+      "formElementType"
+     ]
+    },
+    "formVar": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "inputText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "7c0fbf58-0472-4a96-a0d2-025ddca8ec76",
+    "commandName": "formSetValue",
+    "packageName": "Forms",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "formVar",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vFormUserValidation"
+      }
+     },
+     {
+      "name": "formElementId",
+      "value": {
+       "type": "FORMELEMENT",
+       "formElementId": "Document0",
+       "formElementType": "Document"
+      }
+     },
+     {
+      "name": "inputText",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrCurrentExcelRow[2]$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Forms/2.22.3-20210831-203722/formSetValue.20261105-154436-235-1.json"
+  },
+  "2.23.6-20211115-062705": {
+   "atributos": {
+    "formElementId": {
+     "tipos": [
+      "FORMELEMENT"
+     ],
+     "payload": [
+      "formElementId",
+      "formElementType"
+     ]
+    },
+    "formVar": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "inputText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "0412bb30-445b-4c7d-b1c8-7e69a8f287e5",
+    "commandName": "formSetValue",
+    "packageName": "Forms",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "formVar",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "TrainingForm"
+      }
+     },
+     {
+      "name": "formElementId",
+      "value": {
+       "type": "FORMELEMENT",
+       "formElementId": "Document0",
+       "formElementType": "Document"
+      }
+     },
+     {
+      "name": "inputText",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrVendorTrainingFile$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Forms/2.23.6-20211115-062705/formSetValue.20261105-154436-479.json"
+  },
+  "2.29.1-20230403-101855": {
+   "atributos": {
+    "appendText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "formElementId": {
+     "tipos": [
+      "FORMELEMENT"
+     ],
+     "payload": [
+      "formElementId",
+      "formElementType"
+     ]
+    },
+    "formVar": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "inputText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 12,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "c9f938a4-d3b5-443c-a78e-eecf50f49190",
+    "commandName": "formSetValue",
+    "packageName": "Forms",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "formVar",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "IRForm"
+      }
+     },
+     {
+      "name": "formElementId",
+      "value": {
+       "type": "FORMELEMENT",
+       "formElementId": "TextArea0",
+       "formElementType": "TextArea"
+      }
+     },
+     {
+      "name": "appendText",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "inputText",
+      "value": {
+       "type": "STRING",
+       "expression": "$AIResult$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Forms/2.29.1-20230403-101855/formSetValue.20261105-154803-255.json"
+  },
+  "3.0.0": {
+   "atributos": {
+    "appendText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "formElementId": {
+     "tipos": [
+      "FORMELEMENT"
+     ],
+     "payload": [
+      "formElementId",
+      "formElementType"
+     ]
+    },
+    "formVar": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "inputText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 13,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "d0a0bf75-cea3-4bdb-b861-8c267cbedf2b",
+    "commandName": "formSetValue",
+    "packageName": "Forms",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "formVar",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ContractDoc"
+      }
+     },
+     {
+      "name": "formElementId",
+      "value": {
+       "type": "FORMELEMENT",
+       "formElementId": "TextArea1",
+       "formElementType": "TextArea"
+      }
+     },
+     {
+      "name": "appendText",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "inputText",
+      "value": {
+       "type": "STRING",
+       "expression": "$AIResponse$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Forms/3.0.0/formSetValue.20261105-154436-424.json"
+  },
+  "4.4.5": {
+   "atributos": {
+    "appendText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "formElementId": {
+     "tipos": [
+      "FORMELEMENT"
+     ],
+     "payload": [
+      "formElementId",
+      "formElementType"
+     ]
+    },
+    "formVar": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "inputBoolean": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "inputText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 5,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "7d6e403a-7b20-4082-b543-7d5f1dc626af",
+    "commandName": "formSetValue",
+    "packageName": "Forms",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "formVar",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "IRCopilotRecordForm"
+      }
+     },
+     {
+      "name": "formElementId",
+      "value": {
+       "type": "FORMELEMENT",
+       "formElementId": "TextArea1",
+       "formElementType": "TextArea"
+      }
+     },
+     {
+      "name": "appendText",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "inputText",
+      "value": {
+       "type": "STRING",
+       "expression": "$AIResponse$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Forms/4.4.5/formSetValue.20261105-154838-936.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.22.3-20210831-203722",
+   "para": "2.23.6-20211115-062705",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "appendText"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "2.23.6-20211115-062705",
+   "para": "2.29.1-20230403-101855",
+   "atributosNovos": [
+    "appendText"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.0.0",
+   "para": "4.4.5",
+   "atributosNovos": [
+    "inputBoolean"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  }
+ ]
+}

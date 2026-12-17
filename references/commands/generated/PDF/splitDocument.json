@@ -1,0 +1,601 @@
+{
+ "package": "PDF",
+ "command": "splitDocument",
+ "versoes": [
+  "2.8.0-20210118-185443",
+  "3.8.0-20221222-051223",
+  "3.10.0",
+  "3.11.0"
+ ],
+ "versaoMaisRecente": "3.11.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.8.0-20210118-185443": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "filePrefix": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "outputDirectory": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "overwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "ownerSecureText": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "selectedPages": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "splitDocumentOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SELECTED_PAGES"
+     ]
+    },
+    "userSecureText": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "1957c723-5510-49b2-9d8b-8c3fff13c928",
+    "commandName": "splitDocument",
+    "packageName": "PDF",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///C:/Program%20Files/Automation%20Anywhere/Bot%20Agent/510%20Report%20Sample%201.pdf"
+      }
+     },
+     {
+      "name": "userSecureText",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "",
+        "lockerName": "",
+        "attributeName": ""
+       }
+      }
+     },
+     {
+      "name": "ownerSecureText",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "",
+        "lockerName": "",
+        "attributeName": ""
+       }
+      }
+     },
+     {
+      "name": "splitDocumentOptions",
+      "value": {
+       "type": "STRING",
+       "string": "SELECTED_PAGES"
+      }
+     },
+     {
+      "name": "selectedPages",
+      "value": {
+       "type": "STRING",
+       "expression": "$l_loop_value$"
+      }
+     },
+     {
+      "name": "outputDirectory",
+      "value": {
+       "type": "STRING",
+       "string": "C:\\Residuals\\510\\SplitFiles"
+      }
+     },
+     {
+      "name": "filePrefix",
+      "value": {
+       "type": "STRING",
+       "expression": "Guild510Split$l_loop_cnt_chr$"
+      }
+     },
+     {
+      "name": "overwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "PDF/2.8.0-20210118-185443/splitDocument.json"
+  },
+  "3.8.0-20221222-051223": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "filePrefix": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "outputDirectory": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "overwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "ownerSecureText": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "pageCountPerFile": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "splitDocumentOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PAGES_PER_FILE"
+     ]
+    },
+    "userSecureText": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "3252d745-4ba1-4a28-b73e-0e3a63999fa1",
+    "commandName": "splitDocument",
+    "packageName": "PDF",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$InputCopiedFolder$/$FilesInFolder{name}$.$FilesInFolder{extension}$"
+      }
+     },
+     {
+      "name": "userSecureText",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "",
+        "lockerName": "",
+        "attributeName": ""
+       }
+      }
+     },
+     {
+      "name": "ownerSecureText",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "",
+        "lockerName": "",
+        "attributeName": ""
+       }
+      }
+     },
+     {
+      "name": "splitDocumentOptions",
+      "value": {
+       "type": "STRING",
+       "string": "PAGES_PER_FILE"
+      }
+     },
+     {
+      "name": "pageCountPerFile",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "outputDirectory",
+      "value": {
+       "type": "STRING",
+       "string": "D:\\Copyright POC\\SplitPDF"
+      }
+     },
+     {
+      "name": "filePrefix",
+      "value": {
+       "type": "STRING",
+       "expression": "$FilesInFolder{name}$_Split"
+      }
+     },
+     {
+      "name": "overwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "PDF/3.8.0-20221222-051223/splitDocument.20261105-154229-777.json"
+  },
+  "3.10.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "filePrefix": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "prefix"
+     ]
+    },
+    "outputDirectory": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "overwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "pageCountPerFile": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "splitDocumentOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PAGES_PER_FILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "242aa33d-aa6b-4bf0-a445-db6f39e25fa1",
+    "commandName": "splitDocument",
+    "packageName": "PDF",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$ProcessFolder$/Temp/Production%20Status/$ListItem{Name}$"
+      }
+     },
+     {
+      "name": "splitDocumentOptions",
+      "value": {
+       "type": "STRING",
+       "string": "PAGES_PER_FILE"
+      }
+     },
+     {
+      "name": "pageCountPerFile",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "outputDirectory",
+      "value": {
+       "type": "STRING",
+       "expression": "$ProcessFolder$\\Temp\\Production Status\\Split"
+      }
+     },
+     {
+      "name": "filePrefix",
+      "value": {
+       "type": "STRING",
+       "string": "prefix"
+      }
+     },
+     {
+      "name": "overwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "PDF/3.10.0/splitDocument.20261105-154847-457.json"
+  },
+  "3.11.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "filePrefix": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Split"
+     ]
+    },
+    "outputDirectory": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "overwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "pageCountPerFile": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "selectedPages": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "splitDocumentOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PAGES_PER_FILE",
+      "SELECTED_PAGES"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 9,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "1119bf07-2e23-4bdb-bb56-cbb1611c630b",
+    "commandName": "splitDocument",
+    "packageName": "PDF",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$InputFolderPath$/$FileName$.$FileExtension$"
+      }
+     },
+     {
+      "name": "splitDocumentOptions",
+      "value": {
+       "type": "STRING",
+       "string": "SELECTED_PAGES"
+      }
+     },
+     {
+      "name": "selectedPages",
+      "value": {
+       "type": "STRING",
+       "expression": "$StartPage.Number:toString$-$EndPage.Number:toString$"
+      }
+     },
+     {
+      "name": "outputDirectory",
+      "value": {
+       "type": "STRING",
+       "expression": "$OutputFolderPath$"
+      }
+     },
+     {
+      "name": "filePrefix",
+      "value": {
+       "type": "STRING",
+       "expression": "$FileName$_$TempAdm$_$TempYear$"
+      }
+     },
+     {
+      "name": "overwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "PDF/3.11.0/splitDocument.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.8.0-20210118-185443",
+   "para": "3.8.0-20221222-051223",
+   "atributosNovos": [
+    "pageCountPerFile"
+   ],
+   "atributosAusentes": [
+    "selectedPages"
+   ],
+   "valoresNovos": [
+    "splitDocumentOptions +['PAGES_PER_FILE']"
+   ]
+  },
+  {
+   "de": "3.8.0-20221222-051223",
+   "para": "3.10.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "ownerSecureText",
+    "userSecureText"
+   ],
+   "valoresNovos": [
+    "filePrefix +['prefix']"
+   ]
+  },
+  {
+   "de": "3.10.0",
+   "para": "3.11.0",
+   "atributosNovos": [
+    "selectedPages"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "filePrefix +['Split']",
+    "splitDocumentOptions +['SELECTED_PAGES']"
+   ]
+  }
+ ]
+}

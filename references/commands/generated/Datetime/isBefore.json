@@ -1,0 +1,69 @@
+{
+ "package": "Datetime",
+ "command": "isBefore",
+ "versoes": [
+  "2.16.1"
+ ],
+ "versaoMaisRecente": "2.16.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.16.1": {
+   "atributos": {
+    "other": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "d61d434f-9a0d-4af1-8283-df99d4f2c10a",
+    "commandName": "isBefore",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "DATETIME",
+       "expression": "$dDeliveryDate$"
+      }
+     },
+     {
+      "name": "other",
+      "value": {
+       "type": "DATETIME",
+       "expression": "$dCurrentDate$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "bDeliveryDateCheck"
+    }
+   },
+   "exemploArquivo": "Datetime/2.16.1/isBefore.20261105-154111-011.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

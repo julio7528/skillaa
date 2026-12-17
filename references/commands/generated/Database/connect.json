@@ -1,0 +1,4042 @@
+{
+ "package": "Database",
+ "command": "connect",
+ "versoes": [
+  "2.1.0-20200913-060112",
+  "2.2.0-20201112-223343",
+  "2.4.0-20210124-164040",
+  "3.1.1-20210526-115136",
+  "4.1.1-20210821-042230",
+  "4.2.1-20211114-020840",
+  "4.5.1-20220206-024539",
+  "4.8.0-20220504-130202",
+  "4.9.3-20220804-174704",
+  "4.10.4-20221108-170042",
+  "4.10.5-20221119-112148",
+  "4.11.3-20230104-151847",
+  "4.12.2",
+  "5.1.0",
+  "5.2.1",
+  "5.3.0",
+  "5.4.0",
+  "5.5.2",
+  "5.5.3",
+  "5.6.1",
+  "5.6.3",
+  "5.6.5",
+  "5.6.6"
+ ],
+ "versaoMaisRecente": "5.6.6",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0-20200913-060112": {
+   "atributos": {
+    "auth": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "connectionMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "USER"
+     ]
+    },
+    "databaseProvider": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Oracle"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isUserDefinedDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "oracleInstance": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "oraclePort": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "server": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DefaultDB"
+     ]
+    },
+    "user": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "38aaebd8-9d3d-4797-abf2-4a51eee6872c",
+    "commandName": "connect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "DefaultDB"
+      }
+     },
+     {
+      "name": "connectionMode",
+      "value": {
+       "type": "STRING",
+       "string": "USER"
+      }
+     },
+     {
+      "name": "databaseProvider",
+      "value": {
+       "type": "STRING",
+       "string": "Oracle"
+      }
+     },
+     {
+      "name": "server",
+      "value": {
+       "type": "STRING",
+       "expression": "$l_db_server$"
+      }
+     },
+     {
+      "name": "oracleInstance",
+      "value": {
+       "type": "STRING",
+       "expression": "$l_db_name$"
+      }
+     },
+     {
+      "name": "user",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "HR DB connection",
+        "lockerName": "HR DB connection",
+        "attributeName": "UserName"
+       }
+      }
+     },
+     {
+      "name": "auth",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "HR DB connection",
+        "lockerName": "HR DB connection",
+        "attributeName": "Password"
+       }
+      }
+     },
+     {
+      "name": "oraclePort",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$l_db_port$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/2.1.0-20200913-060112/connect.json"
+  },
+  "2.2.0-20201112-223343": {
+   "atributos": {
+    "auth": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "connectionMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "USER"
+     ]
+    },
+    "databaseProvider": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Microsoft.Jet.OLEDB.4.0",
+      "Oracle"
+     ]
+    },
+    "dbFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isUserDefinedDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "oracleInstance": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CBSPROD"
+     ]
+    },
+    "oraclePort": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "server": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "cbs001.coresys.com"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DB_Read",
+      "Default"
+     ]
+    },
+    "user": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "a21a155d-49f2-4cd9-be6e-f9a8f88aa263",
+    "commandName": "connect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "connectionMode",
+      "value": {
+       "type": "STRING",
+       "string": "USER"
+      }
+     },
+     {
+      "name": "databaseProvider",
+      "value": {
+       "type": "STRING",
+       "string": "Microsoft.Jet.OLEDB.4.0"
+      }
+     },
+     {
+      "name": "dbFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$LocalDbFileFullPath$"
+      }
+     },
+     {
+      "name": "isUserDefinedDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/2.2.0-20201112-223343/connect.20261105-155132-923.json"
+  },
+  "2.4.0-20210124-164040": {
+   "atributos": {
+    "connectionMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DEFAULT"
+     ]
+    },
+    "connectionOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "connectionURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isUserDefinedDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ExcelasDB"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "87e18ef4-8db1-4a70-b37d-303bb5fbf630",
+    "commandName": "connect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "ExcelasDB"
+      }
+     },
+     {
+      "name": "connectionMode",
+      "value": {
+       "type": "STRING",
+       "string": "DEFAULT"
+      }
+     },
+     {
+      "name": "connectionOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "connectionURL",
+      "value": {
+       "type": "STRING",
+       "expression": "$inConnectionString$"
+      }
+     },
+     {
+      "name": "isUserDefinedDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/2.4.0-20210124-164040/connect.json"
+  },
+  "3.1.1-20210526-115136": {
+   "atributos": {
+    "auth": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "connectionMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DEFAULT",
+      "USER"
+     ]
+    },
+    "connectionOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "connectionURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "database": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A360Data"
+     ]
+    },
+    "databaseProvider": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SQLOLEDB.1"
+     ]
+    },
+    "instance": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isUserDefinedDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "server": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Database",
+      "Default",
+      "ExcelDB",
+      "ExcelasDB",
+      "FilecheckinQueue",
+      "MarketExcelConnection",
+      "SQLServerConnect",
+      "setstatus"
+     ]
+    },
+    "user": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 16,
+   "ocorrencias": 36,
+   "botsDistintos": 26,
+   "exemplo": {
+    "uid": "6929d628-2c6c-4445-81a0-a3533029838c",
+    "commandName": "connect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "connectionMode",
+      "value": {
+       "type": "STRING",
+       "string": "DEFAULT"
+      }
+     },
+     {
+      "name": "connectionOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "connectionURL",
+      "value": {
+       "type": "STRING",
+       "expression": "$iConnectionString$"
+      }
+     },
+     {
+      "name": "isUserDefinedDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/3.1.1-20210526-115136/connect.json"
+  },
+  "4.1.1-20210821-042230": {
+   "atributos": {
+    "auth": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "connectionMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DEFAULT",
+      "USER"
+     ]
+    },
+    "connectionOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "connectionURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "database": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A360Data"
+     ]
+    },
+    "databaseProvider": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SQLOLEDB.1"
+     ]
+    },
+    "instance": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isUserDefinedDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "server": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "ExcelasDB"
+     ]
+    },
+    "user": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ],
+     "valoresObservados": [
+      "svc-aa-uat-01"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 9,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "95d2edd3-0ef0-4e59-a881-123cebf94167",
+    "commandName": "connect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "ExcelasDB"
+      }
+     },
+     {
+      "name": "connectionMode",
+      "value": {
+       "type": "STRING",
+       "string": "DEFAULT"
+      }
+     },
+     {
+      "name": "connectionOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "connectionURL",
+      "value": {
+       "type": "STRING",
+       "expression": "$inConnectionString$"
+      }
+     },
+     {
+      "name": "isUserDefinedDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.1.1-20210821-042230/connect.json"
+  },
+  "4.2.1-20211114-020840": {
+   "atributos": {
+    "auth": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ],
+     "valoresObservados": [
+      "paramount"
+     ]
+    },
+    "connectionMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DEFAULT",
+      "USER"
+     ]
+    },
+    "connectionOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "connectionURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "database": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A360Data",
+      "treasury"
+     ]
+    },
+    "databaseProvider": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SQLOLEDB.1"
+     ]
+    },
+    "instance": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isUserDefinedDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "server": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "Excel_As_DB",
+      "QueueUpdate",
+      "Statement"
+     ]
+    },
+    "user": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ],
+     "valoresObservados": [
+      "PARAMOUNT_IT_EAI"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 11,
+   "ocorrencias": 29,
+   "botsDistintos": 23,
+   "exemplo": {
+    "uid": "1ffa864a-4f1d-4dd4-8665-86c6c4843b40",
+    "commandName": "connect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "connectionMode",
+      "value": {
+       "type": "STRING",
+       "string": "DEFAULT"
+      }
+     },
+     {
+      "name": "connectionOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "connectionURL",
+      "value": {
+       "type": "STRING",
+       "expression": "$ConnectionString$"
+      }
+     },
+     {
+      "name": "isUserDefinedDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.2.1-20211114-020840/connect.json"
+  },
+  "4.5.1-20220206-024539": {
+   "atributos": {
+    "connectionMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DEFAULT"
+     ]
+    },
+    "connectionOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "connectionURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isUserDefinedDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CacheDatabase"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "e20e1518-ba71-45a3-8c3f-db3bd381bfa7",
+    "commandName": "connect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "CacheDatabase"
+      }
+     },
+     {
+      "name": "connectionMode",
+      "value": {
+       "type": "STRING",
+       "string": "DEFAULT"
+      }
+     },
+     {
+      "name": "connectionOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "connectionURL",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrConnectionString$"
+      }
+     },
+     {
+      "name": "isUserDefinedDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.5.1-20220206-024539/connect.20261105-150016-847.json"
+  },
+  "4.8.0-20220504-130202": {
+   "atributos": {
+    "auth": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "connectionMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DEFAULT",
+      "USER"
+     ]
+    },
+    "connectionOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "connectionURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "database": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A360Data"
+     ]
+    },
+    "databaseProvider": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SQLOLEDB.1"
+     ]
+    },
+    "instance": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isUserDefinedDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "server": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "InputFile",
+      "S1",
+      "SQLServerConnect"
+     ]
+    },
+    "user": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 9,
+   "ocorrencias": 20,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "e2d6e9d1-87d1-4773-8e02-99323bf55b02",
+    "commandName": "connect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "S1"
+      }
+     },
+     {
+      "name": "connectionMode",
+      "value": {
+       "type": "STRING",
+       "string": "DEFAULT"
+      }
+     },
+     {
+      "name": "connectionOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "connectionURL",
+      "value": {
+       "type": "STRING",
+       "expression": "$vNewLeaseFile_ConnectionString$"
+      }
+     },
+     {
+      "name": "isUserDefinedDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.8.0-20220504-130202/connect.json"
+  },
+  "4.9.3-20220804-174704": {
+   "atributos": {
+    "connectionMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DEFAULT"
+     ]
+    },
+    "connectionOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "connectionURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isUserDefinedDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "3a06221d-8a19-4d54-8c01-d251b44298a3",
+    "commandName": "connect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "connectionMode",
+      "value": {
+       "type": "STRING",
+       "string": "DEFAULT"
+      }
+     },
+     {
+      "name": "connectionOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "connectionURL",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrInputFileConnectionString$"
+      }
+     },
+     {
+      "name": "isUserDefinedDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.9.3-20220804-174704/connect.20261105-155106-572.json"
+  },
+  "4.10.4-20221108-170042": {
+   "atributos": {
+    "connectionMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DEFAULT",
+      "USER"
+     ]
+    },
+    "connectionOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "connectionURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "databaseProvider": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Microsoft.Jet.OLEDB.4.0"
+     ]
+    },
+    "dbFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isUserDefinedDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "use64BitDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "94c6a543-e835-4512-b646-962253def533",
+    "commandName": "connect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "connectionMode",
+      "value": {
+       "type": "STRING",
+       "string": "DEFAULT"
+      }
+     },
+     {
+      "name": "connectionOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "connectionURL",
+      "value": {
+       "type": "STRING",
+       "expression": "$vSQLConnectionString$"
+      }
+     },
+     {
+      "name": "use64BitDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isUserDefinedDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.10.4-20221108-170042/connect.20261105-154755-976.json"
+  },
+  "4.10.5-20221119-112148": {
+   "atributos": {
+    "connectionMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DEFAULT",
+      "USER"
+     ]
+    },
+    "connectionOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "connectionURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "databaseProvider": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Microsoft.Jet.OLEDB.4.0"
+     ]
+    },
+    "dbFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isUserDefinedDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "Default-2",
+      "Excel_As_DB",
+      "ImportSession",
+      "PrevDataCompare",
+      "S1",
+      "TechManagerLookup",
+      "WorkQueueLoadCount"
+     ]
+    },
+    "use64BitDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 15,
+   "ocorrencias": 67,
+   "botsDistintos": 33,
+   "exemplo": {
+    "uid": "3bf939b9-4f8f-4613-973a-5022208db3c3",
+    "commandName": "connect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "connectionMode",
+      "value": {
+       "type": "STRING",
+       "string": "DEFAULT"
+      }
+     },
+     {
+      "name": "connectionOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "connectionURL",
+      "value": {
+       "type": "STRING",
+       "expression": "Provider=Microsoft.ACE.OLEDB.12.0;Data Source=$ShowSheet$;Extended Properties=\"Excel 12.0 Xml;HDR=YES\";"
+      }
+     },
+     {
+      "name": "use64BitDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isUserDefinedDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.10.5-20221119-112148/connect.json"
+  },
+  "4.11.3-20230104-151847": {
+   "atributos": {
+    "auth": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "connectionMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DEFAULT",
+      "USER"
+     ]
+    },
+    "connectionOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "connectionURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "database": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A360Data",
+      "scw_prod"
+     ]
+    },
+    "databaseProvider": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SQLOLEDB.1"
+     ]
+    },
+    "instance": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isUserDefinedDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "server": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A360Data",
+      "Default",
+      "Default2",
+      "ImportSession",
+      "Precheck"
+     ]
+    },
+    "use64BitDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "user": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 15,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "852aa245-fe22-42f7-afb2-4a7f3cc44a0c",
+    "commandName": "connect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "connectionMode",
+      "value": {
+       "type": "STRING",
+       "string": "DEFAULT"
+      }
+     },
+     {
+      "name": "connectionOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "connectionURL",
+      "value": {
+       "type": "STRING",
+       "expression": "$DBConnectionString$"
+      }
+     },
+     {
+      "name": "use64BitDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isUserDefinedDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.11.3-20230104-151847/connect.20261105-154225-739.json"
+  },
+  "4.12.2": {
+   "atributos": {
+    "connectionMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DEFAULT"
+     ]
+    },
+    "connectionOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "connectionURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isUserDefinedDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "ExcelasDB"
+     ]
+    },
+    "use64BitDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 10,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "875af623-0ea3-4dbc-b642-4f55693cad39",
+    "commandName": "connect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "ExcelasDB"
+      }
+     },
+     {
+      "name": "connectionMode",
+      "value": {
+       "type": "STRING",
+       "string": "DEFAULT"
+      }
+     },
+     {
+      "name": "connectionOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "connectionURL",
+      "value": {
+       "type": "STRING",
+       "expression": "$iConnectionString$"
+      }
+     },
+     {
+      "name": "isUserDefinedDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "use64BitDriver",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.12.2/connect.json"
+  },
+  "5.1.0": {
+   "atributos": {
+    "auth": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "iplseai"
+     ]
+    },
+    "connectionMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DEFAULT",
+      "USER"
+     ]
+    },
+    "connectionOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "connectionURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "database": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "SCW_DEV",
+      "SCW_PROD"
+     ]
+    },
+    "databaseProvider": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Oracle",
+      "SQLOLEDB.1"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "instance": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isUserDefinedDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "oracleInstanceSelect": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "serviceName"
+     ]
+    },
+    "oracleInstanceServiceName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PRISMUAT"
+     ]
+    },
+    "oraclePort": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "server": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "NXDBSD10"
+     ]
+    },
+    "use64BitDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "user": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "iplseai",
+      "scw_admin"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 11,
+   "ocorrencias": 25,
+   "botsDistintos": 16,
+   "exemplo": {
+    "uid": "da7fdbba-7f27-4449-b939-f197214f0006",
+    "commandName": "connect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "connectionMode",
+      "value": {
+       "type": "STRING",
+       "string": "DEFAULT"
+      }
+     },
+     {
+      "name": "connectionOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "connectionURL",
+      "value": {
+       "type": "STRING",
+       "string": "Provider=Microsoft.ACE.OLEDB.12.0;Data Source=\"C:\\Users\\veerappa\\Desktop\\Legal Town Hall  _  September 27, 2023  _  Survey(1-15).xlsx\";Extended Properties=\"Excel 12.0 Xml;HDR=YES\";"
+      }
+     },
+     {
+      "name": "use64BitDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isUserDefinedDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Database/5.1.0/connect.json"
+  },
+  "5.2.1": {
+   "atributos": {
+    "auth": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "connectionMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DEFAULT",
+      "USER"
+     ]
+    },
+    "connectionOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "connectionURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "database": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HMD_MSCRM",
+      "WO_TRAFFIC"
+     ]
+    },
+    "databaseProvider": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SQLOLEDB.1"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "instance": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SQLQ06"
+     ]
+    },
+    "isUserDefinedDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "server": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "use64BitDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "user": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CBS_DATA_READER",
+      "svc-aa-prd-03"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 11,
+   "ocorrencias": 23,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "fe2a36ef-b80b-4ad7-902a-c479b4a5cbd6",
+    "commandName": "connect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "connectionMode",
+      "value": {
+       "type": "STRING",
+       "string": "USER"
+      }
+     },
+     {
+      "name": "databaseProvider",
+      "value": {
+       "type": "STRING",
+       "string": "SQLOLEDB.1"
+      }
+     },
+     {
+      "name": "server",
+      "value": {
+       "type": "STRING",
+       "string": "na-3219-dba-p.woexchange.com"
+      }
+     },
+     {
+      "name": "database",
+      "value": {
+       "type": "STRING",
+       "string": "WO_TRAFFIC"
+      }
+     },
+     {
+      "name": "user",
+      "value": {
+       "type": "STRING",
+       "string": "CBS_DATA_READER"
+      }
+     },
+     {
+      "name": "auth",
+      "value": {
+       "type": "STRING",
+       "string": "D@+@8008!"
+      }
+     },
+     {
+      "name": "instance",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "isUserDefinedDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Database/5.2.1/connect.json"
+  },
+  "5.3.0": {
+   "atributos": {
+    "auth": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "connectionMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DEFAULT",
+      "USER"
+     ]
+    },
+    "connectionOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "connectionURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "credentialEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "database": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A360Data"
+     ]
+    },
+    "databaseProvider": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SQLOLEDB.1"
+     ]
+    },
+    "instance": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isUserDefinedDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "server": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "InputFile",
+      "Split"
+     ]
+    },
+    "use64BitDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "user": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 11,
+   "ocorrencias": 22,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "5fed9944-0f7f-4133-9085-3275910c501f",
+    "commandName": "connect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "InputFile"
+      }
+     },
+     {
+      "name": "connectionMode",
+      "value": {
+       "type": "STRING",
+       "string": "DEFAULT"
+      }
+     },
+     {
+      "name": "connectionOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "connectionURL",
+      "value": {
+       "type": "STRING",
+       "expression": "$SQL_ConnectionString$"
+      }
+     },
+     {
+      "name": "isUserDefinedDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "use64BitDriver",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "InputFile"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Database/5.3.0/connect.json"
+  },
+  "5.4.0": {
+   "atributos": {
+    "auth": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "cbs4stg2016_xxfin"
+     ]
+    },
+    "connectionMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DEFAULT",
+      "USER"
+     ]
+    },
+    "connectionOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "connectionURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "credentialEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "database": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A360Data",
+      "TVOPS",
+      "WO_TRAFFIC"
+     ]
+    },
+    "databaseProvider": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Oracle",
+      "SQLOLEDB.1"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "instance": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isUserDefinedDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "oracleInstance": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "CBSSTG"
+     ]
+    },
+    "oracleInstanceSelect": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "sid"
+     ]
+    },
+    "oraclePort": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "server": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "cbs016.coresys.com"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "FilecheckinQueue",
+      "SQLServerConnect"
+     ]
+    },
+    "use64BitDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "user": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ],
+     "valoresObservados": [
+      "CBS_DATA_READER",
+      "XXFINREAD",
+      "svc.aabotdev01"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 24,
+   "ocorrencias": 139,
+   "botsDistintos": 74,
+   "exemplo": {
+    "uid": "f9f751e5-e29b-4c07-a9fa-2fab863c5a22",
+    "commandName": "connect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "connectionMode",
+      "value": {
+       "type": "STRING",
+       "string": "DEFAULT"
+      }
+     },
+     {
+      "name": "connectionOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "connectionURL",
+      "value": {
+       "type": "STRING",
+       "expression": "Provider=Microsoft.ACE.OLEDB.12.0;Data Source=\"$ControlSheetFilePath$\";Extended Properties=\"Excel 12.0 Xml;HDR=YES\";"
+      }
+     },
+     {
+      "name": "use64BitDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isUserDefinedDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Database/5.4.0/connect.json"
+  },
+  "5.5.2": {
+   "atributos": {
+    "connectionMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DEFAULT"
+     ]
+    },
+    "connectionOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "connectionURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "isUserDefinedDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "use64BitDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 24,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "971f0780-9484-4573-9545-41e97b86b6ca",
+    "commandName": "connect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "connectionMode",
+      "value": {
+       "type": "STRING",
+       "string": "DEFAULT"
+      }
+     },
+     {
+      "name": "connectionOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "connectionURL",
+      "value": {
+       "type": "STRING",
+       "string": "Provider=Microsoft.ACE.OLEDB.12.0;Data Source=D:\\OTC-12.2 CBS - Network - Statements\\CBS Network Final Aging - Jun 2025.xlsx;Extended Properties=\"Excel 12.0 Xml;HDR=YES;IMEX=1\";"
+      }
+     },
+     {
+      "name": "use64BitDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isUserDefinedDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Database/5.5.2/connect.json"
+  },
+  "5.5.3": {
+   "atributos": {
+    "connectionMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DEFAULT"
+     ]
+    },
+    "connectionOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "connectionURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "credentialEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "isUserDefinedDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DBConnectExcel",
+      "Default"
+     ]
+    },
+    "use64BitDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 85,
+   "botsDistintos": 52,
+   "exemplo": {
+    "uid": "6a0722d7-09fd-418b-9d5f-6a7fc9e7030c",
+    "commandName": "connect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "connectionMode",
+      "value": {
+       "type": "STRING",
+       "string": "DEFAULT"
+      }
+     },
+     {
+      "name": "connectionOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "connectionURL",
+      "value": {
+       "type": "STRING",
+       "expression": "$Connectionstring$"
+      }
+     },
+     {
+      "name": "use64BitDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isUserDefinedDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Database/5.5.3/connect.json"
+  },
+  "5.6.1": {
+   "atributos": {
+    "auth": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "expression",
+      "string"
+     ]
+    },
+    "connectionMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DEFAULT",
+      "USER"
+     ]
+    },
+    "connectionOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "connectionURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "database": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "RightsAI-dev",
+      "RightsAI-prod",
+      "RightsAI-qas",
+      "RightsAI-stg",
+      "esd-hra-prd-eus-db",
+      "rightsai-db"
+     ]
+    },
+    "databaseProvider": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SQLOLEDB.1"
+     ]
+    },
+    "instance": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isUserDefinedDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "server": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "use64BitDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "user": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ],
+     "valoresObservados": [
+      "esdraideveussqladmin",
+      "esdraistgeussqladmin",
+      "esdraqaseussqladmin",
+      "hradmin",
+      "rightsaiadmin"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 12,
+   "ocorrencias": 51,
+   "botsDistintos": 21,
+   "exemplo": {
+    "uid": "5aca9574-40ef-4fa3-ab7a-f5be87da4407",
+    "commandName": "connect",
+    "packageName": "Database",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "connectionMode",
+      "value": {
+       "type": "STRING",
+       "string": "USER"
+      }
+     },
+     {
+      "name": "databaseProvider",
+      "value": {
+       "type": "STRING",
+       "string": "SQLOLEDB.1"
+      }
+     },
+     {
+      "name": "server",
+      "value": {
+       "type": "STRING",
+       "string": "esd-hra-prd-eus-sql.database.windows.net"
+      }
+     },
+     {
+      "name": "database",
+      "value": {
+       "type": "STRING",
+       "string": "esd-hra-prd-eus-db"
+      }
+     },
+     {
+      "name": "user",
+      "value": {
+       "type": "STRING",
+       "string": "hradmin"
+      }
+     },
+     {
+      "name": "auth",
+      "value": {
+       "type": "STRING",
+       "string": "ci6kTYk9(1zSF<-2"
+      }
+     },
+     {
+      "name": "instance",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "isUserDefinedDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "DB"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Database/5.6.1/connect.json"
+  },
+  "5.6.3": {
+   "atributos": {
+    "connectionMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DEFAULT"
+     ]
+    },
+    "connectionOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "connectionURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "credentialEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "isUserDefinedDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "use64BitDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 25,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "a7f2a2e1-58c0-4ee8-a806-57570514f771",
+    "commandName": "connect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "connectionMode",
+      "value": {
+       "type": "STRING",
+       "string": "DEFAULT"
+      }
+     },
+     {
+      "name": "connectionOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "connectionURL",
+      "value": {
+       "type": "STRING",
+       "expression": "$InputFileConnectionString$"
+      }
+     },
+     {
+      "name": "use64BitDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isUserDefinedDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Database/5.6.3/connect.20261105-155119-491.json"
+  },
+  "5.6.5": {
+   "atributos": {
+    "connectionMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DEFAULT"
+     ]
+    },
+    "connectionOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "connectionURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isUserDefinedDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "use64BitDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b5687a08-40f7-4ba5-bd1e-bc0bd85d8f3d",
+    "commandName": "connect",
+    "packageName": "Database",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "connectionMode",
+      "value": {
+       "type": "STRING",
+       "string": "DEFAULT"
+      }
+     },
+     {
+      "name": "connectionOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "connectionURL",
+      "value": {
+       "type": "STRING",
+       "expression": "$strExcelDBConnection$"
+      }
+     },
+     {
+      "name": "use64BitDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isUserDefinedDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Database/5.6.5/connect.20261105-154617-670.json"
+  },
+  "5.6.6": {
+   "atributos": {
+    "auth": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "connectionMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DEFAULT",
+      "USER"
+     ]
+    },
+    "connectionOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "connectionURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "database": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "RightsAI-dev",
+      "RightsAI-prod",
+      "RightsAI-qas",
+      "RightsAI-stg"
+     ]
+    },
+    "databaseProvider": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SQLOLEDB.1"
+     ]
+    },
+    "instance": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isUserDefinedDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "server": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "use64BitDriver": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "user": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "esdraideveussqladmin",
+      "esdraiprdeussqladmin",
+      "esdraistgeussqladmin",
+      "esdraqaseussqladmin"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 5,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "bd8a7706-3faa-484f-bbbc-2b31ef0cf9a0",
+    "commandName": "connect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "connectionMode",
+      "value": {
+       "type": "STRING",
+       "string": "DEFAULT"
+      }
+     },
+     {
+      "name": "connectionOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "connectionURL",
+      "value": {
+       "type": "STRING",
+       "expression": "Provider=Microsoft.ACE.OLEDB.12.0;Data Source=$IPSQueueReportPath$;Extended Properties=\"Excel 12.0 Xml;HDR=YES\";"
+      }
+     },
+     {
+      "name": "use64BitDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isUserDefinedDriver",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Database/5.6.6/connect.20261105-154442-651.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.1.0-20200913-060112",
+   "para": "2.2.0-20201112-223343",
+   "atributosNovos": [
+    "dbFilePath"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "databaseProvider +['Microsoft.Jet.OLEDB.4.0']",
+    "oracleInstance +['CBSPROD']",
+    "server +['cbs001.coresys.com']",
+    "session +['DB_Read', 'Default']"
+   ]
+  },
+  {
+   "de": "2.2.0-20201112-223343",
+   "para": "2.4.0-20210124-164040",
+   "atributosNovos": [
+    "connectionOption",
+    "connectionURL"
+   ],
+   "atributosAusentes": [
+    "auth",
+    "databaseProvider",
+    "dbFilePath",
+    "filePath",
+    "oracleInstance",
+    "oraclePort",
+    "server",
+    "user"
+   ],
+   "valoresNovos": [
+    "connectionMode +['DEFAULT']",
+    "session +['ExcelasDB']"
+   ]
+  },
+  {
+   "de": "2.4.0-20210124-164040",
+   "para": "3.1.1-20210526-115136",
+   "atributosNovos": [
+    "auth",
+    "database",
+    "databaseProvider",
+    "instance",
+    "server",
+    "user"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "connectionMode +['USER']",
+    "session +['Database', 'Default', 'ExcelDB', 'FilecheckinQueue', 'MarketExcelConnection', 'SQLServerConnect', 'setstatus']"
+   ]
+  },
+  {
+   "de": "3.1.1-20210526-115136",
+   "para": "4.1.1-20210821-042230",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "user +['svc-aa-uat-01']"
+   ]
+  },
+  {
+   "de": "4.1.1-20210821-042230",
+   "para": "4.2.1-20211114-020840",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "auth +['paramount']",
+    "database +['treasury']",
+    "session +['Excel_As_DB', 'QueueUpdate', 'Statement']",
+    "user +['PARAMOUNT_IT_EAI']"
+   ]
+  },
+  {
+   "de": "4.2.1-20211114-020840",
+   "para": "4.5.1-20220206-024539",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "auth",
+    "database",
+    "databaseProvider",
+    "instance",
+    "server",
+    "user"
+   ],
+   "valoresNovos": [
+    "session +['CacheDatabase']"
+   ]
+  },
+  {
+   "de": "4.5.1-20220206-024539",
+   "para": "4.8.0-20220504-130202",
+   "atributosNovos": [
+    "auth",
+    "database",
+    "databaseProvider",
+    "instance",
+    "server",
+    "user"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "connectionMode +['USER']",
+    "session +['Default', 'InputFile', 'S1', 'SQLServerConnect']"
+   ]
+  },
+  {
+   "de": "4.8.0-20220504-130202",
+   "para": "4.9.3-20220804-174704",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "auth",
+    "database",
+    "databaseProvider",
+    "instance",
+    "server",
+    "user"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "4.9.3-20220804-174704",
+   "para": "4.10.4-20221108-170042",
+   "atributosNovos": [
+    "databaseProvider",
+    "dbFilePath",
+    "use64BitDriver"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "connectionMode +['USER']"
+   ]
+  },
+  {
+   "de": "4.10.4-20221108-170042",
+   "para": "4.10.5-20221119-112148",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['Default-2', 'Excel_As_DB', 'ImportSession', 'PrevDataCompare', 'S1', 'TechManagerLookup', 'WorkQueueLoadCount']"
+   ]
+  },
+  {
+   "de": "4.10.5-20221119-112148",
+   "para": "4.11.3-20230104-151847",
+   "atributosNovos": [
+    "auth",
+    "database",
+    "instance",
+    "server",
+    "user"
+   ],
+   "atributosAusentes": [
+    "dbFilePath"
+   ],
+   "valoresNovos": [
+    "databaseProvider +['SQLOLEDB.1']",
+    "session +['A360Data', 'Default2', 'Precheck']"
+   ]
+  },
+  {
+   "de": "4.11.3-20230104-151847",
+   "para": "4.12.2",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "auth",
+    "database",
+    "databaseProvider",
+    "instance",
+    "server",
+    "user"
+   ],
+   "valoresNovos": [
+    "session +['ExcelasDB']"
+   ]
+  },
+  {
+   "de": "4.12.2",
+   "para": "5.1.0",
+   "atributosNovos": [
+    "auth",
+    "database",
+    "databaseProvider",
+    "filePath",
+    "instance",
+    "oracleInstanceSelect",
+    "oracleInstanceServiceName",
+    "oraclePort",
+    "server",
+    "user"
+   ],
+   "atributosAusentes": [
+    "session"
+   ],
+   "valoresNovos": [
+    "connectionMode +['USER']"
+   ]
+  },
+  {
+   "de": "5.1.0",
+   "para": "5.2.1",
+   "atributosNovos": [
+    "session"
+   ],
+   "atributosAusentes": [
+    "oracleInstanceSelect",
+    "oracleInstanceServiceName",
+    "oraclePort"
+   ],
+   "valoresNovos": [
+    "database +['HMD_MSCRM', 'WO_TRAFFIC']",
+    "instance +['SQLQ06']",
+    "user +['CBS_DATA_READER', 'svc-aa-prd-03']"
+   ]
+  },
+  {
+   "de": "5.2.1",
+   "para": "5.3.0",
+   "atributosNovos": [
+    "credentialEntryList"
+   ],
+   "atributosAusentes": [
+    "filePath"
+   ],
+   "valoresNovos": [
+    "database +['A360Data']",
+    "session +['InputFile', 'Split']"
+   ]
+  },
+  {
+   "de": "5.3.0",
+   "para": "5.4.0",
+   "atributosNovos": [
+    "filePath",
+    "oracleInstance",
+    "oracleInstanceSelect",
+    "oraclePort"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "auth +['cbs4stg2016_xxfin']",
+    "database +['TVOPS', 'WO_TRAFFIC']",
+    "databaseProvider +['Oracle']",
+    "server +['cbs016.coresys.com']",
+    "session +['FilecheckinQueue', 'SQLServerConnect']",
+    "user +['CBS_DATA_READER', 'XXFINREAD', 'svc.aabotdev01']"
+   ]
+  },
+  {
+   "de": "5.4.0",
+   "para": "5.5.2",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "auth",
+    "credentialEntryList",
+    "database",
+    "databaseProvider",
+    "filePath",
+    "instance",
+    "oracleInstance",
+    "oracleInstanceSelect",
+    "oraclePort",
+    "server",
+    "session",
+    "user"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "5.5.2",
+   "para": "5.5.3",
+   "atributosNovos": [
+    "credentialEntryList",
+    "session"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "5.5.3",
+   "para": "5.6.1",
+   "atributosNovos": [
+    "auth",
+    "database",
+    "databaseProvider",
+    "instance",
+    "server",
+    "user"
+   ],
+   "atributosAusentes": [
+    "credentialEntryList",
+    "session"
+   ],
+   "valoresNovos": [
+    "connectionMode +['USER']"
+   ]
+  },
+  {
+   "de": "5.6.1",
+   "para": "5.6.3",
+   "atributosNovos": [
+    "credentialEntryList"
+   ],
+   "atributosAusentes": [
+    "auth",
+    "database",
+    "databaseProvider",
+    "instance",
+    "server",
+    "user"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "5.6.3",
+   "para": "5.6.5",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "credentialEntryList"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "5.6.5",
+   "para": "5.6.6",
+   "atributosNovos": [
+    "auth",
+    "database",
+    "databaseProvider",
+    "instance",
+    "server",
+    "user"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "connectionMode +['USER']"
+   ]
+  }
+ ]
+}

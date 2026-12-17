@@ -1,0 +1,315 @@
+{
+ "package": "Ftp",
+ "command": "putFiles",
+ "versoes": [
+  "2.3.0-20210504-152842",
+  "2.13.0",
+  "2.14.0",
+  "2.15.1"
+ ],
+ "versaoMaisRecente": "2.15.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.3.0-20210504-152842": {
+   "atributos": {
+    "files": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FtpSession-IT2"
+     ]
+    },
+    "transferType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "binary"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "c16da852-9cdb-431b-9e2d-eaf9e3dd3e2e",
+    "commandName": "putFiles",
+    "packageName": "Ftp",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "FtpSession-IT2"
+      }
+     },
+     {
+      "name": "files",
+      "value": {
+       "type": "STRING",
+       "expression": "$IFileName$"
+      }
+     },
+     {
+      "name": "transferType",
+      "value": {
+       "type": "STRING",
+       "string": "binary"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Ftp/2.3.0-20210504-152842/putFiles.20261105-154604-209.json"
+  },
+  "2.13.0": {
+   "atributos": {
+    "files": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "transferType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ascii",
+      "binary"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "7fbbf763-c567-4e3b-8cbb-d98f95674229",
+    "commandName": "putFiles",
+    "packageName": "Ftp",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "FtpSession"
+       }
+      }
+     },
+     {
+      "name": "files",
+      "value": {
+       "type": "STRING",
+       "string": "C:\\TEMP\\Salesforce_to_Imanage\\custom_field_upload_test.csv"
+      }
+     },
+     {
+      "name": "transferType",
+      "value": {
+       "type": "STRING",
+       "string": "ascii"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Ftp/2.13.0/putFiles.20261105-150054-578.json"
+  },
+  "2.14.0": {
+   "atributos": {
+    "files": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "transferType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "binary"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "9d5a12b5-942a-4e1a-ad79-fba529e74244",
+    "commandName": "putFiles",
+    "packageName": "Ftp",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "FtpSession"
+       }
+      }
+     },
+     {
+      "name": "files",
+      "value": {
+       "type": "STRING",
+       "string": "C:\\Users\\KudumuK1216\\Downloads\\Testfile.txt"
+      }
+     },
+     {
+      "name": "transferType",
+      "value": {
+       "type": "STRING",
+       "string": "binary"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Ftp/2.14.0/putFiles.json"
+  },
+  "2.15.1": {
+   "atributos": {
+    "files": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "transferType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "binary"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 9,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "a2031b18-139b-461d-a59c-6ca5632354d8",
+    "commandName": "putFiles",
+    "packageName": "Ftp",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "ViacomFtpSession"
+       }
+      }
+     },
+     {
+      "name": "files",
+      "value": {
+       "type": "STRING",
+       "expression": "$strWorkingFolderPath$\\$tblTableRow[0]$"
+      }
+     },
+     {
+      "name": "transferType",
+      "value": {
+       "type": "STRING",
+       "string": "binary"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Ftp/2.15.1/putFiles.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.3.0-20210504-152842",
+   "para": "2.13.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "transferType +['ascii']"
+   ]
+  }
+ ]
+}

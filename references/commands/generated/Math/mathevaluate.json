@@ -1,0 +1,69 @@
+{
+ "package": "Math",
+ "command": "mathevaluate",
+ "versoes": [
+  "1.0.4-20200807-155303"
+ ],
+ "versaoMaisRecente": "1.0.4-20200807-155303",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.4-20200807-155303": {
+   "atributos": {
+    "expression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "precision": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 996,
+   "botsDistintos": 27,
+   "exemplo": {
+    "uid": "39ee0506-2c87-4dda-b44a-4058a8e23811",
+    "commandName": "mathevaluate",
+    "packageName": "Math",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "expression",
+      "value": {
+       "type": "STRING",
+       "expression": "$AgreeCount.Number:toString$/$Row_Count.Number:toString$*100"
+      }
+     },
+     {
+      "name": "precision",
+      "value": {
+       "type": "NUMBER",
+       "number": "2"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Agree_Percent"
+    }
+   },
+   "exemploArquivo": "Math/1.0.4-20200807-155303/mathevaluate.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

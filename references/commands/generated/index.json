@@ -1,0 +1,6780 @@
+{
+ "fonte": "nos reais lidos do Control Room (Actions/), destilados",
+ "evidenceTier": "verified-export",
+ "layout": "<Pacote>/<comando>.json — um arquivo por comando, com todas as versoes dele dentro",
+ "limites": "Descreve uso observado, nao especificacao. Atributo ausente pode ser opcional ou apenas nao usado. Proposito, obrigatoriedade, limites e documentacao oficial nao estao nos dados.",
+ "pacotes": 85,
+ "versoes": 777,
+ "combinacoes": 2931,
+ "comandosDistintos": 458,
+ "arquivos": 458,
+ "arquivosLidos": 17358,
+ "arquivosIlegiveis": 0,
+ "pacotesComandos": {
+  "ActiveDirectory": {
+   "addUsersToGroup": {
+    "arquivo": "ActiveDirectory/addUsersToGroup.json",
+    "versoes": [
+     "3.9.0"
+    ],
+    "versaoMaisRecente": "3.9.0",
+    "ocorrencias": 6,
+    "mudaEntreVersoes": false
+   },
+   "connect": {
+    "arquivo": "ActiveDirectory/connect.json",
+    "versoes": [
+     "3.9.0"
+    ],
+    "versaoMaisRecente": "3.9.0",
+    "ocorrencias": 19,
+    "mudaEntreVersoes": false
+   },
+   "createGroup": {
+    "arquivo": "ActiveDirectory/createGroup.json",
+    "versoes": [
+     "3.9.0"
+    ],
+    "versaoMaisRecente": "3.9.0",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "createUser": {
+    "arquivo": "ActiveDirectory/createUser.json",
+    "versoes": [
+     "3.9.0"
+    ],
+    "versaoMaisRecente": "3.9.0",
+    "ocorrencias": 6,
+    "mudaEntreVersoes": false
+   },
+   "deleteUser": {
+    "arquivo": "ActiveDirectory/deleteUser.json",
+    "versoes": [
+     "3.9.0"
+    ],
+    "versaoMaisRecente": "3.9.0",
+    "ocorrencias": 7,
+    "mudaEntreVersoes": false
+   },
+   "disableUserAccount": {
+    "arquivo": "ActiveDirectory/disableUserAccount.json",
+    "versoes": [
+     "3.9.0"
+    ],
+    "versaoMaisRecente": "3.9.0",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   },
+   "disconnect": {
+    "arquivo": "ActiveDirectory/disconnect.json",
+    "versoes": [
+     "3.9.0"
+    ],
+    "versaoMaisRecente": "3.9.0",
+    "ocorrencias": 7,
+    "mudaEntreVersoes": false
+   },
+   "getAllUsersOfGroup": {
+    "arquivo": "ActiveDirectory/getAllUsersOfGroup.json",
+    "versoes": [
+     "3.9.0"
+    ],
+    "versaoMaisRecente": "3.9.0",
+    "ocorrencias": 19,
+    "mudaEntreVersoes": false
+   },
+   "getUserProperty": {
+    "arquivo": "ActiveDirectory/getUserProperty.json",
+    "versoes": [
+     "3.9.0"
+    ],
+    "versaoMaisRecente": "3.9.0",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "removeUsersFromGroup": {
+    "arquivo": "ActiveDirectory/removeUsersFromGroup.json",
+    "versoes": [
+     "3.9.0"
+    ],
+    "versaoMaisRecente": "3.9.0",
+    "ocorrencias": 14,
+    "mudaEntreVersoes": false
+   },
+   "runQuery": {
+    "arquivo": "ActiveDirectory/runQuery.json",
+    "versoes": [
+     "3.9.0"
+    ],
+    "versaoMaisRecente": "3.9.0",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   }
+  },
+  "Application": {
+   "runApp": {
+    "arquivo": "Application/runApp.json",
+    "versoes": [
+     "2.1.0-20200921-085720",
+     "2.1.0-20201112-223329",
+     "2.1.0-20210118-184957",
+     "2.1.0-20210227-025412",
+     "3.0.0-20210504-152755",
+     "3.1.0-20210722-143717",
+     "3.2.0-20211011-141616",
+     "3.4.0-20220118-133453",
+     "3.5.0-20220416-233350",
+     "3.6.1-20221014-042725",
+     "3.7.0-20221226-112745",
+     "3.8.0",
+     "3.9.0",
+     "3.11.0",
+     "3.11.2"
+    ],
+    "versaoMaisRecente": "3.11.2",
+    "ocorrencias": 643,
+    "mudaEntreVersoes": true
+   }
+  },
+  "Base64Conversion": {
+   "Base64Decode": {
+    "arquivo": "Base64Conversion/Base64Decode.json",
+    "versoes": [
+     "2.0.5-20201127-164329"
+    ],
+    "versaoMaisRecente": "2.0.5-20201127-164329",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "Base64Encode": {
+    "arquivo": "Base64Conversion/Base64Encode.json",
+    "versoes": [
+     "2.0.5-20201127-164329"
+    ],
+    "versaoMaisRecente": "2.0.5-20201127-164329",
+    "ocorrencias": 54,
+    "mudaEntreVersoes": false
+   }
+  },
+  "Boolean": {
+   "assign": {
+    "arquivo": "Boolean/assign.json",
+    "versoes": [
+     "2.1.0-20201014-042509",
+     "2.1.0-20201126-165109",
+     "2.1.0-20210118-184958",
+     "2.1.0-20210227-025413",
+     "2.1.0-20210504-152757",
+     "2.1.0-20210722-143718",
+     "2.2.0-20211011-141617",
+     "2.5.0-20220118-153154",
+     "2.6.4-20220919-050851",
+     "2.7.0-20230104-120816",
+     "2.9.0",
+     "2.11.0",
+     "2.12.0",
+     "2.13.2",
+     "2.13.3"
+    ],
+    "versaoMaisRecente": "2.13.3",
+    "ocorrencias": 3448,
+    "mudaEntreVersoes": true
+   },
+   "toString": {
+    "arquivo": "Boolean/toString.json",
+    "versoes": [
+     "2.1.0-20210118-184958",
+     "2.11.0"
+    ],
+    "versaoMaisRecente": "2.11.0",
+    "ocorrencias": 6,
+    "mudaEntreVersoes": false
+   }
+  },
+  "Browser": {
+   "CallJavaScript": {
+    "arquivo": "Browser/CallJavaScript.json",
+    "versoes": [
+     "4.4.4"
+    ],
+    "versaoMaisRecente": "4.4.4",
+    "ocorrencias": 1,
+    "mudaEntreVersoes": false
+   },
+   "Goback": {
+    "arquivo": "Browser/Goback.json",
+    "versoes": [
+     "3.11.0",
+     "4.4.4"
+    ],
+    "versaoMaisRecente": "4.4.4",
+    "ocorrencias": 3,
+    "mudaEntreVersoes": false
+   },
+   "RunJavaScript": {
+    "arquivo": "Browser/RunJavaScript.json",
+    "versoes": [
+     "4.4.1",
+     "4.4.4"
+    ],
+    "versaoMaisRecente": "4.4.4",
+    "ocorrencias": 43,
+    "mudaEntreVersoes": false
+   },
+   "close": {
+    "arquivo": "Browser/close.json",
+    "versoes": [
+     "2.3.0-20201211-222811",
+     "2.4.0-20210501-010310",
+     "3.0.0-20210505-201256",
+     "3.2.0-20211116-194358",
+     "3.5.1-20220527-172031",
+     "3.7.5-20221104-153650",
+     "3.8.4-20230118-065250",
+     "3.10.1",
+     "3.10.2",
+     "3.11.0",
+     "3.13.1",
+     "4.2.0",
+     "4.3.0",
+     "4.4.1",
+     "4.4.2",
+     "4.4.4"
+    ],
+    "versaoMaisRecente": "4.4.4",
+    "ocorrencias": 206,
+    "mudaEntreVersoes": true
+   },
+   "downloadFile": {
+    "arquivo": "Browser/downloadFile.json",
+    "versoes": [
+     "3.10.1",
+     "3.10.2",
+     "3.13.1"
+    ],
+    "versaoMaisRecente": "3.13.1",
+    "ocorrencias": 50,
+    "mudaEntreVersoes": false
+   },
+   "findbrokenLinks": {
+    "arquivo": "Browser/findbrokenLinks.json",
+    "versoes": [
+     "3.8.4-20230118-065250"
+    ],
+    "versaoMaisRecente": "3.8.4-20230118-065250",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "launchWebsite": {
+    "arquivo": "Browser/launchWebsite.json",
+    "versoes": [
+     "2.1.0-20200825-071008",
+     "2.2.0-20201002-123733"
+    ],
+    "versaoMaisRecente": "2.2.0-20201002-123733",
+    "ocorrencias": 17,
+    "mudaEntreVersoes": false
+   },
+   "openbrowser": {
+    "arquivo": "Browser/openbrowser.json",
+    "versoes": [
+     "2.3.0-20201211-222811",
+     "2.4.0-20210501-010310",
+     "3.0.0-20210505-201256",
+     "3.1.0-20210831-092657",
+     "3.2.0-20211116-194358",
+     "3.3.1-20220504-194358",
+     "3.4.4-20220429-102050",
+     "3.5.1-20220527-172031",
+     "3.6.1-20220802-062805",
+     "3.7.5-20221104-153650",
+     "3.8.4-20230118-065250",
+     "3.10.1",
+     "3.10.2",
+     "3.11.0",
+     "3.13.1",
+     "4.2.0",
+     "4.3.0",
+     "4.4.1",
+     "4.4.2",
+     "4.4.4"
+    ],
+    "versaoMaisRecente": "4.4.4",
+    "ocorrencias": 427,
+    "mudaEntreVersoes": true
+   }
+  },
+  "Clipboard": {
+   "assignFromClipboard": {
+    "arquivo": "Clipboard/assignFromClipboard.json",
+    "versoes": [
+     "3.0.0-20210504-152804",
+     "3.4.0-20220416-233509",
+     "3.8.0",
+     "3.9.1"
+    ],
+    "versaoMaisRecente": "3.9.1",
+    "ocorrencias": 10,
+    "mudaEntreVersoes": false
+   },
+   "assignToClipboard": {
+    "arquivo": "Clipboard/assignToClipboard.json",
+    "versoes": [
+     "2.1.0-20210227-025428",
+     "3.0.0-20210504-152804",
+     "3.1.0-20211011-141640",
+     "3.4.0-20220416-233509",
+     "3.8.0",
+     "3.9.1"
+    ],
+    "versaoMaisRecente": "3.9.1",
+    "ocorrencias": 22,
+    "mudaEntreVersoes": false
+   },
+   "clearClipboard": {
+    "arquivo": "Clipboard/clearClipboard.json",
+    "versoes": [
+     "2.1.0-20201126-165124",
+     "2.1.0-20210227-025428",
+     "3.0.0-20210504-152804",
+     "3.4.0-20220416-233509",
+     "3.8.0",
+     "3.9.1"
+    ],
+    "versaoMaisRecente": "3.9.1",
+    "ocorrencias": 66,
+    "mudaEntreVersoes": false
+   }
+  },
+  "Comment": {
+   "Comment": {
+    "arquivo": "Comment/Comment.json",
+    "versoes": [
+     "2.2.0-20201014-042520",
+     "2.3.0-20201126-165125",
+     "2.4.0-20210118-185007",
+     "2.5.0-20210227-025428",
+     "2.6.0-20210504-152804",
+     "2.7.0-20210722-143743",
+     "2.8.0-20211011-141641",
+     "2.10.0-20220118-153626",
+     "2.11.0-20220419-061753",
+     "2.12.0",
+     "2.13.2",
+     "2.14.0",
+     "2.16.0",
+     "2.17.0"
+    ],
+    "versaoMaisRecente": "2.17.0",
+    "ocorrencias": 25230,
+    "mudaEntreVersoes": true
+   }
+  },
+  "Credential": {
+   "assignToCV": {
+    "arquivo": "Credential/assignToCV.json",
+    "versoes": [
+     "1.6.0",
+     "1.7.1",
+     "1.8.0"
+    ],
+    "versaoMaisRecente": "1.8.0",
+    "ocorrencias": 16,
+    "mudaEntreVersoes": false
+   }
+  },
+  "CsvTxt": {
+   "CloseCsvTxt": {
+    "arquivo": "CsvTxt/CloseCsvTxt.json",
+    "versoes": [
+     "2.3.0-20210118-185008",
+     "2.4.0-20210227-025429",
+     "2.4.0-20210504-152806",
+     "2.5.0-20210722-143746",
+     "2.6.0-20211011-141644",
+     "2.8.0-20220118-153627",
+     "2.9.0-20220419-061754",
+     "2.10.2-20221025-092104",
+     "2.11.1-20221229-045349",
+     "2.12.0",
+     "2.13.0",
+     "2.15.1"
+    ],
+    "versaoMaisRecente": "2.15.1",
+    "ocorrencias": 129,
+    "mudaEntreVersoes": true
+   },
+   "OpenCSVTXT": {
+    "arquivo": "CsvTxt/OpenCSVTXT.json",
+    "versoes": [
+     "2.3.0-20200825-071131",
+     "2.3.0-20210118-185008",
+     "2.4.0-20210227-025429",
+     "2.4.0-20210504-152806",
+     "2.5.0-20210722-143746",
+     "2.6.0-20211011-141644",
+     "2.8.0-20220118-153627",
+     "2.9.0-20220419-061754",
+     "2.10.2-20221025-092104",
+     "2.11.1-20221229-045349",
+     "2.12.0",
+     "2.13.0",
+     "2.15.1"
+    ],
+    "versaoMaisRecente": "2.15.1",
+    "ocorrencias": 150,
+    "mudaEntreVersoes": true
+   },
+   "ReadFromCsvTxt": {
+    "arquivo": "CsvTxt/ReadFromCsvTxt.json",
+    "versoes": [
+     "2.3.0-20210118-185008",
+     "2.4.0-20210504-152806",
+     "2.5.0-20210722-143746",
+     "2.6.0-20211011-141644",
+     "2.8.0-20220118-153627",
+     "2.10.2-20221025-092104",
+     "2.11.1-20221229-045349",
+     "2.12.0",
+     "2.13.0",
+     "2.15.1"
+    ],
+    "versaoMaisRecente": "2.15.1",
+    "ocorrencias": 84,
+    "mudaEntreVersoes": true
+   }
+  },
+  "DLL": {
+   "Close": {
+    "arquivo": "DLL/Close.json",
+    "versoes": [
+     "3.4.0-20210118-185806",
+     "4.0.0-20210227-030019",
+     "5.0.0-20210426-170653",
+     "6.0.0-20210722-144734",
+     "6.1.0-20211011-142122",
+     "6.3.2-20220225-032329",
+     "6.5.0-20220502-073458",
+     "6.6.1-20220617-052638",
+     "6.7.1-20221027-124401",
+     "6.8.2-20230103-110720",
+     "6.9.0",
+     "6.10.2",
+     "6.11.0",
+     "6.12.1"
+    ],
+    "versaoMaisRecente": "6.12.1",
+    "ocorrencias": 467,
+    "mudaEntreVersoes": true
+   },
+   "Open": {
+    "arquivo": "DLL/Open.json",
+    "versoes": [
+     "3.4.0-20210118-185806",
+     "4.0.0-20210227-030019",
+     "5.0.0-20210426-170653",
+     "6.0.0-20210722-144734",
+     "6.1.0-20211011-142122",
+     "6.3.2-20220225-032329",
+     "6.5.0-20220502-073458",
+     "6.6.1-20220617-052638",
+     "6.7.1-20221027-124401",
+     "6.8.2-20230103-110720",
+     "6.9.0",
+     "6.10.2",
+     "6.11.0",
+     "6.12.1"
+    ],
+    "versaoMaisRecente": "6.12.1",
+    "ocorrencias": 471,
+    "mudaEntreVersoes": true
+   },
+   "RunCSharpDLL_V1": {
+    "arquivo": "DLL/RunCSharpDLL_V1.json",
+    "versoes": [
+     "3.4.0-20210118-185806",
+     "4.0.0-20210227-030019",
+     "5.0.0-20210426-170653",
+     "6.0.0-20210722-144734",
+     "6.1.0-20211011-142122",
+     "6.3.2-20220225-032329",
+     "6.5.0-20220502-073458",
+     "6.6.1-20220617-052638",
+     "6.7.1-20221027-124401",
+     "6.8.2-20230103-110720",
+     "6.9.0",
+     "6.10.2",
+     "6.11.0",
+     "6.12.1"
+    ],
+    "versaoMaisRecente": "6.12.1",
+    "ocorrencias": 827,
+    "mudaEntreVersoes": true
+   }
+  },
+  "DataTable": {
+   "assign": {
+    "arquivo": "DataTable/assign.json",
+    "versoes": [
+     "2.5.0-20201201-130615",
+     "2.7.0-20210227-030044",
+     "2.8.0-20210504-153459",
+     "4.5.1-20220509-073253",
+     "4.7.2-20230106-071425",
+     "4.8.0",
+     "4.10.0",
+     "4.11.0",
+     "4.12.1",
+     "4.15.2",
+     "4.17.0",
+     "4.18.0"
+    ],
+    "versaoMaisRecente": "4.18.0",
+    "ocorrencias": 41,
+    "mudaEntreVersoes": false
+   },
+   "changeColumnType": {
+    "arquivo": "DataTable/changeColumnType.json",
+    "versoes": [
+     "4.0.0-20211011-142205",
+     "4.5.1-20220509-073253",
+     "4.10.0",
+     "4.12.1"
+    ],
+    "versaoMaisRecente": "4.12.1",
+    "ocorrencias": 17,
+    "mudaEntreVersoes": true
+   },
+   "clearContent": {
+    "arquivo": "DataTable/clearContent.json",
+    "versoes": [
+     "2.5.0-20201201-130615",
+     "2.7.0-20210227-030044",
+     "2.8.0-20210504-153459",
+     "4.0.0-20211011-142205",
+     "4.5.1-20220509-073253",
+     "4.6.0-20220920-155212",
+     "4.7.2-20230106-071425",
+     "4.8.0",
+     "4.10.0",
+     "4.11.0",
+     "4.12.1",
+     "4.14.0",
+     "4.15.2",
+     "4.17.0",
+     "4.18.0",
+     "4.18.1"
+    ],
+    "versaoMaisRecente": "4.18.1",
+    "ocorrencias": 140,
+    "mudaEntreVersoes": false
+   },
+   "deleteColumn": {
+    "arquivo": "DataTable/deleteColumn.json",
+    "versoes": [
+     "4.0.0-20211011-142205",
+     "4.5.1-20220509-073253",
+     "4.8.0",
+     "4.11.0",
+     "4.12.1",
+     "4.14.0",
+     "4.15.2"
+    ],
+    "versaoMaisRecente": "4.15.2",
+    "ocorrencias": 101,
+    "mudaEntreVersoes": true
+   },
+   "deleteRow": {
+    "arquivo": "DataTable/deleteRow.json",
+    "versoes": [
+     "2.7.0-20210227-030044",
+     "2.8.0-20210504-153459",
+     "4.0.0-20211011-142205",
+     "4.5.1-20220509-073253",
+     "4.6.0-20220920-155212",
+     "4.7.2-20230106-071425",
+     "4.8.0",
+     "4.10.0",
+     "4.11.0",
+     "4.12.1",
+     "4.14.0",
+     "4.15.2",
+     "4.18.0"
+    ],
+    "versaoMaisRecente": "4.18.0",
+    "ocorrencias": 194,
+    "mudaEntreVersoes": false
+   },
+   "getNumberOfColumns": {
+    "arquivo": "DataTable/getNumberOfColumns.json",
+    "versoes": [
+     "2.8.0-20210504-153459",
+     "4.0.0-20211011-142205",
+     "4.5.1-20220509-073253",
+     "4.6.0-20220920-155212",
+     "4.8.0",
+     "4.10.0",
+     "4.12.1",
+     "4.14.0",
+     "4.15.2",
+     "4.18.0"
+    ],
+    "versaoMaisRecente": "4.18.0",
+    "ocorrencias": 44,
+    "mudaEntreVersoes": false
+   },
+   "getNumberOfRows": {
+    "arquivo": "DataTable/getNumberOfRows.json",
+    "versoes": [
+     "2.3.0-20201030-143334",
+     "2.5.0-20201201-130615",
+     "2.6.0-20210118-185831",
+     "2.7.0-20210227-030044",
+     "2.8.0-20210504-153459",
+     "3.0.0-20210722-144817",
+     "4.0.0-20211011-142205",
+     "4.3.0-20220118-154751",
+     "4.5.1-20220509-073253",
+     "4.6.0-20220920-155212",
+     "4.7.2-20230106-071425",
+     "4.8.0",
+     "4.10.0",
+     "4.11.0",
+     "4.12.1",
+     "4.14.0",
+     "4.15.2",
+     "4.18.0"
+    ],
+    "versaoMaisRecente": "4.18.0",
+    "ocorrencias": 220,
+    "mudaEntreVersoes": true
+   },
+   "insertColumn": {
+    "arquivo": "DataTable/insertColumn.json",
+    "versoes": [
+     "2.5.0-20201201-130615",
+     "2.8.0-20210504-153459",
+     "4.5.1-20220509-073253",
+     "4.8.0",
+     "4.11.0",
+     "4.14.0",
+     "4.15.2",
+     "4.18.0"
+    ],
+    "versaoMaisRecente": "4.18.0",
+    "ocorrencias": 35,
+    "mudaEntreVersoes": true
+   },
+   "insertRow": {
+    "arquivo": "DataTable/insertRow.json",
+    "versoes": [
+     "2.7.0-20210227-030044",
+     "2.8.0-20210504-153459",
+     "3.0.0-20210722-144817",
+     "4.0.0-20211011-142205",
+     "4.3.0-20220118-154751",
+     "4.5.1-20220509-073253",
+     "4.6.0-20220920-155212",
+     "4.7.2-20230106-071425",
+     "4.8.0",
+     "4.10.0",
+     "4.11.0",
+     "4.12.1",
+     "4.14.0",
+     "4.15.2",
+     "4.17.0",
+     "4.18.0"
+    ],
+    "versaoMaisRecente": "4.18.0",
+    "ocorrencias": 280,
+    "mudaEntreVersoes": true
+   },
+   "join": {
+    "arquivo": "DataTable/join.json",
+    "versoes": [
+     "4.7.2-20230106-071425"
+    ],
+    "versaoMaisRecente": "4.7.2-20230106-071425",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   },
+   "merge": {
+    "arquivo": "DataTable/merge.json",
+    "versoes": [
+     "4.6.0-20220920-155212",
+     "4.7.2-20230106-071425",
+     "4.8.0",
+     "4.10.0",
+     "4.11.0",
+     "4.12.1",
+     "4.14.0",
+     "4.15.2"
+    ],
+    "versaoMaisRecente": "4.15.2",
+    "ocorrencias": 25,
+    "mudaEntreVersoes": false
+   },
+   "removeDuplicateRows": {
+    "arquivo": "DataTable/removeDuplicateRows.json",
+    "versoes": [
+     "2.3.0-20201030-143334",
+     "2.8.0-20210504-153459",
+     "4.0.0-20211011-142205",
+     "4.5.1-20220509-073253",
+     "4.6.0-20220920-155212",
+     "4.7.2-20230106-071425",
+     "4.8.0",
+     "4.10.0",
+     "4.11.0",
+     "4.12.1",
+     "4.14.0",
+     "4.15.2",
+     "4.18.0"
+    ],
+    "versaoMaisRecente": "4.18.0",
+    "ocorrencias": 104,
+    "mudaEntreVersoes": false
+   },
+   "searchForAValue": {
+    "arquivo": "DataTable/searchForAValue.json",
+    "versoes": [
+     "2.6.0-20210118-185831",
+     "2.7.0-20210227-030044",
+     "2.8.0-20210504-153459",
+     "3.0.0-20210722-144817",
+     "4.8.0",
+     "4.10.0",
+     "4.12.1",
+     "4.15.2",
+     "4.18.0"
+    ],
+    "versaoMaisRecente": "4.18.0",
+    "ocorrencias": 48,
+    "mudaEntreVersoes": false
+   },
+   "setCellValue": {
+    "arquivo": "DataTable/setCellValue.json",
+    "versoes": [
+     "2.5.0-20201201-130615",
+     "2.6.0-20210118-185831",
+     "2.7.0-20210227-030044",
+     "2.8.0-20210504-153459",
+     "3.0.0-20210722-144817",
+     "4.0.0-20211011-142205",
+     "4.5.1-20220509-073253",
+     "4.6.0-20220920-155212",
+     "4.7.2-20230106-071425",
+     "4.8.0",
+     "4.10.0",
+     "4.11.0",
+     "4.12.1",
+     "4.14.0",
+     "4.15.2",
+     "4.18.0"
+    ],
+    "versaoMaisRecente": "4.18.0",
+    "ocorrencias": 3153,
+    "mudaEntreVersoes": true
+   },
+   "sort": {
+    "arquivo": "DataTable/sort.json",
+    "versoes": [
+     "2.7.0-20210227-030044",
+     "4.0.0-20211011-142205",
+     "4.5.1-20220509-073253",
+     "4.7.2-20230106-071425",
+     "4.8.0",
+     "4.10.0",
+     "4.11.0",
+     "4.12.1",
+     "4.18.0"
+    ],
+    "versaoMaisRecente": "4.18.0",
+    "ocorrencias": 129,
+    "mudaEntreVersoes": true
+   },
+   "writeToFile": {
+    "arquivo": "DataTable/writeToFile.json",
+    "versoes": [
+     "2.6.0-20210118-185831",
+     "2.7.0-20210227-030044",
+     "2.8.0-20210504-153459",
+     "4.5.1-20220509-073253",
+     "4.6.0-20220920-155212",
+     "4.7.2-20230106-071425",
+     "4.8.0",
+     "4.10.0",
+     "4.11.0",
+     "4.12.1",
+     "4.14.0",
+     "4.15.2",
+     "4.18.0",
+     "4.18.1"
+    ],
+    "versaoMaisRecente": "4.18.1",
+    "ocorrencias": 73,
+    "mudaEntreVersoes": true
+   }
+  },
+  "Database": {
+   "begin": {
+    "arquivo": "Database/begin.json",
+    "versoes": [
+     "4.2.1-20211114-020840",
+     "5.2.1"
+    ],
+    "versaoMaisRecente": "5.2.1",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   },
+   "commit": {
+    "arquivo": "Database/commit.json",
+    "versoes": [
+     "4.2.1-20211114-020840",
+     "5.2.1"
+    ],
+    "versaoMaisRecente": "5.2.1",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   },
+   "connect": {
+    "arquivo": "Database/connect.json",
+    "versoes": [
+     "2.1.0-20200913-060112",
+     "2.2.0-20201112-223343",
+     "2.4.0-20210124-164040",
+     "3.1.1-20210526-115136",
+     "4.1.1-20210821-042230",
+     "4.2.1-20211114-020840",
+     "4.5.1-20220206-024539",
+     "4.8.0-20220504-130202",
+     "4.9.3-20220804-174704",
+     "4.10.4-20221108-170042",
+     "4.10.5-20221119-112148",
+     "4.11.3-20230104-151847",
+     "4.12.2",
+     "5.1.0",
+     "5.2.1",
+     "5.3.0",
+     "5.4.0",
+     "5.5.2",
+     "5.5.3",
+     "5.6.1",
+     "5.6.3",
+     "5.6.5",
+     "5.6.6"
+    ],
+    "versaoMaisRecente": "5.6.6",
+    "ocorrencias": 609,
+    "mudaEntreVersoes": true
+   },
+   "disconnect": {
+    "arquivo": "Database/disconnect.json",
+    "versoes": [
+     "2.2.0-20201112-223343",
+     "2.4.0-20210124-164040",
+     "3.1.1-20210526-115136",
+     "4.1.1-20210821-042230",
+     "4.2.1-20211114-020840",
+     "4.5.1-20220206-024539",
+     "4.8.0-20220504-130202",
+     "4.9.3-20220804-174704",
+     "4.10.4-20221108-170042",
+     "4.10.5-20221119-112148",
+     "4.11.3-20230104-151847",
+     "4.12.2",
+     "5.1.0",
+     "5.2.1",
+     "5.3.0",
+     "5.4.0",
+     "5.5.2",
+     "5.5.3",
+     "5.6.1",
+     "5.6.3",
+     "5.6.5",
+     "5.6.6"
+    ],
+    "versaoMaisRecente": "5.6.6",
+    "ocorrencias": 551,
+    "mudaEntreVersoes": true
+   },
+   "exportToDataTable": {
+    "arquivo": "Database/exportToDataTable.json",
+    "versoes": [
+     "2.2.0-20201112-223343",
+     "2.4.0-20210124-164040",
+     "3.1.1-20210526-115136",
+     "4.1.1-20210821-042230",
+     "4.2.1-20211114-020840",
+     "4.5.1-20220206-024539",
+     "4.8.0-20220504-130202",
+     "4.9.3-20220804-174704",
+     "4.10.4-20221108-170042",
+     "4.10.5-20221119-112148",
+     "4.11.3-20230104-151847",
+     "4.12.2",
+     "5.1.0",
+     "5.2.1",
+     "5.3.0",
+     "5.4.0",
+     "5.5.2",
+     "5.5.3",
+     "5.6.1",
+     "5.6.3",
+     "5.6.5",
+     "5.6.6"
+    ],
+    "versaoMaisRecente": "5.6.6",
+    "ocorrencias": 672,
+    "mudaEntreVersoes": true
+   },
+   "insertUpdateDelete": {
+    "arquivo": "Database/insertUpdateDelete.json",
+    "versoes": [
+     "2.4.0-20210124-164040",
+     "3.1.1-20210526-115136",
+     "4.1.1-20210821-042230",
+     "4.2.1-20211114-020840",
+     "4.8.0-20220504-130202",
+     "4.10.5-20221119-112148",
+     "4.11.3-20230104-151847",
+     "4.12.2",
+     "5.1.0",
+     "5.2.1",
+     "5.3.0",
+     "5.4.0",
+     "5.5.2",
+     "5.5.3",
+     "5.6.1",
+     "5.6.3",
+     "5.6.6"
+    ],
+    "versaoMaisRecente": "5.6.6",
+    "ocorrencias": 629,
+    "mudaEntreVersoes": true
+   },
+   "sqlQuery": {
+    "arquivo": "Database/sqlQuery.json",
+    "versoes": [
+     "2.1.0-20200913-060112",
+     "2.2.0-20201112-223343",
+     "3.1.1-20210526-115136",
+     "4.2.1-20211114-020840",
+     "4.10.5-20221119-112148",
+     "5.1.0",
+     "5.2.1",
+     "5.3.0",
+     "5.4.0",
+     "5.5.2",
+     "5.5.3",
+     "5.6.1",
+     "5.6.3"
+    ],
+    "versaoMaisRecente": "5.6.3",
+    "ocorrencias": 244,
+    "mudaEntreVersoes": true
+   },
+   "store": {
+    "arquivo": "Database/store.json",
+    "versoes": [
+     "5.1.0"
+    ],
+    "versaoMaisRecente": "5.1.0",
+    "ocorrencias": 9,
+    "mudaEntreVersoes": false
+   }
+  },
+  "Datetime": {
+   "add": {
+    "arquivo": "Datetime/add.json",
+    "versoes": [
+     "2.2.0-20210118-185018",
+     "2.2.0-20210227-025439",
+     "2.2.0-20210504-152815",
+     "2.2.0-20210722-143808",
+     "2.8.8-20220628-071423",
+     "2.12.1",
+     "2.14.0",
+     "2.15.0",
+     "2.16.1"
+    ],
+    "versaoMaisRecente": "2.16.1",
+    "ocorrencias": 90,
+    "mudaEntreVersoes": true
+   },
+   "assign": {
+    "arquivo": "Datetime/assign.json",
+    "versoes": [
+     "2.2.0-20201126-165136",
+     "2.2.0-20210118-185018",
+     "2.2.0-20210227-025439",
+     "2.2.0-20210504-152815",
+     "2.2.0-20210722-143808",
+     "2.3.0-20211011-141659",
+     "2.7.0-20220118-153714",
+     "2.8.8-20220628-071423",
+     "2.10.3-20220919-051216",
+     "2.11.1-20230104-114826",
+     "2.12.1",
+     "2.14.0",
+     "2.15.0",
+     "2.16.1",
+     "2.17.3"
+    ],
+    "versaoMaisRecente": "2.17.3",
+    "ocorrencias": 399,
+    "mudaEntreVersoes": true
+   },
+   "differenceBetweenDates": {
+    "arquivo": "Datetime/differenceBetweenDates.json",
+    "versoes": [
+     "2.15.0",
+     "2.16.1",
+     "2.17.3"
+    ],
+    "versaoMaisRecente": "2.17.3",
+    "ocorrencias": 10,
+    "mudaEntreVersoes": false
+   },
+   "get": {
+    "arquivo": "Datetime/get.json",
+    "versoes": [
+     "2.16.1"
+    ],
+    "versaoMaisRecente": "2.16.1",
+    "ocorrencias": 14,
+    "mudaEntreVersoes": false
+   },
+   "isAfter": {
+    "arquivo": "Datetime/isAfter.json",
+    "versoes": [
+     "2.2.0-20210118-185018",
+     "2.2.0-20210227-025439",
+     "2.2.0-20210504-152815"
+    ],
+    "versaoMaisRecente": "2.2.0-20210504-152815",
+    "ocorrencias": 13,
+    "mudaEntreVersoes": false
+   },
+   "isBefore": {
+    "arquivo": "Datetime/isBefore.json",
+    "versoes": [
+     "2.16.1"
+    ],
+    "versaoMaisRecente": "2.16.1",
+    "ocorrencias": 1,
+    "mudaEntreVersoes": false
+   },
+   "subtract": {
+    "arquivo": "Datetime/subtract.json",
+    "versoes": [
+     "2.2.0-20210118-185018",
+     "2.2.0-20210504-152815",
+     "2.2.0-20210722-143808",
+     "2.7.0-20220118-153714",
+     "2.8.8-20220628-071423",
+     "2.10.3-20220919-051216",
+     "2.11.1-20230104-114826",
+     "2.12.1",
+     "2.14.0",
+     "2.15.0",
+     "2.16.1",
+     "2.17.3"
+    ],
+    "versaoMaisRecente": "2.17.3",
+    "ocorrencias": 92,
+    "mudaEntreVersoes": true
+   },
+   "toString": {
+    "arquivo": "Datetime/toString.json",
+    "versoes": [
+     "2.2.0-20201014-042531",
+     "2.2.0-20201126-165136",
+     "2.2.0-20210118-185018",
+     "2.2.0-20210227-025439",
+     "2.2.0-20210504-152815",
+     "2.2.0-20210722-143808",
+     "2.3.0-20211011-141659",
+     "2.7.0-20220118-153714",
+     "2.8.8-20220628-071423",
+     "2.10.3-20220919-051216",
+     "2.11.1-20230104-114826",
+     "2.12.1",
+     "2.14.0",
+     "2.15.0",
+     "2.16.1",
+     "2.17.3"
+    ],
+    "versaoMaisRecente": "2.17.3",
+    "ocorrencias": 7779,
+    "mudaEntreVersoes": true
+   }
+  },
+  "Delay": {
+   "delay": {
+    "arquivo": "Delay/delay.json",
+    "versoes": [
+     "2.2.0-20200831-031026",
+     "2.2.0-20201014-042532",
+     "2.2.0-20201126-165137",
+     "2.2.0-20210118-185019",
+     "2.2.0-20210227-025440",
+     "3.0.0-20210504-152816",
+     "3.1.0-20210722-143809",
+     "3.2.0-20211011-141700",
+     "3.4.0-20220118-133635",
+     "3.5.0-20220416-233521",
+     "3.6.0-20220926-132853",
+     "3.7.0-20230104-151127",
+     "3.8.0",
+     "3.9.1",
+     "3.10.0"
+    ],
+    "versaoMaisRecente": "3.10.0",
+    "ocorrencias": 19142,
+    "mudaEntreVersoes": true
+   }
+  },
+  "Dictionary": {
+   "assign": {
+    "arquivo": "Dictionary/assign.json",
+    "versoes": [
+     "3.2.0-20201126-165138",
+     "3.2.0-20210118-185020",
+     "3.3.0-20210227-025441",
+     "3.3.0-20210504-152817",
+     "3.3.0-20210722-143810",
+     "3.4.0-20211011-141701",
+     "3.7.0-20220118-153717",
+     "3.8.0-20220505-214608",
+     "3.10.0-20220929-153817",
+     "3.11.1-20230104-114813",
+     "3.12.0",
+     "3.14.0",
+     "3.15.0",
+     "3.16.2"
+    ],
+    "versaoMaisRecente": "3.16.2",
+    "ocorrencias": 383,
+    "mudaEntreVersoes": false
+   },
+   "get": {
+    "arquivo": "Dictionary/get.json",
+    "versoes": [
+     "3.2.0-20210118-185020",
+     "3.3.0-20210227-025441",
+     "3.3.0-20210504-152817",
+     "3.3.0-20210722-143810",
+     "3.8.0-20220505-214608",
+     "3.12.0",
+     "3.14.0",
+     "3.15.0",
+     "3.16.2"
+    ],
+    "versaoMaisRecente": "3.16.2",
+    "ocorrencias": 370,
+    "mudaEntreVersoes": true
+   },
+   "put": {
+    "arquivo": "Dictionary/put.json",
+    "versoes": [
+     "3.2.0-20201014-042532",
+     "3.2.0-20201126-165138",
+     "3.2.0-20210118-185020",
+     "3.3.0-20210227-025441",
+     "3.3.0-20210504-152817",
+     "3.3.0-20210722-143810",
+     "3.4.0-20211011-141701",
+     "3.7.0-20220118-153717",
+     "3.8.0-20220505-214608",
+     "3.10.0-20220929-153817",
+     "3.11.1-20230104-114813",
+     "3.12.0",
+     "3.14.0",
+     "3.15.0",
+     "3.16.2"
+    ],
+    "versaoMaisRecente": "3.16.2",
+    "ocorrencias": 956,
+    "mudaEntreVersoes": true
+   },
+   "remove": {
+    "arquivo": "Dictionary/remove.json",
+    "versoes": [
+     "3.4.0-20211011-141701",
+     "3.7.0-20220118-153717"
+    ],
+    "versaoMaisRecente": "3.7.0-20220118-153717",
+    "ocorrencias": 6,
+    "mudaEntreVersoes": false
+   },
+   "size": {
+    "arquivo": "Dictionary/size.json",
+    "versoes": [
+     "3.2.0-20210118-185020"
+    ],
+    "versaoMaisRecente": "3.2.0-20210118-185020",
+    "ocorrencias": 1,
+    "mudaEntreVersoes": false
+   }
+  },
+  "Document-Extraction": {
+   "DownloadCommand": {
+    "arquivo": "Document-Extraction/DownloadCommand.json",
+    "versoes": [
+     "3.34.7"
+    ],
+    "versaoMaisRecente": "3.34.7",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "ExtractionCommand": {
+    "arquivo": "Document-Extraction/ExtractionCommand.json",
+    "versoes": [
+     "3.34.7"
+    ],
+    "versaoMaisRecente": "3.34.7",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   }
+  },
+  "Email": {
+   "ForwardEmailV2": {
+    "arquivo": "Email/ForwardEmailV2.json",
+    "versoes": [
+     "3.13.1-20220713-173156",
+     "3.17.6",
+     "3.31.0",
+     "3.33.8"
+    ],
+    "versaoMaisRecente": "3.33.8",
+    "ocorrencias": 13,
+    "mudaEntreVersoes": true
+   },
+   "ReplyAllEmail": {
+    "arquivo": "Email/ReplyAllEmail.json",
+    "versoes": [
+     "3.17.6",
+     "3.18.2",
+     "3.21.1",
+     "3.22.1"
+    ],
+    "versaoMaisRecente": "3.22.1",
+    "ocorrencias": 14,
+    "mudaEntreVersoes": true
+   },
+   "ReplyEmail": {
+    "arquivo": "Email/ReplyEmail.json",
+    "versoes": [
+     "3.6.0-20210504-084515",
+     "3.10.1-20220206-024553"
+    ],
+    "versaoMaisRecente": "3.10.1-20220206-024553",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": true
+   },
+   "ReplyEmailV2": {
+    "arquivo": "Email/ReplyEmailV2.json",
+    "versoes": [
+     "3.15.2-20221006-075826",
+     "3.18.2",
+     "3.21.1",
+     "3.22.1",
+     "3.24.2",
+     "3.27.2",
+     "3.28.0"
+    ],
+    "versaoMaisRecente": "3.28.0",
+    "ocorrencias": 28,
+    "mudaEntreVersoes": false
+   },
+   "SaveEmailV2": {
+    "arquivo": "Email/SaveEmailV2.json",
+    "versoes": [
+     "3.15.2-20221006-075826",
+     "3.18.2",
+     "3.21.1",
+     "3.22.1",
+     "3.29.0",
+     "3.33.8"
+    ],
+    "versaoMaisRecente": "3.33.8",
+    "ocorrencias": 30,
+    "mudaEntreVersoes": true
+   },
+   "SendMailV2": {
+    "arquivo": "Email/SendMailV2.json",
+    "versoes": [
+     "3.12.3-20220516-114854",
+     "3.13.1-20220713-173156",
+     "3.14.3-20220923-220748",
+     "3.15.2-20221006-075826",
+     "3.16.2-20230106-082520",
+     "3.17.6",
+     "3.18.2",
+     "3.19.2",
+     "3.21.1",
+     "3.22.1",
+     "3.23.2",
+     "3.24.2",
+     "3.27.2",
+     "3.28.0",
+     "3.29.0",
+     "3.31.0",
+     "3.31.1",
+     "3.33.1",
+     "3.33.5",
+     "3.33.7",
+     "3.33.8"
+    ],
+    "versaoMaisRecente": "3.33.8",
+    "ocorrencias": 2489,
+    "mudaEntreVersoes": true
+   },
+   "changeStatus": {
+    "arquivo": "Email/changeStatus.json",
+    "versoes": [
+     "3.2.0-20201120-062604",
+     "3.3.0-20210109-150633",
+     "3.6.0-20210504-084515",
+     "3.8.0-20211122-062547",
+     "3.10.1-20220206-024553",
+     "3.10.2-20220406-191511",
+     "3.14.3-20220923-220748",
+     "3.19.2",
+     "3.24.2",
+     "3.28.0",
+     "3.29.0",
+     "3.31.0"
+    ],
+    "versaoMaisRecente": "3.31.0",
+    "ocorrencias": 67,
+    "mudaEntreVersoes": true
+   },
+   "checkFolder": {
+    "arquivo": "Email/checkFolder.json",
+    "versoes": [
+     "3.3.0-20210109-150633",
+     "3.7.1-20210831-091101",
+     "3.8.0-20211122-062547",
+     "3.10.2-20220406-191511",
+     "3.13.1-20220713-173156",
+     "3.17.6",
+     "3.23.2"
+    ],
+    "versaoMaisRecente": "3.23.2",
+    "ocorrencias": 14,
+    "mudaEntreVersoes": true
+   },
+   "closeEmail": {
+    "arquivo": "Email/closeEmail.json",
+    "versoes": [
+     "3.2.0-20201120-062604",
+     "3.3.0-20210109-150633",
+     "3.4.0-20210316-122358",
+     "3.6.0-20210504-084515",
+     "3.7.1-20210831-091101",
+     "3.8.0-20211122-062547",
+     "3.10.1-20220206-024553",
+     "3.10.2-20220406-191511",
+     "3.13.1-20220713-173156",
+     "3.14.3-20220923-220748",
+     "3.15.2-20221006-075826",
+     "3.16.2-20230106-082520",
+     "3.17.6",
+     "3.18.2",
+     "3.19.2",
+     "3.21.1",
+     "3.22.1",
+     "3.23.2",
+     "3.24.2",
+     "3.28.0",
+     "3.29.0",
+     "3.31.0",
+     "3.31.1",
+     "3.33.5",
+     "3.33.8"
+    ],
+    "versaoMaisRecente": "3.33.8",
+    "ocorrencias": 160,
+    "mudaEntreVersoes": true
+   },
+   "deleteMessage": {
+    "arquivo": "Email/deleteMessage.json",
+    "versoes": [
+     "3.22.1"
+    ],
+    "versaoMaisRecente": "3.22.1",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "emailConnect": {
+    "arquivo": "Email/emailConnect.json",
+    "versoes": [
+     "3.1.0-20201104-062204",
+     "3.2.0-20201120-062604",
+     "3.3.0-20210109-150633",
+     "3.4.0-20210316-122358",
+     "3.6.0-20210504-084515",
+     "3.7.1-20210831-091101",
+     "3.8.0-20211122-062547",
+     "3.10.1-20220206-024553",
+     "3.10.2-20220406-191511",
+     "3.13.1-20220713-173156",
+     "3.14.3-20220923-220748",
+     "3.15.2-20221006-075826",
+     "3.16.2-20230106-082520",
+     "3.17.6",
+     "3.18.2",
+     "3.19.2",
+     "3.21.1",
+     "3.22.1",
+     "3.23.2",
+     "3.24.2",
+     "3.27.2",
+     "3.28.0",
+     "3.29.0",
+     "3.31.0",
+     "3.31.1",
+     "3.33.5",
+     "3.33.8"
+    ],
+    "versaoMaisRecente": "3.33.8",
+    "ocorrencias": 210,
+    "mudaEntreVersoes": true
+   },
+   "move": {
+    "arquivo": "Email/move.json",
+    "versoes": [
+     "3.13.1-20220713-173156",
+     "3.14.3-20220923-220748",
+     "3.15.2-20221006-075826",
+     "3.16.2-20230106-082520",
+     "3.17.6",
+     "3.18.2",
+     "3.21.1",
+     "3.22.1",
+     "3.23.2",
+     "3.24.2",
+     "3.27.2",
+     "3.28.0",
+     "3.29.0",
+     "3.31.0",
+     "3.31.1",
+     "3.33.5",
+     "3.33.8"
+    ],
+    "versaoMaisRecente": "3.33.8",
+    "ocorrencias": 111,
+    "mudaEntreVersoes": true
+   },
+   "moveEmail": {
+    "arquivo": "Email/moveEmail.json",
+    "versoes": [
+     "3.6.0-20210504-084515",
+     "3.7.1-20210831-091101",
+     "3.8.0-20211122-062547",
+     "3.10.1-20220206-024553",
+     "3.10.2-20220406-191511",
+     "3.13.1-20220713-173156",
+     "3.14.3-20220923-220748",
+     "3.15.2-20221006-075826",
+     "3.17.6",
+     "3.18.2",
+     "3.21.1",
+     "3.23.2",
+     "3.33.5"
+    ],
+    "versaoMaisRecente": "3.33.5",
+    "ocorrencias": 24,
+    "mudaEntreVersoes": true
+   },
+   "saveAllAtatchments": {
+    "arquivo": "Email/saveAllAtatchments.json",
+    "versoes": [
+     "3.33.5"
+    ],
+    "versaoMaisRecente": "3.33.5",
+    "ocorrencias": 1,
+    "mudaEntreVersoes": false
+   },
+   "saveAttachment": {
+    "arquivo": "Email/saveAttachment.json",
+    "versoes": [
+     "3.2.0-20201120-062604",
+     "3.3.0-20210109-150633",
+     "3.6.0-20210504-084515",
+     "3.8.0-20211122-062547",
+     "3.10.1-20220206-024553",
+     "3.10.2-20220406-191511",
+     "3.13.1-20220713-173156",
+     "3.15.2-20221006-075826",
+     "3.16.2-20230106-082520",
+     "3.17.6",
+     "3.18.2",
+     "3.21.1",
+     "3.22.1",
+     "3.23.2",
+     "3.24.2",
+     "3.27.2",
+     "3.28.0",
+     "3.31.0",
+     "3.31.1",
+     "3.33.5",
+     "3.33.8"
+    ],
+    "versaoMaisRecente": "3.33.8",
+    "ocorrencias": 64,
+    "mudaEntreVersoes": false
+   },
+   "saveEmail": {
+    "arquivo": "Email/saveEmail.json",
+    "versoes": [
+     "3.2.0-20201120-062604",
+     "3.3.0-20210109-150633",
+     "3.8.0-20211122-062547",
+     "3.10.1-20220206-024553",
+     "3.10.2-20220406-191511",
+     "3.13.1-20220713-173156",
+     "3.15.2-20221006-075826"
+    ],
+    "versaoMaisRecente": "3.15.2-20221006-075826",
+    "ocorrencias": 36,
+    "mudaEntreVersoes": true
+   },
+   "sendMail": {
+    "arquivo": "Email/sendMail.json",
+    "versoes": [
+     "3.1.0-20201104-062204",
+     "3.2.0-20201120-062604",
+     "3.3.0-20210109-150633",
+     "3.4.0-20210316-122358",
+     "3.6.0-20210504-084515",
+     "3.7.1-20210831-091101",
+     "3.8.0-20211122-062547",
+     "3.10.1-20220206-024553",
+     "3.10.2-20220406-191511",
+     "3.12.3-20220516-114854",
+     "3.14.3-20220923-220748",
+     "3.15.2-20221006-075826",
+     "3.21.1",
+     "3.22.1",
+     "3.23.2",
+     "3.28.0",
+     "3.29.0"
+    ],
+    "versaoMaisRecente": "3.29.0",
+    "ocorrencias": 324,
+    "mudaEntreVersoes": true
+   }
+  },
+  "ErrorHandler": {
+   "throw": {
+    "arquivo": "ErrorHandler/throw.json",
+    "versoes": [
+     "2.2.0-20201014-042541",
+     "2.3.0-20201126-165148",
+     "2.4.0-20210118-185029",
+     "2.5.0-20210227-025450",
+     "2.6.0-20210504-152835",
+     "2.7.0-20210722-143834",
+     "2.8.0-20211011-141720",
+     "2.9.0-20220127-062650",
+     "2.10.0-20220929-040735",
+     "2.11.2-20230106-100001",
+     "2.11.3-20230316-162433",
+     "2.12.1-20231117-175338",
+     "2.13.0-20241115-120032"
+    ],
+    "versaoMaisRecente": "2.13.0-20241115-120032",
+    "ocorrencias": 3393,
+    "mudaEntreVersoes": true
+   },
+   "try": {
+    "arquivo": "ErrorHandler/try.json",
+    "versoes": [
+     "2.1.0-20200831-031055",
+     "2.2.0-20201014-042541",
+     "2.3.0-20201126-165148",
+     "2.4.0-20210118-185029",
+     "2.5.0-20210227-025450",
+     "2.6.0-20210504-152835",
+     "2.7.0-20210722-143834",
+     "2.8.0-20211011-141720",
+     "2.9.0-20220127-062650",
+     "2.10.0-20220929-040735",
+     "2.11.2-20230106-100001",
+     "2.11.3-20230316-162433",
+     "2.12.1-20231117-175338",
+     "2.13.0-20241115-120032"
+    ],
+    "versaoMaisRecente": "2.13.0-20241115-120032",
+    "ocorrencias": 5449,
+    "mudaEntreVersoes": false
+   }
+  },
+  "Excel": {
+   "ActivateSheet": {
+    "arquivo": "Excel/ActivateSheet.json",
+    "versoes": [
+     "6.18.1",
+     "6.20.0",
+     "6.23.15"
+    ],
+    "versaoMaisRecente": "6.23.15",
+    "ocorrencias": 45,
+    "mudaEntreVersoes": true
+   },
+   "CloseSpreadsheet": {
+    "arquivo": "Excel/CloseSpreadsheet.json",
+    "versoes": [
+     "2.4.0-20201126-165604",
+     "2.4.0-20210118-185451",
+     "2.8.0-20210504-153127",
+     "2.9.0-20210722-144618",
+     "2.10.0-20211011-142046",
+     "2.13.0-20220120-063927",
+     "2.15.0-20220416-234320",
+     "6.10.3-20220630-102036",
+     "6.11.0-20220919-135307",
+     "6.15.0",
+     "6.18.1",
+     "6.20.0",
+     "6.23.0",
+     "6.23.8",
+     "6.23.15"
+    ],
+    "versaoMaisRecente": "6.23.15",
+    "ocorrencias": 135,
+    "mudaEntreVersoes": false
+   },
+   "DeleteCells": {
+    "arquivo": "Excel/DeleteCells.json",
+    "versoes": [
+     "6.20.0",
+     "6.23.0",
+     "6.23.8"
+    ],
+    "versaoMaisRecente": "6.23.8",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   },
+   "GetMultipleCells": {
+    "arquivo": "Excel/GetMultipleCells.json",
+    "versoes": [
+     "2.4.0-20201126-165604",
+     "2.8.0-20210504-153127",
+     "6.10.3-20220630-102036",
+     "6.11.0-20220919-135307",
+     "6.15.0",
+     "6.18.1",
+     "6.20.0",
+     "6.23.8",
+     "6.23.15"
+    ],
+    "versaoMaisRecente": "6.23.15",
+    "ocorrencias": 71,
+    "mudaEntreVersoes": true
+   },
+   "GetSingleCell": {
+    "arquivo": "Excel/GetSingleCell.json",
+    "versoes": [
+     "2.4.0-20201126-165604",
+     "2.4.0-20210118-185451",
+     "2.13.0-20220120-063927",
+     "2.15.0-20220416-234320",
+     "6.20.0",
+     "6.23.0",
+     "6.23.8"
+    ],
+    "versaoMaisRecente": "6.23.8",
+    "ocorrencias": 134,
+    "mudaEntreVersoes": true
+   },
+   "GoToCell": {
+    "arquivo": "Excel/GoToCell.json",
+    "versoes": [
+     "2.8.0-20210504-153127",
+     "6.10.3-20220630-102036",
+     "6.23.8"
+    ],
+    "versaoMaisRecente": "6.23.8",
+    "ocorrencias": 8,
+    "mudaEntreVersoes": true
+   },
+   "OpenSpreadsheet": {
+    "arquivo": "Excel/OpenSpreadsheet.json",
+    "versoes": [
+     "2.4.0-20201126-165604",
+     "2.4.0-20210118-185451",
+     "2.8.0-20210504-153127",
+     "2.9.0-20210722-144618",
+     "2.10.0-20211011-142046",
+     "2.13.0-20220120-063927",
+     "2.15.0-20220416-234320",
+     "6.10.3-20220630-102036",
+     "6.11.0-20220919-135307",
+     "6.15.0",
+     "6.18.1",
+     "6.20.0",
+     "6.23.0",
+     "6.23.8",
+     "6.23.15"
+    ],
+    "versaoMaisRecente": "6.23.15",
+    "ocorrencias": 164,
+    "mudaEntreVersoes": true
+   },
+   "Replace": {
+    "arquivo": "Excel/Replace.json",
+    "versoes": [
+     "6.23.0"
+    ],
+    "versaoMaisRecente": "6.23.0",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   },
+   "SaveSpreadSheet": {
+    "arquivo": "Excel/SaveSpreadSheet.json",
+    "versoes": [
+     "2.8.0-20210504-153127",
+     "2.13.0-20220120-063927",
+     "2.15.0-20220416-234320",
+     "6.10.3-20220630-102036",
+     "6.15.0",
+     "6.18.1",
+     "6.20.0"
+    ],
+    "versaoMaisRecente": "6.20.0",
+    "ocorrencias": 48,
+    "mudaEntreVersoes": false
+   },
+   "SetCell": {
+    "arquivo": "Excel/SetCell.json",
+    "versoes": [
+     "2.8.0-20210504-153127",
+     "2.10.0-20211011-142046",
+     "2.13.0-20220120-063927",
+     "2.15.0-20220416-234320",
+     "6.10.3-20220630-102036",
+     "6.15.0",
+     "6.18.1",
+     "6.20.0",
+     "6.23.0",
+     "6.23.8",
+     "6.23.15"
+    ],
+    "versaoMaisRecente": "6.23.15",
+    "ocorrencias": 346,
+    "mudaEntreVersoes": true
+   },
+   "find": {
+    "arquivo": "Excel/find.json",
+    "versoes": [
+     "6.18.1",
+     "6.20.0",
+     "6.23.0"
+    ],
+    "versaoMaisRecente": "6.23.0",
+    "ocorrencias": 12,
+    "mudaEntreVersoes": true
+   }
+  },
+  "Excel_MS": {
+   "CloseSpreadsheet": {
+    "arquivo": "Excel_MS/CloseSpreadsheet.json",
+    "versoes": [
+     "5.0.0-20200909-124042",
+     "5.1.1-20201126-171913",
+     "5.3.0-20201208-090251",
+     "5.4.0-20210117-080101",
+     "5.5.1-20210421-144038",
+     "5.7.0-20210419-191213",
+     "6.2.0-20210903-141520",
+     "6.3.0-20211028-055115",
+     "6.7.0-20220120-073818",
+     "6.8.0-20220409-020138",
+     "6.10.4-20220714-144826",
+     "6.11.0-20220919-135308",
+     "6.14.0-20221221-171419",
+     "6.15.1",
+     "6.16.4",
+     "6.17.0",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.0",
+     "6.23.1",
+     "6.23.2",
+     "6.23.5",
+     "6.23.7",
+     "6.23.12",
+     "6.23.14",
+     "6.23.16",
+     "6.23.20"
+    ],
+    "versaoMaisRecente": "6.23.20",
+    "ocorrencias": 1179,
+    "mudaEntreVersoes": true
+   },
+   "ConvertToPDF": {
+    "arquivo": "Excel_MS/ConvertToPDF.json",
+    "versoes": [
+     "6.19.1"
+    ],
+    "versaoMaisRecente": "6.19.1",
+    "ocorrencias": 3,
+    "mudaEntreVersoes": false
+   },
+   "CreateSpreadsheet": {
+    "arquivo": "Excel_MS/CreateSpreadsheet.json",
+    "versoes": [
+     "5.5.1-20210421-144038",
+     "5.7.0-20210419-191213",
+     "6.3.0-20211028-055115",
+     "6.8.0-20220409-020138",
+     "6.10.4-20220714-144826",
+     "6.11.0-20220919-135308",
+     "6.14.0-20221221-171419",
+     "6.16.4",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.0",
+     "6.23.1",
+     "6.23.7",
+     "6.23.14",
+     "6.23.16"
+    ],
+    "versaoMaisRecente": "6.23.16",
+    "ocorrencias": 157,
+    "mudaEntreVersoes": true
+   },
+   "CreateWorksheet": {
+    "arquivo": "Excel_MS/CreateWorksheet.json",
+    "versoes": [
+     "5.7.0-20210419-191213",
+     "6.3.0-20211028-055115",
+     "6.8.0-20220409-020138",
+     "6.10.4-20220714-144826",
+     "6.11.0-20220919-135308",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.1"
+    ],
+    "versaoMaisRecente": "6.23.1",
+    "ocorrencias": 71,
+    "mudaEntreVersoes": true
+   },
+   "DeleteCells": {
+    "arquivo": "Excel_MS/DeleteCells.json",
+    "versoes": [
+     "5.3.0-20201208-090251",
+     "5.7.0-20210419-191213",
+     "6.3.0-20211028-055115",
+     "6.8.0-20220409-020138",
+     "6.10.4-20220714-144826",
+     "6.11.0-20220919-135308",
+     "6.16.4",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.0",
+     "6.23.1",
+     "6.23.2",
+     "6.23.7",
+     "6.23.16"
+    ],
+    "versaoMaisRecente": "6.23.16",
+    "ocorrencias": 120,
+    "mudaEntreVersoes": true
+   },
+   "DeleteSpreadsheet": {
+    "arquivo": "Excel_MS/DeleteSpreadsheet.json",
+    "versoes": [
+     "5.7.0-20210419-191213",
+     "6.11.0-20220919-135308",
+     "6.14.0-20221221-171419",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.1",
+     "6.23.16",
+     "6.23.20"
+    ],
+    "versaoMaisRecente": "6.23.20",
+    "ocorrencias": 30,
+    "mudaEntreVersoes": true
+   },
+   "FilterTable": {
+    "arquivo": "Excel_MS/FilterTable.json",
+    "versoes": [
+     "5.1.1-20201126-171913",
+     "6.11.0-20220919-135308"
+    ],
+    "versaoMaisRecente": "6.11.0-20220919-135308",
+    "ocorrencias": 3,
+    "mudaEntreVersoes": true
+   },
+   "FilterTableV2": {
+    "arquivo": "Excel_MS/FilterTableV2.json",
+    "versoes": [
+     "6.21.7",
+     "6.23.0"
+    ],
+    "versaoMaisRecente": "6.23.0",
+    "ocorrencias": 145,
+    "mudaEntreVersoes": true
+   },
+   "FindNextEmptyCell": {
+    "arquivo": "Excel_MS/FindNextEmptyCell.json",
+    "versoes": [
+     "5.4.0-20210117-080101",
+     "6.7.0-20220120-073818",
+     "6.11.0-20220919-135308",
+     "6.16.4",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.0",
+     "6.23.1",
+     "6.23.2",
+     "6.23.16"
+    ],
+    "versaoMaisRecente": "6.23.16",
+    "ocorrencias": 47,
+    "mudaEntreVersoes": true
+   },
+   "GetCurrentWorksheetName": {
+    "arquivo": "Excel_MS/GetCurrentWorksheetName.json",
+    "versoes": [
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.16"
+    ],
+    "versaoMaisRecente": "6.23.16",
+    "ocorrencias": 24,
+    "mudaEntreVersoes": false
+   },
+   "GetMultipleCells": {
+    "arquivo": "Excel_MS/GetMultipleCells.json",
+    "versoes": [
+     "5.3.0-20201208-090251",
+     "5.4.0-20210117-080101",
+     "6.3.0-20211028-055115",
+     "6.11.0-20220919-135308",
+     "6.15.1",
+     "6.17.0",
+     "6.19.1",
+     "6.20.0",
+     "6.23.0",
+     "6.23.1",
+     "6.23.2",
+     "6.23.7",
+     "6.23.14",
+     "6.23.20"
+    ],
+    "versaoMaisRecente": "6.23.20",
+    "ocorrencias": 98,
+    "mudaEntreVersoes": true
+   },
+   "GetSingleCell": {
+    "arquivo": "Excel_MS/GetSingleCell.json",
+    "versoes": [
+     "5.0.0-20200909-124042",
+     "5.1.1-20201126-171913",
+     "5.3.0-20201208-090251",
+     "5.4.0-20210117-080101",
+     "5.7.0-20210419-191213",
+     "6.3.0-20211028-055115",
+     "6.7.0-20220120-073818",
+     "6.8.0-20220409-020138",
+     "6.10.4-20220714-144826",
+     "6.11.0-20220919-135308",
+     "6.14.0-20221221-171419",
+     "6.16.4",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.0",
+     "6.23.1",
+     "6.23.2",
+     "6.23.7",
+     "6.23.12",
+     "6.23.14",
+     "6.23.16",
+     "6.23.20"
+    ],
+    "versaoMaisRecente": "6.23.20",
+    "ocorrencias": 1519,
+    "mudaEntreVersoes": true
+   },
+   "GetSingleCellAddress": {
+    "arquivo": "Excel_MS/GetSingleCellAddress.json",
+    "versoes": [
+     "5.3.0-20201208-090251",
+     "5.4.0-20210117-080101",
+     "6.3.0-20211028-055115",
+     "6.7.0-20220120-073818",
+     "6.11.0-20220919-135308",
+     "6.19.1",
+     "6.20.0",
+     "6.23.0",
+     "6.23.1",
+     "6.23.2",
+     "6.23.7",
+     "6.23.16"
+    ],
+    "versaoMaisRecente": "6.23.16",
+    "ocorrencias": 91,
+    "mudaEntreVersoes": true
+   },
+   "GetSingleColumnName": {
+    "arquivo": "Excel_MS/GetSingleColumnName.json",
+    "versoes": [
+     "5.1.1-20201126-171913",
+     "5.4.0-20210117-080101",
+     "5.7.0-20210419-191213",
+     "6.19.1",
+     "6.20.0",
+     "6.23.0",
+     "6.23.16"
+    ],
+    "versaoMaisRecente": "6.23.16",
+    "ocorrencias": 36,
+    "mudaEntreVersoes": true
+   },
+   "GetSingleRowNumber": {
+    "arquivo": "Excel_MS/GetSingleRowNumber.json",
+    "versoes": [
+     "5.1.1-20201126-171913",
+     "5.4.0-20210117-080101",
+     "6.16.4",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.2",
+     "6.23.7",
+     "6.23.16"
+    ],
+    "versaoMaisRecente": "6.23.16",
+    "ocorrencias": 170,
+    "mudaEntreVersoes": true
+   },
+   "GoToCell": {
+    "arquivo": "Excel_MS/GoToCell.json",
+    "versoes": [
+     "5.0.0-20200909-124042",
+     "5.1.1-20201126-171913",
+     "5.3.0-20201208-090251",
+     "5.4.0-20210117-080101",
+     "5.5.1-20210421-144038",
+     "6.3.0-20211028-055115",
+     "6.7.0-20220120-073818",
+     "6.10.4-20220714-144826",
+     "6.11.0-20220919-135308",
+     "6.14.0-20221221-171419",
+     "6.16.4",
+     "6.17.0",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.0",
+     "6.23.1",
+     "6.23.2",
+     "6.23.7",
+     "6.23.12",
+     "6.23.16"
+    ],
+    "versaoMaisRecente": "6.23.16",
+    "ocorrencias": 1628,
+    "mudaEntreVersoes": true
+   },
+   "GoToNextEmptyCell": {
+    "arquivo": "Excel_MS/GoToNextEmptyCell.json",
+    "versoes": [
+     "5.3.0-20201208-090251",
+     "5.4.0-20210117-080101",
+     "6.3.0-20211028-055115",
+     "6.10.4-20220714-144826",
+     "6.11.0-20220919-135308",
+     "6.16.4",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.0",
+     "6.23.1",
+     "6.23.7",
+     "6.23.16"
+    ],
+    "versaoMaisRecente": "6.23.16",
+    "ocorrencias": 256,
+    "mudaEntreVersoes": true
+   },
+   "HideRowsColumnsInSelection": {
+    "arquivo": "Excel_MS/HideRowsColumnsInSelection.json",
+    "versoes": [
+     "6.19.1",
+     "6.21.7"
+    ],
+    "versaoMaisRecente": "6.21.7",
+    "ocorrencias": 3,
+    "mudaEntreVersoes": true
+   },
+   "HideWorksheet": {
+    "arquivo": "Excel_MS/HideWorksheet.json",
+    "versoes": [
+     "6.20.0",
+     "6.23.7"
+    ],
+    "versaoMaisRecente": "6.23.7",
+    "ocorrencias": 13,
+    "mudaEntreVersoes": false
+   },
+   "InsertDeleteRowColumn": {
+    "arquivo": "Excel_MS/InsertDeleteRowColumn.json",
+    "versoes": [
+     "5.0.0-20200909-124042",
+     "5.1.1-20201126-171913",
+     "5.3.0-20201208-090251",
+     "5.4.0-20210117-080101",
+     "5.5.1-20210421-144038",
+     "6.3.0-20211028-055115",
+     "6.7.0-20220120-073818",
+     "6.8.0-20220409-020138",
+     "6.10.4-20220714-144826",
+     "6.11.0-20220919-135308",
+     "6.16.4",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.0",
+     "6.23.1",
+     "6.23.7",
+     "6.23.16",
+     "6.23.20"
+    ],
+    "versaoMaisRecente": "6.23.20",
+    "ocorrencias": 240,
+    "mudaEntreVersoes": true
+   },
+   "OpenSpreadsheet": {
+    "arquivo": "Excel_MS/OpenSpreadsheet.json",
+    "versoes": [
+     "5.0.0-20200909-124042",
+     "5.1.1-20201126-171913",
+     "5.3.0-20201208-090251",
+     "5.4.0-20210117-080101",
+     "5.5.1-20210421-144038",
+     "5.7.0-20210419-191213",
+     "6.2.0-20210903-141520",
+     "6.3.0-20211028-055115",
+     "6.7.0-20220120-073818",
+     "6.8.0-20220409-020138",
+     "6.10.4-20220714-144826",
+     "6.11.0-20220919-135308",
+     "6.14.0-20221221-171419",
+     "6.15.1",
+     "6.16.4",
+     "6.17.0",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.0",
+     "6.23.1",
+     "6.23.2",
+     "6.23.5",
+     "6.23.7",
+     "6.23.12",
+     "6.23.14",
+     "6.23.16",
+     "6.23.20"
+    ],
+    "versaoMaisRecente": "6.23.20",
+    "ocorrencias": 1233,
+    "mudaEntreVersoes": true
+   },
+   "ReadCellFormula": {
+    "arquivo": "Excel_MS/ReadCellFormula.json",
+    "versoes": [
+     "6.19.1",
+     "6.20.0"
+    ],
+    "versaoMaisRecente": "6.20.0",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": true
+   },
+   "ReadExcelColumn": {
+    "arquivo": "Excel_MS/ReadExcelColumn.json",
+    "versoes": [
+     "5.7.0-20210419-191213",
+     "6.10.4-20220714-144826",
+     "6.16.4",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.0",
+     "6.23.2"
+    ],
+    "versaoMaisRecente": "6.23.2",
+    "ocorrencias": 27,
+    "mudaEntreVersoes": true
+   },
+   "Replace": {
+    "arquivo": "Excel_MS/Replace.json",
+    "versoes": [
+     "5.7.0-20210419-191213",
+     "6.8.0-20220409-020138",
+     "6.10.4-20220714-144826",
+     "6.11.0-20220919-135308",
+     "6.16.4",
+     "6.19.1",
+     "6.21.7",
+     "6.23.20"
+    ],
+    "versaoMaisRecente": "6.23.20",
+    "ocorrencias": 101,
+    "mudaEntreVersoes": true
+   },
+   "RetrieveSheetsCount": {
+    "arquivo": "Excel_MS/RetrieveSheetsCount.json",
+    "versoes": [
+     "5.7.0-20210419-191213",
+     "6.8.0-20220409-020138"
+    ],
+    "versaoMaisRecente": "6.8.0-20220409-020138",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "RunMacro": {
+    "arquivo": "Excel_MS/RunMacro.json",
+    "versoes": [
+     "6.7.0-20220120-073818",
+     "6.11.0-20220919-135308",
+     "6.14.0-20221221-171419",
+     "6.16.4",
+     "6.19.1",
+     "6.20.0",
+     "6.23.12"
+    ],
+    "versaoMaisRecente": "6.23.12",
+    "ocorrencias": 63,
+    "mudaEntreVersoes": true
+   },
+   "SaveAs": {
+    "arquivo": "Excel_MS/SaveAs.json",
+    "versoes": [
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.0"
+    ],
+    "versaoMaisRecente": "6.23.0",
+    "ocorrencias": 23,
+    "mudaEntreVersoes": false
+   },
+   "SaveSpreadSheet": {
+    "arquivo": "Excel_MS/SaveSpreadSheet.json",
+    "versoes": [
+     "5.1.1-20201126-171913",
+     "5.3.0-20201208-090251",
+     "5.4.0-20210117-080101",
+     "5.7.0-20210419-191213",
+     "6.3.0-20211028-055115",
+     "6.8.0-20220409-020138",
+     "6.10.4-20220714-144826",
+     "6.11.0-20220919-135308",
+     "6.14.0-20221221-171419",
+     "6.16.4",
+     "6.17.0",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.0",
+     "6.23.1",
+     "6.23.2",
+     "6.23.5",
+     "6.23.7",
+     "6.23.14",
+     "6.23.16",
+     "6.23.20"
+    ],
+    "versaoMaisRecente": "6.23.20",
+    "ocorrencias": 503,
+    "mudaEntreVersoes": true
+   },
+   "SelectRowColumnCellRange": {
+    "arquivo": "Excel_MS/SelectRowColumnCellRange.json",
+    "versoes": [
+     "5.0.0-20200909-124042",
+     "5.3.0-20201208-090251",
+     "5.7.0-20210419-191213",
+     "6.3.0-20211028-055115",
+     "6.8.0-20220409-020138",
+     "6.10.4-20220714-144826",
+     "6.11.0-20220919-135308",
+     "6.14.0-20221221-171419",
+     "6.16.4",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.0",
+     "6.23.1",
+     "6.23.7",
+     "6.23.16"
+    ],
+    "versaoMaisRecente": "6.23.16",
+    "ocorrencias": 437,
+    "mudaEntreVersoes": true
+   },
+   "SetCell": {
+    "arquivo": "Excel_MS/SetCell.json",
+    "versoes": [
+     "5.0.0-20200909-124042",
+     "5.1.1-20201126-171913",
+     "5.3.0-20201208-090251",
+     "5.4.0-20210117-080101",
+     "5.5.1-20210421-144038",
+     "5.7.0-20210419-191213",
+     "6.2.0-20210903-141520",
+     "6.3.0-20211028-055115",
+     "6.7.0-20220120-073818",
+     "6.8.0-20220409-020138",
+     "6.10.4-20220714-144826",
+     "6.11.0-20220919-135308",
+     "6.14.0-20221221-171419",
+     "6.15.1",
+     "6.16.4",
+     "6.17.0",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.0",
+     "6.23.1",
+     "6.23.2",
+     "6.23.5",
+     "6.23.7",
+     "6.23.12",
+     "6.23.14",
+     "6.23.16",
+     "6.23.20"
+    ],
+    "versaoMaisRecente": "6.23.20",
+    "ocorrencias": 3753,
+    "mudaEntreVersoes": true
+   },
+   "SetCellFormula": {
+    "arquivo": "Excel_MS/SetCellFormula.json",
+    "versoes": [
+     "5.1.1-20201126-171913",
+     "5.3.0-20201208-090251",
+     "5.4.0-20210117-080101",
+     "5.7.0-20210419-191213",
+     "6.3.0-20211028-055115",
+     "6.8.0-20220409-020138",
+     "6.10.4-20220714-144826",
+     "6.14.0-20221221-171419",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.0",
+     "6.23.1",
+     "6.23.2"
+    ],
+    "versaoMaisRecente": "6.23.2",
+    "ocorrencias": 566,
+    "mudaEntreVersoes": true
+   },
+   "SortTableV2": {
+    "arquivo": "Excel_MS/SortTableV2.json",
+    "versoes": [
+     "6.23.14"
+    ],
+    "versaoMaisRecente": "6.23.14",
+    "ocorrencias": 1,
+    "mudaEntreVersoes": false
+   },
+   "SwitchToSheet": {
+    "arquivo": "Excel_MS/SwitchToSheet.json",
+    "versoes": [
+     "5.1.1-20201126-171913",
+     "5.3.0-20201208-090251",
+     "5.4.0-20210117-080101",
+     "5.5.1-20210421-144038",
+     "5.7.0-20210419-191213",
+     "6.3.0-20211028-055115",
+     "6.8.0-20220409-020138",
+     "6.10.4-20220714-144826",
+     "6.11.0-20220919-135308",
+     "6.14.0-20221221-171419",
+     "6.15.1",
+     "6.16.4",
+     "6.17.0",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.0",
+     "6.23.1",
+     "6.23.7",
+     "6.23.12",
+     "6.23.14",
+     "6.23.16",
+     "6.23.20"
+    ],
+    "versaoMaisRecente": "6.23.20",
+    "ocorrencias": 537,
+    "mudaEntreVersoes": true
+   },
+   "UnhideAllWorksheet": {
+    "arquivo": "Excel_MS/UnhideAllWorksheet.json",
+    "versoes": [
+     "6.20.0",
+     "6.23.7"
+    ],
+    "versaoMaisRecente": "6.23.7",
+    "ocorrencias": 3,
+    "mudaEntreVersoes": false
+   },
+   "UnhideRowsColumnsInSelection": {
+    "arquivo": "Excel_MS/UnhideRowsColumnsInSelection.json",
+    "versoes": [
+     "5.7.0-20210419-191213",
+     "6.3.0-20211028-055115",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7"
+    ],
+    "versaoMaisRecente": "6.21.7",
+    "ocorrencias": 45,
+    "mudaEntreVersoes": true
+   },
+   "appendWorkbook": {
+    "arquivo": "Excel_MS/appendWorkbook.json",
+    "versoes": [
+     "6.14.0-20221221-171419",
+     "6.19.1",
+     "6.20.0"
+    ],
+    "versaoMaisRecente": "6.20.0",
+    "ocorrencias": 8,
+    "mudaEntreVersoes": false
+   },
+   "appendWorksheet": {
+    "arquivo": "Excel_MS/appendWorksheet.json",
+    "versoes": [
+     "6.10.4-20220714-144826",
+     "6.11.0-20220919-135308",
+     "6.19.1",
+     "6.21.7"
+    ],
+    "versaoMaisRecente": "6.21.7",
+    "ocorrencias": 12,
+    "mudaEntreVersoes": true
+   },
+   "find": {
+    "arquivo": "Excel_MS/find.json",
+    "versoes": [
+     "5.1.1-20201126-171913",
+     "5.3.0-20201208-090251",
+     "5.4.0-20210117-080101",
+     "5.7.0-20210419-191213",
+     "6.3.0-20211028-055115",
+     "6.7.0-20220120-073818",
+     "6.8.0-20220409-020138",
+     "6.10.4-20220714-144826",
+     "6.11.0-20220919-135308",
+     "6.15.1",
+     "6.16.4",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.0",
+     "6.23.1",
+     "6.23.2",
+     "6.23.7",
+     "6.23.12",
+     "6.23.16",
+     "6.23.20"
+    ],
+    "versaoMaisRecente": "6.23.20",
+    "ocorrencias": 544,
+    "mudaEntreVersoes": true
+   },
+   "getNumberOfRows": {
+    "arquivo": "Excel_MS/getNumberOfRows.json",
+    "versoes": [
+     "5.1.1-20201126-171913",
+     "5.3.0-20201208-090251",
+     "5.7.0-20210419-191213",
+     "6.3.0-20211028-055115",
+     "6.10.4-20220714-144826",
+     "6.11.0-20220919-135308",
+     "6.14.0-20221221-171419",
+     "6.15.1",
+     "6.16.4",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.1",
+     "6.23.2",
+     "6.23.7",
+     "6.23.12",
+     "6.23.16",
+     "6.23.20"
+    ],
+    "versaoMaisRecente": "6.23.20",
+    "ocorrencias": 269,
+    "mudaEntreVersoes": true
+   },
+   "getWorksheetAsDataTable": {
+    "arquivo": "Excel_MS/getWorksheetAsDataTable.json",
+    "versoes": [
+     "5.3.0-20201208-090251",
+     "5.4.0-20210117-080101",
+     "5.5.1-20210421-144038",
+     "5.7.0-20210419-191213",
+     "6.3.0-20211028-055115",
+     "6.7.0-20220120-073818",
+     "6.8.0-20220409-020138",
+     "6.10.4-20220714-144826",
+     "6.11.0-20220919-135308",
+     "6.16.4",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.0",
+     "6.23.1",
+     "6.23.2",
+     "6.23.5",
+     "6.23.7",
+     "6.23.14",
+     "6.23.16",
+     "6.23.20"
+    ],
+    "versaoMaisRecente": "6.23.20",
+    "ocorrencias": 289,
+    "mudaEntreVersoes": true
+   },
+   "getWorksheetNames": {
+    "arquivo": "Excel_MS/getWorksheetNames.json",
+    "versoes": [
+     "5.7.0-20210419-191213",
+     "6.8.0-20220409-020138",
+     "6.10.4-20220714-144826",
+     "6.11.0-20220919-135308",
+     "6.14.0-20221221-171419",
+     "6.16.4",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.0",
+     "6.23.1",
+     "6.23.7",
+     "6.23.20"
+    ],
+    "versaoMaisRecente": "6.23.20",
+    "ocorrencias": 72,
+    "mudaEntreVersoes": false
+   },
+   "readExcelRow": {
+    "arquivo": "Excel_MS/readExcelRow.json",
+    "versoes": [
+     "5.4.0-20210117-080101",
+     "5.7.0-20210419-191213",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.0",
+     "6.23.2"
+    ],
+    "versaoMaisRecente": "6.23.2",
+    "ocorrencias": 21,
+    "mudaEntreVersoes": true
+   },
+   "removeBlankRows": {
+    "arquivo": "Excel_MS/removeBlankRows.json",
+    "versoes": [
+     "6.7.0-20220120-073818",
+     "6.10.4-20220714-144826",
+     "6.20.0",
+     "6.23.0",
+     "6.23.1",
+     "6.23.16"
+    ],
+    "versaoMaisRecente": "6.23.16",
+    "ocorrencias": 15,
+    "mudaEntreVersoes": true
+   },
+   "renameWorksheet": {
+    "arquivo": "Excel_MS/renameWorksheet.json",
+    "versoes": [
+     "5.4.0-20210117-080101",
+     "6.10.4-20220714-144826",
+     "6.11.0-20220919-135308",
+     "6.14.0-20221221-171419",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.0",
+     "6.23.2",
+     "6.23.20"
+    ],
+    "versaoMaisRecente": "6.23.20",
+    "ocorrencias": 25,
+    "mudaEntreVersoes": true
+   },
+   "setSessionVariable": {
+    "arquivo": "Excel_MS/setSessionVariable.json",
+    "versoes": [
+     "5.1.1-20201126-171913",
+     "5.3.0-20201208-090251",
+     "5.4.0-20210117-080101",
+     "5.7.0-20210419-191213",
+     "6.3.0-20211028-055115",
+     "6.11.0-20220919-135308",
+     "6.19.1",
+     "6.20.0"
+    ],
+    "versaoMaisRecente": "6.20.0",
+    "ocorrencias": 39,
+    "mudaEntreVersoes": true
+   },
+   "writeDataTableToWorksheet": {
+    "arquivo": "Excel_MS/writeDataTableToWorksheet.json",
+    "versoes": [
+     "5.3.0-20201208-090251",
+     "5.5.1-20210421-144038",
+     "5.7.0-20210419-191213",
+     "6.3.0-20211028-055115",
+     "6.8.0-20220409-020138",
+     "6.10.4-20220714-144826",
+     "6.11.0-20220919-135308",
+     "6.14.0-20221221-171419",
+     "6.15.1",
+     "6.16.4",
+     "6.17.0",
+     "6.19.1",
+     "6.20.0",
+     "6.21.7",
+     "6.23.0",
+     "6.23.1",
+     "6.23.2",
+     "6.23.7",
+     "6.23.14",
+     "6.23.16",
+     "6.23.20"
+    ],
+    "versaoMaisRecente": "6.23.20",
+    "ocorrencias": 313,
+    "mudaEntreVersoes": true
+   }
+  },
+  "File": {
+   "assign": {
+    "arquivo": "File/assign.json",
+    "versoes": [
+     "6.2.0-20220118-133652",
+     "6.3.6-20220425-102827",
+     "6.4.0-20220615-171851",
+     "6.5.0-20221003-160340",
+     "6.11.0"
+    ],
+    "versaoMaisRecente": "6.11.0",
+    "ocorrencias": 86,
+    "mudaEntreVersoes": false
+   },
+   "copyFiles": {
+    "arquivo": "File/copyFiles.json",
+    "versoes": [
+     "2.2.0-20200831-031057",
+     "3.1.0-20201016-065515",
+     "3.2.0-20201126-165151",
+     "3.2.0-20210118-185031",
+     "3.3.0-20210227-025452",
+     "4.0.0-20210504-152837",
+     "5.0.0-20210727-180900",
+     "5.2.0-20211011-141723",
+     "6.2.0-20220118-133652",
+     "6.3.6-20220425-102827",
+     "6.4.0-20220615-171851",
+     "6.5.0-20221003-160340",
+     "6.6.1-20230105-072958",
+     "6.7.0",
+     "6.10.1",
+     "6.11.0",
+     "6.13.0",
+     "6.14.2",
+     "6.15.0",
+     "6.16.1"
+    ],
+    "versaoMaisRecente": "6.16.1",
+    "ocorrencias": 637,
+    "mudaEntreVersoes": true
+   },
+   "createFile": {
+    "arquivo": "File/createFile.json",
+    "versoes": [
+     "2.2.0-20200831-031057",
+     "3.1.0-20201016-065515",
+     "3.2.0-20201126-165151",
+     "3.2.0-20210118-185031",
+     "3.3.0-20210227-025452",
+     "4.0.0-20210504-152837",
+     "5.0.0-20210727-180900",
+     "6.4.0-20220615-171851",
+     "6.10.1",
+     "6.11.0",
+     "6.13.0",
+     "6.14.2"
+    ],
+    "versaoMaisRecente": "6.14.2",
+    "ocorrencias": 61,
+    "mudaEntreVersoes": false
+   },
+   "deleteFiles": {
+    "arquivo": "File/deleteFiles.json",
+    "versoes": [
+     "2.2.0-20200831-031057",
+     "3.1.0-20201016-065515",
+     "3.2.0-20201126-165151",
+     "3.2.0-20210118-185031",
+     "3.3.0-20210227-025452",
+     "4.0.0-20210504-152837",
+     "5.0.0-20210727-180900",
+     "5.2.0-20211011-141723",
+     "6.2.0-20220118-133652",
+     "6.3.6-20220425-102827",
+     "6.4.0-20220615-171851",
+     "6.5.0-20221003-160340",
+     "6.6.1-20230105-072958",
+     "6.7.0",
+     "6.10.1",
+     "6.11.0",
+     "6.13.0",
+     "6.14.2",
+     "6.15.0",
+     "6.16.1",
+     "6.16.2"
+    ],
+    "versaoMaisRecente": "6.16.2",
+    "ocorrencias": 836,
+    "mudaEntreVersoes": true
+   },
+   "downloadTo": {
+    "arquivo": "File/downloadTo.json",
+    "versoes": [
+     "2.2.0-20200831-031057",
+     "3.1.0-20201016-065515",
+     "3.2.0-20201126-165151",
+     "3.2.0-20210118-185031",
+     "3.3.0-20210227-025452",
+     "4.0.0-20210504-152837",
+     "5.0.0-20210727-180900",
+     "5.2.0-20211011-141723",
+     "6.2.0-20220118-133652",
+     "6.3.6-20220425-102827",
+     "6.4.0-20220615-171851",
+     "6.5.0-20221003-160340",
+     "6.6.1-20230105-072958",
+     "6.7.0",
+     "6.9.1",
+     "6.10.1",
+     "6.11.0",
+     "6.13.0",
+     "6.14.2",
+     "6.15.0",
+     "6.16.1",
+     "6.16.2"
+    ],
+    "versaoMaisRecente": "6.16.2",
+    "ocorrencias": 835,
+    "mudaEntreVersoes": false
+   },
+   "getName": {
+    "arquivo": "File/getName.json",
+    "versoes": [
+     "6.10.1",
+     "6.11.0",
+     "6.15.0"
+    ],
+    "versaoMaisRecente": "6.15.0",
+    "ocorrencias": 7,
+    "mudaEntreVersoes": false
+   },
+   "openFile": {
+    "arquivo": "File/openFile.json",
+    "versoes": [
+     "4.0.0-20210504-152837",
+     "5.2.0-20211011-141723",
+     "6.6.1-20230105-072958",
+     "6.7.0",
+     "6.10.1",
+     "6.11.0",
+     "6.13.0"
+    ],
+    "versaoMaisRecente": "6.13.0",
+    "ocorrencias": 31,
+    "mudaEntreVersoes": false
+   },
+   "printFile": {
+    "arquivo": "File/printFile.json",
+    "versoes": [
+     "6.10.1",
+     "6.11.0"
+    ],
+    "versaoMaisRecente": "6.11.0",
+    "ocorrencias": 5,
+    "mudaEntreVersoes": false
+   },
+   "renameFiles": {
+    "arquivo": "File/renameFiles.json",
+    "versoes": [
+     "3.2.0-20201126-165151",
+     "3.2.0-20210118-185031",
+     "3.3.0-20210227-025452",
+     "4.0.0-20210504-152837",
+     "5.0.0-20210727-180900",
+     "6.2.0-20220118-133652",
+     "6.3.6-20220425-102827",
+     "6.4.0-20220615-171851",
+     "6.5.0-20221003-160340",
+     "6.6.1-20230105-072958",
+     "6.7.0",
+     "6.10.1",
+     "6.11.0",
+     "6.13.0",
+     "6.14.2",
+     "6.15.0",
+     "6.16.1"
+    ],
+    "versaoMaisRecente": "6.16.1",
+    "ocorrencias": 167,
+    "mudaEntreVersoes": true
+   }
+  },
+  "FileFolderAttributes": {
+   "FileAttributes": {
+    "arquivo": "FileFolderAttributes/FileAttributes.json",
+    "versoes": [
+     "2.1.0-20211018-153636"
+    ],
+    "versaoMaisRecente": "2.1.0-20211018-153636",
+    "ocorrencias": 6,
+    "mudaEntreVersoes": false
+   },
+   "FilesinFolder": {
+    "arquivo": "FileFolderAttributes/FilesinFolder.json",
+    "versoes": [
+     "2.1.0-20211018-153636"
+    ],
+    "versaoMaisRecente": "2.1.0-20211018-153636",
+    "ocorrencias": 8,
+    "mudaEntreVersoes": false
+   }
+  },
+  "Folder": {
+   "copyFolder": {
+    "arquivo": "Folder/copyFolder.json",
+    "versoes": [
+     "3.1.0-20210118-185034",
+     "3.2.0-20210227-025456",
+     "4.0.0-20210504-152839",
+     "5.1.0-20211011-141725",
+     "6.2.0-20220118-133654",
+     "6.4.0-20220615-171851",
+     "6.6.0-20221227-142432",
+     "6.12.1",
+     "6.13.0"
+    ],
+    "versaoMaisRecente": "6.13.0",
+    "ocorrencias": 35,
+    "mudaEntreVersoes": false
+   },
+   "createFolder": {
+    "arquivo": "Folder/createFolder.json",
+    "versoes": [
+     "2.2.0-20200831-031100",
+     "3.0.0-20201016-065517",
+     "3.1.0-20201126-165154",
+     "3.1.0-20210118-185034",
+     "3.2.0-20210227-025456",
+     "4.0.0-20210504-152839",
+     "5.0.0-20210722-143841",
+     "5.1.0-20211011-141725",
+     "6.2.0-20220118-133654",
+     "6.3.6-20220425-102827",
+     "6.4.0-20220615-171851",
+     "6.5.0-20221003-160340",
+     "6.6.0-20221227-142432",
+     "6.7.0",
+     "6.8.0",
+     "6.9.1",
+     "6.10.1",
+     "6.11.0",
+     "6.12.1",
+     "6.13.0"
+    ],
+    "versaoMaisRecente": "6.13.0",
+    "ocorrencias": 3000,
+    "mudaEntreVersoes": false
+   },
+   "deleteFolder": {
+    "arquivo": "Folder/deleteFolder.json",
+    "versoes": [
+     "2.2.0-20200831-031100",
+     "3.0.0-20201016-065517",
+     "3.1.0-20210118-185034",
+     "3.2.0-20210227-025456",
+     "4.0.0-20210504-152839",
+     "5.0.0-20210722-143841",
+     "5.1.0-20211011-141725",
+     "6.2.0-20220118-133654",
+     "6.3.6-20220425-102827",
+     "6.4.0-20220615-171851",
+     "6.5.0-20221003-160340",
+     "6.6.0-20221227-142432",
+     "6.7.0",
+     "6.8.0",
+     "6.10.1",
+     "6.11.0",
+     "6.12.1",
+     "6.13.0"
+    ],
+    "versaoMaisRecente": "6.13.0",
+    "ocorrencias": 495,
+    "mudaEntreVersoes": true
+   },
+   "openFolder": {
+    "arquivo": "Folder/openFolder.json",
+    "versoes": [
+     "3.1.0-20210118-185034",
+     "3.2.0-20210227-025456"
+    ],
+    "versaoMaisRecente": "3.2.0-20210227-025456",
+    "ocorrencias": 12,
+    "mudaEntreVersoes": false
+   },
+   "renameFolder": {
+    "arquivo": "Folder/renameFolder.json",
+    "versoes": [
+     "6.13.0"
+    ],
+    "versaoMaisRecente": "6.13.0",
+    "ocorrencias": 3,
+    "mudaEntreVersoes": false
+   },
+   "unzipFiles": {
+    "arquivo": "Folder/unzipFiles.json",
+    "versoes": [
+     "3.2.0-20210227-025456",
+     "4.0.0-20210504-152839",
+     "6.6.0-20221227-142432",
+     "6.10.1"
+    ],
+    "versaoMaisRecente": "6.10.1",
+    "ocorrencias": 10,
+    "mudaEntreVersoes": true
+   },
+   "zipFiles": {
+    "arquivo": "Folder/zipFiles.json",
+    "versoes": [
+     "2.2.0-20200831-031100",
+     "4.0.0-20210504-152839",
+     "6.8.0",
+     "6.11.0",
+     "6.12.1",
+     "6.13.0"
+    ],
+    "versaoMaisRecente": "6.13.0",
+    "ocorrencias": 17,
+    "mudaEntreVersoes": true
+   }
+  },
+  "Forms": {
+   "formSetValue": {
+    "arquivo": "Forms/formSetValue.json",
+    "versoes": [
+     "2.22.3-20210831-203722",
+     "2.23.6-20211115-062705",
+     "2.29.1-20230403-101855",
+     "3.0.0",
+     "4.4.5"
+    ],
+    "versaoMaisRecente": "4.4.5",
+    "ocorrencias": 33,
+    "mudaEntreVersoes": true
+   },
+   "uiFormClose": {
+    "arquivo": "Forms/uiFormClose.json",
+    "versoes": [
+     "2.23.6-20211115-062705"
+    ],
+    "versaoMaisRecente": "2.23.6-20211115-062705",
+    "ocorrencias": 1,
+    "mudaEntreVersoes": false
+   },
+   "uiFormDisplay": {
+    "arquivo": "Forms/uiFormDisplay.json",
+    "versoes": [
+     "2.22.3-20210831-203722",
+     "2.23.6-20211115-062705",
+     "2.29.1-20230403-101855",
+     "3.0.0",
+     "4.4.5"
+    ],
+    "versaoMaisRecente": "4.4.5",
+    "ocorrencias": 8,
+    "mudaEntreVersoes": false
+   },
+   "uiFormShow": {
+    "arquivo": "Forms/uiFormShow.json",
+    "versoes": [
+     "4.4.5"
+    ],
+    "versaoMaisRecente": "4.4.5",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "uiformAddElement": {
+    "arquivo": "Forms/uiformAddElement.json",
+    "versoes": [
+     "2.29.1-20230403-101855"
+    ],
+    "versaoMaisRecente": "2.29.1-20230403-101855",
+    "ocorrencias": 3,
+    "mudaEntreVersoes": false
+   },
+   "uiformClearElement": {
+    "arquivo": "Forms/uiformClearElement.json",
+    "versoes": [
+     "2.29.1-20230403-101855"
+    ],
+    "versaoMaisRecente": "2.29.1-20230403-101855",
+    "ocorrencias": 3,
+    "mudaEntreVersoes": false
+   },
+   "uiformEnable": {
+    "arquivo": "Forms/uiformEnable.json",
+    "versoes": [
+     "4.4.5"
+    ],
+    "versaoMaisRecente": "4.4.5",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   },
+   "uiformGetValue": {
+    "arquivo": "Forms/uiformGetValue.json",
+    "versoes": [
+     "2.23.6-20211115-062705",
+     "2.29.1-20230403-101855",
+     "3.0.0",
+     "4.4.5"
+    ],
+    "versaoMaisRecente": "4.4.5",
+    "ocorrencias": 25,
+    "mudaEntreVersoes": false
+   }
+  },
+  "Ftp": {
+   "ConnectV2": {
+    "arquivo": "Ftp/ConnectV2.json",
+    "versoes": [
+     "2.13.0",
+     "2.14.0",
+     "2.15.1"
+    ],
+    "versaoMaisRecente": "2.15.1",
+    "ocorrencias": 32,
+    "mudaEntreVersoes": true
+   },
+   "changeFolder": {
+    "arquivo": "Ftp/changeFolder.json",
+    "versoes": [
+     "2.13.0",
+     "2.14.0",
+     "2.15.1"
+    ],
+    "versaoMaisRecente": "2.15.1",
+    "ocorrencias": 14,
+    "mudaEntreVersoes": false
+   },
+   "connect": {
+    "arquivo": "Ftp/connect.json",
+    "versoes": [
+     "2.3.0-20210504-152842",
+     "2.13.0"
+    ],
+    "versaoMaisRecente": "2.13.0",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "deleteFiles": {
+    "arquivo": "Ftp/deleteFiles.json",
+    "versoes": [
+     "2.13.0"
+    ],
+    "versaoMaisRecente": "2.13.0",
+    "ocorrencias": 1,
+    "mudaEntreVersoes": false
+   },
+   "disconnect": {
+    "arquivo": "Ftp/disconnect.json",
+    "versoes": [
+     "2.3.0-20210504-152842",
+     "2.13.0",
+     "2.15.1"
+    ],
+    "versaoMaisRecente": "2.15.1",
+    "ocorrencias": 8,
+    "mudaEntreVersoes": false
+   },
+   "getFiles": {
+    "arquivo": "Ftp/getFiles.json",
+    "versoes": [
+     "2.13.0"
+    ],
+    "versaoMaisRecente": "2.13.0",
+    "ocorrencias": 1,
+    "mudaEntreVersoes": false
+   },
+   "putFiles": {
+    "arquivo": "Ftp/putFiles.json",
+    "versoes": [
+     "2.3.0-20210504-152842",
+     "2.13.0",
+     "2.14.0",
+     "2.15.1"
+    ],
+    "versaoMaisRecente": "2.15.1",
+    "ocorrencias": 16,
+    "mudaEntreVersoes": true
+   },
+   "renameFile": {
+    "arquivo": "Ftp/renameFile.json",
+    "versoes": [
+     "2.15.1"
+    ],
+    "versaoMaisRecente": "2.15.1",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   }
+  },
+  "GenAIPrompt": {
+   "GenAIPromptCommand": {
+    "arquivo": "GenAIPrompt/GenAIPromptCommand.json",
+    "versoes": [
+     "8.0.2"
+    ],
+    "versaoMaisRecente": "8.0.2",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   }
+  },
+  "GenAIRAGGooglePackage": {
+   "AskQuestions": {
+    "arquivo": "GenAIRAGGooglePackage/AskQuestions.json",
+    "versoes": [
+     "1.0.1-20240424-180701"
+    ],
+    "versaoMaisRecente": "1.0.1-20240424-180701",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "AskQuestionsWithFollowups": {
+    "arquivo": "GenAIRAGGooglePackage/AskQuestionsWithFollowups.json",
+    "versoes": [
+     "1.0.1-20240424-180701"
+    ],
+    "versaoMaisRecente": "1.0.1-20240424-180701",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "CreateDataStore": {
+    "arquivo": "GenAIRAGGooglePackage/CreateDataStore.json",
+    "versoes": [
+     "1.0.1-20240424-180701"
+    ],
+    "versaoMaisRecente": "1.0.1-20240424-180701",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "CreateGoogleBucket": {
+    "arquivo": "GenAIRAGGooglePackage/CreateGoogleBucket.json",
+    "versoes": [
+     "1.0.1-20240424-180701"
+    ],
+    "versaoMaisRecente": "1.0.1-20240424-180701",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "GetOperationStatus": {
+    "arquivo": "GenAIRAGGooglePackage/GetOperationStatus.json",
+    "versoes": [
+     "1.0.1-20240424-180701"
+    ],
+    "versaoMaisRecente": "1.0.1-20240424-180701",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "SyncDataStoreWithGcsBucket": {
+    "arquivo": "GenAIRAGGooglePackage/SyncDataStoreWithGcsBucket.json",
+    "versoes": [
+     "1.0.1-20240424-180701"
+    ],
+    "versaoMaisRecente": "1.0.1-20240424-180701",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "UploadFilesToGCPBucket": {
+    "arquivo": "GenAIRAGGooglePackage/UploadFilesToGCPBucket.json",
+    "versoes": [
+     "1.0.1-20240424-180701"
+    ],
+    "versaoMaisRecente": "1.0.1-20240424-180701",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   }
+  },
+  "GenAIRAGPackageMain": {
+   "AddDataSourceAndIngestContent": {
+    "arquivo": "GenAIRAGPackageMain/AddDataSourceAndIngestContent.json",
+    "versoes": [
+     "1.0.0-20240613-132242"
+    ],
+    "versaoMaisRecente": "1.0.0-20240613-132242",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "AskQuestionsOnYourData": {
+    "arquivo": "GenAIRAGPackageMain/AskQuestionsOnYourData.json",
+    "versoes": [
+     "1.0.0-20240613-132242"
+    ],
+    "versaoMaisRecente": "1.0.0-20240613-132242",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "Authenticate": {
+    "arquivo": "GenAIRAGPackageMain/Authenticate.json",
+    "versoes": [
+     "1.0.0-20240613-132242"
+    ],
+    "versaoMaisRecente": "1.0.0-20240613-132242",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   },
+   "CreateBlobContainer": {
+    "arquivo": "GenAIRAGPackageMain/CreateBlobContainer.json",
+    "versoes": [
+     "1.0.0-20240613-132242"
+    ],
+    "versaoMaisRecente": "1.0.0-20240613-132242",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "UploadFiles": {
+    "arquivo": "GenAIRAGPackageMain/UploadFiles.json",
+    "versoes": [
+     "1.0.0-20240613-132242"
+    ],
+    "versaoMaisRecente": "1.0.0-20240613-132242",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   }
+  },
+  "GenerativeAI": {
+   "AzureOpenAIAuth": {
+    "arquivo": "GenerativeAI/AzureOpenAIAuth.json",
+    "versoes": [
+     "1.10.3",
+     "1.12.0",
+     "1.16.1",
+     "1.18.1"
+    ],
+    "versaoMaisRecente": "1.18.1",
+    "ocorrencias": 19,
+    "mudaEntreVersoes": false
+   },
+   "AzureOpenAIChat": {
+    "arquivo": "GenerativeAI/AzureOpenAIChat.json",
+    "versoes": [
+     "1.0.1",
+     "1.10.3",
+     "1.12.0",
+     "1.15.1",
+     "1.16.1",
+     "1.18.1",
+     "1.18.4"
+    ],
+    "versaoMaisRecente": "1.18.4",
+    "ocorrencias": 279,
+    "mudaEntreVersoes": true
+   },
+   "AzureOpenAICompletion": {
+    "arquivo": "GenerativeAI/AzureOpenAICompletion.json",
+    "versoes": [
+     "1.0.1",
+     "1.10.3"
+    ],
+    "versaoMaisRecente": "1.10.3",
+    "ocorrencias": 8,
+    "mudaEntreVersoes": true
+   },
+   "Connect": {
+    "arquivo": "GenerativeAI/Connect.json",
+    "versoes": [
+     "1.18.1"
+    ],
+    "versaoMaisRecente": "1.18.1",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "Disconnect": {
+    "arquivo": "GenerativeAI/Disconnect.json",
+    "versoes": [
+     "1.18.1"
+    ],
+    "versaoMaisRecente": "1.18.1",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "VertexAIChat": {
+    "arquivo": "GenerativeAI/VertexAIChat.json",
+    "versoes": [
+     "1.18.1"
+    ],
+    "versaoMaisRecente": "1.18.1",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "VertexAIMultiModalPrompt": {
+    "arquivo": "GenerativeAI/VertexAIMultiModalPrompt.json",
+    "versoes": [
+     "1.18.1"
+    ],
+    "versaoMaisRecente": "1.18.1",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   }
+  },
+  "Google Sheets v1": {
+   "CloseSpreadsheet": {
+    "arquivo": "Google Sheets v1/CloseSpreadsheet.json",
+    "versoes": [
+     "2.18.1"
+    ],
+    "versaoMaisRecente": "2.18.1",
+    "ocorrencias": 8,
+    "mudaEntreVersoes": false
+   },
+   "GetMultipleCells": {
+    "arquivo": "Google Sheets v1/GetMultipleCells.json",
+    "versoes": [
+     "2.18.1"
+    ],
+    "versaoMaisRecente": "2.18.1",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "Open": {
+    "arquivo": "Google Sheets v1/Open.json",
+    "versoes": [
+     "2.18.1"
+    ],
+    "versaoMaisRecente": "2.18.1",
+    "ocorrencias": 7,
+    "mudaEntreVersoes": false
+   },
+   "SetSingleCell": {
+    "arquivo": "Google Sheets v1/SetSingleCell.json",
+    "versoes": [
+     "2.18.1"
+    ],
+    "versaoMaisRecente": "2.18.1",
+    "ocorrencias": 28,
+    "mudaEntreVersoes": false
+   },
+   "activateSheet": {
+    "arquivo": "Google Sheets v1/activateSheet.json",
+    "versoes": [
+     "2.18.1"
+    ],
+    "versaoMaisRecente": "2.18.1",
+    "ocorrencias": 6,
+    "mudaEntreVersoes": false
+   },
+   "connect": {
+    "arquivo": "Google Sheets v1/connect.json",
+    "versoes": [
+     "2.18.1"
+    ],
+    "versaoMaisRecente": "2.18.1",
+    "ocorrencias": 7,
+    "mudaEntreVersoes": false
+   },
+   "disconnect": {
+    "arquivo": "Google Sheets v1/disconnect.json",
+    "versoes": [
+     "2.18.1"
+    ],
+    "versaoMaisRecente": "2.18.1",
+    "ocorrencias": 7,
+    "mudaEntreVersoes": false
+   },
+   "getNumberOfRows": {
+    "arquivo": "Google Sheets v1/getNumberOfRows.json",
+    "versoes": [
+     "2.18.1"
+    ],
+    "versaoMaisRecente": "2.18.1",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   }
+  },
+  "HTMLParser": {
+   "htmlcontent": {
+    "arquivo": "HTMLParser/htmlcontent.json",
+    "versoes": [
+     "1.0.3-20200730-170850"
+    ],
+    "versaoMaisRecente": "1.0.3-20200730-170850",
+    "ocorrencias": 25,
+    "mudaEntreVersoes": false
+   },
+   "htmltoxml": {
+    "arquivo": "HTMLParser/htmltoxml.json",
+    "versoes": [
+     "1.0.3-20200730-170850"
+    ],
+    "versaoMaisRecente": "1.0.3-20200730-170850",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "regexsearch": {
+    "arquivo": "HTMLParser/regexsearch.json",
+    "versoes": [
+     "1.0.3-20200730-170850"
+    ],
+    "versaoMaisRecente": "1.0.3-20200730-170850",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   }
+  },
+  "HTTPFileRequest": {
+   "GETFile": {
+    "arquivo": "HTTPFileRequest/GETFile.json",
+    "versoes": [
+     "2.0.0-20210916-210902"
+    ],
+    "versaoMaisRecente": "2.0.0-20210916-210902",
+    "ocorrencias": 7,
+    "mudaEntreVersoes": false
+   },
+   "POSTFile": {
+    "arquivo": "HTTPFileRequest/POSTFile.json",
+    "versoes": [
+     "2.0.0-20210916-210902"
+    ],
+    "versaoMaisRecente": "2.0.0-20210916-210902",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   }
+  },
+  "IQ Bot": {
+   "IQBotDownload": {
+    "arquivo": "IQ Bot/IQBotDownload.json",
+    "versoes": [
+     "2.0.2-20210113-124647"
+    ],
+    "versaoMaisRecente": "2.0.2-20210113-124647",
+    "ocorrencias": 3,
+    "mudaEntreVersoes": false
+   },
+   "IQBotUpload": {
+    "arquivo": "IQ Bot/IQBotUpload.json",
+    "versoes": [
+     "2.0.2-20210113-124647"
+    ],
+    "versaoMaisRecente": "2.0.2-20210113-124647",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   }
+  },
+  "IQ Bot Pre-processor": {
+   "ConcatenateImages": {
+    "arquivo": "IQ Bot Pre-processor/ConcatenateImages.json",
+    "versoes": [
+     "3.35.1"
+    ],
+    "versaoMaisRecente": "3.35.1",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   },
+   "ConvertImageToPDF": {
+    "arquivo": "IQ Bot Pre-processor/ConvertImageToPDF.json",
+    "versoes": [
+     "3.35.1"
+    ],
+    "versaoMaisRecente": "3.35.1",
+    "ocorrencias": 1,
+    "mudaEntreVersoes": false
+   }
+  },
+  "If": {
+   "if": {
+    "arquivo": "If/if.json",
+    "versoes": [
+     "2.1.0-20200825-071156",
+     "2.1.0-20200921-085758",
+     "2.1.0-20201126-165201",
+     "2.1.0-20210118-185039",
+     "2.1.0-20210227-025501",
+     "3.0.0-20210504-152844",
+     "3.0.0-20210722-143856",
+     "3.1.0-20211011-141741",
+     "3.4.0-20220127-062702",
+     "3.5.0-20220928-201537",
+     "3.6.1-20230106-055132",
+     "3.6.2-20230316-161323",
+     "3.7.14-20231116-000453",
+     "3.8.0-20241115-115929"
+    ],
+    "versaoMaisRecente": "3.8.0-20241115-115929",
+    "ocorrencias": 25602,
+    "mudaEntreVersoes": true
+   }
+  },
+  "ImageRecognition": {
+   "findFileImageInWindowImage": {
+    "arquivo": "ImageRecognition/findFileImageInWindowImage.json",
+    "versoes": [
+     "2.2.0-20210118-185041",
+     "3.0.0-20210504-152847",
+     "3.19.0",
+     "3.21.1",
+     "3.24.0",
+     "3.24.2"
+    ],
+    "versaoMaisRecente": "3.24.2",
+    "ocorrencias": 37,
+    "mudaEntreVersoes": true
+   },
+   "findWindowImageInWindowImage": {
+    "arquivo": "ImageRecognition/findWindowImageInWindowImage.json",
+    "versoes": [
+     "2.2.0-20210227-025503",
+     "3.0.0-20210504-152847",
+     "3.21.1",
+     "3.24.0"
+    ],
+    "versaoMaisRecente": "3.24.0",
+    "ocorrencias": 23,
+    "mudaEntreVersoes": false
+   }
+  },
+  "JSON Deserializer": {
+   "To Dictionary": {
+    "arquivo": "JSON Deserializer/To Dictionary.json",
+    "versoes": [
+     "1.0.0-20201204-091535"
+    ],
+    "versaoMaisRecente": "1.0.0-20201204-091535",
+    "ocorrencias": 51,
+    "mudaEntreVersoes": false
+   },
+   "To Table": {
+    "arquivo": "JSON Deserializer/To Table.json",
+    "versoes": [
+     "1.0.0-20201204-091535"
+    ],
+    "versaoMaisRecente": "1.0.0-20201204-091535",
+    "ocorrencias": 124,
+    "mudaEntreVersoes": false
+   }
+  },
+  "JSONHandler": {
+   "Initialize": {
+    "arquivo": "JSONHandler/Initialize.json",
+    "versoes": [
+     "1.2-20200521-104916"
+    ],
+    "versaoMaisRecente": "1.2-20200521-104916",
+    "ocorrencias": 1,
+    "mudaEntreVersoes": false
+   },
+   "Query": {
+    "arquivo": "JSONHandler/Query.json",
+    "versoes": [
+     "1.2-20200521-104916"
+    ],
+    "versaoMaisRecente": "1.2-20200521-104916",
+    "ocorrencias": 1,
+    "mudaEntreVersoes": false
+   }
+  },
+  "JSONParser": {
+   "dicttojson": {
+    "arquivo": "JSONParser/dicttojson.json",
+    "versoes": [
+     "1.1.0-20200606-131428"
+    ],
+    "versaoMaisRecente": "1.1.0-20200606-131428",
+    "ocorrencias": 16,
+    "mudaEntreVersoes": false
+   },
+   "jsontodict": {
+    "arquivo": "JSONParser/jsontodict.json",
+    "versoes": [
+     "1.1.0-20200606-131428"
+    ],
+    "versaoMaisRecente": "1.1.0-20200606-131428",
+    "ocorrencias": 10,
+    "mudaEntreVersoes": false
+   }
+  },
+  "JavaScript": {
+   "javascript.commands.closeScript": {
+    "arquivo": "JavaScript/javascript.commands.closeScript.json",
+    "versoes": [
+     "2.5.0-20210118-185244",
+     "2.6.0-20210227-025705",
+     "2.7.0-20210504-152923",
+     "2.8.0-20210722-144315",
+     "2.11.0-20220120-073751",
+     "2.14.1-20221229-051614",
+     "2.15.0",
+     "2.16.0",
+     "2.18.2"
+    ],
+    "versaoMaisRecente": "2.18.2",
+    "ocorrencias": 20,
+    "mudaEntreVersoes": false
+   },
+   "javascript.commands.executeFunction": {
+    "arquivo": "JavaScript/javascript.commands.executeFunction.json",
+    "versoes": [
+     "2.5.0-20210118-185244",
+     "2.6.0-20210227-025705",
+     "2.7.0-20210504-152923",
+     "2.8.0-20210722-144315",
+     "2.11.0-20220120-073751",
+     "2.13.0-20220620-094839",
+     "2.14.1-20221229-051614",
+     "2.15.0",
+     "2.16.0",
+     "2.18.2"
+    ],
+    "versaoMaisRecente": "2.18.2",
+    "ocorrencias": 46,
+    "mudaEntreVersoes": true
+   },
+   "javascript.commands.openScript": {
+    "arquivo": "JavaScript/javascript.commands.openScript.json",
+    "versoes": [
+     "2.5.0-20210118-185244",
+     "2.6.0-20210227-025705",
+     "2.7.0-20210504-152923",
+     "2.8.0-20210722-144315",
+     "2.11.0-20220120-073751",
+     "2.13.0-20220620-094839",
+     "2.14.1-20221229-051614",
+     "2.15.0",
+     "2.16.0",
+     "2.18.2"
+    ],
+    "versaoMaisRecente": "2.18.2",
+    "ocorrencias": 21,
+    "mudaEntreVersoes": false
+   }
+  },
+  "Json": {
+   "DictionaryToJSON": {
+    "arquivo": "Json/DictionaryToJSON.json",
+    "versoes": [
+     "1.6.0",
+     "1.9.1",
+     "1.11.0"
+    ],
+    "versaoMaisRecente": "1.11.0",
+    "ocorrencias": 48,
+    "mudaEntreVersoes": false
+   },
+   "EndSession": {
+    "arquivo": "Json/EndSession.json",
+    "versoes": [
+     "1.4.1",
+     "1.6.0",
+     "1.8.0",
+     "1.9.1",
+     "1.10.2",
+     "1.11.0"
+    ],
+    "versaoMaisRecente": "1.11.0",
+    "ocorrencias": 452,
+    "mudaEntreVersoes": false
+   },
+   "GetNodeList": {
+    "arquivo": "Json/GetNodeList.json",
+    "versoes": [
+     "1.4.1",
+     "1.6.0",
+     "1.8.0",
+     "1.9.1",
+     "1.10.2",
+     "1.11.0"
+    ],
+    "versaoMaisRecente": "1.11.0",
+    "ocorrencias": 175,
+    "mudaEntreVersoes": true
+   },
+   "GetNodeValue": {
+    "arquivo": "Json/GetNodeValue.json",
+    "versoes": [
+     "1.4.1",
+     "1.6.0",
+     "1.8.0",
+     "1.9.1",
+     "1.10.2",
+     "1.11.0"
+    ],
+    "versaoMaisRecente": "1.11.0",
+    "ocorrencias": 855,
+    "mudaEntreVersoes": true
+   },
+   "GetNodes": {
+    "arquivo": "Json/GetNodes.json",
+    "versoes": [
+     "1.11.0"
+    ],
+    "versaoMaisRecente": "1.11.0",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "JSONToDictionary": {
+    "arquivo": "Json/JSONToDictionary.json",
+    "versoes": [
+     "1.6.0",
+     "1.9.1",
+     "1.10.2",
+     "1.11.0"
+    ],
+    "versaoMaisRecente": "1.11.0",
+    "ocorrencias": 7,
+    "mudaEntreVersoes": false
+   },
+   "StartSession": {
+    "arquivo": "Json/StartSession.json",
+    "versoes": [
+     "1.4.1",
+     "1.6.0",
+     "1.8.0",
+     "1.9.1",
+     "1.10.2",
+     "1.11.0"
+    ],
+    "versaoMaisRecente": "1.11.0",
+    "ocorrencias": 425,
+    "mudaEntreVersoes": true
+   }
+  },
+  "Keystrokes": {
+   "Keystrokes": {
+    "arquivo": "Keystrokes/Keystrokes.json",
+    "versoes": [
+     "2.3.0-20200901-093759",
+     "2.4.0-20201021-163833",
+     "2.5.0-20201112-223902",
+     "2.7.0-20210123-225248",
+     "2.8.0-20210215-070218",
+     "3.0.0-20210503-135702",
+     "3.1.0-20210727-181151",
+     "3.3.0-20211006-193548",
+     "3.5.1-20220207-165048",
+     "3.6.1-20220428-010115",
+     "3.8.0-20220502-072356",
+     "3.9.2-20220620-185233",
+     "4.0.1-20221021-090235",
+     "4.1.1-20230105-145653",
+     "4.2.0",
+     "4.3.0",
+     "4.6.1",
+     "4.7.0"
+    ],
+    "versaoMaisRecente": "4.7.0",
+    "ocorrencias": 5112,
+    "mudaEntreVersoes": true
+   }
+  },
+  "LegacyAutomation": {
+   "RunScript": {
+    "arquivo": "LegacyAutomation/RunScript.json",
+    "versoes": [
+     "3.3.0-20210121-015801",
+     "4.0.0-20210512-093900"
+    ],
+    "versaoMaisRecente": "4.0.0-20210512-093900",
+    "ocorrencias": 5,
+    "mudaEntreVersoes": false
+   },
+   "manageWindowsControls": {
+    "arquivo": "LegacyAutomation/manageWindowsControls.json",
+    "versoes": [
+     "3.2.0-20201104-062439",
+     "3.3.0-20210121-015801",
+     "4.0.0-20210512-093900"
+    ],
+    "versaoMaisRecente": "4.0.0-20210512-093900",
+    "ocorrencias": 34,
+    "mudaEntreVersoes": true
+   }
+  },
+  "List": {
+   "addItem": {
+    "arquivo": "List/addItem.json",
+    "versoes": [
+     "2.2.0-20201126-165427",
+     "2.2.0-20210118-185319",
+     "2.3.0-20210227-025719",
+     "2.3.0-20210504-152938",
+     "2.4.0-20210722-144333",
+     "2.5.0-20211016-065558",
+     "2.8.0-20220118-153952",
+     "2.9.2-20220919-103920",
+     "2.10.3-20230104-171708",
+     "2.11.0",
+     "2.13.0",
+     "2.14.0",
+     "2.15.0",
+     "2.16.2"
+    ],
+    "versaoMaisRecente": "2.16.2",
+    "ocorrencias": 1043,
+    "mudaEntreVersoes": true
+   },
+   "assign": {
+    "arquivo": "List/assign.json",
+    "versoes": [
+     "2.2.0-20201014-042806",
+     "2.2.0-20210118-185319",
+     "2.3.0-20210504-152938",
+     "2.13.0",
+     "2.15.0",
+     "2.16.2"
+    ],
+    "versaoMaisRecente": "2.16.2",
+    "ocorrencias": 158,
+    "mudaEntreVersoes": false
+   },
+   "assignToDataTable": {
+    "arquivo": "List/assignToDataTable.json",
+    "versoes": [
+     "2.15.0",
+     "2.16.2"
+    ],
+    "versaoMaisRecente": "2.16.2",
+    "ocorrencias": 11,
+    "mudaEntreVersoes": false
+   },
+   "clear": {
+    "arquivo": "List/clear.json",
+    "versoes": [
+     "2.2.0-20210118-185319",
+     "2.3.0-20210227-025719",
+     "2.3.0-20210504-152938",
+     "2.4.0-20210722-144333",
+     "2.5.0-20211016-065558",
+     "2.8.0-20220118-153952",
+     "2.9.2-20220919-103920",
+     "2.10.3-20230104-171708",
+     "2.11.0",
+     "2.13.0",
+     "2.14.0",
+     "2.15.0",
+     "2.16.2"
+    ],
+    "versaoMaisRecente": "2.16.2",
+    "ocorrencias": 467,
+    "mudaEntreVersoes": false
+   },
+   "get": {
+    "arquivo": "List/get.json",
+    "versoes": [
+     "2.2.0-20201014-042806",
+     "2.2.0-20201126-165427",
+     "2.2.0-20210118-185319",
+     "2.3.0-20210227-025719",
+     "2.3.0-20210504-152938",
+     "2.4.0-20210722-144333",
+     "2.5.0-20211016-065558",
+     "2.8.0-20220118-153952",
+     "2.9.2-20220919-103920",
+     "2.10.3-20230104-171708",
+     "2.11.0",
+     "2.13.0",
+     "2.15.0",
+     "2.16.2"
+    ],
+    "versaoMaisRecente": "2.16.2",
+    "ocorrencias": 909,
+    "mudaEntreVersoes": false
+   },
+   "joinList": {
+    "arquivo": "List/joinList.json",
+    "versoes": [
+     "2.2.0-20210118-185319",
+     "2.11.0",
+     "2.13.0",
+     "2.15.0",
+     "2.16.2"
+    ],
+    "versaoMaisRecente": "2.16.2",
+    "ocorrencias": 44,
+    "mudaEntreVersoes": false
+   },
+   "listRemove": {
+    "arquivo": "List/listRemove.json",
+    "versoes": [
+     "2.3.0-20210504-152938",
+     "2.8.0-20220118-153952",
+     "2.9.2-20220919-103920",
+     "2.11.0",
+     "2.13.0",
+     "2.15.0"
+    ],
+    "versaoMaisRecente": "2.15.0",
+    "ocorrencias": 23,
+    "mudaEntreVersoes": false
+   },
+   "listSet": {
+    "arquivo": "List/listSet.json",
+    "versoes": [
+     "2.3.0-20210504-152938",
+     "2.13.0",
+     "2.15.0",
+     "2.16.2"
+    ],
+    "versaoMaisRecente": "2.16.2",
+    "ocorrencias": 76,
+    "mudaEntreVersoes": false
+   },
+   "listSize": {
+    "arquivo": "List/listSize.json",
+    "versoes": [
+     "2.2.0-20201014-042806",
+     "2.2.0-20201126-165427",
+     "2.2.0-20210118-185319",
+     "2.3.0-20210227-025719",
+     "2.3.0-20210504-152938",
+     "2.4.0-20210722-144333",
+     "2.5.0-20211016-065558",
+     "2.8.0-20220118-153952",
+     "2.9.2-20220919-103920",
+     "2.10.3-20230104-171708",
+     "2.11.0",
+     "2.13.0",
+     "2.14.0",
+     "2.15.0",
+     "2.16.2"
+    ],
+    "versaoMaisRecente": "2.16.2",
+    "ocorrencias": 664,
+    "mudaEntreVersoes": false
+   }
+  },
+  "LogToFile": {
+   "logToFile": {
+    "arquivo": "LogToFile/logToFile.json",
+    "versoes": [
+     "2.2.0-20200831-031539",
+     "2.2.0-20201014-042806",
+     "2.2.0-20201126-165428",
+     "2.2.0-20210118-185320",
+     "2.2.0-20210227-025720",
+     "3.0.0-20210504-152939",
+     "3.1.0-20210722-144333",
+     "3.2.0-20211011-141811",
+     "3.4.0-20220118-133817",
+     "3.5.0-20220416-233918",
+     "3.6.0-20221223-065420",
+     "3.7.0",
+     "3.8.0",
+     "3.10.0",
+     "3.11.1"
+    ],
+    "versaoMaisRecente": "3.11.1",
+    "ocorrencias": 12100,
+    "mudaEntreVersoes": true
+   },
+   "logToServer": {
+    "arquivo": "LogToFile/logToServer.json",
+    "versoes": [
+     "3.11.1"
+    ],
+    "versaoMaisRecente": "3.11.1",
+    "ocorrencias": 30,
+    "mudaEntreVersoes": false
+   },
+   "logVariablesToFile": {
+    "arquivo": "LogToFile/logVariablesToFile.json",
+    "versoes": [
+     "3.8.0",
+     "3.10.0"
+    ],
+    "versaoMaisRecente": "3.10.0",
+    "ocorrencias": 17,
+    "mudaEntreVersoes": false
+   }
+  },
+  "Loop": {
+   "loop.commands.break": {
+    "arquivo": "Loop/loop.commands.break.json",
+    "versoes": [
+     "2.1.0-20201014-042808",
+     "2.1.0-20201126-165429",
+     "2.1.0-20210118-185321",
+     "2.2.0-20210227-025721",
+     "3.0.0-20210504-152940",
+     "3.0.0-20210722-144335",
+     "3.1.0-20211011-141812",
+     "3.4.0-20220127-062837",
+     "3.5.0-20220416-233919",
+     "3.6.0-20220928-191723",
+     "3.7.4-20230214-021503",
+     "3.7.5-20230316-155504",
+     "3.8.1-20231117-175130",
+     "3.9.2-20241212-064706",
+     "3.10.0-20251030-061555"
+    ],
+    "versaoMaisRecente": "3.10.0-20251030-061555",
+    "ocorrencias": 2701,
+    "mudaEntreVersoes": true
+   },
+   "loop.commands.continue": {
+    "arquivo": "Loop/loop.commands.continue.json",
+    "versoes": [
+     "2.1.0-20201014-042808",
+     "2.1.0-20201126-165429",
+     "2.1.0-20210118-185321",
+     "2.2.0-20210227-025721",
+     "3.0.0-20210504-152940",
+     "3.0.0-20210722-144335",
+     "3.1.0-20211011-141812",
+     "3.4.0-20220127-062837",
+     "3.5.0-20220416-233919",
+     "3.6.0-20220928-191723",
+     "3.7.4-20230214-021503",
+     "3.7.5-20230316-155504",
+     "3.8.1-20231117-175130",
+     "3.9.2-20241212-064706",
+     "3.10.0-20251030-061555"
+    ],
+    "versaoMaisRecente": "3.10.0-20251030-061555",
+    "ocorrencias": 1394,
+    "mudaEntreVersoes": true
+   },
+   "loop.commands.start": {
+    "arquivo": "Loop/loop.commands.start.json",
+    "versoes": [
+     "2.1.0-20200831-031540",
+     "2.1.0-20201014-042808",
+     "2.1.0-20201126-165429",
+     "2.1.0-20210118-185321",
+     "2.2.0-20210227-025721",
+     "3.0.0-20210504-152940",
+     "3.0.0-20210722-144335",
+     "3.1.0-20211011-141812",
+     "3.4.0-20220127-062837",
+     "3.5.0-20220416-233919",
+     "3.6.0-20220928-191723",
+     "3.7.4-20230214-021503",
+     "3.7.5-20230316-155504",
+     "3.8.1-20231117-175130",
+     "3.9.2-20241212-064706",
+     "3.10.0-20251030-061555"
+    ],
+    "versaoMaisRecente": "3.10.0-20251030-061555",
+    "ocorrencias": 7311,
+    "mudaEntreVersoes": true
+   }
+  },
+  "ML - Microsoft Speech": {
+   "speechToText": {
+    "arquivo": "ML - Microsoft Speech/speechToText.json",
+    "versoes": [
+     "2.0.0-20200219-100404"
+    ],
+    "versaoMaisRecente": "2.0.0-20200219-100404",
+    "ocorrencias": 3,
+    "mudaEntreVersoes": false
+   }
+  },
+  "MSWordPackage": {
+   "AddParagraph": {
+    "arquivo": "MSWordPackage/AddParagraph.json",
+    "versoes": [
+     "1.0.11-20200503-114430"
+    ],
+    "versaoMaisRecente": "1.0.11-20200503-114430",
+    "ocorrencias": 15,
+    "mudaEntreVersoes": false
+   },
+   "Bookmark": {
+    "arquivo": "MSWordPackage/Bookmark.json",
+    "versoes": [
+     "1.0.11-20200503-114430"
+    ],
+    "versaoMaisRecente": "1.0.11-20200503-114430",
+    "ocorrencias": 12,
+    "mudaEntreVersoes": false
+   },
+   "CreateDocument": {
+    "arquivo": "MSWordPackage/CreateDocument.json",
+    "versoes": [
+     "1.0.11-20200503-114430"
+    ],
+    "versaoMaisRecente": "1.0.11-20200503-114430",
+    "ocorrencias": 3,
+    "mudaEntreVersoes": false
+   },
+   "ReplaceText": {
+    "arquivo": "MSWordPackage/ReplaceText.json",
+    "versoes": [
+     "1.0.11-20200503-114430"
+    ],
+    "versaoMaisRecente": "1.0.11-20200503-114430",
+    "ocorrencias": 64,
+    "mudaEntreVersoes": false
+   }
+  },
+  "Math": {
+   "mathevaluate": {
+    "arquivo": "Math/mathevaluate.json",
+    "versoes": [
+     "1.0.4-20200807-155303"
+    ],
+    "versaoMaisRecente": "1.0.4-20200807-155303",
+    "ocorrencias": 996,
+    "mudaEntreVersoes": false
+   }
+  },
+  "MessageBox": {
+   "messageBox": {
+    "arquivo": "MessageBox/messageBox.json",
+    "versoes": [
+     "2.1.0-20200831-031541",
+     "2.1.0-20201014-042808",
+     "2.1.0-20201126-165430",
+     "2.1.0-20210118-185321",
+     "2.1.0-20210227-025722",
+     "3.0.0-20210504-152941",
+     "3.0.0-20210722-144335",
+     "3.1.0-20211011-141813",
+     "3.3.0-20220118-133818",
+     "3.4.0-20220416-233919",
+     "3.5.0-20221223-065722",
+     "3.6.0",
+     "3.7.0",
+     "3.8.1"
+    ],
+    "versaoMaisRecente": "3.8.1",
+    "ocorrencias": 7198,
+    "mudaEntreVersoes": true
+   }
+  },
+  "Mouse": {
+   "mouseClick": {
+    "arquivo": "Mouse/mouseClick.json",
+    "versoes": [
+     "2.2.0-20210118-185327",
+     "2.3.0-20210427-194655",
+     "2.4.0-20210722-144341",
+     "2.9.1-20220428-010139",
+     "2.12.0-20220509-224023",
+     "2.12.4-20221021-043050",
+     "2.14.0",
+     "2.15.0",
+     "2.16.1",
+     "2.17.1",
+     "2.19.4",
+     "2.20.0"
+    ],
+    "versaoMaisRecente": "2.20.0",
+    "ocorrencias": 192,
+    "mudaEntreVersoes": true
+   },
+   "mouseMove": {
+    "arquivo": "Mouse/mouseMove.json",
+    "versoes": [
+     "2.17.1",
+     "2.19.4",
+     "2.20.0"
+    ],
+    "versaoMaisRecente": "2.20.0",
+    "ocorrencias": 26,
+    "mudaEntreVersoes": false
+   },
+   "mouseScroll": {
+    "arquivo": "Mouse/mouseScroll.json",
+    "versoes": [
+     "2.2.0-20210118-185327",
+     "2.9.1-20220428-010139",
+     "2.12.4-20221021-043050",
+     "2.15.0",
+     "2.17.1",
+     "2.19.4",
+     "2.20.0"
+    ],
+    "versaoMaisRecente": "2.20.0",
+    "ocorrencias": 185,
+    "mudaEntreVersoes": true
+   }
+  },
+  "Number": {
+   "assignToNumber": {
+    "arquivo": "Number/assignToNumber.json",
+    "versoes": [
+     "2.1.0-20200831-031551",
+     "2.1.0-20201014-042823",
+     "2.1.0-20201126-165444",
+     "2.3.0-20210118-185335",
+     "2.3.0-20210227-025737",
+     "3.0.0-20210504-153002",
+     "3.1.1-20210821-042642",
+     "3.2.0-20211011-141826",
+     "3.4.0-20220118-133837",
+     "3.5.0-20220416-233938",
+     "3.6.0-20220928-104414",
+     "3.7.1-20230105-092807",
+     "3.8.0",
+     "3.9.1",
+     "3.10.0",
+     "3.11.3",
+     "3.11.5"
+    ],
+    "versaoMaisRecente": "3.11.5",
+    "ocorrencias": 2956,
+    "mudaEntreVersoes": false
+   },
+   "decrement": {
+    "arquivo": "Number/decrement.json",
+    "versoes": [
+     "2.1.0-20201126-165444",
+     "2.3.0-20210118-185335",
+     "3.0.0-20210504-153002",
+     "3.2.0-20211011-141826",
+     "3.5.0-20220416-233938",
+     "3.6.0-20220928-104414",
+     "3.7.1-20230105-092807",
+     "3.8.0",
+     "3.9.1",
+     "3.10.0",
+     "3.11.3",
+     "3.11.5"
+    ],
+    "versaoMaisRecente": "3.11.5",
+    "ocorrencias": 163,
+    "mudaEntreVersoes": false
+   },
+   "increment": {
+    "arquivo": "Number/increment.json",
+    "versoes": [
+     "2.1.0-20200831-031551",
+     "2.1.0-20201014-042823",
+     "2.1.0-20201126-165444",
+     "2.3.0-20210118-185335",
+     "2.3.0-20210227-025737",
+     "3.0.0-20210504-153002",
+     "3.1.1-20210821-042642",
+     "3.2.0-20211011-141826",
+     "3.4.0-20220118-133837",
+     "3.5.0-20220416-233938",
+     "3.6.0-20220928-104414",
+     "3.7.1-20230105-092807",
+     "3.8.0",
+     "3.9.1",
+     "3.10.0",
+     "3.11.3",
+     "3.11.5"
+    ],
+    "versaoMaisRecente": "3.11.5",
+    "ocorrencias": 2074,
+    "mudaEntreVersoes": false
+   },
+   "randomNumber": {
+    "arquivo": "Number/randomNumber.json",
+    "versoes": [
+     "2.3.0-20210118-185335",
+     "3.2.0-20211011-141826",
+     "3.5.0-20220416-233938",
+     "3.6.0-20220928-104414",
+     "3.9.1",
+     "3.10.0"
+    ],
+    "versaoMaisRecente": "3.10.0",
+    "ocorrencias": 17,
+    "mudaEntreVersoes": true
+   },
+   "toString": {
+    "arquivo": "Number/toString.json",
+    "versoes": [
+     "2.1.0-20200831-031551",
+     "2.1.0-20201014-042823",
+     "2.1.0-20201126-165444",
+     "2.3.0-20210118-185335",
+     "2.3.0-20210227-025737",
+     "3.0.0-20210504-153002",
+     "3.1.1-20210821-042642",
+     "3.2.0-20211011-141826",
+     "3.4.0-20220118-133837",
+     "3.5.0-20220416-233938",
+     "3.6.0-20220928-104414",
+     "3.8.0",
+     "3.9.1",
+     "3.10.0",
+     "3.11.3",
+     "3.11.5"
+    ],
+    "versaoMaisRecente": "3.11.5",
+    "ocorrencias": 1222,
+    "mudaEntreVersoes": false
+   }
+  },
+  "NumberUtils": {
+   "Round Number": {
+    "arquivo": "NumberUtils/Round Number.json",
+    "versoes": [
+     "1.0.0-20200414-115740"
+    ],
+    "versaoMaisRecente": "1.0.0-20200414-115740",
+    "ocorrencias": 6,
+    "mudaEntreVersoes": false
+   }
+  },
+  "OCR": {
+   "captureImagebyPath": {
+    "arquivo": "OCR/captureImagebyPath.json",
+    "versoes": [
+     "2.11.1-20221223-102046",
+     "2.16.3"
+    ],
+    "versaoMaisRecente": "2.16.3",
+    "ocorrencias": 7,
+    "mudaEntreVersoes": true
+   },
+   "captureWindow": {
+    "arquivo": "OCR/captureWindow.json",
+    "versoes": [
+     "2.10.0-20220502-204318",
+     "2.12.1",
+     "2.16.3"
+    ],
+    "versaoMaisRecente": "2.16.3",
+    "ocorrencias": 8,
+    "mudaEntreVersoes": false
+   },
+   "captureWindowArea": {
+    "arquivo": "OCR/captureWindowArea.json",
+    "versoes": [
+     "2.16.3"
+    ],
+    "versaoMaisRecente": "2.16.3",
+    "ocorrencias": 8,
+    "mudaEntreVersoes": false
+   }
+  },
+  "Office 365 Calendar": {
+   "connect": {
+    "arquivo": "Office 365 Calendar/connect.json",
+    "versoes": [
+     "2.11.2-20230106-045143"
+    ],
+    "versaoMaisRecente": "2.11.2-20230106-045143",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "disconnect": {
+    "arquivo": "Office 365 Calendar/disconnect.json",
+    "versoes": [
+     "2.11.2-20230106-045143"
+    ],
+    "versaoMaisRecente": "2.11.2-20230106-045143",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   }
+  },
+  "Office 365 OneDrive": {
+   "uploadFileOnDrive": {
+    "arquivo": "Office 365 OneDrive/uploadFileOnDrive.json",
+    "versoes": [
+     "2.11.2-20230106-045143"
+    ],
+    "versaoMaisRecente": "2.11.2-20230106-045143",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   }
+  },
+  "PDF": {
+   "extractField": {
+    "arquivo": "PDF/extractField.json",
+    "versoes": [
+     "3.2.0-20211011-142006",
+     "3.4.0-20220118-134144"
+    ],
+    "versaoMaisRecente": "3.4.0-20220118-134144",
+    "ocorrencias": 7,
+    "mudaEntreVersoes": false
+   },
+   "extractImage": {
+    "arquivo": "PDF/extractImage.json",
+    "versoes": [
+     "3.8.0-20221222-051223",
+     "3.10.0",
+     "3.11.0"
+    ],
+    "versaoMaisRecente": "3.11.0",
+    "ocorrencias": 10,
+    "mudaEntreVersoes": true
+   },
+   "extractText": {
+    "arquivo": "PDF/extractText.json",
+    "versoes": [
+     "2.8.0-20210118-185443",
+     "2.9.1-20210330-122442",
+     "3.0.0-20210504-153115",
+     "3.1.0-20210722-144539",
+     "3.2.0-20211011-142006",
+     "3.9.0",
+     "3.10.0",
+     "3.11.0"
+    ],
+    "versaoMaisRecente": "3.11.0",
+    "ocorrencias": 43,
+    "mudaEntreVersoes": true
+   },
+   "getProperty": {
+    "arquivo": "PDF/getProperty.json",
+    "versoes": [
+     "3.2.0-20211011-142006"
+    ],
+    "versaoMaisRecente": "3.2.0-20211011-142006",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "mergeDocument": {
+    "arquivo": "PDF/mergeDocument.json",
+    "versoes": [
+     "2.8.0-20210118-185443",
+     "3.0.0-20210504-153115",
+     "3.11.0"
+    ],
+    "versaoMaisRecente": "3.11.0",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   },
+   "splitDocument": {
+    "arquivo": "PDF/splitDocument.json",
+    "versoes": [
+     "2.8.0-20210118-185443",
+     "3.8.0-20221222-051223",
+     "3.10.0",
+     "3.11.0"
+    ],
+    "versaoMaisRecente": "3.11.0",
+    "ocorrencias": 15,
+    "mudaEntreVersoes": true
+   }
+  },
+  "PDFUtils": {
+   "gettext": {
+    "arquivo": "PDFUtils/gettext.json",
+    "versoes": [
+     "2.0.0-20200501-103223",
+     "2.0.3-20200726-133905"
+    ],
+    "versaoMaisRecente": "2.0.3-20200726-133905",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": true
+   },
+   "readform": {
+    "arquivo": "PDFUtils/readform.json",
+    "versoes": [
+     "2.0.3-20200726-133905"
+    ],
+    "versaoMaisRecente": "2.0.3-20200726-133905",
+    "ocorrencias": 6,
+    "mudaEntreVersoes": false
+   },
+   "setform": {
+    "arquivo": "PDFUtils/setform.json",
+    "versoes": [
+     "1.0.10-20200331-183133"
+    ],
+    "versaoMaisRecente": "1.0.10-20200331-183133",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   }
+  },
+  "PPT Package": {
+   "ReadPPT": {
+    "arquivo": "PPT Package/ReadPPT.json",
+    "versoes": [
+     "2.4.1-20220307-123145"
+    ],
+    "versaoMaisRecente": "2.4.1-20220307-123145",
+    "ocorrencias": 3,
+    "mudaEntreVersoes": false
+   },
+   "ReplaceText": {
+    "arquivo": "PPT Package/ReplaceText.json",
+    "versoes": [
+     "2.4.1-20220307-123145"
+    ],
+    "versaoMaisRecente": "2.4.1-20220307-123145",
+    "ocorrencias": 85,
+    "mudaEntreVersoes": false
+   }
+  },
+  "Paramount360": {
+   "generateGcpAccessToken": {
+    "arquivo": "Paramount360/generateGcpAccessToken.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "sheetsAutofitColumns": {
+    "arquivo": "Paramount360/sheetsAutofitColumns.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "sheetsAutofitRows": {
+    "arquivo": "Paramount360/sheetsAutofitRows.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "sheetsCopyCellRange": {
+    "arquivo": "Paramount360/sheetsCopyCellRange.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   },
+   "sheetsCreateSheet": {
+    "arquivo": "Paramount360/sheetsCreateSheet.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 10,
+    "mudaEntreVersoes": false
+   },
+   "sheetsCreateWorkbook": {
+    "arquivo": "Paramount360/sheetsCreateWorkbook.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   },
+   "sheetsDeleteCell": {
+    "arquivo": "Paramount360/sheetsDeleteCell.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   },
+   "sheetsDeleteRange": {
+    "arquivo": "Paramount360/sheetsDeleteRange.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   },
+   "sheetsDeleteRowColumn": {
+    "arquivo": "Paramount360/sheetsDeleteRowColumn.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   },
+   "sheetsDeleteSheet": {
+    "arquivo": "Paramount360/sheetsDeleteSheet.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 6,
+    "mudaEntreVersoes": false
+   },
+   "sheetsFormatCells": {
+    "arquivo": "Paramount360/sheetsFormatCells.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "sheetsGetAllSheetNames": {
+    "arquivo": "Paramount360/sheetsGetAllSheetNames.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "sheetsGetCellTextColor": {
+    "arquivo": "Paramount360/sheetsGetCellTextColor.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "sheetsGetFirstSheetName": {
+    "arquivo": "Paramount360/sheetsGetFirstSheetName.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "sheetsGetMultipleCells": {
+    "arquivo": "Paramount360/sheetsGetMultipleCells.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   },
+   "sheetsGetNumberOfRows": {
+    "arquivo": "Paramount360/sheetsGetNumberOfRows.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "sheetsGetSingleCell": {
+    "arquivo": "Paramount360/sheetsGetSingleCell.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "sheetsGetSpreadsheetMetadata": {
+    "arquivo": "Paramount360/sheetsGetSpreadsheetMetadata.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "sheetsHideWorksheet": {
+    "arquivo": "Paramount360/sheetsHideWorksheet.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "sheetsInsertCell": {
+    "arquivo": "Paramount360/sheetsInsertCell.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   },
+   "sheetsInsertRange": {
+    "arquivo": "Paramount360/sheetsInsertRange.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   },
+   "sheetsInsertRowColumn": {
+    "arquivo": "Paramount360/sheetsInsertRowColumn.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   },
+   "sheetsReadCellFormula": {
+    "arquivo": "Paramount360/sheetsReadCellFormula.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "sheetsReadColumn": {
+    "arquivo": "Paramount360/sheetsReadColumn.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   },
+   "sheetsReadRow": {
+    "arquivo": "Paramount360/sheetsReadRow.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "sheetsRenameSheet": {
+    "arquivo": "Paramount360/sheetsRenameSheet.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "sheetsRetrieveSheetsCount": {
+    "arquivo": "Paramount360/sheetsRetrieveSheetsCount.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "sheetsSetCell": {
+    "arquivo": "Paramount360/sheetsSetCell.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   },
+   "sheetsSetCellFormula": {
+    "arquivo": "Paramount360/sheetsSetCellFormula.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "sheetsSetCellTextColor": {
+    "arquivo": "Paramount360/sheetsSetCellTextColor.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "sheetsShowWorksheet": {
+    "arquivo": "Paramount360/sheetsShowWorksheet.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "sheetsWriteFromDataTable": {
+    "arquivo": "Paramount360/sheetsWriteFromDataTable.json",
+    "versoes": [
+     "1.0.0-20260831-183202"
+    ],
+    "versaoMaisRecente": "1.0.0-20260831-183202",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   }
+  },
+  "Printer": {
+   "setDefaultPrinter": {
+    "arquivo": "Printer/setDefaultPrinter.json",
+    "versoes": [
+     "2.1.0-20210112-035039",
+     "2.1.0-20210504-153135"
+    ],
+    "versaoMaisRecente": "2.1.0-20210504-153135",
+    "ocorrencias": 4,
+    "mudaEntreVersoes": false
+   }
+  },
+  "Prompt": {
+   "ForFile": {
+    "arquivo": "Prompt/ForFile.json",
+    "versoes": [
+     "2.6.0-20220118-154257"
+    ],
+    "versaoMaisRecente": "2.6.0-20220118-154257",
+    "ocorrencias": 10,
+    "mudaEntreVersoes": false
+   },
+   "ForValue": {
+    "arquivo": "Prompt/ForValue.json",
+    "versoes": [
+     "2.2.0-20210405-141524",
+     "2.3.0-20211013-175724",
+     "2.8.0",
+     "2.9.0",
+     "2.11.0"
+    ],
+    "versaoMaisRecente": "2.11.0",
+    "ocorrencias": 33,
+    "mudaEntreVersoes": true
+   },
+   "ForYesNo": {
+    "arquivo": "Prompt/ForYesNo.json",
+    "versoes": [
+     "2.3.0-20211013-175724",
+     "2.9.0"
+    ],
+    "versaoMaisRecente": "2.9.0",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "forFolder": {
+    "arquivo": "Prompt/forFolder.json",
+    "versoes": [
+     "2.6.0-20220118-154257"
+    ],
+    "versaoMaisRecente": "2.6.0-20220118-154257",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   }
+  },
+  "Python": {
+   "python.commands.closeScript": {
+    "arquivo": "Python/python.commands.closeScript.json",
+    "versoes": [
+     "2.16.0",
+     "2.19.0",
+     "2.20.0"
+    ],
+    "versaoMaisRecente": "2.20.0",
+    "ocorrencias": 168,
+    "mudaEntreVersoes": false
+   },
+   "python.commands.executeFunction": {
+    "arquivo": "Python/python.commands.executeFunction.json",
+    "versoes": [
+     "2.5.0-20210128-041208",
+     "2.19.0",
+     "2.20.0"
+    ],
+    "versaoMaisRecente": "2.20.0",
+    "ocorrencias": 187,
+    "mudaEntreVersoes": true
+   },
+   "python.commands.executeScript": {
+    "arquivo": "Python/python.commands.executeScript.json",
+    "versoes": [
+     "2.16.0",
+     "2.20.0"
+    ],
+    "versaoMaisRecente": "2.20.0",
+    "ocorrencias": 13,
+    "mudaEntreVersoes": true
+   },
+   "python.commands.openScript": {
+    "arquivo": "Python/python.commands.openScript.json",
+    "versoes": [
+     "2.5.0-20210128-041208",
+     "2.16.0",
+     "2.19.0",
+     "2.20.0"
+    ],
+    "versaoMaisRecente": "2.20.0",
+    "ocorrencias": 259,
+    "mudaEntreVersoes": true
+   }
+  },
+  "Record": {
+   "addColumn": {
+    "arquivo": "Record/addColumn.json",
+    "versoes": [
+     "1.11.0",
+     "1.12.2"
+    ],
+    "versaoMaisRecente": "1.12.2",
+    "ocorrencias": 134,
+    "mudaEntreVersoes": true
+   },
+   "assign": {
+    "arquivo": "Record/assign.json",
+    "versoes": [
+     "1.10.0",
+     "1.11.0"
+    ],
+    "versaoMaisRecente": "1.11.0",
+    "ocorrencias": 8,
+    "mudaEntreVersoes": false
+   },
+   "deleteColumn": {
+    "arquivo": "Record/deleteColumn.json",
+    "versoes": [
+     "1.10.0"
+    ],
+    "versaoMaisRecente": "1.10.0",
+    "ocorrencias": 10,
+    "mudaEntreVersoes": false
+   },
+   "updateColumn": {
+    "arquivo": "Record/updateColumn.json",
+    "versoes": [
+     "1.10.0",
+     "1.11.0"
+    ],
+    "versaoMaisRecente": "1.11.0",
+    "ocorrencias": 31,
+    "mudaEntreVersoes": true
+   }
+  },
+  "Recorder": {
+   "capture": {
+    "arquivo": "Recorder/capture.json",
+    "versoes": [
+     "2.0.8-20201009-015051",
+     "2.0.9-20201105-164103",
+     "2.0.10-20201222-083014",
+     "2.0.11-20210128-034104",
+     "2.1.0-20210427-071359",
+     "2.2.0-20210507-195346",
+     "2.2.0-20210722-211132",
+     "2.3.0-20210806-215200",
+     "2.4.0-20211118-080716",
+     "2.5.0-20220504-080716",
+     "2.6.1-20220428-010714",
+     "2.7.3-20220527-004608",
+     "2.8.6-20220823-160834",
+     "2.9.2-20221122-181034",
+     "2.10.2-20230104-214915",
+     "2.11.5-20230512-083852",
+     "2.13.6-20230809-153403",
+     "2.14.1-20230904-102210",
+     "2.15.2-20231004-180246",
+     "2.16.0-20231101-165457",
+     "2.17.1-20240109-142300",
+     "2.17.2-20240125-182326",
+     "2.17.4-20240206-195833",
+     "2.17.6-20240311-142525",
+     "3.1.5-20240412-132755",
+     "3.2.1-20240606-105427",
+     "3.2.3-20240618-130741",
+     "3.3.1-20241001-095119",
+     "3.5.0-20241129-105732",
+     "4.0.7-20250304-193341",
+     "4.1.0-20250403-131547",
+     "4.2.11-20250625-195806",
+     "4.3.2-20250711-221403",
+     "5.0.6-20250916-192206",
+     "5.1.6-20251106-105033",
+     "5.3.1-20251205-115509",
+     "5.4.1-20260103-081000",
+     "5.6.0-20260305-052436",
+     "5.7.4-20260402-111842",
+     "5.8.0-20260525-071221",
+     "5.9.2-20260722-102202",
+     "5.10.1-20260820-121113",
+     "5.11.0-20260916-081602"
+    ],
+    "versaoMaisRecente": "5.11.0-20260916-081602",
+    "ocorrencias": 19212,
+    "mudaEntreVersoes": true
+   }
+  },
+  "Rest": {
+   "restDelete": {
+    "arquivo": "Rest/restDelete.json",
+    "versoes": [
+     "3.15.0",
+     "3.18.3",
+     "3.22.3",
+     "3.24.1",
+     "3.25.0"
+    ],
+    "versaoMaisRecente": "3.25.0",
+    "ocorrencias": 14,
+    "mudaEntreVersoes": true
+   },
+   "restGet": {
+    "arquivo": "Rest/restGet.json",
+    "versoes": [
+     "3.3.0-20210223-003151",
+     "3.4.0-20210504-153429",
+     "3.6.0-20211008-042948",
+     "3.9.1-20220215-061640",
+     "3.13.3-20230111-084505",
+     "3.14.0",
+     "3.15.0",
+     "3.17.0",
+     "3.18.3",
+     "3.20.0",
+     "3.21.3",
+     "3.22.3",
+     "3.23.0",
+     "3.24.1",
+     "3.25.0",
+     "3.26.1"
+    ],
+    "versaoMaisRecente": "3.26.1",
+    "ocorrencias": 622,
+    "mudaEntreVersoes": true
+   },
+   "restPatch": {
+    "arquivo": "Rest/restPatch.json",
+    "versoes": [
+     "3.4.0-20210504-153429",
+     "3.14.0",
+     "3.18.3",
+     "3.21.3",
+     "3.22.3",
+     "3.23.0",
+     "3.24.1",
+     "3.25.0"
+    ],
+    "versaoMaisRecente": "3.25.0",
+    "ocorrencias": 125,
+    "mudaEntreVersoes": true
+   },
+   "restPost": {
+    "arquivo": "Rest/restPost.json",
+    "versoes": [
+     "3.6.0-20211008-042948",
+     "3.10.0-20220310-130352",
+     "3.13.3-20230111-084505",
+     "3.14.0",
+     "3.15.0",
+     "3.17.0",
+     "3.18.3",
+     "3.19.0",
+     "3.20.0",
+     "3.22.3",
+     "3.23.0",
+     "3.24.1",
+     "3.25.0",
+     "3.26.1"
+    ],
+    "versaoMaisRecente": "3.26.1",
+    "ocorrencias": 633,
+    "mudaEntreVersoes": true
+   },
+   "restPut": {
+    "arquivo": "Rest/restPut.json",
+    "versoes": [
+     "3.6.0-20211008-042948",
+     "3.9.1-20220215-061640",
+     "3.15.0",
+     "3.17.0",
+     "3.18.3",
+     "3.21.3",
+     "3.22.3",
+     "3.23.0",
+     "3.24.1",
+     "3.25.0"
+    ],
+    "versaoMaisRecente": "3.25.0",
+    "ocorrencias": 96,
+    "mudaEntreVersoes": true
+   }
+  },
+  "SAP": {
+   "checkboxActions": {
+    "arquivo": "SAP/checkboxActions.json",
+    "versoes": [
+     "2.4.0-20210504-153434",
+     "3.1.0-20210722-144736",
+     "3.6.0-20220505-215935",
+     "3.13.0"
+    ],
+    "versaoMaisRecente": "3.13.0",
+    "ocorrencias": 16,
+    "mudaEntreVersoes": true
+   },
+   "click": {
+    "arquivo": "SAP/click.json",
+    "versoes": [
+     "2.2.0-20200921-090209",
+     "2.2.0-20201126-165852",
+     "2.3.0-20210227-030021",
+     "2.4.0-20210504-153434",
+     "3.1.0-20210722-144736",
+     "3.2.0-20211011-142124",
+     "3.5.1-20220207-165620",
+     "3.6.0-20220505-215935",
+     "3.7.1-20220616-055414",
+     "3.12.1",
+     "3.13.0"
+    ],
+    "versaoMaisRecente": "3.13.0",
+    "ocorrencias": 312,
+    "mudaEntreVersoes": true
+   },
+   "connect": {
+    "arquivo": "SAP/connect.json",
+    "versoes": [
+     "2.2.0-20200921-090209",
+     "2.2.0-20201126-165852",
+     "2.3.0-20210227-030021",
+     "2.4.0-20210504-153434",
+     "3.1.0-20210722-144736",
+     "3.2.0-20211011-142124",
+     "3.5.1-20220207-165620",
+     "3.6.0-20220505-215935",
+     "3.7.1-20220616-055414",
+     "3.12.1",
+     "3.13.0"
+    ],
+    "versaoMaisRecente": "3.13.0",
+    "ocorrencias": 252,
+    "mudaEntreVersoes": true
+   },
+   "disconnect": {
+    "arquivo": "SAP/disconnect.json",
+    "versoes": [
+     "2.2.0-20200921-090209",
+     "2.2.0-20201126-165852",
+     "2.3.0-20210227-030021",
+     "2.4.0-20210504-153434",
+     "3.1.0-20210722-144736",
+     "3.2.0-20211011-142124",
+     "3.5.1-20220207-165620",
+     "3.6.0-20220505-215935",
+     "3.7.1-20220616-055414",
+     "3.12.1",
+     "3.13.0"
+    ],
+    "versaoMaisRecente": "3.13.0",
+    "ocorrencias": 244,
+    "mudaEntreVersoes": true
+   },
+   "doubleClick": {
+    "arquivo": "SAP/doubleClick.json",
+    "versoes": [
+     "2.4.0-20210504-153434",
+     "3.7.1-20220616-055414",
+     "3.13.0"
+    ],
+    "versaoMaisRecente": "3.13.0",
+    "ocorrencias": 17,
+    "mudaEntreVersoes": false
+   },
+   "exportTable": {
+    "arquivo": "SAP/exportTable.json",
+    "versoes": [
+     "2.4.0-20210504-153434",
+     "3.5.1-20220207-165620",
+     "3.6.0-20220505-215935",
+     "3.12.1",
+     "3.13.0"
+    ],
+    "versaoMaisRecente": "3.13.0",
+    "ocorrencias": 11,
+    "mudaEntreVersoes": true
+   },
+   "getCell": {
+    "arquivo": "SAP/getCell.json",
+    "versoes": [
+     "3.13.0"
+    ],
+    "versaoMaisRecente": "3.13.0",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "getTableCellTextByIndexAction": {
+    "arquivo": "SAP/getTableCellTextByIndexAction.json",
+    "versoes": [
+     "3.13.0"
+    ],
+    "versaoMaisRecente": "3.13.0",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "getText": {
+    "arquivo": "SAP/getText.json",
+    "versoes": [
+     "2.3.0-20210227-030021",
+     "2.4.0-20210504-153434",
+     "3.1.0-20210722-144736",
+     "3.2.0-20211011-142124",
+     "3.5.1-20220207-165620",
+     "3.6.0-20220505-215935",
+     "3.7.1-20220616-055414",
+     "3.13.0"
+    ],
+    "versaoMaisRecente": "3.13.0",
+    "ocorrencias": 193,
+    "mudaEntreVersoes": true
+   },
+   "leftClick": {
+    "arquivo": "SAP/leftClick.json",
+    "versoes": [
+     "2.2.0-20201126-165852",
+     "2.3.0-20210227-030021",
+     "2.4.0-20210504-153434",
+     "3.1.0-20210722-144736",
+     "3.2.0-20211011-142124",
+     "3.5.1-20220207-165620",
+     "3.6.0-20220505-215935",
+     "3.7.1-20220616-055414",
+     "3.12.1",
+     "3.13.0"
+    ],
+    "versaoMaisRecente": "3.13.0",
+    "ocorrencias": 390,
+    "mudaEntreVersoes": true
+   },
+   "selectItem": {
+    "arquivo": "SAP/selectItem.json",
+    "versoes": [
+     "2.2.0-20201126-165852",
+     "2.3.0-20210227-030021",
+     "2.4.0-20210504-153434",
+     "3.1.0-20210722-144736",
+     "3.5.1-20220207-165620",
+     "3.6.0-20220505-215935",
+     "3.12.1",
+     "3.13.0"
+    ],
+    "versaoMaisRecente": "3.13.0",
+    "ocorrencias": 23,
+    "mudaEntreVersoes": true
+   },
+   "selectRadioOption": {
+    "arquivo": "SAP/selectRadioOption.json",
+    "versoes": [
+     "2.3.0-20210227-030021",
+     "3.1.0-20210722-144736",
+     "3.6.0-20220505-215935",
+     "3.7.1-20220616-055414",
+     "3.13.0"
+    ],
+    "versaoMaisRecente": "3.13.0",
+    "ocorrencias": 10,
+    "mudaEntreVersoes": true
+   },
+   "sendVirtualkey": {
+    "arquivo": "SAP/sendVirtualkey.json",
+    "versoes": [
+     "2.3.0-20210227-030021",
+     "2.4.0-20210504-153434",
+     "3.1.0-20210722-144736",
+     "3.2.0-20211011-142124",
+     "3.6.0-20220505-215935",
+     "3.7.1-20220616-055414",
+     "3.12.1",
+     "3.13.0"
+    ],
+    "versaoMaisRecente": "3.13.0",
+    "ocorrencias": 449,
+    "mudaEntreVersoes": true
+   },
+   "setText": {
+    "arquivo": "SAP/setText.json",
+    "versoes": [
+     "2.2.0-20200921-090209",
+     "2.2.0-20201126-165852",
+     "2.3.0-20210227-030021",
+     "2.4.0-20210504-153434",
+     "3.1.0-20210722-144736",
+     "3.2.0-20211011-142124",
+     "3.5.1-20220207-165620",
+     "3.6.0-20220505-215935",
+     "3.7.1-20220616-055414",
+     "3.12.1",
+     "3.13.0"
+    ],
+    "versaoMaisRecente": "3.13.0",
+    "ocorrencias": 574,
+    "mudaEntreVersoes": true
+   }
+  },
+  "Salesforce": {
+   "Authentication": {
+    "arquivo": "Salesforce/Authentication.json",
+    "versoes": [
+     "1.0.4-20220921-170743",
+     "2.1.0",
+     "2.7.0",
+     "2.8.0"
+    ],
+    "versaoMaisRecente": "2.8.0",
+    "ocorrencias": 36,
+    "mudaEntreVersoes": true
+   },
+   "Download_File_Attachment": {
+    "arquivo": "Salesforce/Download_File_Attachment.json",
+    "versoes": [
+     "2.1.0"
+    ],
+    "versaoMaisRecente": "2.1.0",
+    "ocorrencias": 1,
+    "mudaEntreVersoes": false
+   },
+   "Execute_SOQL": {
+    "arquivo": "Salesforce/Execute_SOQL.json",
+    "versoes": [
+     "1.0.4-20220921-170743",
+     "2.1.0",
+     "2.7.0"
+    ],
+    "versaoMaisRecente": "2.7.0",
+    "ocorrencias": 35,
+    "mudaEntreVersoes": false
+   },
+   "Get_Record": {
+    "arquivo": "Salesforce/Get_Record.json",
+    "versoes": [
+     "1.0.4-20220921-170743",
+     "2.1.0"
+    ],
+    "versaoMaisRecente": "2.1.0",
+    "ocorrencias": 7,
+    "mudaEntreVersoes": true
+   },
+   "Insert_Record": {
+    "arquivo": "Salesforce/Insert_Record.json",
+    "versoes": [
+     "1.0.4-20220921-170743",
+     "2.1.0",
+     "2.7.0",
+     "2.8.0"
+    ],
+    "versaoMaisRecente": "2.8.0",
+    "ocorrencias": 65,
+    "mudaEntreVersoes": true
+   },
+   "RevokeAuthentication": {
+    "arquivo": "Salesforce/RevokeAuthentication.json",
+    "versoes": [
+     "2.7.0",
+     "2.8.0"
+    ],
+    "versaoMaisRecente": "2.8.0",
+    "ocorrencias": 7,
+    "mudaEntreVersoes": false
+   },
+   "Update_Record": {
+    "arquivo": "Salesforce/Update_Record.json",
+    "versoes": [
+     "2.1.0",
+     "2.7.0",
+     "2.8.0"
+    ],
+    "versaoMaisRecente": "2.8.0",
+    "ocorrencias": 31,
+    "mudaEntreVersoes": true
+   },
+   "Upload_File_Attachment": {
+    "arquivo": "Salesforce/Upload_File_Attachment.json",
+    "versoes": [
+     "2.1.0",
+     "2.7.0",
+     "2.8.0"
+    ],
+    "versaoMaisRecente": "2.8.0",
+    "ocorrencias": 6,
+    "mudaEntreVersoes": false
+   },
+   "Upsert_Record_Using_External_Id": {
+    "arquivo": "Salesforce/Upsert_Record_Using_External_Id.json",
+    "versoes": [
+     "2.1.0"
+    ],
+    "versaoMaisRecente": "2.1.0",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   }
+  },
+  "Screen": {
+   "captureArea": {
+    "arquivo": "Screen/captureArea.json",
+    "versoes": [
+     "2.12.0",
+     "2.13.1"
+    ],
+    "versaoMaisRecente": "2.13.1",
+    "ocorrencias": 7,
+    "mudaEntreVersoes": false
+   },
+   "captureDesktop": {
+    "arquivo": "Screen/captureDesktop.json",
+    "versoes": [
+     "2.1.0-20201014-043037",
+     "2.2.0-20210118-185815",
+     "2.2.0-20210227-030026",
+     "2.2.0-20210504-153440",
+     "2.4.0-20211011-142133",
+     "2.8.0-20220426-033753",
+     "2.9.2",
+     "2.10.0",
+     "2.11.0",
+     "2.12.0",
+     "2.13.1"
+    ],
+    "versaoMaisRecente": "2.13.1",
+    "ocorrencias": 765,
+    "mudaEntreVersoes": false
+   },
+   "captureWindow": {
+    "arquivo": "Screen/captureWindow.json",
+    "versoes": [
+     "2.1.0-20201014-043037",
+     "2.2.0-20201126-165855",
+     "2.2.0-20210504-153440",
+     "2.4.0-20211011-142133",
+     "2.7.0-20220118-154552",
+     "2.8.0-20220426-033753",
+     "2.9.2",
+     "2.10.0",
+     "2.11.0",
+     "2.12.0",
+     "2.13.1"
+    ],
+    "versaoMaisRecente": "2.13.1",
+    "ocorrencias": 165,
+    "mudaEntreVersoes": false
+   }
+  },
+  "ServiceNow": {
+   "Add_Attachment": {
+    "arquivo": "ServiceNow/Add_Attachment.json",
+    "versoes": [
+     "2.9.1"
+    ],
+    "versaoMaisRecente": "2.9.1",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "Authentication": {
+    "arquivo": "ServiceNow/Authentication.json",
+    "versoes": [
+     "1.0.4-20230104-180202",
+     "1.1.1",
+     "2.3.0",
+     "2.5.1",
+     "2.6.2",
+     "2.7.0",
+     "2.9.1"
+    ],
+    "versaoMaisRecente": "2.9.1",
+    "ocorrencias": 68,
+    "mudaEntreVersoes": true
+   },
+   "Create_Record": {
+    "arquivo": "ServiceNow/Create_Record.json",
+    "versoes": [
+     "1.0.4-20230104-180202",
+     "1.1.1",
+     "2.6.2",
+     "2.9.1"
+    ],
+    "versaoMaisRecente": "2.9.1",
+    "ocorrencias": 19,
+    "mudaEntreVersoes": true
+   },
+   "Delete_Record": {
+    "arquivo": "ServiceNow/Delete_Record.json",
+    "versoes": [
+     "1.1.1",
+     "2.6.2",
+     "2.9.1"
+    ],
+    "versaoMaisRecente": "2.9.1",
+    "ocorrencias": 5,
+    "mudaEntreVersoes": true
+   },
+   "Get_Attachment": {
+    "arquivo": "ServiceNow/Get_Attachment.json",
+    "versoes": [
+     "1.0.4-20230104-180202",
+     "2.5.1"
+    ],
+    "versaoMaisRecente": "2.5.1",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "Get_Record": {
+    "arquivo": "ServiceNow/Get_Record.json",
+    "versoes": [
+     "1.0.4-20230104-180202",
+     "2.5.1",
+     "2.6.2",
+     "2.9.1"
+    ],
+    "versaoMaisRecente": "2.9.1",
+    "ocorrencias": 36,
+    "mudaEntreVersoes": true
+   },
+   "List_Record": {
+    "arquivo": "ServiceNow/List_Record.json",
+    "versoes": [
+     "1.0.4-20230104-180202",
+     "1.1.1",
+     "2.3.0",
+     "2.5.1",
+     "2.6.2",
+     "2.7.0",
+     "2.9.1"
+    ],
+    "versaoMaisRecente": "2.9.1",
+    "ocorrencias": 236,
+    "mudaEntreVersoes": true
+   },
+   "Revoke_Authentication": {
+    "arquivo": "ServiceNow/Revoke_Authentication.json",
+    "versoes": [
+     "1.0.4-20230104-180202",
+     "1.1.1",
+     "2.3.0",
+     "2.5.1",
+     "2.6.2",
+     "2.7.0"
+    ],
+    "versaoMaisRecente": "2.7.0",
+    "ocorrencias": 47,
+    "mudaEntreVersoes": true
+   },
+   "Update_Record": {
+    "arquivo": "ServiceNow/Update_Record.json",
+    "versoes": [
+     "1.0.4-20230104-180202",
+     "1.1.1",
+     "2.3.0",
+     "2.5.1",
+     "2.6.2",
+     "2.9.1"
+    ],
+    "versaoMaisRecente": "2.9.1",
+    "ocorrencias": 102,
+    "mudaEntreVersoes": true
+   }
+  },
+  "SharePoint": {
+   "Authentication": {
+    "arquivo": "SharePoint/Authentication.json",
+    "versoes": [
+     "2.1.2",
+     "2.6.0",
+     "2.9.6",
+     "2.13.2",
+     "2.14.0",
+     "2.15.1",
+     "2.16.1"
+    ],
+    "versaoMaisRecente": "2.16.1",
+    "ocorrencias": 153,
+    "mudaEntreVersoes": true
+   },
+   "CreateFolder": {
+    "arquivo": "SharePoint/CreateFolder.json",
+    "versoes": [
+     "2.6.0",
+     "2.13.2",
+     "2.14.0"
+    ],
+    "versaoMaisRecente": "2.14.0",
+    "ocorrencias": 22,
+    "mudaEntreVersoes": true
+   },
+   "DeleteFile": {
+    "arquivo": "SharePoint/DeleteFile.json",
+    "versoes": [
+     "2.6.0",
+     "2.13.2",
+     "2.14.0"
+    ],
+    "versaoMaisRecente": "2.14.0",
+    "ocorrencias": 27,
+    "mudaEntreVersoes": false
+   },
+   "DownloadFile": {
+    "arquivo": "SharePoint/DownloadFile.json",
+    "versoes": [
+     "2.6.0",
+     "2.13.2",
+     "2.14.0"
+    ],
+    "versaoMaisRecente": "2.14.0",
+    "ocorrencias": 122,
+    "mudaEntreVersoes": true
+   },
+   "GetList": {
+    "arquivo": "SharePoint/GetList.json",
+    "versoes": [
+     "2.13.2"
+    ],
+    "versaoMaisRecente": "2.13.2",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "GetListItem": {
+    "arquivo": "SharePoint/GetListItem.json",
+    "versoes": [
+     "2.1.2",
+     "2.13.2"
+    ],
+    "versaoMaisRecente": "2.13.2",
+    "ocorrencias": 20,
+    "mudaEntreVersoes": true
+   },
+   "ListFiles": {
+    "arquivo": "SharePoint/ListFiles.json",
+    "versoes": [
+     "2.6.0",
+     "2.13.2",
+     "2.14.0"
+    ],
+    "versaoMaisRecente": "2.14.0",
+    "ocorrencias": 78,
+    "mudaEntreVersoes": true
+   },
+   "ListFolders": {
+    "arquivo": "SharePoint/ListFolders.json",
+    "versoes": [
+     "2.6.0",
+     "2.13.2",
+     "2.14.0"
+    ],
+    "versaoMaisRecente": "2.14.0",
+    "ocorrencias": 20,
+    "mudaEntreVersoes": true
+   },
+   "RevokeAuthentication": {
+    "arquivo": "SharePoint/RevokeAuthentication.json",
+    "versoes": [
+     "2.13.2",
+     "2.14.0",
+     "2.16.1"
+    ],
+    "versaoMaisRecente": "2.16.1",
+    "ocorrencias": 13,
+    "mudaEntreVersoes": false
+   },
+   "UploadFile": {
+    "arquivo": "SharePoint/UploadFile.json",
+    "versoes": [
+     "2.6.0",
+     "2.13.2",
+     "2.14.0",
+     "2.15.1",
+     "2.16.1"
+    ],
+    "versaoMaisRecente": "2.16.1",
+    "ocorrencias": 152,
+    "mudaEntreVersoes": true
+   }
+  },
+  "Slack": {
+   "End Session": {
+    "arquivo": "Slack/End Session.json",
+    "versoes": [
+     "1.0.0-20210824-093750"
+    ],
+    "versaoMaisRecente": "1.0.0-20210824-093750",
+    "ocorrencias": 16,
+    "mudaEntreVersoes": false
+   },
+   "Get Messages from Channel": {
+    "arquivo": "Slack/Get Messages from Channel.json",
+    "versoes": [
+     "1.0.0-20210824-093750"
+    ],
+    "versaoMaisRecente": "1.0.0-20210824-093750",
+    "ocorrencias": 5,
+    "mudaEntreVersoes": false
+   },
+   "Post Message to Channel": {
+    "arquivo": "Slack/Post Message to Channel.json",
+    "versoes": [
+     "1.0.0-20210824-093750"
+    ],
+    "versaoMaisRecente": "1.0.0-20210824-093750",
+    "ocorrencias": 32,
+    "mudaEntreVersoes": false
+   },
+   "Returns Channel ID": {
+    "arquivo": "Slack/Returns Channel ID.json",
+    "versoes": [
+     "1.0.0-20210824-093750"
+    ],
+    "versaoMaisRecente": "1.0.0-20210824-093750",
+    "ocorrencias": 1,
+    "mudaEntreVersoes": false
+   },
+   "Returns User ID": {
+    "arquivo": "Slack/Returns User ID.json",
+    "versoes": [
+     "1.0.0-20210824-093750"
+    ],
+    "versaoMaisRecente": "1.0.0-20210824-093750",
+    "ocorrencias": 1,
+    "mudaEntreVersoes": false
+   },
+   "Start Session": {
+    "arquivo": "Slack/Start Session.json",
+    "versoes": [
+     "1.0.0-20210824-093750"
+    ],
+    "versaoMaisRecente": "1.0.0-20210824-093750",
+    "ocorrencias": 15,
+    "mudaEntreVersoes": false
+   }
+  },
+  "Step": {
+   "step": {
+    "arquivo": "Step/step.json",
+    "versoes": [
+     "2.0.0-20200907-072944",
+     "2.0.0-20201023-202658",
+     "2.0.0-20201208-065513",
+     "2.0.0-20210128-041514",
+     "2.0.1-20210304-145803",
+     "2.0.2-20210504-153452",
+     "2.0.2-20210716-100543",
+     "2.1.0-20211016-070304",
+     "2.1.0-20220201-190609",
+     "2.3.0-20220509-062733",
+     "2.3.0-20220715-220724",
+     "2.4.0-20220929-044740",
+     "2.5.0-20230105-135537",
+     "2.6.0",
+     "2.7.0"
+    ],
+    "versaoMaisRecente": "2.7.0",
+    "ocorrencias": 23363,
+    "mudaEntreVersoes": true
+   }
+  },
+  "String": {
+   "ImportStringFromTextFile": {
+    "arquivo": "String/ImportStringFromTextFile.json",
+    "versoes": [
+     "4.1.0-20210427-194725"
+    ],
+    "versaoMaisRecente": "4.1.0-20210427-194725",
+    "ocorrencias": 1,
+    "mudaEntreVersoes": false
+   },
+   "assign": {
+    "arquivo": "String/assign.json",
+    "versoes": [
+     "3.1.0-20200831-031943",
+     "3.1.0-20201014-043052",
+     "3.1.0-20201126-165909",
+     "3.2.0-20210118-185827",
+     "3.3.0-20210227-030040",
+     "4.1.0-20210427-194725",
+     "4.3.0-20210722-144812",
+     "5.0.0-20211011-142159",
+     "5.3.0-20220118-134628",
+     "5.4.2-20220412-134724",
+     "5.5.2-20221006-094641",
+     "5.6.1-20230104-150822",
+     "5.7.1",
+     "5.8.0",
+     "5.9.0",
+     "5.10.0",
+     "5.11.3",
+     "5.12.2",
+     "5.12.6"
+    ],
+    "versaoMaisRecente": "5.12.6",
+    "ocorrencias": 31916,
+    "mudaEntreVersoes": true
+   },
+   "beforeAfter": {
+    "arquivo": "String/beforeAfter.json",
+    "versoes": [
+     "3.1.0-20201014-043052",
+     "3.1.0-20201126-165909",
+     "3.2.0-20210118-185827",
+     "3.3.0-20210227-030040",
+     "4.1.0-20210427-194725",
+     "4.3.0-20210722-144812",
+     "5.0.0-20211011-142159",
+     "5.3.0-20220118-134628",
+     "5.4.2-20220412-134724",
+     "5.5.2-20221006-094641",
+     "5.7.1",
+     "5.8.0",
+     "5.9.0",
+     "5.11.3",
+     "5.12.2",
+     "5.12.6"
+    ],
+    "versaoMaisRecente": "5.12.6",
+    "ocorrencias": 1639,
+    "mudaEntreVersoes": true
+   },
+   "compare": {
+    "arquivo": "String/compare.json",
+    "versoes": [
+     "3.1.0-20201014-043052",
+     "3.1.0-20201126-165909",
+     "5.11.3"
+    ],
+    "versaoMaisRecente": "5.11.3",
+    "ocorrencias": 8,
+    "mudaEntreVersoes": true
+   },
+   "evaluate": {
+    "arquivo": "String/evaluate.json",
+    "versoes": [
+     "5.11.3"
+    ],
+    "versaoMaisRecente": "5.11.3",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "find": {
+    "arquivo": "String/find.json",
+    "versoes": [
+     "3.1.0-20201014-043052",
+     "3.1.0-20201126-165909",
+     "3.2.0-20210118-185827",
+     "3.3.0-20210227-030040",
+     "4.1.0-20210427-194725",
+     "4.3.0-20210722-144812",
+     "5.3.0-20220118-134628",
+     "5.4.2-20220412-134724",
+     "5.5.2-20221006-094641",
+     "5.7.1",
+     "5.9.0",
+     "5.11.3",
+     "5.12.2"
+    ],
+    "versaoMaisRecente": "5.12.2",
+    "ocorrencias": 156,
+    "mudaEntreVersoes": true
+   },
+   "length": {
+    "arquivo": "String/length.json",
+    "versoes": [
+     "3.1.0-20201014-043052",
+     "3.1.0-20201126-165909",
+     "3.2.0-20210118-185827",
+     "3.3.0-20210227-030040",
+     "4.1.0-20210427-194725",
+     "5.0.0-20211011-142159",
+     "5.3.0-20220118-134628",
+     "5.4.2-20220412-134724",
+     "5.5.2-20221006-094641",
+     "5.7.1",
+     "5.8.0",
+     "5.9.0",
+     "5.11.3",
+     "5.12.2"
+    ],
+    "versaoMaisRecente": "5.12.2",
+    "ocorrencias": 276,
+    "mudaEntreVersoes": false
+   },
+   "lowercase": {
+    "arquivo": "String/lowercase.json",
+    "versoes": [
+     "3.1.0-20201126-165909",
+     "3.2.0-20210118-185827",
+     "3.3.0-20210227-030040",
+     "4.1.0-20210427-194725",
+     "5.3.0-20220118-134628",
+     "5.4.2-20220412-134724",
+     "5.5.2-20221006-094641",
+     "5.6.1-20230104-150822",
+     "5.7.1",
+     "5.9.0",
+     "5.11.3",
+     "5.12.2",
+     "5.12.6"
+    ],
+    "versaoMaisRecente": "5.12.6",
+    "ocorrencias": 67,
+    "mudaEntreVersoes": false
+   },
+   "randomString": {
+    "arquivo": "String/randomString.json",
+    "versoes": [
+     "5.11.3"
+    ],
+    "versaoMaisRecente": "5.11.3",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "replace": {
+    "arquivo": "String/replace.json",
+    "versoes": [
+     "3.1.0-20201014-043052",
+     "3.1.0-20201126-165909",
+     "3.2.0-20210118-185827",
+     "3.3.0-20210227-030040",
+     "4.1.0-20210427-194725",
+     "4.3.0-20210722-144812",
+     "5.0.0-20211011-142159",
+     "5.3.0-20220118-134628",
+     "5.4.2-20220412-134724",
+     "5.5.2-20221006-094641",
+     "5.6.1-20230104-150822",
+     "5.7.1",
+     "5.8.0",
+     "5.9.0",
+     "5.10.0",
+     "5.11.3",
+     "5.12.2",
+     "5.12.6"
+    ],
+    "versaoMaisRecente": "5.12.6",
+    "ocorrencias": 12950,
+    "mudaEntreVersoes": true
+   },
+   "reverse": {
+    "arquivo": "String/reverse.json",
+    "versoes": [
+     "3.3.0-20210227-030040",
+     "4.1.0-20210427-194725",
+     "5.4.2-20220412-134724",
+     "5.5.2-20221006-094641",
+     "5.7.1",
+     "5.8.0",
+     "5.9.0",
+     "5.11.3"
+    ],
+    "versaoMaisRecente": "5.11.3",
+    "ocorrencias": 75,
+    "mudaEntreVersoes": false
+   },
+   "split": {
+    "arquivo": "String/split.json",
+    "versoes": [
+     "3.1.0-20201014-043052",
+     "3.1.0-20201126-165909",
+     "3.2.0-20210118-185827",
+     "3.3.0-20210227-030040",
+     "4.1.0-20210427-194725",
+     "4.3.0-20210722-144812",
+     "5.0.0-20211011-142159",
+     "5.3.0-20220118-134628",
+     "5.4.2-20220412-134724",
+     "5.5.2-20221006-094641",
+     "5.6.1-20230104-150822",
+     "5.7.1",
+     "5.8.0",
+     "5.9.0",
+     "5.10.0",
+     "5.11.3",
+     "5.12.2",
+     "5.12.6"
+    ],
+    "versaoMaisRecente": "5.12.6",
+    "ocorrencias": 2304,
+    "mudaEntreVersoes": true
+   },
+   "subString": {
+    "arquivo": "String/subString.json",
+    "versoes": [
+     "3.1.0-20201014-043052",
+     "3.1.0-20201126-165909",
+     "3.2.0-20210118-185827",
+     "3.3.0-20210227-030040",
+     "4.1.0-20210427-194725",
+     "5.0.0-20211011-142159",
+     "5.3.0-20220118-134628",
+     "5.4.2-20220412-134724",
+     "5.5.2-20221006-094641",
+     "5.6.1-20230104-150822",
+     "5.7.1",
+     "5.8.0",
+     "5.9.0",
+     "5.11.3",
+     "5.12.2",
+     "5.12.6"
+    ],
+    "versaoMaisRecente": "5.12.6",
+    "ocorrencias": 570,
+    "mudaEntreVersoes": true
+   },
+   "toBoolean": {
+    "arquivo": "String/toBoolean.json",
+    "versoes": [
+     "5.8.0",
+     "5.11.3",
+     "5.12.6"
+    ],
+    "versaoMaisRecente": "5.12.6",
+    "ocorrencias": 14,
+    "mudaEntreVersoes": false
+   },
+   "toNumber": {
+    "arquivo": "String/toNumber.json",
+    "versoes": [
+     "3.1.0-20201014-043052",
+     "3.1.0-20201126-165909",
+     "3.2.0-20210118-185827",
+     "3.3.0-20210227-030040",
+     "4.1.0-20210427-194725",
+     "4.3.0-20210722-144812",
+     "5.0.0-20211011-142159",
+     "5.3.0-20220118-134628",
+     "5.4.2-20220412-134724",
+     "5.5.2-20221006-094641",
+     "5.7.1",
+     "5.8.0",
+     "5.9.0",
+     "5.11.3",
+     "5.12.2"
+    ],
+    "versaoMaisRecente": "5.12.2",
+    "ocorrencias": 648,
+    "mudaEntreVersoes": false
+   },
+   "trim": {
+    "arquivo": "String/trim.json",
+    "versoes": [
+     "3.1.0-20201014-043052",
+     "3.1.0-20201126-165909",
+     "3.2.0-20210118-185827",
+     "3.3.0-20210227-030040",
+     "4.1.0-20210427-194725",
+     "4.3.0-20210722-144812",
+     "5.0.0-20211011-142159",
+     "5.3.0-20220118-134628",
+     "5.4.2-20220412-134724",
+     "5.5.2-20221006-094641",
+     "5.7.1",
+     "5.8.0",
+     "5.9.0",
+     "5.11.3",
+     "5.12.2",
+     "5.12.6"
+    ],
+    "versaoMaisRecente": "5.12.6",
+    "ocorrencias": 2435,
+    "mudaEntreVersoes": false
+   },
+   "uppercase": {
+    "arquivo": "String/uppercase.json",
+    "versoes": [
+     "3.1.0-20201014-043052",
+     "3.1.0-20201126-165909",
+     "3.2.0-20210118-185827",
+     "3.3.0-20210227-030040",
+     "4.1.0-20210427-194725",
+     "5.0.0-20211011-142159",
+     "5.4.2-20220412-134724",
+     "5.6.1-20230104-150822",
+     "5.7.1",
+     "5.9.0",
+     "5.11.3",
+     "5.12.2"
+    ],
+    "versaoMaisRecente": "5.12.2",
+    "ocorrencias": 71,
+    "mudaEntreVersoes": false
+   }
+  },
+  "System": {
+   "restart": {
+    "arquivo": "System/restart.json",
+    "versoes": [
+     "3.9.2-20220421-100102",
+     "3.14.0"
+    ],
+    "versaoMaisRecente": "3.14.0",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "systemInformation": {
+    "arquivo": "System/systemInformation.json",
+    "versoes": [
+     "3.0.0-20200921-090225",
+     "3.1.0-20210122-195716",
+     "3.2.0-20210223-115227",
+     "3.3.0-20210419-071503",
+     "3.4.0-20210728-133940",
+     "3.5.0-20211013-180046",
+     "3.8.0-20220118-154749",
+     "3.9.2-20220421-100102",
+     "3.10.0-20220921-062556",
+     "3.11.2-20230106-081933",
+     "3.12.0",
+     "3.14.0",
+     "3.16.0",
+     "3.17.0",
+     "3.18.0",
+     "3.18.2"
+    ],
+    "versaoMaisRecente": "3.18.2",
+    "ocorrencias": 769,
+    "mudaEntreVersoes": true
+   }
+  },
+  "TaskBot": {
+   "pauseTask": {
+    "arquivo": "TaskBot/pauseTask.json",
+    "versoes": [
+     "2.0.1-20210503-140009",
+     "2.7.2-20230316-160508",
+     "2.8.0-20230530-152744",
+     "2.10.0-20241119-100739"
+    ],
+    "versaoMaisRecente": "2.10.0-20241119-100739",
+    "ocorrencias": 7,
+    "mudaEntreVersoes": false
+   },
+   "runTask": {
+    "arquivo": "TaskBot/runTask.json",
+    "versoes": [
+     "2.0.1-20201023-202703",
+     "2.0.1-20201208-065519",
+     "2.0.1-20210128-041521",
+     "2.0.1-20210210-232054",
+     "2.0.1-20210503-140009",
+     "2.1.0-20210716-100552",
+     "2.2.0-20211016-070434",
+     "2.3.0-20220127-064009",
+     "2.4.0-20220509-182249",
+     "2.4.0-20220628-195240",
+     "2.5.0-20221020-114450",
+     "2.7.1-20230106-103206",
+     "2.7.2-20230316-160508",
+     "2.8.0-20230530-152744",
+     "2.10.0-20241119-100739"
+    ],
+    "versaoMaisRecente": "2.10.0-20241119-100739",
+    "ocorrencias": 13543,
+    "mudaEntreVersoes": true
+   },
+   "stopTask": {
+    "arquivo": "TaskBot/stopTask.json",
+    "versoes": [
+     "2.0.1-20201023-202703",
+     "2.0.1-20201208-065519",
+     "2.0.1-20210128-041521",
+     "2.0.1-20210210-232054",
+     "2.0.1-20210503-140009",
+     "2.1.0-20210716-100552",
+     "2.2.0-20211016-070434",
+     "2.3.0-20220127-064009",
+     "2.4.0-20220509-182249",
+     "2.4.0-20220628-195240",
+     "2.5.0-20221020-114450",
+     "2.7.1-20230106-103206",
+     "2.7.2-20230316-160508",
+     "2.8.0-20230530-152744",
+     "2.10.0-20241119-100739"
+    ],
+    "versaoMaisRecente": "2.10.0-20241119-100739",
+    "ocorrencias": 967,
+    "mudaEntreVersoes": false
+   }
+  },
+  "TextFile": {
+   "ReadFile": {
+    "arquivo": "TextFile/ReadFile.json",
+    "versoes": [
+     "1.0.0-20211011-142214",
+     "1.3.0-20220416-235037",
+     "1.5.0-20221222-053606",
+     "1.6.0",
+     "1.7.0",
+     "1.8.0"
+    ],
+    "versaoMaisRecente": "1.8.0",
+    "ocorrencias": 100,
+    "mudaEntreVersoes": true
+   },
+   "ReadVariables": {
+    "arquivo": "TextFile/ReadVariables.json",
+    "versoes": [
+     "1.7.0"
+    ],
+    "versaoMaisRecente": "1.7.0",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   }
+  },
+  "TriggerLoop": {
+   "TriggerLoop.commands.break": {
+    "arquivo": "TriggerLoop/TriggerLoop.commands.break.json",
+    "versoes": [
+     "0.6.0-20211103-165914",
+     "0.7.0-20220715-220725"
+    ],
+    "versaoMaisRecente": "0.7.0-20220715-220725",
+    "ocorrencias": 3,
+    "mudaEntreVersoes": false
+   },
+   "TriggerLoop.commands.loop": {
+    "arquivo": "TriggerLoop/TriggerLoop.commands.loop.json",
+    "versoes": [
+     "0.5.0-20210707-200035",
+     "0.6.0-20211103-165914",
+     "0.7.0-20220715-220725"
+    ],
+    "versaoMaisRecente": "0.7.0-20220715-220725",
+    "ocorrencias": 8,
+    "mudaEntreVersoes": false
+   }
+  },
+  "Utils": {
+   "copyfile": {
+    "arquivo": "Utils/copyfile.json",
+    "versoes": [
+     "1.0.4-20200329-180246"
+    ],
+    "versaoMaisRecente": "1.0.4-20200329-180246",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "stringtodate": {
+    "arquivo": "Utils/stringtodate.json",
+    "versoes": [
+     "1.0.4-20200329-180246"
+    ],
+    "versaoMaisRecente": "1.0.4-20200329-180246",
+    "ocorrencias": 10,
+    "mudaEntreVersoes": false
+   }
+  },
+  "VBScript": {
+   "vbscript.commands.closeScript": {
+    "arquivo": "VBScript/vbscript.commands.closeScript.json",
+    "versoes": [
+     "2.3.0-20201105-205228",
+     "2.5.0-20210128-041527",
+     "2.6.0-20210227-030054",
+     "2.7.0-20210504-153509",
+     "2.9.0-20210722-144827",
+     "2.9.0-20211013-090620",
+     "2.13.1-20220207-165826",
+     "2.16.0-20220628-195244",
+     "2.16.2-20221020-051711",
+     "2.20.0",
+     "2.21.1"
+    ],
+    "versaoMaisRecente": "2.21.1",
+    "ocorrencias": 360,
+    "mudaEntreVersoes": true
+   },
+   "vbscript.commands.executeFunction": {
+    "arquivo": "VBScript/vbscript.commands.executeFunction.json",
+    "versoes": [
+     "2.3.0-20201105-205228",
+     "2.5.0-20210128-041527",
+     "2.6.0-20210227-030054",
+     "2.7.0-20210504-153509",
+     "2.9.0-20210722-144827",
+     "2.9.0-20211013-090620",
+     "2.13.1-20220207-165826",
+     "2.16.0-20220628-195244",
+     "2.16.2-20221020-051711",
+     "2.20.0",
+     "2.21.1"
+    ],
+    "versaoMaisRecente": "2.21.1",
+    "ocorrencias": 516,
+    "mudaEntreVersoes": true
+   },
+   "vbscript.commands.openScript": {
+    "arquivo": "VBScript/vbscript.commands.openScript.json",
+    "versoes": [
+     "2.3.0-20201105-205228",
+     "2.5.0-20210128-041527",
+     "2.6.0-20210227-030054",
+     "2.7.0-20210504-153509",
+     "2.9.0-20210722-144827",
+     "2.9.0-20211013-090620",
+     "2.13.1-20220207-165826",
+     "2.16.0-20220628-195244",
+     "2.16.2-20221020-051711",
+     "2.20.0",
+     "2.21.1"
+    ],
+    "versaoMaisRecente": "2.21.1",
+    "ocorrencias": 372,
+    "mudaEntreVersoes": true
+   }
+  },
+  "WLM": {
+   "InsertWorkItem": {
+    "arquivo": "WLM/InsertWorkItem.json",
+    "versoes": [
+     "2.4.0-20201126-173557",
+     "2.9.0-20211011-142220",
+     "2.10.0-20220224-183202",
+     "2.10.1-20220512-164301"
+    ],
+    "versaoMaisRecente": "2.10.1-20220512-164301",
+    "ocorrencias": 41,
+    "mudaEntreVersoes": false
+   }
+  },
+  "Wait": {
+   "waitForCondition": {
+    "arquivo": "Wait/waitForCondition.json",
+    "versoes": [
+     "3.1.0-20201014-043117",
+     "3.1.0-20201126-165922",
+     "3.1.0-20210118-185841",
+     "3.1.0-20210227-030057",
+     "4.0.0-20210504-153512",
+     "4.1.0-20210722-144829",
+     "4.2.0-20211011-142218",
+     "4.4.0-20220118-134951",
+     "4.5.0-20220416-235041",
+     "4.7.0-20221003-160840",
+     "4.8.1-20230105-092655",
+     "4.9.0",
+     "4.10.1",
+     "4.11.0",
+     "4.15.0"
+    ],
+    "versaoMaisRecente": "4.15.0",
+    "ocorrencias": 1238,
+    "mudaEntreVersoes": true
+   },
+   "waitForScreenChange": {
+    "arquivo": "Wait/waitForScreenChange.json",
+    "versoes": [
+     "4.0.0-20210504-153512"
+    ],
+    "versaoMaisRecente": "4.0.0-20210504-153512",
+    "ocorrencias": 1,
+    "mudaEntreVersoes": false
+   },
+   "waitForScreenChange_V1": {
+    "arquivo": "Wait/waitForScreenChange_V1.json",
+    "versoes": [
+     "4.5.0-20220416-235041",
+     "4.10.1",
+     "4.11.0",
+     "4.15.0"
+    ],
+    "versaoMaisRecente": "4.15.0",
+    "ocorrencias": 109,
+    "mudaEntreVersoes": true
+   },
+   "waitForWindow": {
+    "arquivo": "Wait/waitForWindow.json",
+    "versoes": [
+     "3.1.0-20201014-043117",
+     "3.1.0-20201126-165922",
+     "3.1.0-20210118-185841",
+     "3.1.0-20210227-030057",
+     "4.0.0-20210504-153512",
+     "4.1.0-20210722-144829",
+     "4.2.0-20211011-142218",
+     "4.4.0-20220118-134951",
+     "4.5.0-20220416-235041",
+     "4.7.0-20221003-160840",
+     "4.8.1-20230105-092655",
+     "4.9.0",
+     "4.10.1",
+     "4.11.0",
+     "4.15.0"
+    ],
+    "versaoMaisRecente": "4.15.0",
+    "ocorrencias": 1429,
+    "mudaEntreVersoes": true
+   }
+  },
+  "Window": {
+   "SetTitle": {
+    "arquivo": "Window/SetTitle.json",
+    "versoes": [
+     "2.2.0-20201022-121649",
+     "2.4.0-20210118-123115",
+     "2.5.1-20210331-185817",
+     "3.0.0-20210504-085135",
+     "5.4.0-20220118-134952",
+     "5.7.1-20220804-040754",
+     "5.11.0",
+     "5.14.1"
+    ],
+    "versaoMaisRecente": "5.14.1",
+    "ocorrencias": 387,
+    "mudaEntreVersoes": true
+   },
+   "activateWindow": {
+    "arquivo": "Window/activateWindow.json",
+    "versoes": [
+     "2.2.0-20201022-121649",
+     "2.3.0-20201123-093430",
+     "2.4.0-20210118-123115",
+     "2.5.1-20210331-185817",
+     "3.0.0-20210504-085135",
+     "5.0.0-20210727-182016",
+     "5.1.0-20211011-143053",
+     "5.4.0-20220118-134952",
+     "5.5.0-20220416-235042",
+     "5.7.1-20220804-040754",
+     "5.8.0-20220923-081314",
+     "5.9.0-20221221-162100",
+     "5.10.0",
+     "5.11.0",
+     "5.14.1"
+    ],
+    "versaoMaisRecente": "5.14.1",
+    "ocorrencias": 721,
+    "mudaEntreVersoes": false
+   },
+   "activeWindowTitle": {
+    "arquivo": "Window/activeWindowTitle.json",
+    "versoes": [
+     "2.2.0-20201022-121649",
+     "2.3.0-20201123-093430",
+     "2.4.0-20210118-123115",
+     "3.0.0-20210504-085135",
+     "5.4.0-20220118-134952",
+     "5.5.0-20220416-235042",
+     "5.7.1-20220804-040754",
+     "5.11.0",
+     "5.14.1"
+    ],
+    "versaoMaisRecente": "5.14.1",
+    "ocorrencias": 93,
+    "mudaEntreVersoes": false
+   },
+   "assign": {
+    "arquivo": "Window/assign.json",
+    "versoes": [
+     "5.0.0-20210727-182016",
+     "5.8.0-20220923-081314",
+     "5.9.0-20221221-162100",
+     "5.11.0",
+     "5.14.1"
+    ],
+    "versaoMaisRecente": "5.14.1",
+    "ocorrencias": 53,
+    "mudaEntreVersoes": false
+   },
+   "closeAllWindows": {
+    "arquivo": "Window/closeAllWindows.json",
+    "versoes": [
+     "5.8.0-20220923-081314",
+     "5.10.0",
+     "5.11.0"
+    ],
+    "versaoMaisRecente": "5.11.0",
+    "ocorrencias": 39,
+    "mudaEntreVersoes": true
+   },
+   "closeWindow": {
+    "arquivo": "Window/closeWindow.json",
+    "versoes": [
+     "2.2.0-20201022-121649",
+     "2.3.0-20201123-093430",
+     "2.4.0-20210118-123115",
+     "2.5.1-20210331-185817",
+     "3.0.0-20210504-085135",
+     "5.0.0-20210727-182016",
+     "5.4.0-20220118-134952",
+     "5.5.0-20220416-235042",
+     "5.7.1-20220804-040754",
+     "5.8.0-20220923-081314",
+     "5.9.0-20221221-162100",
+     "5.10.0",
+     "5.11.0",
+     "5.14.1"
+    ],
+    "versaoMaisRecente": "5.14.1",
+    "ocorrencias": 738,
+    "mudaEntreVersoes": false
+   },
+   "maximizeWindow": {
+    "arquivo": "Window/maximizeWindow.json",
+    "versoes": [
+     "2.2.0-20201022-121649",
+     "2.3.0-20201123-093430",
+     "2.4.0-20210118-123115",
+     "2.5.1-20210331-185817",
+     "3.0.0-20210504-085135",
+     "5.0.0-20210727-182016",
+     "5.1.0-20211011-143053",
+     "5.4.0-20220118-134952",
+     "5.5.0-20220416-235042",
+     "5.7.1-20220804-040754",
+     "5.8.0-20220923-081314",
+     "5.9.0-20221221-162100",
+     "5.10.0",
+     "5.11.0",
+     "5.14.1"
+    ],
+    "versaoMaisRecente": "5.14.1",
+    "ocorrencias": 487,
+    "mudaEntreVersoes": false
+   },
+   "minimizeWindow": {
+    "arquivo": "Window/minimizeWindow.json",
+    "versoes": [
+     "2.4.0-20210118-123115",
+     "3.0.0-20210504-085135",
+     "5.5.0-20220416-235042",
+     "5.7.1-20220804-040754",
+     "5.8.0-20220923-081314",
+     "5.11.0"
+    ],
+    "versaoMaisRecente": "5.11.0",
+    "ocorrencias": 77,
+    "mudaEntreVersoes": false
+   },
+   "resizeWindow": {
+    "arquivo": "Window/resizeWindow.json",
+    "versoes": [
+     "2.4.0-20210118-123115"
+    ],
+    "versaoMaisRecente": "2.4.0-20210118-123115",
+    "ocorrencias": 1,
+    "mudaEntreVersoes": false
+   }
+  },
+  "XML": {
+   "endSession": {
+    "arquivo": "XML/endSession.json",
+    "versoes": [
+     "2.1.0-20201014-043121",
+     "2.2.0-20210118-185847",
+     "2.3.0-20210227-030102",
+     "3.1.0-20210504-153517",
+     "3.1.0-20210722-144834",
+     "3.2.0-20211011-142223",
+     "3.4.0-20220118-154804",
+     "3.6.0-20220530-054638",
+     "3.12.0",
+     "3.13.0",
+     "3.14.2",
+     "3.15.0"
+    ],
+    "versaoMaisRecente": "3.15.0",
+    "ocorrencias": 40,
+    "mudaEntreVersoes": true
+   },
+   "executeXPath": {
+    "arquivo": "XML/executeXPath.json",
+    "versoes": [
+     "2.1.0-20201014-043121",
+     "2.2.0-20210118-185847",
+     "2.3.0-20210227-030102",
+     "3.1.0-20210504-153517",
+     "3.1.0-20210722-144834",
+     "3.2.0-20211011-142223",
+     "3.4.0-20220118-154804",
+     "3.13.0",
+     "3.15.0"
+    ],
+    "versaoMaisRecente": "3.15.0",
+    "ocorrencias": 630,
+    "mudaEntreVersoes": true
+   },
+   "getMultipleNode": {
+    "arquivo": "XML/getMultipleNode.json",
+    "versoes": [
+     "2.3.0-20210227-030102",
+     "3.1.0-20210504-153517"
+    ],
+    "versaoMaisRecente": "3.1.0-20210504-153517",
+    "ocorrencias": 12,
+    "mudaEntreVersoes": false
+   },
+   "getMultipleNodeV2": {
+    "arquivo": "XML/getMultipleNodeV2.json",
+    "versoes": [
+     "3.2.0-20211011-142223",
+     "3.4.0-20220118-154804",
+     "3.6.0-20220530-054638",
+     "3.15.0"
+    ],
+    "versaoMaisRecente": "3.15.0",
+    "ocorrencias": 17,
+    "mudaEntreVersoes": true
+   },
+   "getSingleNode": {
+    "arquivo": "XML/getSingleNode.json",
+    "versoes": [
+     "2.1.0-20201014-043121",
+     "2.2.0-20210118-185847",
+     "2.3.0-20210227-030102",
+     "3.13.0"
+    ],
+    "versaoMaisRecente": "3.13.0",
+    "ocorrencias": 348,
+    "mudaEntreVersoes": true
+   },
+   "getSingleNodeV2": {
+    "arquivo": "XML/getSingleNodeV2.json",
+    "versoes": [
+     "3.2.0-20211011-142223",
+     "3.4.0-20220118-154804",
+     "3.12.0",
+     "3.15.0"
+    ],
+    "versaoMaisRecente": "3.15.0",
+    "ocorrencias": 17,
+    "mudaEntreVersoes": true
+   },
+   "insertNode": {
+    "arquivo": "XML/insertNode.json",
+    "versoes": [
+     "3.14.2"
+    ],
+    "versaoMaisRecente": "3.14.2",
+    "ocorrencias": 14,
+    "mudaEntreVersoes": false
+   },
+   "saveXML": {
+    "arquivo": "XML/saveXML.json",
+    "versoes": [
+     "3.14.2"
+    ],
+    "versaoMaisRecente": "3.14.2",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   },
+   "startSession": {
+    "arquivo": "XML/startSession.json",
+    "versoes": [
+     "2.1.0-20201014-043121",
+     "2.2.0-20210118-185847",
+     "2.3.0-20210227-030102",
+     "3.1.0-20210504-153517",
+     "3.1.0-20210722-144834",
+     "3.2.0-20211011-142223",
+     "3.4.0-20220118-154804",
+     "3.6.0-20220530-054638",
+     "3.12.0",
+     "3.13.0",
+     "3.14.2",
+     "3.15.0"
+    ],
+    "versaoMaisRecente": "3.15.0",
+    "ocorrencias": 56,
+    "mudaEntreVersoes": true
+   },
+   "updateNode": {
+    "arquivo": "XML/updateNode.json",
+    "versoes": [
+     "3.14.2"
+    ],
+    "versaoMaisRecente": "3.14.2",
+    "ocorrencias": 29,
+    "mudaEntreVersoes": false
+   },
+   "validateXML": {
+    "arquivo": "XML/validateXML.json",
+    "versoes": [
+     "2.1.0-20201014-043121",
+     "2.2.0-20210118-185847",
+     "3.12.0"
+    ],
+    "versaoMaisRecente": "3.12.0",
+    "ocorrencias": 11,
+    "mudaEntreVersoes": true
+   }
+  },
+  "msword": {
+   "FormatText": {
+    "arquivo": "msword/FormatText.json",
+    "versoes": [
+     "1.3.0"
+    ],
+    "versaoMaisRecente": "1.3.0",
+    "ocorrencias": 3,
+    "mudaEntreVersoes": false
+   },
+   "closeDocument": {
+    "arquivo": "msword/closeDocument.json",
+    "versoes": [
+     "1.0.3",
+     "1.3.0"
+    ],
+    "versaoMaisRecente": "1.3.0",
+    "ocorrencias": 3,
+    "mudaEntreVersoes": false
+   },
+   "createDocument": {
+    "arquivo": "msword/createDocument.json",
+    "versoes": [
+     "1.3.0"
+    ],
+    "versaoMaisRecente": "1.3.0",
+    "ocorrencias": 1,
+    "mudaEntreVersoes": false
+   },
+   "findAndReplaceText": {
+    "arquivo": "msword/findAndReplaceText.json",
+    "versoes": [
+     "1.3.0"
+    ],
+    "versaoMaisRecente": "1.3.0",
+    "ocorrencias": 14,
+    "mudaEntreVersoes": false
+   },
+   "insertText": {
+    "arquivo": "msword/insertText.json",
+    "versoes": [
+     "1.3.0"
+    ],
+    "versaoMaisRecente": "1.3.0",
+    "ocorrencias": 3,
+    "mudaEntreVersoes": false
+   },
+   "openDocument": {
+    "arquivo": "msword/openDocument.json",
+    "versoes": [
+     "1.0.3",
+     "1.3.0"
+    ],
+    "versaoMaisRecente": "1.3.0",
+    "ocorrencias": 3,
+    "mudaEntreVersoes": false
+   },
+   "saveDocument": {
+    "arquivo": "msword/saveDocument.json",
+    "versoes": [
+     "1.3.0"
+    ],
+    "versaoMaisRecente": "1.3.0",
+    "ocorrencias": 2,
+    "mudaEntreVersoes": false
+   }
+  }
+ }
+}

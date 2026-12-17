@@ -1,0 +1,601 @@
+{
+ "package": "Excel_MS",
+ "command": "getWorksheetNames",
+ "versoes": [
+  "5.7.0-20210419-191213",
+  "6.8.0-20220409-020138",
+  "6.10.4-20220714-144826",
+  "6.11.0-20220919-135308",
+  "6.14.0-20221221-171419",
+  "6.16.4",
+  "6.19.1",
+  "6.20.0",
+  "6.21.7",
+  "6.23.0",
+  "6.23.1",
+  "6.23.7",
+  "6.23.20"
+ ],
+ "versaoMaisRecente": "6.23.20",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.7.0-20210419-191213": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 8,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "3a511f20-2b97-4eb3-9ef8-29d51b8e9b76",
+    "commandName": "getWorksheetNames",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vWorkSheetNames"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.7.0-20210419-191213/getWorksheetNames.20261105-154201-616.json"
+  },
+  "6.8.0-20220409-020138": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "3a511f20-2b97-4eb3-9ef8-29d51b8e9b76",
+    "commandName": "getWorksheetNames",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vWorkSheetNames"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.8.0-20220409-020138/getWorksheetNames.json"
+  },
+  "6.10.4-20220714-144826": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "dc83d6cd-4b8a-4a7f-8055-dc374b22cfe7",
+    "commandName": "getWorksheetNames",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vLstWorkSheet"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.10.4-20220714-144826/getWorksheetNames.20261105-155257-897.json"
+  },
+  "6.11.0-20220919-135308": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 7,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "c7236c0c-3245-400d-90d6-18983091cbfd",
+    "commandName": "getWorksheetNames",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelWorksheetNames"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.11.0-20220919-135308/getWorksheetNames.20261105-150055-871.json"
+  },
+  "6.14.0-20221221-171419": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "a5474289-15bc-4080-a5f0-0f915aae726a",
+    "commandName": "getWorksheetNames",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "OutputReport"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelWorksheetNames"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.14.0-20221221-171419/getWorksheetNames.20261105-154356-647.json"
+  },
+  "6.16.4": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "f112d1a7-c1aa-45ea-8d65-57f12c858e1d",
+    "commandName": "getWorksheetNames",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelWorksheetNames"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.16.4/getWorksheetNames.20261105-150143-498.json"
+  },
+  "6.19.1": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 10,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "19b46600-af8e-4428-82a0-855439cf9fd5",
+    "commandName": "getWorksheetNames",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Merge"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "WorksheetNames"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.19.1/getWorksheetNames.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 27,
+   "botsDistintos": 16,
+   "exemplo": {
+    "uid": "9f0069d8-80e2-4f3b-bbf4-4bf83484f4e5",
+    "commandName": "getWorksheetNames",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SheetNames"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.20.0/getWorksheetNames.json"
+  },
+  "6.21.7": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "dc83d6cd-4b8a-4a7f-8055-dc374b22cfe7",
+    "commandName": "getWorksheetNames",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vLstWorkSheet"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.21.7/getWorksheetNames.20261105-155340-131.json"
+  },
+  "6.23.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "151f1065-898f-400a-bf97-1af7a23e50fc",
+    "commandName": "getWorksheetNames",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ExcelAdvancedSession$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelWorksheetNames"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.0/getWorksheetNames.json"
+  },
+  "6.23.1": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "9046e119-2fc8-438d-b099-f5be42dc9211",
+    "commandName": "getWorksheetNames",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$vR598XLSession$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vLstR598WSNames"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.1/getWorksheetNames.20261105-150123-786.json"
+  },
+  "6.23.7": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "9fefa9a2-368a-41ef-a924-32d91e2a978e",
+    "commandName": "getWorksheetNames",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ExcelAdvancedSession$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelWorksheetNames"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.7/getWorksheetNames.20261105-154110-165.json"
+  },
+  "6.23.20": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "144d61f8-4638-4ef6-b923-4e0d9451ee8b",
+    "commandName": "getWorksheetNames",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "MasterExcelSession"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vMasterExcelWorksheetNames"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.20/getWorksheetNames.20261105-154128-021.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

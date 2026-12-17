@@ -1,0 +1,81 @@
+{
+ "package": "Ftp",
+ "command": "renameFile",
+ "versoes": [
+  "2.15.1"
+ ],
+ "versaoMaisRecente": "2.15.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.15.1": {
+   "atributos": {
+    "renameFrom": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "renameTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "1d7c5a6a-06f3-4318-9223-ccf745c07089",
+    "commandName": "renameFile",
+    "packageName": "Ftp",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "VIDEOAMPFtpSession"
+       }
+      }
+     },
+     {
+      "name": "renameFrom",
+      "value": {
+       "type": "STRING",
+       "expression": "$tblTableRow[1]$/$tblTableRow[0]$"
+      }
+     },
+     {
+      "name": "renameTo",
+      "value": {
+       "type": "STRING",
+       "expression": "$strRename_SourceXMLName$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Ftp/2.15.1/renameFile.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

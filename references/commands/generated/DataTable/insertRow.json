@@ -1,0 +1,1319 @@
+{
+ "package": "DataTable",
+ "command": "insertRow",
+ "versoes": [
+  "2.7.0-20210227-030044",
+  "2.8.0-20210504-153459",
+  "3.0.0-20210722-144817",
+  "4.0.0-20211011-142205",
+  "4.3.0-20220118-154751",
+  "4.5.1-20220509-073253",
+  "4.6.0-20220920-155212",
+  "4.7.2-20230106-071425",
+  "4.8.0",
+  "4.10.0",
+  "4.11.0",
+  "4.12.1",
+  "4.14.0",
+  "4.15.2",
+  "4.17.0",
+  "4.18.0"
+ ],
+ "versaoMaisRecente": "4.18.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.7.0-20210227-030044": {
+   "atributos": {
+    "inputPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "positionSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "firstPosition",
+      "lastPosition",
+      "specificPosition"
+     ]
+    },
+    "rowRecord": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 18,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "20296c35-6a02-46fd-9c83-0b30d9f5fc10",
+    "commandName": "insertRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vDCRCleansing"
+      }
+     },
+     {
+      "name": "positionSelection",
+      "value": {
+       "type": "STRING",
+       "string": "specificPosition"
+      }
+     },
+     {
+      "name": "inputPosition",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$vRowCount$"
+      }
+     },
+     {
+      "name": "rowRecord",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "IDCRRecord"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/2.7.0-20210227-030044/insertRow.20261105-154116-725.json"
+  },
+  "2.8.0-20210504-153459": {
+   "atributos": {
+    "inputPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "positionSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "firstPosition",
+      "lastPosition",
+      "specificPosition"
+     ]
+    },
+    "rowRecord": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 26,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "806fd2eb-394f-4546-908a-4b31c1da3d00",
+    "commandName": "insertRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "OSpecialistCollection"
+      }
+     },
+     {
+      "name": "positionSelection",
+      "value": {
+       "type": "STRING",
+       "string": "lastPosition"
+      }
+     },
+     {
+      "name": "rowRecord",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vCompanyCodeRecord"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/2.8.0-20210504-153459/insertRow.20261105-155130-591.json"
+  },
+  "3.0.0-20210722-144817": {
+   "atributos": {
+    "positionSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "lastPosition"
+     ]
+    },
+    "rowRecord": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "e059d033-78dd-4052-9bae-48b4ad04f3dc",
+    "commandName": "insertRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "I_RequestDataFromEmail"
+      }
+     },
+     {
+      "name": "positionSelection",
+      "value": {
+       "type": "STRING",
+       "string": "lastPosition"
+      }
+     },
+     {
+      "name": "rowRecord",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "test_testrecord"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/3.0.0-20210722-144817/insertRow.20261105-155136-292.json"
+  },
+  "4.0.0-20211011-142205": {
+   "atributos": {
+    "positionSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "firstPosition",
+      "lastPosition"
+     ]
+    },
+    "rowRecord": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 36,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "84d72ced-ebf0-4cd8-8099-3602865ee3bc",
+    "commandName": "insertRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTableQueueReport-OTC10"
+      }
+     },
+     {
+      "name": "positionSelection",
+      "value": {
+       "type": "STRING",
+       "string": "firstPosition"
+      }
+     },
+     {
+      "name": "rowRecord",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vRecQueueReportOTC09"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.0.0-20211011-142205/insertRow.json"
+  },
+  "4.3.0-20220118-154751": {
+   "atributos": {
+    "positionSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "firstPosition"
+     ]
+    },
+    "rowRecord": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b7c1eec9-2d98-450d-8166-9937ca53712a",
+    "commandName": "insertRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vCurrentItemDataTable"
+      }
+     },
+     {
+      "name": "positionSelection",
+      "value": {
+       "type": "STRING",
+       "string": "firstPosition"
+      }
+     },
+     {
+      "name": "rowRecord",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vItemTableCurrentRow"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.3.0-20220118-154751/insertRow.20261105-154122-884.json"
+  },
+  "4.5.1-20220509-073253": {
+   "atributos": {
+    "positionSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "firstPosition",
+      "lastPosition"
+     ]
+    },
+    "rowRecord": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 20,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "84d72ced-ebf0-4cd8-8099-3602865ee3bc",
+    "commandName": "insertRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTableQueueReport"
+      }
+     },
+     {
+      "name": "positionSelection",
+      "value": {
+       "type": "STRING",
+       "string": "firstPosition"
+      }
+     },
+     {
+      "name": "rowRecord",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vRecQueueReport"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.5.1-20220509-073253/insertRow.20261105-155106-666.json"
+  },
+  "4.6.0-20220920-155212": {
+   "atributos": {
+    "inputPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "positionSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "firstPosition",
+      "lastPosition",
+      "specificPosition"
+     ]
+    },
+    "rowRecord": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 45,
+   "botsDistintos": 17,
+   "exemplo": {
+    "uid": "3b82ee27-9b11-4a2b-aee7-166aef9b45e7",
+    "commandName": "insertRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "BroadcastSeson_Table"
+      }
+     },
+     {
+      "name": "positionSelection",
+      "value": {
+       "type": "STRING",
+       "string": "lastPosition"
+      }
+     },
+     {
+      "name": "rowRecord",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "rec"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.6.0-20220920-155212/insertRow.json"
+  },
+  "4.7.2-20230106-071425": {
+   "atributos": {
+    "inputPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "positionSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "firstPosition",
+      "lastPosition",
+      "specificPosition"
+     ]
+    },
+    "rowRecord": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 16,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "b28663e1-77aa-4585-ba29-7ace8fe4f969",
+    "commandName": "insertRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "seriesTable"
+      }
+     },
+     {
+      "name": "positionSelection",
+      "value": {
+       "type": "STRING",
+       "string": "specificPosition"
+      }
+     },
+     {
+      "name": "inputPosition",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$titleIndex$"
+      }
+     },
+     {
+      "name": "rowRecord",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "seriesRecord"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.7.2-20230106-071425/insertRow.json"
+  },
+  "4.8.0": {
+   "atributos": {
+    "inputPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "positionSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "firstPosition",
+      "lastPosition",
+      "specificPosition"
+     ]
+    },
+    "rowRecord": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 7,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "21579bbd-cfd6-484b-b9e2-f96a454dbf1b",
+    "commandName": "insertRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "GRInvoiceChildData"
+      }
+     },
+     {
+      "name": "positionSelection",
+      "value": {
+       "type": "STRING",
+       "string": "specificPosition"
+      }
+     },
+     {
+      "name": "inputPosition",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$Counter$"
+      }
+     },
+     {
+      "name": "rowRecord",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ChildRec"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.8.0/insertRow.20261105-154453-884.json"
+  },
+  "4.10.0": {
+   "atributos": {
+    "inputPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "positionSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "firstPosition",
+      "lastPosition",
+      "specificPosition"
+     ]
+    },
+    "rowRecord": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 17,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "c2b6cdff-8233-406c-aa32-7c4862892d61",
+    "commandName": "insertRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "CY_Nick_Studios_Items"
+      }
+     },
+     {
+      "name": "positionSelection",
+      "value": {
+       "type": "STRING",
+       "string": "firstPosition"
+      }
+     },
+     {
+      "name": "rowRecord",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "CY_Nick_Studio_TableRow"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.10.0/insertRow.json"
+  },
+  "4.11.0": {
+   "atributos": {
+    "inputPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "positionSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "firstPosition",
+      "lastPosition",
+      "specificPosition"
+     ]
+    },
+    "rowRecord": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 27,
+   "botsDistintos": 17,
+   "exemplo": {
+    "uid": "80db3270-8378-49d1-9af6-b9a6d70347e9",
+    "commandName": "insertRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "CY_Nick_Studios_Items"
+      }
+     },
+     {
+      "name": "positionSelection",
+      "value": {
+       "type": "STRING",
+       "string": "firstPosition"
+      }
+     },
+     {
+      "name": "rowRecord",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "CY_Nick_Studio_TableRow"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.11.0/insertRow.json"
+  },
+  "4.12.1": {
+   "atributos": {
+    "inputPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "positionSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "firstPosition",
+      "lastPosition",
+      "specificPosition"
+     ]
+    },
+    "rowRecord": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 39,
+   "botsDistintos": 16,
+   "exemplo": {
+    "uid": "0c76d027-79fc-4c8e-b94e-a2086c1a7727",
+    "commandName": "insertRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "VendorTable"
+      }
+     },
+     {
+      "name": "positionSelection",
+      "value": {
+       "type": "STRING",
+       "string": "firstPosition"
+      }
+     },
+     {
+      "name": "rowRecord",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "VendorTableRecord"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.12.1/insertRow.20261105-154108-930.json"
+  },
+  "4.14.0": {
+   "atributos": {
+    "positionSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "lastPosition"
+     ]
+    },
+    "rowRecord": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "2793748d-7b39-4df4-9926-3eb24d529843",
+    "commandName": "insertRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ExistingCustomersList"
+      }
+     },
+     {
+      "name": "positionSelection",
+      "value": {
+       "type": "STRING",
+       "string": "lastPosition"
+      }
+     },
+     {
+      "name": "rowRecord",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ExistingCustomersListRec"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.14.0/insertRow.json"
+  },
+  "4.15.2": {
+   "atributos": {
+    "positionSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "lastPosition"
+     ]
+    },
+    "rowRecord": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 16,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "b20cf191-00e0-4678-b2c7-4878cddf5852",
+    "commandName": "insertRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "SAPPOTableData"
+      }
+     },
+     {
+      "name": "positionSelection",
+      "value": {
+       "type": "STRING",
+       "string": "lastPosition"
+      }
+     },
+     {
+      "name": "rowRecord",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "SAPLineItemRow"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.15.2/insertRow.20261105-153947-860.json"
+  },
+  "4.17.0": {
+   "atributos": {
+    "inputPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "positionSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "specificPosition"
+     ]
+    },
+    "rowRecord": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "cc62d76e-6e5b-454d-9acb-68c861fdf842",
+    "commandName": "insertRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "tblRPABotGeneratedTasksDetails"
+      }
+     },
+     {
+      "name": "positionSelection",
+      "value": {
+       "type": "STRING",
+       "string": "specificPosition"
+      }
+     },
+     {
+      "name": "inputPosition",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$numLoopCounter$"
+      }
+     },
+     {
+      "name": "rowRecord",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "recRPABotGeneratedTasksDetails"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.17.0/insertRow.20261105-154806-806.json"
+  },
+  "4.18.0": {
+   "atributos": {
+    "positionSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "lastPosition"
+     ]
+    },
+    "rowRecord": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "d586c2db-cd3b-43f0-836e-242d35174f0d",
+    "commandName": "insertRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "tblRPABotGeneratedTasksDetails"
+      }
+     },
+     {
+      "name": "positionSelection",
+      "value": {
+       "type": "STRING",
+       "string": "lastPosition"
+      }
+     },
+     {
+      "name": "rowRecord",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "recNewlyAddedTaskDetails"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.18.0/insertRow.20261105-154806-876.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.8.0-20210504-153459",
+   "para": "3.0.0-20210722-144817",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "inputPosition"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.0.0-20210722-144817",
+   "para": "4.0.0-20211011-142205",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "positionSelection +['firstPosition']"
+   ]
+  },
+  {
+   "de": "4.3.0-20220118-154751",
+   "para": "4.5.1-20220509-073253",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "positionSelection +['lastPosition']"
+   ]
+  },
+  {
+   "de": "4.5.1-20220509-073253",
+   "para": "4.6.0-20220920-155212",
+   "atributosNovos": [
+    "inputPosition"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "positionSelection +['specificPosition']"
+   ]
+  },
+  {
+   "de": "4.12.1",
+   "para": "4.14.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "inputPosition"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "4.15.2",
+   "para": "4.17.0",
+   "atributosNovos": [
+    "inputPosition"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "positionSelection +['specificPosition']"
+   ]
+  },
+  {
+   "de": "4.17.0",
+   "para": "4.18.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "inputPosition"
+   ],
+   "valoresNovos": [
+    "positionSelection +['lastPosition']"
+   ]
+  }
+ ]
+}

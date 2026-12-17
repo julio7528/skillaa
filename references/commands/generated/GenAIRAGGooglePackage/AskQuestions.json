@@ -1,0 +1,31 @@
+{
+ "package": "GenAIRAGGooglePackage",
+ "command": "AskQuestions",
+ "versoes": [
+  "1.0.1-20240424-180701"
+ ],
+ "versaoMaisRecente": "1.0.1-20240424-180701",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.1-20240424-180701": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "5d8aff1b-a813-4ee1-8b8b-bda116bf64e2",
+    "commandName": "AskQuestions",
+    "packageName": "GenAIRAGGooglePackage",
+    "disabled": true,
+    "attributes": []
+   },
+   "exemploArquivo": "GenAIRAGGooglePackage/1.0.1-20240424-180701/AskQuestions.20261105-145731-791.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

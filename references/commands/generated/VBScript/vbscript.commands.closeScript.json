@@ -1,0 +1,509 @@
+{
+ "package": "VBScript",
+ "command": "vbscript.commands.closeScript",
+ "versoes": [
+  "2.3.0-20201105-205228",
+  "2.5.0-20210128-041527",
+  "2.6.0-20210227-030054",
+  "2.7.0-20210504-153509",
+  "2.9.0-20210722-144827",
+  "2.9.0-20211013-090620",
+  "2.13.1-20220207-165826",
+  "2.16.0-20220628-195244",
+  "2.16.2-20221020-051711",
+  "2.20.0",
+  "2.21.1"
+ ],
+ "versaoMaisRecente": "2.21.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.3.0-20201105-205228": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UserName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "03afb50b-63b9-43d8-897f-e5f821c2b97a",
+    "commandName": "vbscript.commands.closeScript",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "UserName"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.3.0-20201105-205228/vbscript.commands.closeScript.20261105-154157-009.json"
+  },
+  "2.5.0-20210128-041527": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "6d85243a-13e1-4a74-b4cf-83d0fa4c41e9",
+    "commandName": "vbscript.commands.closeScript",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.5.0-20210128-041527/vbscript.commands.closeScript.20261105-155139-102.json"
+  },
+  "2.6.0-20210227-030054": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "ExcelToPDF",
+      "FormatDate",
+      "ValidateDate",
+      "WordToPDF"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 59,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "7892cfff-fc7a-4fe3-97f3-31727a08abaa",
+    "commandName": "vbscript.commands.closeScript",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.6.0-20210227-030054/vbscript.commands.closeScript.20261105-154200-651.json"
+  },
+  "2.7.0-20210504-153509": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AribaReport",
+      "Default",
+      "FormatDate",
+      "IT2Report",
+      "Roundup",
+      "ValidateNumber"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 16,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "5c356ba5-fe84-482f-9060-d8c73af08a45",
+    "commandName": "vbscript.commands.closeScript",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.7.0-20210504-153509/vbscript.commands.closeScript.json"
+  },
+  "2.9.0-20210722-144827": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 11,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "a18a0544-806f-420a-979b-0b1ec3797bef",
+    "commandName": "vbscript.commands.closeScript",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.9.0-20210722-144827/vbscript.commands.closeScript.20261105-155123-162.json"
+  },
+  "2.9.0-20211013-090620": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "74419801-040c-4c66-9140-f4b1943a42e2",
+    "commandName": "vbscript.commands.closeScript",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.9.0-20211013-090620/vbscript.commands.closeScript.20261105-155100-463.json"
+  },
+  "2.13.1-20220207-165826": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "74419801-040c-4c66-9140-f4b1943a42e2",
+    "commandName": "vbscript.commands.closeScript",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.13.1-20220207-165826/vbscript.commands.closeScript.20261105-155105-134.json"
+  },
+  "2.16.0-20220628-195244": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "74419801-040c-4c66-9140-f4b1943a42e2",
+    "commandName": "vbscript.commands.closeScript",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.16.0-20220628-195244/vbscript.commands.closeScript.20261105-155107-733.json"
+  },
+  "2.16.2-20221020-051711": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "d75519ae-7aa6-42f7-9257-6639f416e2a9",
+    "commandName": "vbscript.commands.closeScript",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.16.2-20221020-051711/vbscript.commands.closeScript.20261105-150047-651.json"
+  },
+  "2.20.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CSNumber",
+      "DateAdd",
+      "DateDiff",
+      "DateSubtract",
+      "Default",
+      "Default8",
+      "GetCurrentMonth",
+      "GetNextMonth",
+      "GetPreviousMonth",
+      "KDateFormat",
+      "LDateFormat",
+      "XDateFormat",
+      "YDateFormat"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 17,
+   "ocorrencias": 187,
+   "botsDistintos": 38,
+   "exemplo": {
+    "uid": "ff17357a-fef6-443c-b1c2-870df48bb505",
+    "commandName": "vbscript.commands.closeScript",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.20.0/vbscript.commands.closeScript.json"
+  },
+  "2.21.1": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 70,
+   "botsDistintos": 31,
+   "exemplo": {
+    "uid": "92dfeda4-af07-43fc-a05e-ea02c3c92994",
+    "commandName": "vbscript.commands.closeScript",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.21.1/vbscript.commands.closeScript.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.3.0-20201105-205228",
+   "para": "2.5.0-20210128-041527",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['Default']"
+   ]
+  },
+  {
+   "de": "2.5.0-20210128-041527",
+   "para": "2.6.0-20210227-030054",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['ExcelToPDF', 'FormatDate', 'ValidateDate', 'WordToPDF']"
+   ]
+  },
+  {
+   "de": "2.6.0-20210227-030054",
+   "para": "2.7.0-20210504-153509",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['AribaReport', 'IT2Report', 'Roundup', 'ValidateNumber']"
+   ]
+  },
+  {
+   "de": "2.16.2-20221020-051711",
+   "para": "2.20.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['CSNumber', 'DateAdd', 'DateDiff', 'DateSubtract', 'Default8', 'GetCurrentMonth', 'GetNextMonth', 'GetPreviousMonth', 'KDateFormat', 'LDateFormat', 'XDateFormat', 'YDateFormat']"
+   ]
+  }
+ ]
+}

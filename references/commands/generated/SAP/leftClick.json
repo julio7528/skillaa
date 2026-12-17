@@ -1,0 +1,635 @@
+{
+ "package": "SAP",
+ "command": "leftClick",
+ "versoes": [
+  "2.2.0-20201126-165852",
+  "2.3.0-20210227-030021",
+  "2.4.0-20210504-153434",
+  "3.1.0-20210722-144736",
+  "3.2.0-20211011-142124",
+  "3.5.1-20220207-165620",
+  "3.6.0-20220505-215935",
+  "3.7.1-20220616-055414",
+  "3.12.1",
+  "3.13.0"
+ ],
+ "versaoMaisRecente": "3.13.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20201126-165852": {
+   "atributos": {
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SAPConnect"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "025209c9-7d3b-4ee7-8d5f-dd74b8569067",
+    "commandName": "leftClick",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "SAPConnect"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[0]/usr/subSUB0:SAPLMEGUI:0019/subSUB3:SAPLMEVIEWS:1100/subSUB2:SAPLMEVIEWS:1200/subSUB1:SAPLMEGUI:1301/subSUB2:SAPLMEGUI:1303/tabsITEM_DETAIL/tabpTABIDT13"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/2.2.0-20201126-165852/leftClick.20261105-154204-610.json"
+  },
+  "2.3.0-20210227-030021": {
+   "atributos": {
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "9ee24603-5cb2-4d23-879c-9d8a339af251",
+    "commandName": "leftClick",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[0]/tbar[1]/btn[18]"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/2.3.0-20210227-030021/leftClick.20261105-154008-461.json"
+  },
+  "2.4.0-20210504-153434": {
+   "atributos": {
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "SAPConnect"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 50,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "83967deb-8652-47d8-8f79-c7b56dd89b73",
+    "commandName": "leftClick",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "SAPConnect"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[0]/tbar[0]/btn[3]"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/2.4.0-20210504-153434/leftClick.20261105-154204-759.json"
+  },
+  "3.1.0-20210722-144736": {
+   "atributos": {
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 13,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "0905b6cb-31ea-43e2-8ba6-1c299be10fa8",
+    "commandName": "leftClick",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[2]/tbar[0]/btn[0]"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.1.0-20210722-144736/leftClick.20261105-153952-824.json"
+  },
+  "3.2.0-20211011-142124": {
+   "atributos": {
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Create",
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 7,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "f005b2f7-c7e8-4abb-9a1b-f08e83aaf8ad",
+    "commandName": "leftClick",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[0]/tbar[1]/btn[8]"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.2.0-20211011-142124/leftClick.20261105-154013-466.json"
+  },
+  "3.5.1-20220207-165620": {
+   "atributos": {
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SAPConnect"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 7,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "f6bf34f4-8b12-47ac-a7f6-ef6049371400",
+    "commandName": "leftClick",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "SAPConnect"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[0]/tbar[0]/btn[3]"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.5.1-20220207-165620/leftClick.20261105-154011-064.json"
+  },
+  "3.6.0-20220505-215935": {
+   "atributos": {
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "S2",
+      "SAPConnect"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 23,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "30fd3f5d-509c-4e47-b710-fd87db70651c",
+    "commandName": "leftClick",
+    "packageName": "SAP",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "SAPConnect"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[0]/usr/subSUB0:SAPLMEGUI:0019/subSUB3:SAPLMEVIEWS:1100/subSUB2:SAPLMEVIEWS:1200/subSUB1:SAPLMEGUI:1301/subSUB2:SAPLMEGUI:1303/tabsITEM_DETAIL/tabpTABIDT13"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.6.0-20220505-215935/leftClick.20261105-154009-855.json"
+  },
+  "3.7.1-20220616-055414": {
+   "atributos": {
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "ef3d0d8a-8558-43b5-b1d7-84d5df2e8398",
+    "commandName": "leftClick",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[1]/tbar[0]/btn[0]"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.7.1-20220616-055414/leftClick.20261105-153936-974.json"
+  },
+  "3.12.1": {
+   "atributos": {
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "8e9dee44-6652-4215-b8a7-be4e0bb27cf9",
+    "commandName": "leftClick",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[0]/usr/ctxtS_LIFNR-LOW"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.12.1/leftClick.20261105-154029-789.json"
+  },
+  "3.13.0": {
+   "atributos": {
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "CJI3",
+      "Default",
+      "InvoiceValidation",
+      "KSB1",
+      "S1",
+      "S5",
+      "session1"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 10,
+   "ocorrencias": 275,
+   "botsDistintos": 29,
+   "exemplo": {
+    "uid": "e464f014-5b90-42ef-a8ff-3b51b5c15d5d",
+    "commandName": "leftClick",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[1]/tbar[0]/btn[0]"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.13.0/leftClick.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.2.0-20201126-165852",
+   "para": "2.3.0-20210227-030021",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['Default']"
+   ]
+  },
+  {
+   "de": "2.3.0-20210227-030021",
+   "para": "2.4.0-20210504-153434",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['SAPConnect']"
+   ]
+  },
+  {
+   "de": "3.1.0-20210722-144736",
+   "para": "3.2.0-20211011-142124",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['Create']"
+   ]
+  },
+  {
+   "de": "3.2.0-20211011-142124",
+   "para": "3.5.1-20220207-165620",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['SAPConnect']"
+   ]
+  },
+  {
+   "de": "3.5.1-20220207-165620",
+   "para": "3.6.0-20220505-215935",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['S2']"
+   ]
+  },
+  {
+   "de": "3.6.0-20220505-215935",
+   "para": "3.7.1-20220616-055414",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['Default']"
+   ]
+  },
+  {
+   "de": "3.12.1",
+   "para": "3.13.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['CJI3', 'InvoiceValidation', 'KSB1', 'S1', 'S5', 'session1']"
+   ]
+  }
+ ]
+}

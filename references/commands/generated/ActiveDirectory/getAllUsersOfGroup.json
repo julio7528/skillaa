@@ -1,0 +1,96 @@
+{
+ "package": "ActiveDirectory",
+ "command": "getAllUsersOfGroup",
+ "versoes": [
+  "3.9.0"
+ ],
+ "versaoMaisRecente": "3.9.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.9.0": {
+   "atributos": {
+    "adReturnObjectType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "LDAP_PATH",
+      "OBJECT_NAME"
+     ]
+    },
+    "groupName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "PG-RPA"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AA",
+      "mtvn"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 19,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "e7fcd002-e9cf-407c-b453-5f771327a8b7",
+    "commandName": "getAllUsersOfGroup",
+    "packageName": "ActiveDirectory",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "mtvn"
+      }
+     },
+     {
+      "name": "groupName",
+      "value": {
+       "type": "STRING",
+       "string": "AC-TestDL(Users)"
+      }
+     },
+     {
+      "name": "adReturnObjectType",
+      "value": {
+       "type": "STRING",
+       "string": "LDAP_PATH"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "aduserslist"
+    }
+   },
+   "exemploArquivo": "ActiveDirectory/3.9.0/getAllUsersOfGroup.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

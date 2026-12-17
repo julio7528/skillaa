@@ -1,0 +1,1409 @@
+{
+ "package": "String",
+ "command": "assign",
+ "versoes": [
+  "3.1.0-20200831-031943",
+  "3.1.0-20201014-043052",
+  "3.1.0-20201126-165909",
+  "3.2.0-20210118-185827",
+  "3.3.0-20210227-030040",
+  "4.1.0-20210427-194725",
+  "4.3.0-20210722-144812",
+  "5.0.0-20211011-142159",
+  "5.3.0-20220118-134628",
+  "5.4.2-20220412-134724",
+  "5.5.2-20221006-094641",
+  "5.6.1-20230104-150822",
+  "5.7.1",
+  "5.8.0",
+  "5.9.0",
+  "5.10.0",
+  "5.11.3",
+  "5.12.2",
+  "5.12.6"
+ ],
+ "versaoMaisRecente": "5.12.6",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.1.0-20200831-031943": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Abora1028",
+      "svc.ebsrpabotuser"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 45,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "48a27de4-1077-4e4d-87d9-63cc568d45a7",
+    "commandName": "assign",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "C:\\Users\\$l_user$\\Downloads\\"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "l_download_loc"
+    }
+   },
+   "exemploArquivo": "String/3.1.0-20200831-031943/assign.json"
+  },
+  "3.1.0-20201014-043052": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Business",
+      "CSCEntity",
+      "ConfigSuccess",
+      "DEV",
+      "EB1003",
+      "EB1004",
+      "EB1005",
+      "EB1006",
+      "EE1001",
+      "EE1002",
+      "EE1003",
+      "EE1004",
+      "EE1005",
+      "EE1006",
+      "EE1007",
+      "EE1008",
+      "EE1009",
+      "EI1001",
+      "EI1002",
+      "EI1003",
+      "EI1004",
+      "EI1005",
+      "EI1006",
+      "EI1007"
+     ],
+     "valoresObservadosTruncados": 80
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 86,
+   "ocorrencias": 2061,
+   "botsDistintos": 77,
+   "exemplo": {
+    "uid": "9cfcf4c4-487b-47f6-b2f5-33e693a820e9",
+    "commandName": "assign",
+    "packageName": "String",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "v_Computer_name"
+    }
+   },
+   "exemploArquivo": "String/3.1.0-20201014-043052/assign.json"
+  },
+  "3.1.0-20201126-165909": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Dev",
+      "ERROR0015",
+      "ERROR0019",
+      "ERROR1001",
+      "ERROR1002",
+      "ERROR1003",
+      "ERROR1009",
+      "ERROR1011",
+      "ERROR1012",
+      "ERROR1014",
+      "ERROR1016",
+      "ERROR1017",
+      "ERROR1018",
+      "ERROR1019",
+      "ERROR1020",
+      "ERROR1021",
+      "ERROR1022",
+      "ERROR1023",
+      "ERROR1024",
+      "ERROR1025",
+      "ERROR1027",
+      "False",
+      "INFO0001",
+      "INFO0002"
+     ],
+     "valoresObservadosTruncados": 74
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 76,
+   "ocorrencias": 1392,
+   "botsDistintos": 216,
+   "exemplo": {
+    "uid": "82896eb6-bdf0-4460-a43c-0eea5e4879bb",
+    "commandName": "assign",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "string": "(Watermark not available)"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vEmailWatermark"
+    }
+   },
+   "exemploArquivo": "String/3.1.0-20201126-165909/assign.json"
+  },
+  "3.2.0-20210118-185827": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "BNAReports",
+      "Business",
+      "CHECK",
+      "DEV",
+      "Development",
+      "EB1001",
+      "EB1002",
+      "EB1010",
+      "EC1000",
+      "EC1001",
+      "EC1003",
+      "EC1004",
+      "EC1005",
+      "EC1006",
+      "EC1008",
+      "EC1009",
+      "EC1010",
+      "EC1011",
+      "EC1015",
+      "EC1016",
+      "EC1019",
+      "EC1020",
+      "EC1021",
+      "EC1022"
+     ],
+     "valoresObservadosTruncados": 107
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 109,
+   "ocorrencias": 3011,
+   "botsDistintos": 84,
+   "exemplo": {
+    "uid": "cd39079d-7970-486c-8f51-497af66d76b5",
+    "commandName": "assign",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "string": "AWS S3 File Management"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "sBotName"
+    }
+   },
+   "exemploArquivo": "String/3.2.0-20210118-185827/assign.json"
+  },
+  "3.3.0-20210227-030040": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A",
+      "AAA",
+      "BRE",
+      "Business",
+      "C",
+      "EB1008",
+      "EB1009",
+      "EL1003",
+      "EL1004",
+      "ERROR",
+      "ERROR1000",
+      "ERROR1001",
+      "ERROR1002",
+      "ERROR1003",
+      "ERROR1004",
+      "ERROR1005",
+      "ERROR1006",
+      "ERROR1007",
+      "ERROR1008",
+      "Error",
+      "FBL1N",
+      "Failed",
+      "Failure",
+      "False"
+     ],
+     "valoresObservadosTruncados": 37
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 44,
+   "ocorrencias": 745,
+   "botsDistintos": 89,
+   "exemplo": {
+    "uid": "6ece1db5-d32c-428e-b808-bc360c8bb516",
+    "commandName": "assign",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "string": "No New records were found under unassigned P2P Review Queue"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vLogDescription"
+    }
+   },
+   "exemploArquivo": "String/3.3.0-20210227-030040/assign.json"
+  },
+  "4.1.0-20210427-194725": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "AAA",
+      "ABC",
+      "ADVERTISER",
+      "Acquired",
+      "BRE",
+      "CIA",
+      "CPAgents",
+      "ChileVision",
+      "Customer",
+      "D1",
+      "DEV",
+      "ERORR1001",
+      "ERORR1002",
+      "ERORR1003",
+      "ERORR1004",
+      "ERORR1005",
+      "ERORR1006",
+      "ERROR",
+      "ERROR1009",
+      "ERROR1011",
+      "ERROR1012",
+      "ERROR1013",
+      "ERROR1014",
+      "ERROR1015"
+     ],
+     "valoresObservadosTruncados": 66
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 75,
+   "ocorrencias": 509,
+   "botsDistintos": 80,
+   "exemplo": {
+    "uid": "b78bb361-38a9-453b-a5fe-85a1452584bd",
+    "commandName": "assign",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$@AAEnvironment$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vStrEnvironment"
+    }
+   },
+   "exemploArquivo": "String/4.1.0-20210427-194725/assign.json"
+  },
+  "4.3.0-20210722-144812": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DONE",
+      "ERROR0003",
+      "ERROR0004",
+      "ERROR0005",
+      "ERROR0006",
+      "ERROR0007",
+      "ERROR0008",
+      "ERROR0009",
+      "ERROR0010",
+      "ERROR0011",
+      "ERROR0012",
+      "ERROR0013",
+      "ERROR0014",
+      "ERROR0015",
+      "ERROR0016",
+      "ERROR0017",
+      "ERROR0018",
+      "ERROR0021",
+      "ERROR0022",
+      "ERROR0023",
+      "ERROR0024",
+      "ERROR0025",
+      "ERROR0026",
+      "ERROR0027"
+     ],
+     "valoresObservadosTruncados": 35
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 36,
+   "ocorrencias": 813,
+   "botsDistintos": 32,
+   "exemplo": {
+    "uid": "14b299c8-75d4-489f-9f1a-0ccf73446093",
+    "commandName": "assign",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "string": "failed"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "oResult"
+    }
+   },
+   "exemploArquivo": "String/4.3.0-20210722-144812/assign.20261105-155335-542.json"
+  },
+  "5.0.0-20211011-142159": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "ERROR1003",
+      "ERROR1009",
+      "ERROR1011",
+      "ERROR1023",
+      "ERROR1024",
+      "ERROR1025",
+      "ERROR1026",
+      "Failed",
+      "INFO1001",
+      "INFO1002",
+      "INFO1003",
+      "INFO1004",
+      "INFO1005",
+      "INFO1007",
+      "INFO1008",
+      "INFO1009",
+      "INFO1011",
+      "INFO1012",
+      "INFO1014",
+      "INIT",
+      "NA",
+      "No",
+      "Success",
+      "True"
+     ],
+     "valoresObservadosTruncados": 25
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 27,
+   "ocorrencias": 604,
+   "botsDistintos": 62,
+   "exemplo": {
+    "uid": "b2d53abb-1406-43de-90db-f6500345a53d",
+    "commandName": "assign",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$@AAEnvironment$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vStrAAEnvironment"
+    }
+   },
+   "exemploArquivo": "String/5.0.0-20211011-142159/assign.json"
+  },
+  "5.3.0-20220118-134628": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "ERROR0007",
+      "ERROR1009",
+      "ERROR1011",
+      "ERROR1012",
+      "ERROR1017",
+      "ERROR1018",
+      "ERROR1019",
+      "ERROR1023",
+      "ERROR1024",
+      "ERROR1025",
+      "ERROR1026",
+      "Government",
+      "INFO0001",
+      "INFO0002",
+      "INFO0003",
+      "INFO1000",
+      "INFO1001",
+      "INFO1006",
+      "INFO1015",
+      "NA",
+      "No",
+      "Paramount",
+      "Police",
+      "Refund"
+     ],
+     "valoresObservadosTruncados": 27
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 31,
+   "ocorrencias": 710,
+   "botsDistintos": 52,
+   "exemplo": {
+    "uid": "c30a9a5c-e790-48e9-a448-569b4fa6dc12",
+    "commandName": "assign",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "string": "Provider=Microsoft.ACE.OLEDB.12.0;Data Source=<filepath>;Extended Properties=\"Excel 12.0 Xml;HDR=YES\";"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ConnectionString"
+    }
+   },
+   "exemploArquivo": "String/5.3.0-20220118-134628/assign.json"
+  },
+  "5.4.2-20220412-134724": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "AGENCY",
+      "Aaron",
+      "Active",
+      "Ahmadi",
+      "Akinwande",
+      "Benjamin",
+      "Daniel",
+      "Digital",
+      "ERROR0007",
+      "ERROR0019",
+      "ERROR0020",
+      "ERROR0022",
+      "ERROR0023",
+      "ERROR0028",
+      "ERROR0029",
+      "ERROR1028",
+      "EXISTING",
+      "Email",
+      "Emily",
+      "Fahad",
+      "Fail",
+      "Government",
+      "Groy",
+      "Imbert"
+     ],
+     "valoresObservadosTruncados": 67
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 71,
+   "ocorrencias": 1627,
+   "botsDistintos": 132,
+   "exemplo": {
+    "uid": "ea0b4e93-d49d-4f1a-bea5-a460f5d7a6ce",
+    "commandName": "assign",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$workItem{First}$_$workItem{Second}$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "workItemResult"
+    }
+   },
+   "exemploArquivo": "String/5.4.2-20220412-134724/assign.json"
+  },
+  "5.5.2-20221006-094641": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "CORP",
+      "CORP_LEGAL",
+      "CTRL",
+      "Deferred",
+      "Division_Blank",
+      "EmailExist",
+      "Exception",
+      "FEFFERMS",
+      "False",
+      "Female",
+      "LEGALANDBUSINESSAFFAIRS",
+      "Male",
+      "NA",
+      "NRTADMIN",
+      "No",
+      "NoEmail",
+      "PIW_CBS.xlsx",
+      "PIW_Paramount.xlsx",
+      "PIW_Viacom.xlsx",
+      "PRDTE",
+      "Pending",
+      "Success",
+      "Test",
+      "Test1"
+     ],
+     "valoresObservadosTruncados": 27
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 35,
+   "ocorrencias": 1088,
+   "botsDistintos": 75,
+   "exemplo": {
+    "uid": "d4585c0b-971f-46ba-b319-a76b01aed73d",
+    "commandName": "assign",
+    "packageName": "String",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "string": "D:\\HR04\\Broadcastseason file.xlsx"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Broadcastfile"
+    }
+   },
+   "exemploArquivo": "String/5.5.2-20221006-094641/assign.json"
+  },
+  "5.6.1-20230104-150822": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 106,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "6103a87d-b3e0-48d4-abe3-141950e83c68",
+    "commandName": "assign",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$Configuration{\"AribaAttachmentDownloadFolderPath\"}$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "AttachmentRootFolderPath"
+    }
+   },
+   "exemploArquivo": "String/5.6.1-20230104-150822/assign.20261105-154450-099.json"
+  },
+  "5.7.1": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A",
+      "Active",
+      "Blocked",
+      "C03NUGEG7LP",
+      "C065WQEHCGP",
+      "Check",
+      "DEEP",
+      "Deactivated",
+      "Electronic",
+      "InActive",
+      "NA",
+      "Nill",
+      "No",
+      "Not-Deactivated",
+      "OK",
+      "Reason",
+      "Submitted",
+      "Topics",
+      "True",
+      "Yes",
+      "filenamenotfound",
+      "httpsUploadNotFound",
+      "success",
+      "tableBody"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 27,
+   "ocorrencias": 1003,
+   "botsDistintos": 94,
+   "exemplo": {
+    "uid": "6829419f-cd52-4125-87fa-7001510dc26c",
+    "commandName": "assign",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$ExtractedUniqUrlRec[0]$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExtractedCsvUrl"
+    }
+   },
+   "exemploArquivo": "String/5.7.1/assign.json"
+  },
+  "5.8.0": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A1",
+      "Corporate",
+      "Down",
+      "MTVE",
+      "PAR-HR-SAPOnboardingDocs",
+      "PAR-MTS-RPA-AI",
+      "PawPatrol32525",
+      "Streaming",
+      "Test",
+      "Up",
+      "viacom"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 15,
+   "ocorrencias": 425,
+   "botsDistintos": 44,
+   "exemplo": {
+    "uid": "056f0a7f-4190-43fe-9b05-d153654b4222",
+    "commandName": "assign",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$@AAEnvironment$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Environment"
+    }
+   },
+   "exemploArquivo": "String/5.8.0/assign.json"
+  },
+  "5.9.0": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Annual",
+      "Argentina",
+      "Ariba",
+      "BET",
+      "BU5",
+      "C01E3L98TAN",
+      "C054CB1R2Q6",
+      "C06CP17NXNW",
+      "CBS-TV",
+      "CJI3",
+      "CLY8Y69LG",
+      "Completed",
+      "Currency",
+      "DEV",
+      "Decrease",
+      "Down",
+      "ERORR1001",
+      "ERORR1002",
+      "ERORR1003",
+      "ERORR1004",
+      "ERORR1005",
+      "ERORR1006",
+      "ERORR1007",
+      "ERORR1008"
+     ],
+     "valoresObservadosTruncados": 159
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 209,
+   "ocorrencias": 8633,
+   "botsDistintos": 555,
+   "exemplo": {
+    "uid": "0280fdd8-009e-4291-9a48-b0b6af25f141",
+    "commandName": "assign",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$@AAEnvironment$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Environment"
+    }
+   },
+   "exemploArquivo": "String/5.9.0/assign.json"
+  },
+  "5.10.0": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 19,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "766bd44a-9f9d-4a21-8dfa-a92d3add8a0c",
+    "commandName": "assign",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$@AAEnvironment$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Environment"
+    }
+   },
+   "exemploArquivo": "String/5.10.0/assign.json"
+  },
+  "5.11.3": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A",
+      "A1",
+      "AMAZON",
+      "AUFK",
+      "Active",
+      "B",
+      "BOT1",
+      "BRE",
+      "Bot1",
+      "CBSSN",
+      "CEPC",
+      "CSKS",
+      "CTS",
+      "Checked",
+      "Cleaned",
+      "Close",
+      "Closed",
+      "Config.xlsx",
+      "D",
+      "DIRECTV",
+      "Defects",
+      "DirecTV",
+      "Directv",
+      "Distributor"
+     ],
+     "valoresObservadosTruncados": 132
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 157,
+   "ocorrencias": 7062,
+   "botsDistintos": 381,
+   "exemplo": {
+    "uid": "f1c08fc3-cc10-4eaf-9678-4b7628facc89",
+    "commandName": "assign",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$ArHoldingCompanyNames_Row[0]$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ArHoldingCompanyName"
+    }
+   },
+   "exemploArquivo": "String/5.11.3/assign.json"
+  },
+  "5.12.2": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "AccountReceviable",
+      "Active",
+      "ArcAngelio",
+      "BandB",
+      "C0C7YHAM23V",
+      "C0C8VMHNUQG",
+      "Checked",
+      "DEV",
+      "False",
+      "GoogleSheets",
+      "LEG-06",
+      "Santikos",
+      "Submit",
+      "TECH-09",
+      "TECH-11.1",
+      "True",
+      "UAT",
+      "Unchecked",
+      "XX",
+      "a0Hct000002EDnREAW",
+      "a0Hct000002EtBdEAK",
+      "a0Hct000002EtEvEAK",
+      "a0Zct000001iwMHEAY",
+      "a0Zct000001iwe1EAA"
+     ],
+     "valoresObservadosTruncados": 31
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 47,
+   "ocorrencias": 1176,
+   "botsDistintos": 108,
+   "exemplo": {
+    "uid": "33779ff8-e2df-480b-9897-7bb5488c49de",
+    "commandName": "assign",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$@AAEnvironment$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Environment"
+    }
+   },
+   "exemploArquivo": "String/5.12.2/assign.json"
+  },
+  "5.12.6": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "AIAgent",
+      "Completed",
+      "Dev",
+      "Email",
+      "Exception",
+      "HRA_Confidence__c",
+      "HRA_Email__c",
+      "HRA_Request_Number__c",
+      "HRA_Request_Type__c",
+      "HRA_Topic__c",
+      "Inbox",
+      "LEG-06",
+      "No",
+      "NoSenderMail",
+      "Non-Union",
+      "Pending",
+      "QA",
+      "RPA_Log__c",
+      "SenderMail",
+      "TECH-09",
+      "True",
+      "Union",
+      "Yes",
+      "false"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 26,
+   "ocorrencias": 887,
+   "botsDistintos": 46,
+   "exemplo": {
+    "uid": "a30ab9d1-d1e6-4fbc-b1d3-ac417c9efbe5",
+    "commandName": "assign",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "string": "4/0ATsMZqA7vHGQn7XyH6SxCdjZt59IRcLQWCM6dxSyT21g1hQ3jBIpk2biPFGRbodQUBPLhA"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "strCode"
+    }
+   },
+   "exemploArquivo": "String/5.12.6/assign.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.1.0-20200831-031943",
+   "para": "3.1.0-20201014-043052",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sourceString +['Business', 'CSCEntity', 'ConfigSuccess', 'DEV', 'EB1003', 'EB1004', 'EB1005', 'EB1006', 'EE1001', 'EE1002', 'EE1003', 'EE1004', 'EE1005', 'EE1006', 'EE1007', 'EE1008', 'EE1009', 'EI1001', 'EI1002', 'EI1003', 'EI1004', 'EI1005', 'EI1006', 'EI1007']"
+   ]
+  },
+  {
+   "de": "3.1.0-20201014-043052",
+   "para": "3.1.0-20201126-165909",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sourceString +['Dev', 'ERROR0015', 'ERROR0019', 'ERROR1001', 'ERROR1002', 'ERROR1003', 'ERROR1009', 'ERROR1011', 'ERROR1012', 'ERROR1014', 'ERROR1016', 'ERROR1017', 'ERROR1018', 'ERROR1019', 'ERROR1020', 'ERROR1021', 'ERROR1022', 'ERROR1023', 'ERROR1024', 'ERROR1025', 'ERROR1027', 'False', 'INFO0001', 'INFO0002']"
+   ]
+  },
+  {
+   "de": "3.1.0-20201126-165909",
+   "para": "3.2.0-20210118-185827",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sourceString +['BNAReports', 'Business', 'CHECK', 'DEV', 'Development', 'EB1001', 'EB1002', 'EB1010', 'EC1000', 'EC1001', 'EC1003', 'EC1004', 'EC1005', 'EC1006', 'EC1008', 'EC1009', 'EC1010', 'EC1011', 'EC1015', 'EC1016', 'EC1019', 'EC1020', 'EC1021', 'EC1022']"
+   ]
+  },
+  {
+   "de": "3.2.0-20210118-185827",
+   "para": "3.3.0-20210227-030040",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sourceString +['A', 'AAA', 'BRE', 'C', 'EB1008', 'EB1009', 'EL1003', 'EL1004', 'ERROR', 'ERROR1000', 'ERROR1001', 'ERROR1002', 'ERROR1003', 'ERROR1004', 'ERROR1005', 'ERROR1006', 'ERROR1007', 'ERROR1008', 'Error', 'FBL1N', 'Failed', 'Failure', 'False']"
+   ]
+  },
+  {
+   "de": "3.3.0-20210227-030040",
+   "para": "4.1.0-20210427-194725",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sourceString +['ABC', 'ADVERTISER', 'Acquired', 'CIA', 'CPAgents', 'ChileVision', 'Customer', 'D1', 'DEV', 'ERORR1001', 'ERORR1002', 'ERORR1003', 'ERORR1004', 'ERORR1005', 'ERORR1006', 'ERROR1009', 'ERROR1011', 'ERROR1012', 'ERROR1013', 'ERROR1014', 'ERROR1015']"
+   ]
+  },
+  {
+   "de": "4.1.0-20210427-194725",
+   "para": "4.3.0-20210722-144812",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sourceString +['DONE', 'ERROR0003', 'ERROR0004', 'ERROR0005', 'ERROR0006', 'ERROR0007', 'ERROR0008', 'ERROR0009', 'ERROR0010', 'ERROR0011', 'ERROR0012', 'ERROR0013', 'ERROR0014', 'ERROR0015', 'ERROR0016', 'ERROR0017', 'ERROR0018', 'ERROR0021', 'ERROR0022', 'ERROR0023', 'ERROR0024', 'ERROR0025', 'ERROR0026', 'ERROR0027']"
+   ]
+  },
+  {
+   "de": "4.3.0-20210722-144812",
+   "para": "5.0.0-20211011-142159",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sourceString +['ERROR1003', 'ERROR1009', 'ERROR1011', 'ERROR1023', 'ERROR1024', 'ERROR1025', 'ERROR1026', 'Failed', 'INFO1001', 'INFO1002', 'INFO1003', 'INFO1004', 'INFO1005', 'INFO1007', 'INFO1008', 'INFO1009', 'INFO1011', 'INFO1012', 'INFO1014', 'INIT', 'NA', 'No', 'Success', 'True']"
+   ]
+  },
+  {
+   "de": "5.0.0-20211011-142159",
+   "para": "5.3.0-20220118-134628",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sourceString +['ERROR0007', 'ERROR1012', 'ERROR1017', 'ERROR1018', 'ERROR1019', 'Government', 'INFO0001', 'INFO0002', 'INFO0003', 'INFO1000', 'INFO1006', 'INFO1015', 'Paramount', 'Police', 'Refund']"
+   ]
+  },
+  {
+   "de": "5.3.0-20220118-134628",
+   "para": "5.4.2-20220412-134724",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sourceString +['AGENCY', 'Aaron', 'Active', 'Ahmadi', 'Akinwande', 'Benjamin', 'Daniel', 'Digital', 'ERROR0019', 'ERROR0020', 'ERROR0022', 'ERROR0023', 'ERROR0028', 'ERROR0029', 'ERROR1028', 'EXISTING', 'Email', 'Emily', 'Fahad', 'Fail', 'Groy', 'Imbert']"
+   ]
+  },
+  {
+   "de": "5.4.2-20220412-134724",
+   "para": "5.5.2-20221006-094641",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sourceString +['CORP', 'CORP_LEGAL', 'CTRL', 'Deferred', 'Division_Blank', 'EmailExist', 'Exception', 'FEFFERMS', 'False', 'Female', 'LEGALANDBUSINESSAFFAIRS', 'Male', 'NA', 'NRTADMIN', 'No', 'NoEmail', 'PIW_CBS.xlsx', 'PIW_Paramount.xlsx', 'PIW_Viacom.xlsx', 'PRDTE', 'Pending', 'Success', 'Test', 'Test1']"
+   ]
+  },
+  {
+   "de": "5.6.1-20230104-150822",
+   "para": "5.7.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sourceString +['A', 'Active', 'Blocked', 'C03NUGEG7LP', 'C065WQEHCGP', 'Check', 'DEEP', 'Deactivated', 'Electronic', 'InActive', 'NA', 'Nill', 'No', 'Not-Deactivated', 'OK', 'Reason', 'Submitted', 'Topics', 'True', 'Yes', 'filenamenotfound', 'httpsUploadNotFound', 'success', 'tableBody']"
+   ]
+  },
+  {
+   "de": "5.7.1",
+   "para": "5.8.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sourceString +['A1', 'Corporate', 'Down', 'MTVE', 'PAR-HR-SAPOnboardingDocs', 'PAR-MTS-RPA-AI', 'PawPatrol32525', 'Streaming', 'Test', 'Up', 'viacom']"
+   ]
+  },
+  {
+   "de": "5.8.0",
+   "para": "5.9.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sourceString +['Annual', 'Argentina', 'Ariba', 'BET', 'BU5', 'C01E3L98TAN', 'C054CB1R2Q6', 'C06CP17NXNW', 'CBS-TV', 'CJI3', 'CLY8Y69LG', 'Completed', 'Currency', 'DEV', 'Decrease', 'ERORR1001', 'ERORR1002', 'ERORR1003', 'ERORR1004', 'ERORR1005', 'ERORR1006', 'ERORR1007', 'ERORR1008']"
+   ]
+  },
+  {
+   "de": "5.10.0",
+   "para": "5.11.3",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sourceString +['A', 'A1', 'AMAZON', 'AUFK', 'Active', 'B', 'BOT1', 'BRE', 'Bot1', 'CBSSN', 'CEPC', 'CSKS', 'CTS', 'Checked', 'Cleaned', 'Close', 'Closed', 'Config.xlsx', 'D', 'DIRECTV', 'Defects', 'DirecTV', 'Directv', 'Distributor']"
+   ]
+  },
+  {
+   "de": "5.11.3",
+   "para": "5.12.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sourceString +['AccountReceviable', 'ArcAngelio', 'BandB', 'C0C7YHAM23V', 'C0C8VMHNUQG', 'DEV', 'False', 'GoogleSheets', 'LEG-06', 'Santikos', 'Submit', 'TECH-09', 'TECH-11.1', 'True', 'UAT', 'Unchecked', 'XX', 'a0Hct000002EDnREAW', 'a0Hct000002EtBdEAK', 'a0Hct000002EtEvEAK', 'a0Zct000001iwMHEAY', 'a0Zct000001iwe1EAA']"
+   ]
+  },
+  {
+   "de": "5.12.2",
+   "para": "5.12.6",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sourceString +['AIAgent', 'Completed', 'Dev', 'Email', 'Exception', 'HRA_Confidence__c', 'HRA_Email__c', 'HRA_Request_Number__c', 'HRA_Request_Type__c', 'HRA_Topic__c', 'Inbox', 'No', 'NoSenderMail', 'Non-Union', 'Pending', 'QA', 'RPA_Log__c', 'SenderMail', 'Union', 'Yes', 'false']"
+   ]
+  }
+ ]
+}

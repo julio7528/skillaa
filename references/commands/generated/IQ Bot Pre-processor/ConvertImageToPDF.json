@@ -1,0 +1,159 @@
+{
+ "package": "IQ Bot Pre-processor",
+ "command": "ConvertImageToPDF",
+ "versoes": [
+  "3.35.1"
+ ],
+ "versaoMaisRecente": "3.35.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.35.1": {
+   "atributos": {
+    "OutputFileDir": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "TheFile": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDotMatrix": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isLowResolutionDocument": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isMICR": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isProcessTextBlocksIndependently": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isReceipts": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isTypewriter": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "4217e110-5fe4-41d3-86fd-9c4e7b509a4a",
+    "commandName": "ConvertImageToPDF",
+    "packageName": "IQ Bot Pre-processor",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "TheFile",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$strSharePointFolder$/Input/Zero%20Royalty/$strContractDetails$/$strImagePathName$"
+      }
+     },
+     {
+      "name": "OutputFileDir",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$strSharePointFolder$/Input/Zero%20Royalty/$strContractDetails$"
+      }
+     },
+     {
+      "name": "isLowResolutionDocument",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDotMatrix",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isTypewriter",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isMICR",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isReceipts",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isProcessTextBlocksIndependently",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "boolImageToPdf"
+    }
+   },
+   "exemploArquivo": "IQ Bot Pre-processor/3.35.1/ConvertImageToPDF.20261105-154958-225.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

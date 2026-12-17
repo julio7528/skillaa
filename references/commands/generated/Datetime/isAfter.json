@@ -1,0 +1,191 @@
+{
+ "package": "Datetime",
+ "command": "isAfter",
+ "versoes": [
+  "2.2.0-20210118-185018",
+  "2.2.0-20210227-025439",
+  "2.2.0-20210504-152815"
+ ],
+ "versaoMaisRecente": "2.2.0-20210504-152815",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20210118-185018": {
+   "atributos": {
+    "other": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "packageName",
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 8,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "0820f226-2664-4146-b08d-264d6f797bc7",
+    "commandName": "isAfter",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "VARIABLE",
+       "packageName": "System",
+       "variableName": "Date"
+      }
+     },
+     {
+      "name": "other",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vMaxTime"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vMaxLimitReached"
+    }
+   },
+   "exemploArquivo": "Datetime/2.2.0-20210118-185018/isAfter.20261105-154142-799.json"
+  },
+  "2.2.0-20210227-025439": {
+   "atributos": {
+    "other": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "packageName",
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "66d7f1f4-8f99-4db5-a016-d69d49578fc5",
+    "commandName": "isAfter",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "VARIABLE",
+       "packageName": "System",
+       "variableName": "Date"
+      }
+     },
+     {
+      "name": "other",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vLastDeferedTime"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vTimelimitCheck"
+    }
+   },
+   "exemploArquivo": "Datetime/2.2.0-20210227-025439/isAfter.20261105-154124-576.json"
+  },
+  "2.2.0-20210504-152815": {
+   "atributos": {
+    "other": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "packageName",
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "7bde9658-9647-437c-8c39-1791c53e86bb",
+    "commandName": "isAfter",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "VARIABLE",
+       "packageName": "System",
+       "variableName": "Date"
+      }
+     },
+     {
+      "name": "other",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vDeferredDateTime"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vMaxDeferralReached"
+    }
+   },
+   "exemploArquivo": "Datetime/2.2.0-20210504-152815/isAfter.20261105-154117-128.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

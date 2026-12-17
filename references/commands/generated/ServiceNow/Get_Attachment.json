@@ -1,0 +1,199 @@
+{
+ "package": "ServiceNow",
+ "command": "Get_Attachment",
+ "versoes": [
+  "1.0.4-20230104-180202",
+  "2.5.1"
+ ],
+ "versaoMaisRecente": "2.5.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.4-20230104-180202": {
+   "atributos": {
+    "filterBySysId": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "option": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "attachment_sys_id"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "40ade112-298f-45fa-854b-b60028f43a52",
+    "commandName": "Get_Attachment",
+    "packageName": "ServiceNow",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "option",
+      "value": {
+       "type": "STRING",
+       "string": "attachment_sys_id"
+      }
+     },
+     {
+      "name": "filterBySysId",
+      "value": {
+       "type": "STRING",
+       "expression": "$SNowCaseAttachmentData{sys_id}$"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$ProcessFolder$/Attachments/$Request_Number$/$SNowCaseAttachmentData{sys_id}$"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "FileProperties"
+    }
+   },
+   "exemploArquivo": "ServiceNow/1.0.4-20230104-180202/Get_Attachment.20261105-154905-440.json"
+  },
+  "2.5.1": {
+   "atributos": {
+    "filterBySysId": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "option": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "attachment_sys_id"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "40ade112-298f-45fa-854b-b60028f43a52",
+    "commandName": "Get_Attachment",
+    "packageName": "ServiceNow",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "option",
+      "value": {
+       "type": "STRING",
+       "string": "attachment_sys_id"
+      }
+     },
+     {
+      "name": "filterBySysId",
+      "value": {
+       "type": "STRING",
+       "expression": "$SNow_CaseAttachmentData{sys_id}$"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$ProcessFolder$/Attachments/$Request_Number$/$SNow_CaseAttachmentData{sys_id}$"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "FileProperties"
+    }
+   },
+   "exemploArquivo": "ServiceNow/2.5.1/Get_Attachment.20261105-154905-950.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,88 @@
+{
+ "package": "ActiveDirectory",
+ "command": "deleteUser",
+ "versoes": [
+  "3.9.0"
+ ],
+ "versaoMaisRecente": "3.9.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.9.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "mtvn"
+     ]
+    },
+    "userName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "TestIntern01"
+     ]
+    },
+    "userNameOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BY_USER_NAME"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 7,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "06e04101-7b51-46de-8ffe-2aefafb2b035",
+    "commandName": "deleteUser",
+    "packageName": "ActiveDirectory",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "mtvn"
+      }
+     },
+     {
+      "name": "userNameOption",
+      "value": {
+       "type": "STRING",
+       "string": "BY_USER_NAME"
+      }
+     },
+     {
+      "name": "userName",
+      "value": {
+       "type": "STRING",
+       "expression": "$UserName$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ActiveDirectory/3.9.0/deleteUser.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

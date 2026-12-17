@@ -1,0 +1,458 @@
+{
+ "package": "Email",
+ "command": "SaveEmailV2",
+ "versoes": [
+  "3.15.2-20221006-075826",
+  "3.18.2",
+  "3.21.1",
+  "3.22.1",
+  "3.29.0",
+  "3.33.8"
+ ],
+ "versaoMaisRecente": "3.33.8",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.15.2-20221006-075826": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 15,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "cc356982-74ff-4432-9b05-53415b2067fd",
+    "commandName": "SaveEmailV2",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vTableBusinessItemData[0]{SharepointStatementFolderPath}$"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.15.2-20221006-075826/SaveEmailV2.20261105-155100-523.json"
+  },
+  "3.18.2": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "71918d32-af7e-406e-8d2e-c4b8c517eab9",
+    "commandName": "SaveEmailV2",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$InputFolderPath$"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.18.2/SaveEmailV2.20261105-154600-240.json"
+  },
+  "3.21.1": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 9,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "e6dfa08b-7065-413a-9f97-33c09c09df1a",
+    "commandName": "SaveEmailV2",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "D:\\Sandbox"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.21.1/SaveEmailV2.json"
+  },
+  "3.22.1": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "6f531bea-17a5-4d04-9122-af77278b0b43",
+    "commandName": "SaveEmailV2",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$SaveEmailFolderName$"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.22.1/SaveEmailV2.20261105-145758-093.json"
+  },
+  "3.29.0": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "9b0c8686-4ac1-4f11-89f3-a61fffdf224e",
+    "commandName": "SaveEmailV2",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$SaveEmailFolderPath$"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.29.0/SaveEmailV2.20261105-155039-483.json"
+  },
+  "3.33.8": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fileName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "71c762a4-2749-4e10-8dea-c918803badce",
+    "commandName": "SaveEmailV2",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$EmailSavePath$"
+      }
+     },
+     {
+      "name": "fileName",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.33.8/SaveEmailV2.20261105-154903-372.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.29.0",
+   "para": "3.33.8",
+   "atributosNovos": [
+    "fileName"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  }
+ ]
+}

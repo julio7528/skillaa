@@ -1,0 +1,121 @@
+{
+ "package": "Dictionary",
+ "command": "remove",
+ "versoes": [
+  "3.4.0-20211011-141701",
+  "3.7.0-20220118-153717"
+ ],
+ "versaoMaisRecente": "3.7.0-20220118-153717",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.4.0-20211011-141701": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Body"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "ffd2ccba-1963-475c-94bf-2073743bbbb0",
+    "commandName": "remove",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vDictUsersData"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "string": "Body"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Dictionary/3.4.0-20211011-141701/remove.json"
+  },
+  "3.7.0-20220118-153717": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Body"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "9b6a6e8e-f746-46c4-9f7b-1bdcf9d8ca79",
+    "commandName": "remove",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vDictResultData"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "string": "Body"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Dictionary/3.7.0-20220118-153717/remove.20261105-154756-089.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,206 @@
+{
+ "package": "XML",
+ "command": "validateXML",
+ "versoes": [
+  "2.1.0-20201014-043121",
+  "2.2.0-20210118-185847",
+  "3.12.0"
+ ],
+ "versaoMaisRecente": "3.12.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0-20201014-043121": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ConfigRead",
+      "ErrorLookUp"
+     ]
+    },
+    "validationType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "89ffadf9-2b0b-4636-bb58-62d7d1e65786",
+    "commandName": "validateXML",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "ErrorLookUp"
+      }
+     },
+     {
+      "name": "validationType",
+      "value": {
+       "type": "STRING",
+       "string": "is wellformed"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Prompt-Assignment"
+    }
+   },
+   "exemploArquivo": "XML/2.1.0-20201014-043121/validateXML.json"
+  },
+  "2.2.0-20210118-185847": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ConfigRead",
+      "ErrorLookUp"
+     ]
+    },
+    "validationType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 7,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "592d5e05-ceae-49bc-b587-ae88af916935",
+    "commandName": "validateXML",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "ConfigRead"
+      }
+     },
+     {
+      "name": "validationType",
+      "value": {
+       "type": "STRING",
+       "string": "is wellformed"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vXmlValidate"
+    }
+   },
+   "exemploArquivo": "XML/2.2.0-20210118-185847/validateXML.json"
+  },
+  "3.12.0": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "validationType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "2bb8a022-d889-4137-8afb-2250332857de",
+    "commandName": "validateXML",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "validationType",
+      "value": {
+       "type": "STRING",
+       "string": "is wellformed"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vStrXMLValid"
+    }
+   },
+   "exemploArquivo": "XML/3.12.0/validateXML.20261105-154440-360.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.2.0-20210118-185847",
+   "para": "3.12.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['Default']"
+   ]
+  }
+ ]
+}

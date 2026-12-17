@@ -1,0 +1,1702 @@
+{
+ "package": "Database",
+ "command": "sqlQuery",
+ "versoes": [
+  "2.1.0-20200913-060112",
+  "2.2.0-20201112-223343",
+  "3.1.1-20210526-115136",
+  "4.2.1-20211114-020840",
+  "4.10.5-20221119-112148",
+  "5.1.0",
+  "5.2.1",
+  "5.3.0",
+  "5.4.0",
+  "5.5.2",
+  "5.5.3",
+  "5.6.1",
+  "5.6.3"
+ ],
+ "versaoMaisRecente": "5.6.3",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0-20200913-060112": {
+   "atributos": {
+    "appendTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "doExport": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encodingType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANSI"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DefaultDB"
+     ]
+    },
+    "withHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 5,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "1ede0549-7cc5-4199-bb02-fbb81c200d07",
+    "commandName": "sqlQuery",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "DefaultDB"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "select EMP_ID ,VIN    ,replace(FULL_NAME,',',' ')    ,LATEST_HIRE_DATE    ,JOB_ID    ,DIVISION    ,LOCATION    ,JOB_TITLE    ,FLSA_MEANING    ,JOB_LEVEL    ,JOB_FUNCTION    ,DEPARTMENT    ,replace(SUP_NAME,',',' ')    ,CURRENCY    ,ANNUAL_SALARY_USD    ,CONTRACT_START_DATE    ,CONTRACT_END_DATE    ,...(845 bytes)"
+      }
+     },
+     {
+      "name": "doExport",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$l_peer_file_path$"
+      }
+     },
+     {
+      "name": "encodingType",
+      "value": {
+       "type": "STRING",
+       "string": "ANSI"
+      }
+     },
+     {
+      "name": "withHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "appendTo",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/2.1.0-20200913-060112/sqlQuery.json"
+  },
+  "2.2.0-20201112-223343": {
+   "atributos": {
+    "doExport": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DB_Read"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "4b35236e-dfbe-4356-96b8-75ecb8071b50",
+    "commandName": "sqlQuery",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "DB_Read"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "string": "SELECT effective_date,            'Week-' || TO_CHAR (TO_DATE (SUBSTR (effective_date, 0, 11), 'DD-MON-YYYY'),'W') \"Week\",         EMPLOYER_OR_DIV,         DECODE (SUBSTR (CONTRIBUTION_TYPE, 0, 13),                 'Employee Cont', 'Employee Contribution',                 'Employer Contribution')   ...(730 bytes)"
+      }
+     },
+     {
+      "name": "doExport",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/2.2.0-20201112-223343/sqlQuery.json"
+  },
+  "3.1.1-20210526-115136": {
+   "atributos": {
+    "appendTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "doExport": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encodingType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANSI"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "ExcelDB",
+      "SQLServerConnect"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "withHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 9,
+   "ocorrencias": 19,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "ee599c96-6195-48ac-b2e9-8dcd57f24386",
+    "commandName": "sqlQuery",
+    "packageName": "Database",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "SQLServerConnect"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "select * from #T$System:Machine$_$vCurrentDateTime$"
+      }
+     },
+     {
+      "name": "doExport",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///D:/abc.csv"
+      }
+     },
+     {
+      "name": "encodingType",
+      "value": {
+       "type": "STRING",
+       "string": "ANSI"
+      }
+     },
+     {
+      "name": "withHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "appendTo",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/3.1.1-20210526-115136/sqlQuery.json"
+  },
+  "4.2.1-20211114-020840": {
+   "atributos": {
+    "appendTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "doExport": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encodingType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANSI"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "QueueUpdate"
+     ]
+    },
+    "withHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 7,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "65935376-8f75-4467-9926-c3988f2abb6e",
+    "commandName": "sqlQuery",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "string": "select [EmployeeID], [EmployeeName], [Dept] from [Sheet1$];\n\n"
+      }
+     },
+     {
+      "name": "doExport",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///C:/CitizenDeveloperTraining/Export.csv"
+      }
+     },
+     {
+      "name": "encodingType",
+      "value": {
+       "type": "STRING",
+       "string": "ANSI"
+      }
+     },
+     {
+      "name": "withHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "appendTo",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.2.1-20211114-020840/sqlQuery.json"
+  },
+  "4.10.5-20221119-112148": {
+   "atributos": {
+    "doExport": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default-2"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "e15cff56-72d7-40f9-93bd-7f02c5b83819",
+    "commandName": "sqlQuery",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default-2"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "string": "SELECT [Company Name], [Customer Name], [Customer], [Holding  Comp Name] FROM [AR Data$]"
+      }
+     },
+     {
+      "name": "doExport",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.10.5-20221119-112148/sqlQuery.json"
+  },
+  "5.1.0": {
+   "atributos": {
+    "appendTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "doExport": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encodingType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UTF8"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "noBlankCSV": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "withHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "6e8e012b-3781-4c82-99ae-c564a6b62b85",
+    "commandName": "sqlQuery",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "string": "select * from iplsadmin.gl_transaction where rownum<=1000000"
+      }
+     },
+     {
+      "name": "timeOut",
+      "value": {
+       "type": "NUMBER",
+       "number": "3000"
+      }
+     },
+     {
+      "name": "doExport",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/Sandbox/Uday%20Thoota/oracle_data_extract.csv"
+      }
+     },
+     {
+      "name": "encodingType",
+      "value": {
+       "type": "STRING",
+       "string": "UTF8"
+      }
+     },
+     {
+      "name": "withHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "noBlankCSV",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "appendTo",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.1.0/sqlQuery.20261105-150115-575.json"
+  },
+  "5.2.1": {
+   "atributos": {
+    "appendTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "doExport": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encodingType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANSI",
+      "UTF8"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "noBlankCSV": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "withHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "b1f03e18-8980-4308-a054-8045ae82521a",
+    "commandName": "sqlQuery",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "$str_query_file_data_with_id$"
+      }
+     },
+     {
+      "name": "doExport",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file:///C:/Users/thootaud/OneDrive%20-%20ViacomCBS/Projects/CRM%20Archiving/POC/$str_annotationid$"
+      }
+     },
+     {
+      "name": "encodingType",
+      "value": {
+       "type": "STRING",
+       "string": "UTF8"
+      }
+     },
+     {
+      "name": "withHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "noBlankCSV",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "appendTo",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "expression": "$db_session$"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.2.1/sqlQuery.20261105-150115-656.json"
+  },
+  "5.3.0": {
+   "atributos": {
+    "appendTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "doExport": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encodingType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANSI"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "noBlankCSV": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "withHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "c2b306c3-2a63-42f0-b97c-3f9bb39ffd05",
+    "commandName": "sqlQuery",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "string": "select top(1)\nCAST('<![CDATA[' + documentbody + ']]>' AS XML) file_content\nFROM [HMD_MSCRM].[dbo].[FilteredAnnotation]\nwhere objecttypecodename = 'Opportunity'\nand documentbody is not null\nand annotationid = 'AB6FBB85-206E-E411-80CE-005056920A04'"
+      }
+     },
+     {
+      "name": "doExport",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.3.0/sqlQuery.20261105-150011-869.json"
+  },
+  "5.4.0": {
+   "atributos": {
+    "appendTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "doExport": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encodingType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANSI",
+      "UTF8"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "noBlankCSV": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "withHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 116,
+   "botsDistintos": 20,
+   "exemplo": {
+    "uid": "c4b6a969-cc86-41a1-b642-e8d8a91edf26",
+    "commandName": "sqlQuery",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "string": "SELECT KeyValue,ItemData FROM [QueueData_HR12$] WHERE [Priority] = \"2\""
+      }
+     },
+     {
+      "name": "doExport",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "readSnowData"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.4.0/sqlQuery.json"
+  },
+  "5.5.2": {
+   "atributos": {
+    "doExport": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 25,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "9cba133b-1b5c-4039-a241-9cf36f7cbe65",
+    "commandName": "sqlQuery",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "string": "SELECT Task,Gid,dueOn,Key,TargetStart,TargetEnd FROM [Sheet1$] WHERE [Key] IS NOT NULL"
+      }
+     },
+     {
+      "name": "doExport",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "JiraSnow"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.5.2/sqlQuery.20261105-154805-043.json"
+  },
+  "5.5.3": {
+   "atributos": {
+    "appendTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "doExport": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encodingType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANSI"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "noBlankCSV": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "withHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 27,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "ae233922-3e1c-4262-94bb-f2c7194166c6",
+    "commandName": "sqlQuery",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "DBConnectExcel"
+       }
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "select [Project],[WBS Element],sum([$$]) from [Cash Detail Report$$$vFoundCellAddress[0]$:P650000] GROUP BY [Project],[WBS Element]"
+      }
+     },
+     {
+      "name": "doExport",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$iSourceAggregatedFolder$/$vFilesInFolder{name}$.csv"
+      }
+     },
+     {
+      "name": "encodingType",
+      "value": {
+       "type": "STRING",
+       "string": "ANSI"
+      }
+     },
+     {
+      "name": "withHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "appendTo",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "noBlankCSV",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.5.3/sqlQuery.20261105-154127-954.json"
+  },
+  "5.6.1": {
+   "atributos": {
+    "appendTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "doExport": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encodingType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANSI",
+      "UTF8"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "noBlankCSV": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "withHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 19,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "968dd050-0793-4a45-adce-85274d41fceb",
+    "commandName": "sqlQuery",
+    "packageName": "Database",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "string": "SELECT * FROM [dbo].[SNOWEmployeeData]"
+      }
+     },
+     {
+      "name": "doExport",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///C:/Users/GA1201/Documents/Test/DBSNOWTBL.csv"
+      }
+     },
+     {
+      "name": "encodingType",
+      "value": {
+       "type": "STRING",
+       "string": "UTF8"
+      }
+     },
+     {
+      "name": "withHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "noBlankCSV",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "appendTo",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "DB"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.6.1/sqlQuery.20261105-154903-999.json"
+  },
+  "5.6.3": {
+   "atributos": {
+    "doExport": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 10,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "4d3ca925-38f7-4084-9127-177fbe58e109",
+    "commandName": "sqlQuery",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "SELECT * FROM [$SheetName$$$] WHERE [Rampup Code]='$RampupPaymentCode$'"
+      }
+     },
+     {
+      "name": "doExport",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$PaymentTermConfigSession$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.6.3/sqlQuery.20261105-154532-588.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.1.0-20200913-060112",
+   "para": "2.2.0-20201112-223343",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "appendTo",
+    "encodingType",
+    "filePath",
+    "withHeader"
+   ],
+   "valoresNovos": [
+    "session +['DB_Read']"
+   ]
+  },
+  {
+   "de": "2.2.0-20201112-223343",
+   "para": "3.1.1-20210526-115136",
+   "atributosNovos": [
+    "appendTo",
+    "encodingType",
+    "filePath",
+    "timeOut",
+    "withHeader"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['Default', 'ExcelDB', 'SQLServerConnect']"
+   ]
+  },
+  {
+   "de": "3.1.1-20210526-115136",
+   "para": "4.2.1-20211114-020840",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "timeOut"
+   ],
+   "valoresNovos": [
+    "session +['QueueUpdate']"
+   ]
+  },
+  {
+   "de": "4.2.1-20211114-020840",
+   "para": "4.10.5-20221119-112148",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "appendTo",
+    "encodingType",
+    "filePath",
+    "withHeader"
+   ],
+   "valoresNovos": [
+    "session +['Default-2']"
+   ]
+  },
+  {
+   "de": "4.10.5-20221119-112148",
+   "para": "5.1.0",
+   "atributosNovos": [
+    "appendTo",
+    "encodingType",
+    "filePath",
+    "noBlankCSV",
+    "timeOut",
+    "withHeader"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "5.1.0",
+   "para": "5.2.1",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "timeOut"
+   ],
+   "valoresNovos": [
+    "encodingType +['ANSI']"
+   ]
+  },
+  {
+   "de": "5.3.0",
+   "para": "5.4.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "encodingType +['UTF8']"
+   ]
+  },
+  {
+   "de": "5.4.0",
+   "para": "5.5.2",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "appendTo",
+    "encodingType",
+    "filePath",
+    "noBlankCSV",
+    "withHeader"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "5.5.2",
+   "para": "5.5.3",
+   "atributosNovos": [
+    "appendTo",
+    "encodingType",
+    "filePath",
+    "noBlankCSV",
+    "withHeader"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "5.5.3",
+   "para": "5.6.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "appendTo +['true']",
+    "encodingType +['UTF8']"
+   ]
+  },
+  {
+   "de": "5.6.1",
+   "para": "5.6.3",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "appendTo",
+    "encodingType",
+    "filePath",
+    "noBlankCSV",
+    "withHeader"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

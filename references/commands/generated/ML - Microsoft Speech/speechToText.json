@@ -1,0 +1,108 @@
+{
+ "package": "ML - Microsoft Speech",
+ "command": "speechToText",
+ "versoes": [
+  "2.0.0-20200219-100404"
+ ],
+ "versaoMaisRecente": "2.0.0-20200219-100404",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.0.0-20200219-100404": {
+   "atributos": {
+    "endpoint": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "language": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "outputPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "subscriptionKey": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "3552b977-7774-4161-9450-e288c2dac853",
+    "commandName": "speechToText",
+    "packageName": "ML - Microsoft Speech",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "endpoint",
+      "value": {
+       "type": "STRING",
+       "string": "https://eastus.api.cognitive.microsoft.com/sts/v1.0/issuetoken"
+      }
+     },
+     {
+      "name": "subscriptionKey",
+      "value": {
+       "type": "STRING",
+       "string": "6a022de5798f40b6b6f4b1e007965fc7"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///D:/IR/recorded_audio.wav"
+      }
+     },
+     {
+      "name": "language",
+      "value": {
+       "type": "STRING",
+       "string": "English (United States)"
+      }
+     },
+     {
+      "name": "outputPath",
+      "value": {
+       "type": "STRING",
+       "string": "D:\\IR"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ML - Microsoft Speech/2.0.0-20200219-100404/speechToText.20261105-154803-314.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

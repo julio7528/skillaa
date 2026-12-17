@@ -1,0 +1,395 @@
+{
+ "package": "WLM",
+ "command": "InsertWorkItem",
+ "versoes": [
+  "2.4.0-20201126-173557",
+  "2.9.0-20211011-142220",
+  "2.10.0-20220224-183202",
+  "2.10.1-20220512-164301"
+ ],
+ "versaoMaisRecente": "2.10.1-20220512-164301",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.4.0-20201126-173557": {
+   "atributos": {
+    "value": {
+     "tipos": [
+      "WORKITEM"
+     ],
+     "payload": [
+      "queueName",
+      "record"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 34,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "c337b656-47a9-45e3-bd3d-f64d41716e2f",
+    "commandName": "InsertWorkItem",
+    "packageName": "WLM",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "value",
+      "value": {
+       "type": "WORKITEM",
+       "queueName": "MDG - Vendor Change - Paramount",
+       "record": {
+        "schema": [
+         {
+          "name": "Change Type",
+          "type": "STRING"
+         },
+         {
+          "name": "Input Data",
+          "type": "STRING"
+         },
+         {
+          "name": "Mail Save Path",
+          "type": "STRING"
+         },
+         {
+          "name": "Email From",
+          "type": "STRING"
+         },
+         {
+          "name": "Email Subject",
+          "type": "STRING"
+         }
+        ],
+        "values": [
+         {
+          "type": "STRING",
+          "expression": "$vChangeType$"
+         },
+         {
+          "type": "STRING",
+          "expression": "$vEmailMessage$"
+         },
+         {
+          "type": "STRING",
+          "expression": "$vEmailSaveFolder$\\$vSubject$$vDateTime$.eml"
+         },
+         {
+          "type": "STRING",
+          "expression": "$vCurrentEmail{emailFrom}$"
+         },
+         {
+          "type": "STRING",
+          "expression": "$vCurrentEmail{emailFrom}$"
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "WLM/2.4.0-20201126-173557/InsertWorkItem.20261105-154148-504.json"
+  },
+  "2.9.0-20211011-142220": {
+   "atributos": {
+    "value": {
+     "tipos": [
+      "WORKITEM"
+     ],
+     "payload": [
+      "queueName",
+      "record"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "85caaf30-cbd5-4be5-81d9-c079f2242216",
+    "commandName": "InsertWorkItem",
+    "packageName": "WLM",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "value",
+      "value": {
+       "type": "WORKITEM",
+       "queueName": "MDG - Vendor Setup - International Channel 5 - V2",
+       "record": {
+        "schema": [
+         {
+          "name": "Attachment Path",
+          "type": "STRING"
+         },
+         {
+          "name": "Bank Account",
+          "type": "STRING"
+         },
+         {
+          "name": "Bank Key",
+          "type": "STRING"
+         },
+         {
+          "name": "Company Name",
+          "type": "STRING"
+         },
+         {
+          "name": "City",
+          "type": "STRING"
+         },
+         {
+          "name": "Company Registration Number",
+          "type": "STRING"
+         },
+         {
+          "name": "Email",
+          "type": "STRING"
+         },
+         {
+          "name": "EU VAT Registration Number",
+          "type": "STRING"
+         }
+        ],
+        "values": [
+         {
+          "type": "STRING",
+          "expression": "$vFilePath$"
+         },
+         {
+          "type": "STRING",
+          "expression": "$vAccountNo$"
+         },
+         {
+          "type": "STRING",
+          "expression": "$vBankKey$"
+         },
+         {
+          "type": "STRING",
+          "expression": "$vCompanyName$"
+         },
+         {
+          "type": "STRING",
+          "expression": "$vCity$"
+         },
+         {
+          "type": "STRING",
+          "expression": "$vCompanyRegistrationNo$"
+         },
+         {
+          "type": "STRING",
+          "expression": "$vEmailAddress$"
+         },
+         {
+          "type": "STRING",
+          "expression": "$vValidatedVATNumber$"
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "WLM/2.9.0-20211011-142220/InsertWorkItem.20261105-155201-775.json"
+  },
+  "2.10.0-20220224-183202": {
+   "atributos": {
+    "value": {
+     "tipos": [
+      "WORKITEM"
+     ],
+     "payload": [
+      "queueName",
+      "record"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "2b25c878-22f7-40e1-8d02-e18a2c36bf12",
+    "commandName": "InsertWorkItem",
+    "packageName": "WLM",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "value",
+      "value": {
+       "type": "WORKITEM",
+       "queueName": "MDG_VendorSetup_DomesticViacom and Paramount",
+       "record": {
+        "schema": [
+         {
+          "name": "BUSINESS CONTACT EMAIL",
+          "type": "STRING"
+         },
+         {
+          "name": "BUSINESS UNIT",
+          "type": "STRING"
+         },
+         {
+          "name": "CITY",
+          "type": "STRING"
+         },
+         {
+          "name": "CO",
+          "type": "STRING"
+         },
+         {
+          "name": "COMPANY CODE",
+          "type": "STRING"
+         },
+         {
+          "name": "COMPANY TYPE",
+          "type": "STRING"
+         },
+         {
+          "name": "COUNTRY",
+          "type": "STRING"
+         },
+         {
+          "name": "EMAIL ATTACHMENT PATH",
+          "type": "STRING"
+         }
+        ],
+        "values": [
+         {
+          "type": "STRING",
+          "expression": "$vStrBusinessContactEmail$"
+         },
+         {
+          "type": "STRING",
+          "expression": "$IStrBusinessUnit$"
+         },
+         {
+          "type": "STRING",
+          "expression": "$vStrCity$"
+         },
+         {
+          "type": "STRING",
+          "expression": "$vStrCo$"
+         },
+         {
+          "type": "STRING",
+          "expression": "$IStrCompanyCode$"
+         },
+         {
+          "type": "STRING",
+          "expression": "$IStrBusinessCompany$"
+         },
+         {
+          "type": "STRING",
+          "expression": "$vStrCountry$"
+         },
+         {
+          "type": "STRING",
+          "expression": "$IStrEmailSavePath$"
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "WLM/2.10.0-20220224-183202/InsertWorkItem.20261105-155208-716.json"
+  },
+  "2.10.1-20220512-164301": {
+   "atributos": {
+    "value": {
+     "tipos": [
+      "WORKITEM"
+     ],
+     "payload": [
+      "queueName",
+      "record"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "39c0a6c9-01aa-418d-b011-38266994dda0",
+    "commandName": "InsertWorkItem",
+    "packageName": "WLM",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "value",
+      "value": {
+       "type": "WORKITEM",
+       "queueName": "MDG - Vendor Change - Paramount",
+       "record": {
+        "schema": [
+         {
+          "name": "Change Type",
+          "type": "STRING"
+         },
+         {
+          "name": "Input Data",
+          "type": "STRING"
+         },
+         {
+          "name": "Mail Save Path",
+          "type": "STRING"
+         },
+         {
+          "name": "Email From",
+          "type": "STRING"
+         },
+         {
+          "name": "Email Subject",
+          "type": "STRING"
+         }
+        ],
+        "values": [
+         {
+          "type": "STRING",
+          "expression": "$IChangeType$"
+         },
+         {
+          "type": "STRING",
+          "expression": "$IInputData$"
+         },
+         {
+          "type": "STRING",
+          "expression": "$IEmailSavePath$"
+         },
+         {
+          "type": "STRING",
+          "expression": "$IEmailFrom$"
+         },
+         {
+          "type": "STRING",
+          "expression": "$IEmailSubject$"
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "WLM/2.10.1-20220512-164301/InsertWorkItem.20261105-154147-521.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

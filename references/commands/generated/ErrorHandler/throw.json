@@ -1,0 +1,827 @@
+{
+ "package": "ErrorHandler",
+ "command": "throw",
+ "versoes": [
+  "2.2.0-20201014-042541",
+  "2.3.0-20201126-165148",
+  "2.4.0-20210118-185029",
+  "2.5.0-20210227-025450",
+  "2.6.0-20210504-152835",
+  "2.7.0-20210722-143834",
+  "2.8.0-20211011-141720",
+  "2.9.0-20220127-062650",
+  "2.10.0-20220929-040735",
+  "2.11.2-20230106-100001",
+  "2.11.3-20230316-162433",
+  "2.12.1-20231117-175338",
+  "2.13.0-20241115-120032"
+ ],
+ "versaoMaisRecente": "2.13.0-20241115-120032",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20201014-042541": {
+   "atributos": {
+    "exceptionType": {
+     "tipos": [
+      "EXCEPTION"
+     ],
+     "payload": [
+      "exceptionName",
+      "packageName"
+     ],
+     "aninhado": [
+      "exceptionName=ErrorHandler:BotException"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "ERROR0009",
+      "ERROR0010",
+      "ERROR1003",
+      "ERROR1011"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 66,
+   "botsDistintos": 52,
+   "exemplo": {
+    "uid": "a3af24fc-2efa-4309-abce-c0b36e0cedbe",
+    "commandName": "throw",
+    "packageName": "ErrorHandler",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "string": "ERROR1003"
+      }
+     },
+     {
+      "name": "exceptionType",
+      "value": {
+       "type": "EXCEPTION",
+       "exceptionName": "BotException",
+       "packageName": "ErrorHandler"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ErrorHandler/2.2.0-20201014-042541/throw.20261105-155354-357.json"
+  },
+  "2.3.0-20201126-165148": {
+   "atributos": {
+    "exceptionType": {
+     "tipos": [
+      "EXCEPTION"
+     ],
+     "payload": [
+      "exceptionName",
+      "packageName"
+     ],
+     "aninhado": [
+      "exceptionName=ErrorHandler:BotException"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "ERROR0019",
+      "ERROR1001",
+      "ERROR1003",
+      "ERROR1012",
+      "ERROR1015",
+      "ERROR1016",
+      "ERROR1023",
+      "ERROR1024",
+      "ERROR1025",
+      "ERROR1026",
+      "ERROR1027"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 13,
+   "ocorrencias": 226,
+   "botsDistintos": 129,
+   "exemplo": {
+    "uid": "0c3f4c22-702d-4de0-8549-ff7f664248b8",
+    "commandName": "throw",
+    "packageName": "ErrorHandler",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "string": "ERROR1025"
+      }
+     },
+     {
+      "name": "exceptionType",
+      "value": {
+       "type": "EXCEPTION",
+       "exceptionName": "BotException",
+       "packageName": "ErrorHandler"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ErrorHandler/2.3.0-20201126-165148/throw.20261105-155407-345.json"
+  },
+  "2.4.0-20210118-185029": {
+   "atributos": {
+    "exceptionType": {
+     "tipos": [
+      "EXCEPTION"
+     ],
+     "payload": [
+      "exceptionName",
+      "packageName"
+     ],
+     "aninhado": [
+      "exceptionName=ErrorHandler:BotException"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "ERROR1018"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 60,
+   "botsDistintos": 50,
+   "exemplo": {
+    "uid": "5b0531fb-381f-4d29-b71f-c20feea58d7a",
+    "commandName": "throw",
+    "packageName": "ErrorHandler",
+    "attributes": [
+     {
+      "name": "exceptionType",
+      "value": {
+       "type": "EXCEPTION",
+       "exceptionName": "BotException",
+       "packageName": "ErrorHandler"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "string": "You chose to mark the bot as 'Failed' in case of any encountered errors."
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ErrorHandler/2.4.0-20210118-185029/throw.json"
+  },
+  "2.5.0-20210227-025450": {
+   "atributos": {
+    "exceptionType": {
+     "tipos": [
+      "EXCEPTION"
+     ],
+     "payload": [
+      "exceptionName",
+      "packageName"
+     ],
+     "aninhado": [
+      "exceptionName=ErrorHandler:BotException"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 269,
+   "botsDistintos": 129,
+   "exemplo": {
+    "uid": "f810a5f2-e279-4685-b8aa-75b27118c152",
+    "commandName": "throw",
+    "packageName": "ErrorHandler",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "$vErrorMessage$/$vErrorLine$/$OTaskName$/$OTaskNamePath$"
+      }
+     },
+     {
+      "name": "exceptionType",
+      "value": {
+       "type": "EXCEPTION",
+       "exceptionName": "BotException",
+       "packageName": "ErrorHandler"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ErrorHandler/2.5.0-20210227-025450/throw.json"
+  },
+  "2.6.0-20210504-152835": {
+   "atributos": {
+    "exceptionType": {
+     "tipos": [
+      "EXCEPTION"
+     ],
+     "payload": [
+      "exceptionName",
+      "packageName"
+     ],
+     "aninhado": [
+      "exceptionName=ErrorHandler:BotException"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 60,
+   "botsDistintos": 30,
+   "exemplo": {
+    "uid": "71ffeeef-c145-4fbf-91a2-4333ff1e5121",
+    "commandName": "throw",
+    "packageName": "ErrorHandler",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "$v_datetime_str$,$v_run_id$,$environment_name$,Error,Hyp Call Error,Hyp Call Error- $errorMessage$-$ExcelRowHyp[1]$,Main,HypCall,$v_user_name$,$System:Machine$,NA"
+      }
+     },
+     {
+      "name": "exceptionType",
+      "value": {
+       "type": "EXCEPTION",
+       "exceptionName": "BotException",
+       "packageName": "ErrorHandler"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ErrorHandler/2.6.0-20210504-152835/throw.json"
+  },
+  "2.7.0-20210722-143834": {
+   "atributos": {
+    "exceptionType": {
+     "tipos": [
+      "EXCEPTION"
+     ],
+     "payload": [
+      "exceptionName",
+      "packageName"
+     ],
+     "aninhado": [
+      "exceptionName=ErrorHandler:BotException"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 103,
+   "botsDistintos": 53,
+   "exemplo": {
+    "uid": "a2c75758-a4a9-4461-bd52-204e1cc311ff",
+    "commandName": "throw",
+    "packageName": "ErrorHandler",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "$vErrorMessage$/$vErrorLine$/$OTaskName$/$OTaskNamePath$"
+      }
+     },
+     {
+      "name": "exceptionType",
+      "value": {
+       "type": "EXCEPTION",
+       "exceptionName": "BotException",
+       "packageName": "ErrorHandler"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ErrorHandler/2.7.0-20210722-143834/throw.json"
+  },
+  "2.8.0-20211011-141720": {
+   "atributos": {
+    "exceptionType": {
+     "tipos": [
+      "EXCEPTION"
+     ],
+     "payload": [
+      "exceptionName",
+      "packageName"
+     ],
+     "aninhado": [
+      "exceptionName=ErrorHandler:BotException"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "ERROR1003",
+      "ERROR1011"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 209,
+   "botsDistintos": 114,
+   "exemplo": {
+    "uid": "8e7c5888-a88f-4142-9169-8954c87130ba",
+    "commandName": "throw",
+    "packageName": "ErrorHandler",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "PDF Invoice Type Not Defined for $VFilesinFolder{name}$"
+      }
+     },
+     {
+      "name": "exceptionType",
+      "value": {
+       "type": "EXCEPTION",
+       "exceptionName": "BotException",
+       "packageName": "ErrorHandler"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ErrorHandler/2.8.0-20211011-141720/throw.json"
+  },
+  "2.9.0-20220127-062650": {
+   "atributos": {
+    "exceptionType": {
+     "tipos": [
+      "EXCEPTION"
+     ],
+     "payload": [
+      "exceptionName",
+      "packageName"
+     ],
+     "aninhado": [
+      "exceptionName=ErrorHandler:BotException"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 454,
+   "botsDistintos": 198,
+   "exemplo": {
+    "uid": "28c38cb4-97d9-41f1-aa61-b9c7d1e3c2d6",
+    "commandName": "throw",
+    "packageName": "ErrorHandler",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "string": "Critical Error: Okta MFA Exclusion Policy is not working Please contact Okta Support - OktaSupport@viacomcbs.com"
+      }
+     },
+     {
+      "name": "exceptionType",
+      "value": {
+       "type": "EXCEPTION",
+       "exceptionName": "BotException",
+       "packageName": "ErrorHandler"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ErrorHandler/2.9.0-20220127-062650/throw.json"
+  },
+  "2.10.0-20220929-040735": {
+   "atributos": {
+    "exceptionType": {
+     "tipos": [
+      "EXCEPTION"
+     ],
+     "payload": [
+      "exceptionName",
+      "packageName"
+     ],
+     "aninhado": [
+      "exceptionName=ErrorHandler:BotException"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 207,
+   "botsDistintos": 90,
+   "exemplo": {
+    "uid": "7e188501-a783-4517-b915-776a07fa66f3",
+    "commandName": "throw",
+    "packageName": "ErrorHandler",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "Unable to enter full description as per input email. Expected Value - $Full_Description$ and Value in Ariba - $ValueFromAriba$"
+      }
+     },
+     {
+      "name": "exceptionType",
+      "value": {
+       "type": "EXCEPTION",
+       "exceptionName": "BotException",
+       "packageName": "ErrorHandler"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ErrorHandler/2.10.0-20220929-040735/throw.json"
+  },
+  "2.11.2-20230106-100001": {
+   "atributos": {
+    "exceptionType": {
+     "tipos": [
+      "EXCEPTION"
+     ],
+     "payload": [
+      "exceptionName",
+      "packageName"
+     ],
+     "aninhado": [
+      "exceptionName=ErrorHandler:BotException"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 117,
+   "botsDistintos": 60,
+   "exemplo": {
+    "uid": "8815cfe1-286b-42ac-a634-72931804b319",
+    "commandName": "throw",
+    "packageName": "ErrorHandler",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "ErrorLineNumber-$ErrorLineNumber.Number:toString$ Error Message - $ErrorMessage$"
+      }
+     },
+     {
+      "name": "exceptionType",
+      "value": {
+       "type": "EXCEPTION",
+       "exceptionName": "BotException",
+       "packageName": "ErrorHandler"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ErrorHandler/2.11.2-20230106-100001/throw.json"
+  },
+  "2.11.3-20230316-162433": {
+   "atributos": {
+    "exceptionType": {
+     "tipos": [
+      "EXCEPTION"
+     ],
+     "payload": [
+      "exceptionName",
+      "packageName"
+     ],
+     "aninhado": [
+      "exceptionName=ErrorHandler:BotException"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "TESTING"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 155,
+   "botsDistintos": 65,
+   "exemplo": {
+    "uid": "6271fc30-ec41-43be-b340-656ff86b4542",
+    "commandName": "throw",
+    "packageName": "ErrorHandler",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "string": "WideOrbit Path is Empty"
+      }
+     },
+     {
+      "name": "exceptionType",
+      "value": {
+       "type": "EXCEPTION",
+       "exceptionName": "BotException",
+       "packageName": "ErrorHandler"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ErrorHandler/2.11.3-20230316-162433/throw.json"
+  },
+  "2.12.1-20231117-175338": {
+   "atributos": {
+    "exceptionType": {
+     "tipos": [
+      "EXCEPTION"
+     ],
+     "payload": [
+      "exceptionName",
+      "packageName"
+     ],
+     "aninhado": [
+      "exceptionName=ErrorHandler:BotException"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 1071,
+   "botsDistintos": 413,
+   "exemplo": {
+    "uid": "465ffc2a-0230-4156-9fcb-b96c01714a1f",
+    "commandName": "throw",
+    "packageName": "ErrorHandler",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "API failed- $dicJsonOutput{Body}$ -Response- $dicJsonOutput{Response}$"
+      }
+     },
+     {
+      "name": "exceptionType",
+      "value": {
+       "type": "EXCEPTION",
+       "exceptionName": "BotException",
+       "packageName": "ErrorHandler"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ErrorHandler/2.12.1-20231117-175338/throw.json"
+  },
+  "2.13.0-20241115-120032": {
+   "atributos": {
+    "exceptionType": {
+     "tipos": [
+      "EXCEPTION"
+     ],
+     "payload": [
+      "exceptionName",
+      "packageName"
+     ],
+     "aninhado": [
+      "exceptionName=ErrorHandler:BotException"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 396,
+   "botsDistintos": 232,
+   "exemplo": {
+    "uid": "7e9a2379-0703-4290-b030-d24cd8242226",
+    "commandName": "throw",
+    "packageName": "ErrorHandler",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "$ErrorLineNumber.Number:toString$ - $ErrorMessage$ - $sTaskBotName$"
+      }
+     },
+     {
+      "name": "exceptionType",
+      "value": {
+       "type": "EXCEPTION",
+       "exceptionName": "BotException",
+       "packageName": "ErrorHandler"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ErrorHandler/2.13.0-20241115-120032/throw.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.2.0-20201014-042541",
+   "para": "2.3.0-20201126-165148",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "message +['ERROR0019', 'ERROR1001', 'ERROR1012', 'ERROR1015', 'ERROR1016', 'ERROR1023', 'ERROR1024', 'ERROR1025', 'ERROR1026', 'ERROR1027']"
+   ]
+  },
+  {
+   "de": "2.3.0-20201126-165148",
+   "para": "2.4.0-20210118-185029",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "message +['ERROR1018']"
+   ]
+  },
+  {
+   "de": "2.7.0-20210722-143834",
+   "para": "2.8.0-20211011-141720",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "message +['ERROR1003', 'ERROR1011']"
+   ]
+  },
+  {
+   "de": "2.11.2-20230106-100001",
+   "para": "2.11.3-20230316-162433",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "message +['TESTING']"
+   ]
+  }
+ ]
+}

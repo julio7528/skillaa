@@ -1,0 +1,85 @@
+{
+ "package": "Folder",
+ "command": "openFolder",
+ "versoes": [
+  "3.1.0-20210118-185034",
+  "3.2.0-20210227-025456"
+ ],
+ "versaoMaisRecente": "3.2.0-20210227-025456",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.1.0-20210118-185034": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "d1238508-6597-4dc3-a534-e1637ff80c6a",
+    "commandName": "openFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "C:\\Email\\Split File"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/3.1.0-20210118-185034/openFolder.json"
+  },
+  "3.2.0-20210227-025456": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 10,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "e6ab6ea9-5d6d-4486-ac37-f8f31097ce19",
+    "commandName": "openFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "C:\\Residuals\\500\\SplitFiles"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/3.2.0-20210227-025456/openFolder.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

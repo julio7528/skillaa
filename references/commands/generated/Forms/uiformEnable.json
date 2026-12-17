@@ -1,0 +1,65 @@
+{
+ "package": "Forms",
+ "command": "uiformEnable",
+ "versoes": [
+  "4.4.5"
+ ],
+ "versaoMaisRecente": "4.4.5",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "4.4.5": {
+   "atributos": {
+    "formElementId": {
+     "tipos": [
+      "FORMELEMENT"
+     ],
+     "payload": [
+      "formElementId",
+      "formElementType"
+     ]
+    },
+    "formVar": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "865a8876-c1fb-45be-bf9c-45030f05677a",
+    "commandName": "uiformEnable",
+    "packageName": "Forms",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "formVar",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "myForm"
+      }
+     },
+     {
+      "name": "formElementId",
+      "value": {
+       "type": "FORMELEMENT",
+       "formElementId": "Button0",
+       "formElementType": "Button"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Forms/4.4.5/uiformEnable.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

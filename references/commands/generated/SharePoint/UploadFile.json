@@ -1,0 +1,606 @@
+{
+ "package": "SharePoint",
+ "command": "UploadFile",
+ "versoes": [
+  "2.6.0",
+  "2.13.2",
+  "2.14.0",
+  "2.15.1",
+  "2.16.1"
+ ],
+ "versaoMaisRecente": "2.16.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.6.0": {
+   "atributos": {
+    "fileContent": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "fileName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "siteType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 45,
+   "botsDistintos": 21,
+   "exemplo": {
+    "uid": "89a2227c-8256-4771-a502-8324e650568a",
+    "commandName": "UploadFile",
+    "packageName": "SharePoint",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "siteType",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "Shared Documents/USD AI Earnings Analyzer Share"
+      }
+     },
+     {
+      "name": "fileName",
+      "value": {
+       "type": "STRING",
+       "expression": "$ExcelRow{Company}$ - $Quarter$.pdf"
+      }
+     },
+     {
+      "name": "fileContent",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$ProcessFolder$/Temp/$ExcelRow{Company}$/Earnings.pdf"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "DownloadURL"
+    }
+   },
+   "exemploArquivo": "SharePoint/2.6.0/UploadFile.json"
+  },
+  "2.13.2": {
+   "atributos": {
+    "fileContent": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "fileName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Oracle_Raid.xlsx"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "siteType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 70,
+   "botsDistintos": 33,
+   "exemplo": {
+    "uid": "e5705234-152b-4ad4-9b7e-ce7b0b8fcede",
+    "commandName": "UploadFile",
+    "packageName": "SharePoint",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "siteType",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "Shared Documents/HR Advisor Phase 2/Complete"
+      }
+     },
+     {
+      "name": "fileName",
+      "value": {
+       "type": "STRING",
+       "expression": "$ListItem-SharepointFile{name}$"
+      }
+     },
+     {
+      "name": "fileContent",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$LocalFolder$/$ListItem-SharepointFile{name}$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SampleString"
+    }
+   },
+   "exemploArquivo": "SharePoint/2.13.2/UploadFile.json"
+  },
+  "2.14.0": {
+   "atributos": {
+    "fileContent": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "fileName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "siteName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "siteType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "Other"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 33,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "0556262b-c4e1-4408-b4e5-836411c0bd5e",
+    "commandName": "UploadFile",
+    "packageName": "SharePoint",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "siteType",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$strSPFolderPath$"
+      }
+     },
+     {
+      "name": "fileName",
+      "value": {
+       "type": "STRING",
+       "expression": "SDI Headcount Reclassification_$strMonth$_$strYear$.xlsx"
+      }
+     },
+     {
+      "name": "fileContent",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$LocalFolder$/Output/SDI%20Headcount%20Reclassification_$strMonth$_$strYear$.xlsx"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "strSPFilePath"
+    }
+   },
+   "exemploArquivo": "SharePoint/2.14.0/UploadFile.20261105-154617-783.json"
+  },
+  "2.15.1": {
+   "atributos": {
+    "fileContent": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "fileName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "siteType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "c1dc4fe9-bada-4532-86ed-e1341c59c601",
+    "commandName": "UploadFile",
+    "packageName": "SharePoint",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "siteType",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "Shared Documents/Summit AI/Processed Logs"
+      }
+     },
+     {
+      "name": "fileName",
+      "value": {
+       "type": "STRING",
+       "expression": "$RunID$-Event Description Status.xlsx"
+      }
+     },
+     {
+      "name": "fileContent",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$ProcessFolder$/Logs/$RunID$-Event%20Description%20Status.xlsx"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SampleString"
+    }
+   },
+   "exemploArquivo": "SharePoint/2.15.1/UploadFile.20261105-154854-197.json"
+  },
+  "2.16.1": {
+   "atributos": {
+    "fileContent": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "fileName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "siteType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "22c8a6d2-c06f-43bb-9403-7605e2b167f2",
+    "commandName": "UploadFile",
+    "packageName": "SharePoint",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "siteType",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$SP_LogsPath$"
+      }
+     },
+     {
+      "name": "fileName",
+      "value": {
+       "type": "STRING",
+       "expression": "$ProcessName$-$RunID$.txt"
+      }
+     },
+     {
+      "name": "fileContent",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$LogFileName$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SampleString"
+    }
+   },
+   "exemploArquivo": "SharePoint/2.16.1/UploadFile.20261105-154905-131.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.6.0",
+   "para": "2.13.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "fileName +['Oracle_Raid.xlsx']"
+   ]
+  },
+  {
+   "de": "2.13.2",
+   "para": "2.14.0",
+   "atributosNovos": [
+    "siteName"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "siteType +['Other']"
+   ]
+  },
+  {
+   "de": "2.14.0",
+   "para": "2.15.1",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "siteName"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

@@ -1,0 +1,1253 @@
+{
+ "package": "String",
+ "command": "subString",
+ "versoes": [
+  "3.1.0-20201014-043052",
+  "3.1.0-20201126-165909",
+  "3.2.0-20210118-185827",
+  "3.3.0-20210227-030040",
+  "4.1.0-20210427-194725",
+  "5.0.0-20211011-142159",
+  "5.3.0-20220118-134628",
+  "5.4.2-20220412-134724",
+  "5.5.2-20221006-094641",
+  "5.6.1-20230104-150822",
+  "5.7.1",
+  "5.8.0",
+  "5.9.0",
+  "5.11.3",
+  "5.12.2",
+  "5.12.6"
+ ],
+ "versaoMaisRecente": "5.12.6",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.1.0-20201014-043052": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "subStringLength": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 17,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "4e9f6b70-379b-4f67-b7f3-89a89550626b",
+    "commandName": "subString",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vSearchResults$"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "14"
+      }
+     },
+     {
+      "name": "subStringLength",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vSearchResults"
+    }
+   },
+   "exemploArquivo": "String/3.1.0-20201014-043052/subString.20261105-154145-618.json"
+  },
+  "3.1.0-20201126-165909": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "subStringLength": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 47,
+   "botsDistintos": 21,
+   "exemplo": {
+    "uid": "17f44bae-8c3f-40eb-9cf3-6a12508f0a98",
+    "commandName": "subString",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$EmailDict{emailMessage}$"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$vWatermarkStartIndex$"
+      }
+     },
+     {
+      "name": "subStringLength",
+      "value": {
+       "type": "NUMBER",
+       "number": "35"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vEmailWatermark"
+    }
+   },
+   "exemploArquivo": "String/3.1.0-20201126-165909/subString.json"
+  },
+  "3.2.0-20210118-185827": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "subStringLength": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 18,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "7536173b-7a5c-4264-9c80-b8e06fc15870",
+    "commandName": "subString",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$l_loop_value$"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "subStringLength",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$l_length$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "l_loop_value"
+    }
+   },
+   "exemploArquivo": "String/3.2.0-20210118-185827/subString.json"
+  },
+  "3.3.0-20210227-030040": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "subStringLength": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 126,
+   "botsDistintos": 15,
+   "exemplo": {
+    "uid": "cceaeb0d-2b43-493d-a1b7-e4dc1c2d2483",
+    "commandName": "subString",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$CsvTxtRow[0]$"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "92"
+      }
+     },
+     {
+      "name": "subStringLength",
+      "value": {
+       "type": "NUMBER",
+       "number": "18"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "v_prod_type"
+    }
+   },
+   "exemploArquivo": "String/3.3.0-20210227-030040/subString.json"
+  },
+  "4.1.0-20210427-194725": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "subStringLength": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 124,
+   "botsDistintos": 45,
+   "exemplo": {
+    "uid": "c3e6a088-aac7-4ed4-b1b2-d569b076ee35",
+    "commandName": "subString",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrExcelQueryDatasetRow[11]$"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "3"
+      }
+     },
+     {
+      "name": "subStringLength",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vStrFindDelimiterinDate"
+    }
+   },
+   "exemploArquivo": "String/4.1.0-20210427-194725/subString.json"
+  },
+  "5.0.0-20211011-142159": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "subStringLength": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 8,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "0d3e8449-ad85-4342-b811-1729565b5d1d",
+    "commandName": "subString",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrSeacrhTermCheck$"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "21"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vStrSearchTerm2"
+    }
+   },
+   "exemploArquivo": "String/5.0.0-20211011-142159/subString.20261105-155207-951.json"
+  },
+  "5.3.0-20220118-134628": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "subStringLength": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 47,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "a692b36e-119d-4a98-9427-6bba6a2d0315",
+    "commandName": "subString",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$ExtractedFaxNumber$"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "subStringLength",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vTemp"
+    }
+   },
+   "exemploArquivo": "String/5.3.0-20220118-134628/subString.json"
+  },
+  "5.4.2-20220412-134724": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "subStringLength": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 12,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "a61c943a-35ab-40f2-b13c-3182fef38ff0",
+    "commandName": "subString",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vAttachmentName$"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "subStringLength",
+      "value": {
+       "type": "NUMBER",
+       "number": "30"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vNewAttachmentName"
+    }
+   },
+   "exemploArquivo": "String/5.4.2-20220412-134724/subString.20261105-154116-690.json"
+  },
+  "5.5.2-20221006-094641": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "subStringLength": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 16,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "c349ee4a-0abe-496f-8085-02b8be8e7c62",
+    "commandName": "subString",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$name[0]$"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "2"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "secondpart"
+    }
+   },
+   "exemploArquivo": "String/5.5.2-20221006-094641/subString.json"
+  },
+  "5.6.1-20230104-150822": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "subStringLength": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "311bed38-58e8-483d-839c-8678fd73299d",
+    "commandName": "subString",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$LastnameListItem$"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "2"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Remaing_name"
+    }
+   },
+   "exemploArquivo": "String/5.6.1-20230104-150822/subString.20261105-154623-430-1.json"
+  },
+  "5.7.1": {
+   "atributos": {
+    "returnBlankIfRangeNotFound": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "subStringLength": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 39,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "fc8b0975-761a-4efd-90e8-145179040146",
+    "commandName": "subString",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$ExcelRow_Phase1[7]$"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "9"
+      }
+     },
+     {
+      "name": "returnBlankIfRangeNotFound",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SampleString"
+    }
+   },
+   "exemploArquivo": "String/5.7.1/subString.20261105-154225-208.json"
+  },
+  "5.8.0": {
+   "atributos": {
+    "returnBlankIfRangeNotFound": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "subStringLength": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "136be521-1f78-41d8-b210-edba41b80f67",
+    "commandName": "subString",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$TempID$"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "subStringLength",
+      "value": {
+       "type": "NUMBER",
+       "number": "3"
+      }
+     },
+     {
+      "name": "returnBlankIfRangeNotFound",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "TempID"
+    }
+   },
+   "exemploArquivo": "String/5.8.0/subString.20261105-150125-157.json"
+  },
+  "5.9.0": {
+   "atributos": {
+    "returnBlankIfRangeNotFound": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "subStringLength": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 78,
+   "botsDistintos": 37,
+   "exemplo": {
+    "uid": "06ed9d6b-6ef5-4750-b5db-8c488027f1e5",
+    "commandName": "subString",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$AttachmentName$"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "subStringLength",
+      "value": {
+       "type": "NUMBER",
+       "number": "50"
+      }
+     },
+     {
+      "name": "returnBlankIfRangeNotFound",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "AttachmentName"
+    }
+   },
+   "exemploArquivo": "String/5.9.0/subString.json"
+  },
+  "5.11.3": {
+   "atributos": {
+    "returnBlankIfRangeNotFound": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "subStringLength": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 22,
+   "botsDistintos": 16,
+   "exemplo": {
+    "uid": "e842cfbf-4076-4b61-bc12-e8e116a3b02c",
+    "commandName": "subString",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$NewWorksheetName$"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "subStringLength",
+      "value": {
+       "type": "NUMBER",
+       "number": "27"
+      }
+     },
+     {
+      "name": "returnBlankIfRangeNotFound",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "NewWorksheetName"
+    }
+   },
+   "exemploArquivo": "String/5.11.3/subString.20261105-154128-066.json"
+  },
+  "5.12.2": {
+   "atributos": {
+    "returnBlankIfRangeNotFound": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "subStringLength": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 8,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "9bcc1a72-e524-40ac-8e9f-430e406bbbf8",
+    "commandName": "subString",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$strInput$"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$nLength$"
+      }
+     },
+     {
+      "name": "returnBlankIfRangeNotFound",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "strAMoutput"
+    }
+   },
+   "exemploArquivo": "String/5.12.2/subString.20261105-154953-756.json"
+  },
+  "5.12.6": {
+   "atributos": {
+    "returnBlankIfRangeNotFound": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "subStringLength": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "8f3a9f8c-eb21-4522-8929-15ba67301723",
+    "commandName": "subString",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$TableRow{\"_embedded.sportsEvents.startDate\"}.String:trim$"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "subStringLength",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     },
+     {
+      "name": "returnBlankIfRangeNotFound",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "EventStartDateText"
+    }
+   },
+   "exemploArquivo": "String/5.12.6/subString.20261105-154854-203.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "5.6.1-20230104-150822",
+   "para": "5.7.1",
+   "atributosNovos": [
+    "returnBlankIfRangeNotFound"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  }
+ ]
+}

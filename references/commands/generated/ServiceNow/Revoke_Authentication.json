@@ -1,0 +1,290 @@
+{
+ "package": "ServiceNow",
+ "command": "Revoke_Authentication",
+ "versoes": [
+  "1.0.4-20230104-180202",
+  "1.1.1",
+  "2.3.0",
+  "2.5.1",
+  "2.6.2",
+  "2.7.0"
+ ],
+ "versaoMaisRecente": "2.7.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.4-20230104-180202": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "getAllSnowData"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 10,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "8719bf33-0513-4945-b869-889b98789752",
+    "commandName": "Revoke_Authentication",
+    "packageName": "ServiceNow",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "getAllSnowData"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ServiceNow/1.0.4-20230104-180202/Revoke_Authentication.json"
+  },
+  "1.1.1": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "48ca99d7-aced-47b3-8597-353f1314e154",
+    "commandName": "Revoke_Authentication",
+    "packageName": "ServiceNow",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ServiceNow/1.1.1/Revoke_Authentication.20261105-154930-832.json"
+  },
+  "2.3.0": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "getAllSnowData",
+      "updateSnowRecord"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 23,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "f8c2a270-0fa3-40f1-b9d4-d1749405afbd",
+    "commandName": "Revoke_Authentication",
+    "packageName": "ServiceNow",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "updateSnowRecord"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ServiceNow/2.3.0/Revoke_Authentication.json"
+  },
+  "2.5.1": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "5e1d5d36-0e56-4af7-bf9b-9e5ac58462bd",
+    "commandName": "Revoke_Authentication",
+    "packageName": "ServiceNow",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ServiceNow/2.5.1/Revoke_Authentication.20261105-154905-972.json"
+  },
+  "2.6.2": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "getAllSnowData"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 9,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "eb04d12a-b6dd-440c-957a-4f2659d79e86",
+    "commandName": "Revoke_Authentication",
+    "packageName": "ServiceNow",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "getAllSnowData"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ServiceNow/2.6.2/Revoke_Authentication.json"
+  },
+  "2.7.0": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "09f3dceb-5104-4edc-b16f-135034677a18",
+    "commandName": "Revoke_Authentication",
+    "packageName": "ServiceNow",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ServiceNow/2.7.0/Revoke_Authentication.20261105-145848-189.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "1.1.1",
+   "para": "2.3.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['getAllSnowData', 'updateSnowRecord']"
+   ]
+  },
+  {
+   "de": "2.3.0",
+   "para": "2.5.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['Default']"
+   ]
+  },
+  {
+   "de": "2.5.1",
+   "para": "2.6.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['getAllSnowData']"
+   ]
+  },
+  {
+   "de": "2.6.2",
+   "para": "2.7.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['Default']"
+   ]
+  }
+ ]
+}

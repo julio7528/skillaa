@@ -1,0 +1,2913 @@
+{
+ "package": "String",
+ "command": "replace",
+ "versoes": [
+  "3.1.0-20201014-043052",
+  "3.1.0-20201126-165909",
+  "3.2.0-20210118-185827",
+  "3.3.0-20210227-030040",
+  "4.1.0-20210427-194725",
+  "4.3.0-20210722-144812",
+  "5.0.0-20211011-142159",
+  "5.3.0-20220118-134628",
+  "5.4.2-20220412-134724",
+  "5.5.2-20221006-094641",
+  "5.6.1-20230104-150822",
+  "5.7.1",
+  "5.8.0",
+  "5.9.0",
+  "5.10.0",
+  "5.11.3",
+  "5.12.2",
+  "5.12.6"
+ ],
+ "versaoMaisRecente": "5.12.6",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.1.0-20201014-043052": {
+   "atributos": {
+    "count": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "AllItems.aspx",
+      "GB",
+      "Username",
+      "required"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "replaceWith": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "RPAView.aspx"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 12,
+   "ocorrencias": 443,
+   "botsDistintos": 38,
+   "exemplo": {
+    "uid": "40050c73-7e16-4bf5-916e-e3b2f7bac0aa",
+    "commandName": "replace",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vLogMessage$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": ","
+      }
+     },
+     {
+      "name": "replaceWith",
+      "value": {
+       "type": "STRING",
+       "string": ";"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "count",
+      "value": {
+       "type": "NUMBER",
+       "number": "-1"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vLogMessage"
+    }
+   },
+   "exemploArquivo": "String/3.1.0-20201014-043052/replace.json"
+  },
+  "3.1.0-20201126-165909": {
+   "atributos": {
+    "count": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A",
+      "GB",
+      "Label",
+      "use."
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "replaceWith": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 11,
+   "ocorrencias": 923,
+   "botsDistintos": 194,
+   "exemplo": {
+    "uid": "8dc56225-b778-4f01-b84d-4502858faf01",
+    "commandName": "replace",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vErrorMessage$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "/"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "count",
+      "value": {
+       "type": "NUMBER",
+       "number": "-1"
+      }
+     },
+     {
+      "name": "replaceWith",
+      "value": {
+       "type": "STRING",
+       "string": "\\"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vErrorMessage"
+    }
+   },
+   "exemploArquivo": "String/3.1.0-20201126-165909/replace.json"
+  },
+  "3.2.0-20210118-185827": {
+   "atributos": {
+    "count": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Amount",
+      "Username",
+      "wo"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "replaceWith": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 11,
+   "ocorrencias": 582,
+   "botsDistintos": 44,
+   "exemplo": {
+    "uid": "31cee9a9-cb9c-414d-8130-c008770a6a74",
+    "commandName": "replace",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vInputFolder$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "expression": "$String:Enter$"
+      }
+     },
+     {
+      "name": "replaceWith",
+      "value": {
+       "type": "STRING",
+       "expression": "$BLANK$"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "count",
+      "value": {
+       "type": "NUMBER",
+       "number": "-1"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vInputFolder"
+    }
+   },
+   "exemploArquivo": "String/3.2.0-20210118-185827/replace.json"
+  },
+  "3.3.0-20210227-030040": {
+   "atributos": {
+    "count": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Label"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "replaceWith": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "EUR",
+      "USD"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 13,
+   "ocorrencias": 421,
+   "botsDistintos": 90,
+   "exemplo": {
+    "uid": "9e5ee98e-4788-4a9b-8e9c-d1f1174c5b32",
+    "commandName": "replace",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vConfigData{\"Global - PtP - Ariba Review Queue - No New Records - Email Body\"}$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "Hi,"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "count",
+      "value": {
+       "type": "NUMBER",
+       "number": "-1"
+      }
+     },
+     {
+      "name": "replaceWith",
+      "value": {
+       "type": "STRING",
+       "expression": "Hi,$String:Enter$$String:Enter$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vEmailBody-NoRecords"
+    }
+   },
+   "exemploArquivo": "String/3.3.0-20210227-030040/replace.json"
+  },
+  "4.1.0-20210427-194725": {
+   "atributos": {
+    "count": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Connect",
+      "Database",
+      "Label",
+      "THE",
+      "Username",
+      "YES",
+      "root",
+      "table"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "replaceWith": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Advertizer",
+      "NO",
+      "TXP"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 22,
+   "ocorrencias": 244,
+   "botsDistintos": 129,
+   "exemplo": {
+    "uid": "fed96cb3-2f48-4d68-892a-3f489e614059",
+    "commandName": "replace",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$Configuration{ExcelAsDBPath}$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "<username>"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "count",
+      "value": {
+       "type": "NUMBER",
+       "number": "-1"
+      }
+     },
+     {
+      "name": "replaceWith",
+      "value": {
+       "type": "STRING",
+       "expression": "$Username$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelDBPath"
+    }
+   },
+   "exemploArquivo": "String/4.1.0-20210427-194725/replace.json"
+  },
+  "4.3.0-20210722-144812": {
+   "atributos": {
+    "count": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Username",
+      "memo"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "replaceWith": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Memo"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 9,
+   "ocorrencias": 259,
+   "botsDistintos": 25,
+   "exemplo": {
+    "uid": "d247dd7d-9b4e-4056-b00f-7766b770dd4e",
+    "commandName": "replace",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$inException$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "'"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "count",
+      "value": {
+       "type": "NUMBER",
+       "number": "-1"
+      }
+     },
+     {
+      "name": "replaceWith",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "inException"
+    }
+   },
+   "exemploArquivo": "String/4.3.0-20210722-144812/replace.json"
+  },
+  "5.0.0-20211011-142159": {
+   "atributos": {
+    "count": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Username"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "replaceWith": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 182,
+   "botsDistintos": 39,
+   "exemplo": {
+    "uid": "9aaf3841-f6a7-45d6-aab5-406173c4f1f9",
+    "commandName": "replace",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$System:AATaskName$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "\\Bots\\ViacomCBS"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "count",
+      "value": {
+       "type": "NUMBER",
+       "number": "-1"
+      }
+     },
+     {
+      "name": "replaceWith",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrLocalDrive$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vStrLocalFolder"
+    }
+   },
+   "exemploArquivo": "String/5.0.0-20211011-142159/replace.json"
+  },
+  "5.3.0-20220118-134628": {
+   "atributos": {
+    "count": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A",
+      "Username",
+      "use."
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "replaceWith": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 372,
+   "botsDistintos": 59,
+   "exemplo": {
+    "uid": "13a60c2a-5dc1-413f-91b3-7db91fc01606",
+    "commandName": "replace",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$ConnectionString$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "<filepath>"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "count",
+      "value": {
+       "type": "NUMBER",
+       "number": "-1"
+      }
+     },
+     {
+      "name": "replaceWith",
+      "value": {
+       "type": "STRING",
+       "string": "\"C:\\CitizenDeveloperTraining\\SampleExcel.xlsx\""
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ConnectionString"
+    }
+   },
+   "exemploArquivo": "String/5.3.0-20220118-134628/replace.json"
+  },
+  "5.4.2-20220412-134724": {
+   "atributos": {
+    "count": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A",
+      "Default_Output_File_Path",
+      "Paramount"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "replaceWith": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "ViacomCBS",
+      "and"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 12,
+   "ocorrencias": 928,
+   "botsDistintos": 133,
+   "exemplo": {
+    "uid": "919a4398-8a33-47bf-8720-dacdf739bd1c",
+    "commandName": "replace",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$System:AATaskName$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "\\Bots\\ViacomCBS"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "count",
+      "value": {
+       "type": "NUMBER",
+       "number": "-1"
+      }
+     },
+     {
+      "name": "replaceWith",
+      "value": {
+       "type": "STRING",
+       "expression": "$LocalDrive$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "LocalFolder"
+    }
+   },
+   "exemploArquivo": "String/5.4.2-20220412-134724/replace.json"
+  },
+  "5.5.2-20221006-094641": {
+   "atributos": {
+    "count": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default_Output_File_Path",
+      "Invoice",
+      "Supplier",
+      "Title",
+      "item",
+      "items"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "replaceWith": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 12,
+   "ocorrencias": 620,
+   "botsDistintos": 61,
+   "exemplo": {
+    "uid": "29a24c12-6dae-4fcb-87e1-462bb97944f2",
+    "commandName": "replace",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$Show_temp$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": " "
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "count",
+      "value": {
+       "type": "NUMBER",
+       "number": "-1"
+      }
+     },
+     {
+      "name": "replaceWith",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Show_temp"
+    }
+   },
+   "exemploArquivo": "String/5.5.2-20221006-094641/replace.json"
+  },
+  "5.6.1-20230104-150822": {
+   "atributos": {
+    "count": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "replaceWith": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 31,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "77431525-6d67-47ef-ad8a-39c520dcc77c",
+    "commandName": "replace",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$Configuration{\"Global-Exception-ScreenShotPath\"}$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "<username>"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "count",
+      "value": {
+       "type": "NUMBER",
+       "number": "-1"
+      }
+     },
+     {
+      "name": "replaceWith",
+      "value": {
+       "type": "STRING",
+       "expression": "$Username$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ScreenshotPath"
+    }
+   },
+   "exemploArquivo": "String/5.6.1-20230104-150822/replace.20261105-154450-100.json"
+  },
+  "5.7.1": {
+   "atributos": {
+    "count": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A",
+      "Day",
+      "Month",
+      "Year",
+      "www."
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "replaceWith": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 13,
+   "ocorrencias": 930,
+   "botsDistintos": 98,
+   "exemplo": {
+    "uid": "97c44a82-f746-45e7-a4e0-f6c43ccbe226",
+    "commandName": "replace",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$total_count$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": ","
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "count",
+      "value": {
+       "type": "NUMBER",
+       "number": "-1"
+      }
+     },
+     {
+      "name": "replaceWith",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "total_count"
+    }
+   },
+   "exemploArquivo": "String/5.7.1/replace.json"
+  },
+  "5.8.0": {
+   "atributos": {
+    "count": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Request_x0020_Number",
+      "Request_x0020_Type"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "replaceWith": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "RequestNumber",
+      "RequestType",
+      "fieldsOdataContext",
+      "odataContext",
+      "odataEtag"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 20,
+   "ocorrencias": 313,
+   "botsDistintos": 34,
+   "exemplo": {
+    "uid": "b5905f76-cce5-4ce6-905e-5d7bcaeccb58",
+    "commandName": "replace",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$System:AATaskName$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "\\Bots\\ViacomCBS"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "count",
+      "value": {
+       "type": "NUMBER",
+       "number": "-1"
+      }
+     },
+     {
+      "name": "replaceWith",
+      "value": {
+       "type": "STRING",
+       "expression": "$LocalDrive$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "LocalFolder"
+    }
+   },
+   "exemploArquivo": "String/5.8.0/replace.json"
+  },
+  "5.9.0": {
+   "atributos": {
+    "count": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A",
+      "Amount",
+      "B",
+      "BRE-SPLITERROR",
+      "C",
+      "Default_Output_File_Path",
+      "H",
+      "INV",
+      "Label",
+      "Main_",
+      "N",
+      "OPPORTUNITY_ID",
+      "Q2",
+      "Q3",
+      "RECORD_ID",
+      "Records",
+      "UploadFileError-",
+      "Username",
+      "V",
+      "and",
+      "completed-pdf",
+      "dev",
+      "intFailedCount",
+      "intSuccessCount"
+     ],
+     "valoresObservadosTruncados": 30
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "replaceWith": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "ATT_News_Release",
+      "F",
+      "G",
+      "H",
+      "I",
+      "IR",
+      "Q3",
+      "Q4",
+      "TXP",
+      "U",
+      "and",
+      "completed",
+      "q3",
+      "q4",
+      "test"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 70,
+   "ocorrencias": 3062,
+   "botsDistintos": 409,
+   "exemplo": {
+    "uid": "ae5a1db8-467a-480d-a127-2cf88b2b2e90",
+    "commandName": "replace",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$System:AATaskName$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "\\Bots\\Agent Framework"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "count",
+      "value": {
+       "type": "NUMBER",
+       "number": "-1"
+      }
+     },
+     {
+      "name": "replaceWith",
+      "value": {
+       "type": "STRING",
+       "expression": "$LocalDrive$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "LocalFolder"
+    }
+   },
+   "exemploArquivo": "String/5.9.0/replace.json"
+  },
+  "5.10.0": {
+   "atributos": {
+    "count": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "replaceWith": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 20,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b443911c-7c7f-42c1-b0e2-c934e32a2f88",
+    "commandName": "replace",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$System:AATaskName$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "\\Bots\\ViacomCBS"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "count",
+      "value": {
+       "type": "NUMBER",
+       "number": "-1"
+      }
+     },
+     {
+      "name": "replaceWith",
+      "value": {
+       "type": "STRING",
+       "expression": "$LocalDrive$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "LocalFolder"
+    }
+   },
+   "exemploArquivo": "String/5.10.0/replace.json"
+  },
+  "5.11.3": {
+   "atributos": {
+    "count": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A",
+      "B",
+      "Bundle",
+      "Default_Output_File_Path",
+      "F",
+      "H",
+      "K",
+      "LE",
+      "LOB",
+      "N",
+      "PAY",
+      "PCL",
+      "Request_x0020_Number",
+      "Request_x0020_Type",
+      "TableBody",
+      "TestValue",
+      "TodayDate",
+      "V",
+      "detectionfor",
+      "lstFileIDList",
+      "selected",
+      "strAdvertisor",
+      "strExecutive",
+      "strOpportunity"
+     ],
+     "valoresObservadosTruncados": 27
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "replaceWith": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "AC",
+      "ContractCalculation",
+      "H",
+      "IR",
+      "J",
+      "Local",
+      "M",
+      "N",
+      "National",
+      "P",
+      "R",
+      "RequestNumber",
+      "RequestType",
+      "S",
+      "T",
+      "U",
+      "V",
+      "W",
+      "X",
+      "Y",
+      "Z",
+      "and",
+      "fieldsOdataContext",
+      "odataContext"
+     ],
+     "valoresObservadosTruncados": 26
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 74,
+   "ocorrencias": 2802,
+   "botsDistintos": 302,
+   "exemplo": {
+    "uid": "cef4ab5b-b221-4775-825f-3789b2dc5992",
+    "commandName": "replace",
+    "packageName": "String",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$strCurrentDay_Ai_Summary$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "\\\\"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "count",
+      "value": {
+       "type": "NUMBER",
+       "number": "-1"
+      }
+     },
+     {
+      "name": "replaceWith",
+      "value": {
+       "type": "STRING",
+       "string": "\\"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "strCurrentDay_Ai_Summary"
+    }
+   },
+   "exemploArquivo": "String/5.11.3/replace.json"
+  },
+  "5.12.2": {
+   "atributos": {
+    "count": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CustomerName",
+      "EmailRowContent",
+      "TableBody",
+      "TodayDate",
+      "comprehensive"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "replaceWith": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "AccountReceviables",
+      "ContractCalculation",
+      "showbiz",
+      "silverspot",
+      "texas"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 16,
+   "ocorrencias": 543,
+   "botsDistintos": 62,
+   "exemplo": {
+    "uid": "f903bd9f-5bf1-4051-ad3d-3a4e976d7726",
+    "commandName": "replace",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vConfigData{\"Global -  ExcelDBConnectionString\"}$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "<filepath>"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "count",
+      "value": {
+       "type": "NUMBER",
+       "number": "-1"
+      }
+     },
+     {
+      "name": "replaceWith",
+      "value": {
+       "type": "STRING",
+       "expression": "\"$vStrSharePointFolder$\\Queue\\LEG-14 - Work Queue.xlsx\""
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "pStrQueueConnectionString"
+    }
+   },
+   "exemploArquivo": "String/5.12.2/replace.json"
+  },
+  "5.12.6": {
+   "atributos": {
+    "count": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BRE"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "replaceWith": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 9,
+   "ocorrencias": 275,
+   "botsDistintos": 33,
+   "exemplo": {
+    "uid": "3ea9ad35-f6f7-4354-8234-5eef09557cb5",
+    "commandName": "replace",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$strDetailUri$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "<strCurrentMsgId>"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "count",
+      "value": {
+       "type": "NUMBER",
+       "number": "-1"
+      }
+     },
+     {
+      "name": "replaceWith",
+      "value": {
+       "type": "STRING",
+       "expression": "$strCurrentMsgId$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "strDetailUriUpdated"
+    }
+   },
+   "exemploArquivo": "String/5.12.6/replace.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.1.0-20201014-043052",
+   "para": "3.1.0-20201126-165909",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "find +['A', 'Label', 'use.']"
+   ]
+  },
+  {
+   "de": "3.1.0-20201126-165909",
+   "para": "3.2.0-20210118-185827",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "find +['Amount', 'Username', 'wo']"
+   ]
+  },
+  {
+   "de": "3.2.0-20210118-185827",
+   "para": "3.3.0-20210227-030040",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "find +['Label']",
+    "replaceWith +['EUR', 'USD']"
+   ]
+  },
+  {
+   "de": "3.3.0-20210227-030040",
+   "para": "4.1.0-20210427-194725",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "find +['Connect', 'Database', 'THE', 'Username', 'YES', 'root', 'table']",
+    "replaceWith +['Advertizer', 'NO', 'TXP']"
+   ]
+  },
+  {
+   "de": "4.1.0-20210427-194725",
+   "para": "4.3.0-20210722-144812",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "find +['memo']",
+    "replaceWith +['Memo']"
+   ]
+  },
+  {
+   "de": "5.0.0-20211011-142159",
+   "para": "5.3.0-20220118-134628",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "find +['A', 'use.']",
+    "isRegularExpression +['true']"
+   ]
+  },
+  {
+   "de": "5.3.0-20220118-134628",
+   "para": "5.4.2-20220412-134724",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "find +['Default_Output_File_Path', 'Paramount']",
+    "replaceWith +['ViacomCBS', 'and']"
+   ]
+  },
+  {
+   "de": "5.4.2-20220412-134724",
+   "para": "5.5.2-20221006-094641",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "find +['Invoice', 'Supplier', 'Title', 'item', 'items']"
+   ]
+  },
+  {
+   "de": "5.6.1-20230104-150822",
+   "para": "5.7.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "find +['A', 'Day', 'Month', 'Year', 'www.']",
+    "isCaseSensitive +['true']",
+    "isRegularExpression +['true']"
+   ]
+  },
+  {
+   "de": "5.7.1",
+   "para": "5.8.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "find +['Request_x0020_Number', 'Request_x0020_Type']",
+    "replaceWith +['RequestNumber', 'RequestType', 'fieldsOdataContext', 'odataContext', 'odataEtag']"
+   ]
+  },
+  {
+   "de": "5.8.0",
+   "para": "5.9.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "find +['A', 'Amount', 'B', 'BRE-SPLITERROR', 'C', 'Default_Output_File_Path', 'H', 'INV', 'Label', 'Main_', 'N', 'OPPORTUNITY_ID', 'Q2', 'Q3', 'RECORD_ID', 'Records', 'UploadFileError-', 'Username', 'V', 'and', 'completed-pdf', 'dev', 'intFailedCount', 'intSuccessCount']",
+    "replaceWith +['ATT_News_Release', 'F', 'G', 'H', 'I', 'IR', 'Q3', 'Q4', 'TXP', 'U', 'and', 'completed', 'q3', 'q4', 'test']"
+   ]
+  },
+  {
+   "de": "5.10.0",
+   "para": "5.11.3",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "find +['A', 'B', 'Bundle', 'Default_Output_File_Path', 'F', 'H', 'K', 'LE', 'LOB', 'N', 'PAY', 'PCL', 'Request_x0020_Number', 'Request_x0020_Type', 'TableBody', 'TestValue', 'TodayDate', 'V', 'detectionfor', 'lstFileIDList', 'selected', 'strAdvertisor', 'strExecutive', 'strOpportunity']",
+    "isCaseSensitive +['true']",
+    "isRegularExpression +['true']",
+    "replaceWith +['AC', 'ContractCalculation', 'H', 'IR', 'J', 'Local', 'M', 'N', 'National', 'P', 'R', 'RequestNumber', 'RequestType', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z', 'and', 'fieldsOdataContext', 'odataContext']"
+   ]
+  },
+  {
+   "de": "5.11.3",
+   "para": "5.12.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "find +['CustomerName', 'EmailRowContent', 'comprehensive']",
+    "replaceWith +['AccountReceviables', 'showbiz', 'silverspot', 'texas']"
+   ]
+  },
+  {
+   "de": "5.12.2",
+   "para": "5.12.6",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "find +['BRE']"
+   ]
+  }
+ ]
+}

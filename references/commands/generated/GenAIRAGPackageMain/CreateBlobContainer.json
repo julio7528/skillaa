@@ -1,0 +1,31 @@
+{
+ "package": "GenAIRAGPackageMain",
+ "command": "CreateBlobContainer",
+ "versoes": [
+  "1.0.0-20240613-132242"
+ ],
+ "versaoMaisRecente": "1.0.0-20240613-132242",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.0-20240613-132242": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "5ae1789e-fca4-4af8-a937-563f15fda812",
+    "commandName": "CreateBlobContainer",
+    "packageName": "GenAIRAGPackageMain",
+    "disabled": true,
+    "attributes": []
+   },
+   "exemploArquivo": "GenAIRAGPackageMain/1.0.0-20240613-132242/CreateBlobContainer.20261105-145731-832.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

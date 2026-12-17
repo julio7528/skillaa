@@ -1,0 +1,140 @@
+{
+ "package": "String",
+ "command": "toBoolean",
+ "versoes": [
+  "5.8.0",
+  "5.11.3",
+  "5.12.6"
+ ],
+ "versaoMaisRecente": "5.12.6",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.8.0": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "b364ce20-fa9a-434f-8001-9ad43336f5dc",
+    "commandName": "toBoolean",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "InvSubmissionMethod"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "InvSubMethod"
+    }
+   },
+   "exemploArquivo": "String/5.8.0/toBoolean.20261105-154509-110.json"
+  },
+  "5.11.3": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 8,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "c6170e4f-1170-485e-b81c-fcb67ed33089",
+    "commandName": "toBoolean",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "WOPrinttoFile"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "WOPDFPrinttoFileCheckbox"
+    }
+   },
+   "exemploArquivo": "String/5.11.3/toBoolean.json"
+  },
+  "5.12.6": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "e5a26493-90b0-4414-a6f4-f5eedc15891d",
+    "commandName": "toBoolean",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "WOPrinttoFile"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "WOPDFPrinttoFileCheckbox"
+    }
+   },
+   "exemploArquivo": "String/5.12.6/toBoolean.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

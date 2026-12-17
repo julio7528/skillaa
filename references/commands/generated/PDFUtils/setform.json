@@ -1,0 +1,104 @@
+{
+ "package": "PDFUtils",
+ "command": "setform",
+ "versoes": [
+  "1.0.10-20200331-183133"
+ ],
+ "versaoMaisRecente": "1.0.10-20200331-183133",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.10-20200331-183133": {
+   "atributos": {
+    "fields": {
+     "tipos": [
+      "DICTIONARY"
+     ],
+     "payload": [
+      "dictionary",
+      "expression"
+     ]
+    },
+    "filein": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "fileout": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "isXFA": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "b4f3b7a0-404e-4a34-acaf-4ae38d7993cd",
+    "commandName": "setform",
+    "packageName": "PDFUtils",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "filein",
+      "value": {
+       "type": "FILE",
+       "string": "file:///C:/Users/GA1201/Documents/Conga%20PDF/International%20-%20The%20MTV%20Music%20Interview%20(Pilot)Risk%20Assessment2026-05-28.pdf"
+      }
+     },
+     {
+      "name": "fileout",
+      "value": {
+       "type": "FILE",
+       "string": "file:///C:/Users/GA1201/Documents/Conga%20PDF/Result/Result.pdf"
+      }
+     },
+     {
+      "name": "fields",
+      "value": {
+       "type": "DICTIONARY",
+       "dictionary": [
+        {
+         "key": "Brand",
+         "value": {
+          "type": "STRING",
+          "string": "NIKE"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "isXFA",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "PDFUtils/1.0.10-20200331-183133/setform.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

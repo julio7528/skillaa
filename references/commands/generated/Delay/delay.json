@@ -1,0 +1,1186 @@
+{
+ "package": "Delay",
+ "command": "delay",
+ "versoes": [
+  "2.2.0-20200831-031026",
+  "2.2.0-20201014-042532",
+  "2.2.0-20201126-165137",
+  "2.2.0-20210118-185019",
+  "2.2.0-20210227-025440",
+  "3.0.0-20210504-152816",
+  "3.1.0-20210722-143809",
+  "3.2.0-20211011-141700",
+  "3.4.0-20220118-133635",
+  "3.5.0-20220416-233521",
+  "3.6.0-20220926-132853",
+  "3.7.0-20230104-151127",
+  "3.8.0",
+  "3.9.1",
+  "3.10.0"
+ ],
+ "versaoMaisRecente": "3.10.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20200831-031026": {
+   "atributos": {
+    "delayTime": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "delayType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "REGULAR"
+     ]
+    },
+    "timeUnit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SECONDS"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 26,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "44b5e23f-9b59-4f13-a3ea-6ce8ebb5b598",
+    "commandName": "delay",
+    "packageName": "Delay",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "delayType",
+      "value": {
+       "type": "STRING",
+       "string": "REGULAR"
+      }
+     },
+     {
+      "name": "delayTime",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     },
+     {
+      "name": "timeUnit",
+      "value": {
+       "type": "STRING",
+       "string": "SECONDS"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Delay/2.2.0-20200831-031026/delay.json"
+  },
+  "2.2.0-20201014-042532": {
+   "atributos": {
+    "delayTime": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "delayType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "REGULAR"
+     ]
+    },
+    "timeUnit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SECONDS"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 247,
+   "botsDistintos": 15,
+   "exemplo": {
+    "uid": "0282857f-0ff2-44d9-b362-7c79c67aa40c",
+    "commandName": "delay",
+    "packageName": "Delay",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "delayType",
+      "value": {
+       "type": "STRING",
+       "string": "REGULAR"
+      }
+     },
+     {
+      "name": "delayTime",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     },
+     {
+      "name": "timeUnit",
+      "value": {
+       "type": "STRING",
+       "string": "SECONDS"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Delay/2.2.0-20201014-042532/delay.json"
+  },
+  "2.2.0-20201126-165137": {
+   "atributos": {
+    "delayTime": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "delayType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "REGULAR"
+     ]
+    },
+    "timeUnit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MILLISECONDS",
+      "SECONDS"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 192,
+   "botsDistintos": 40,
+   "exemplo": {
+    "uid": "3a265adc-0469-4340-8932-3b99ef9ec5d3",
+    "commandName": "delay",
+    "packageName": "Delay",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "delayType",
+      "value": {
+       "type": "STRING",
+       "string": "REGULAR"
+      }
+     },
+     {
+      "name": "delayTime",
+      "value": {
+       "type": "NUMBER",
+       "number": "4"
+      }
+     },
+     {
+      "name": "timeUnit",
+      "value": {
+       "type": "STRING",
+       "string": "SECONDS"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Delay/2.2.0-20201126-165137/delay.json"
+  },
+  "2.2.0-20210118-185019": {
+   "atributos": {
+    "delayTime": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "delayType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "REGULAR"
+     ]
+    },
+    "timeUnit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MILLISECONDS",
+      "SECONDS"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 842,
+   "botsDistintos": 111,
+   "exemplo": {
+    "uid": "8ee1003a-ee38-49f9-9768-06f5fb1639a1",
+    "commandName": "delay",
+    "packageName": "Delay",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "delayTime",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$vHighDelay.String:toNumber$"
+      }
+     },
+     {
+      "name": "timeUnit",
+      "value": {
+       "type": "STRING",
+       "string": "SECONDS"
+      }
+     },
+     {
+      "name": "delayType",
+      "value": {
+       "type": "STRING",
+       "string": "REGULAR"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Delay/2.2.0-20210118-185019/delay.json"
+  },
+  "2.2.0-20210227-025440": {
+   "atributos": {
+    "delayTime": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "delayType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "REGULAR"
+     ]
+    },
+    "timeUnit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MILLISECONDS",
+      "SECONDS"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 249,
+   "botsDistintos": 46,
+   "exemplo": {
+    "uid": "513aa353-8299-4895-9de9-d5ee96f37db5",
+    "commandName": "delay",
+    "packageName": "Delay",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "delayType",
+      "value": {
+       "type": "STRING",
+       "string": "REGULAR"
+      }
+     },
+     {
+      "name": "delayTime",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$IDelaySmall$"
+      }
+     },
+     {
+      "name": "timeUnit",
+      "value": {
+       "type": "STRING",
+       "string": "SECONDS"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Delay/2.2.0-20210227-025440/delay.json"
+  },
+  "3.0.0-20210504-152816": {
+   "atributos": {
+    "delayTime": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "delayType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "REGULAR"
+     ]
+    },
+    "timeUnit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MILLISECONDS",
+      "SECONDS"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 1282,
+   "botsDistintos": 133,
+   "exemplo": {
+    "uid": "83bd6996-dc28-4278-8fb0-053af690886c",
+    "commandName": "delay",
+    "packageName": "Delay",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "delayType",
+      "value": {
+       "type": "STRING",
+       "string": "REGULAR"
+      }
+     },
+     {
+      "name": "delayTime",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$IDelaySmall$"
+      }
+     },
+     {
+      "name": "timeUnit",
+      "value": {
+       "type": "STRING",
+       "string": "SECONDS"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Delay/3.0.0-20210504-152816/delay.json"
+  },
+  "3.1.0-20210722-143809": {
+   "atributos": {
+    "delayTime": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "delayType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "REGULAR"
+     ]
+    },
+    "timeUnit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SECONDS"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 268,
+   "botsDistintos": 39,
+   "exemplo": {
+    "uid": "3de0aa99-7ca9-4f26-a716-3594f2dcc92b",
+    "commandName": "delay",
+    "packageName": "Delay",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "delayType",
+      "value": {
+       "type": "STRING",
+       "string": "REGULAR"
+      }
+     },
+     {
+      "name": "delayTime",
+      "value": {
+       "type": "NUMBER",
+       "number": "2"
+      }
+     },
+     {
+      "name": "timeUnit",
+      "value": {
+       "type": "STRING",
+       "string": "SECONDS"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Delay/3.1.0-20210722-143809/delay.json"
+  },
+  "3.2.0-20211011-141700": {
+   "atributos": {
+    "delayTime": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "delayType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "REGULAR"
+     ]
+    },
+    "timeUnit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MILLISECONDS",
+      "SECONDS"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 376,
+   "botsDistintos": 56,
+   "exemplo": {
+    "uid": "0f3242c4-d1b7-484d-bf58-b38bb4ffb2da",
+    "commandName": "delay",
+    "packageName": "Delay",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "delayType",
+      "value": {
+       "type": "STRING",
+       "string": "REGULAR"
+      }
+     },
+     {
+      "name": "delayTime",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     },
+     {
+      "name": "timeUnit",
+      "value": {
+       "type": "STRING",
+       "string": "SECONDS"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Delay/3.2.0-20211011-141700/delay.json"
+  },
+  "3.4.0-20220118-133635": {
+   "atributos": {
+    "delayTime": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "delayType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "REGULAR"
+     ]
+    },
+    "timeUnit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MILLISECONDS",
+      "SECONDS"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 228,
+   "botsDistintos": 33,
+   "exemplo": {
+    "uid": "0853aac9-1e7a-4719-8eb9-d7eb331b5b79",
+    "commandName": "delay",
+    "packageName": "Delay",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "delayType",
+      "value": {
+       "type": "STRING",
+       "string": "REGULAR"
+      }
+     },
+     {
+      "name": "delayTime",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$vNumDelayMedium$"
+      }
+     },
+     {
+      "name": "timeUnit",
+      "value": {
+       "type": "STRING",
+       "string": "SECONDS"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Delay/3.4.0-20220118-133635/delay.json"
+  },
+  "3.5.0-20220416-233521": {
+   "atributos": {
+    "delayTime": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "delayType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "REGULAR"
+     ]
+    },
+    "timeUnit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MILLISECONDS",
+      "SECONDS"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 426,
+   "botsDistintos": 93,
+   "exemplo": {
+    "uid": "e378c1e7-669e-4d7a-8c72-eaf0f6e0d31e",
+    "commandName": "delay",
+    "packageName": "Delay",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "delayType",
+      "value": {
+       "type": "STRING",
+       "string": "REGULAR"
+      }
+     },
+     {
+      "name": "delayTime",
+      "value": {
+       "type": "NUMBER",
+       "number": "4"
+      }
+     },
+     {
+      "name": "timeUnit",
+      "value": {
+       "type": "STRING",
+       "string": "SECONDS"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Delay/3.5.0-20220416-233521/delay.json"
+  },
+  "3.6.0-20220926-132853": {
+   "atributos": {
+    "delayTime": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "delayType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "REGULAR"
+     ]
+    },
+    "timeUnit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MILLISECONDS",
+      "SECONDS"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 473,
+   "botsDistintos": 71,
+   "exemplo": {
+    "uid": "eae08b13-c7e4-4a50-b46c-cc7d7f79d944",
+    "commandName": "delay",
+    "packageName": "Delay",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "delayType",
+      "value": {
+       "type": "STRING",
+       "string": "REGULAR"
+      }
+     },
+     {
+      "name": "delayTime",
+      "value": {
+       "type": "NUMBER",
+       "number": "5"
+      }
+     },
+     {
+      "name": "timeUnit",
+      "value": {
+       "type": "STRING",
+       "string": "SECONDS"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Delay/3.6.0-20220926-132853/delay.json"
+  },
+  "3.7.0-20230104-151127": {
+   "atributos": {
+    "delayTime": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "delayType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "REGULAR"
+     ]
+    },
+    "timeUnit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MILLISECONDS",
+      "SECONDS"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 366,
+   "botsDistintos": 41,
+   "exemplo": {
+    "uid": "e1c4dbd7-b6ce-4647-8bf1-c487a1d0d0c8",
+    "commandName": "delay",
+    "packageName": "Delay",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "delayType",
+      "value": {
+       "type": "STRING",
+       "string": "REGULAR"
+      }
+     },
+     {
+      "name": "delayTime",
+      "value": {
+       "type": "NUMBER",
+       "number": "5"
+      }
+     },
+     {
+      "name": "timeUnit",
+      "value": {
+       "type": "STRING",
+       "string": "SECONDS"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Delay/3.7.0-20230104-151127/delay.json"
+  },
+  "3.8.0": {
+   "atributos": {
+    "delayTime": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "delayType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "REGULAR"
+     ]
+    },
+    "timeUnit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SECONDS"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 948,
+   "botsDistintos": 79,
+   "exemplo": {
+    "uid": "146d7fe4-d62d-4c18-97dd-3f437ccc5c82",
+    "commandName": "delay",
+    "packageName": "Delay",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "delayType",
+      "value": {
+       "type": "STRING",
+       "string": "REGULAR"
+      }
+     },
+     {
+      "name": "delayTime",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     },
+     {
+      "name": "timeUnit",
+      "value": {
+       "type": "STRING",
+       "string": "SECONDS"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Delay/3.8.0/delay.json"
+  },
+  "3.9.1": {
+   "atributos": {
+    "delayTime": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "delayType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "RANDOM",
+      "REGULAR"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "timeUnit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MILLISECONDS",
+      "SECONDS"
+     ]
+    },
+    "to": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 8062,
+   "botsDistintos": 503,
+   "exemplo": {
+    "uid": "3afe1119-ce39-4aa1-b1e6-12cc28d9fb8e",
+    "commandName": "delay",
+    "packageName": "Delay",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "delayType",
+      "value": {
+       "type": "STRING",
+       "string": "REGULAR"
+      }
+     },
+     {
+      "name": "delayTime",
+      "value": {
+       "type": "NUMBER",
+       "number": "2"
+      }
+     },
+     {
+      "name": "timeUnit",
+      "value": {
+       "type": "STRING",
+       "string": "SECONDS"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Delay/3.9.1/delay.json"
+  },
+  "3.10.0": {
+   "atributos": {
+    "delayTime": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "delayType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "REGULAR"
+     ]
+    },
+    "timeUnit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MILLISECONDS",
+      "SECONDS"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 5157,
+   "botsDistintos": 315,
+   "exemplo": {
+    "uid": "1169bb47-dbef-432b-a198-3faadba51a37",
+    "commandName": "delay",
+    "packageName": "Delay",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "delayType",
+      "value": {
+       "type": "STRING",
+       "string": "REGULAR"
+      }
+     },
+     {
+      "name": "delayTime",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "timeUnit",
+      "value": {
+       "type": "STRING",
+       "string": "SECONDS"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Delay/3.10.0/delay.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.2.0-20201014-042532",
+   "para": "2.2.0-20201126-165137",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "timeUnit +['MILLISECONDS']"
+   ]
+  },
+  {
+   "de": "3.1.0-20210722-143809",
+   "para": "3.2.0-20211011-141700",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "timeUnit +['MILLISECONDS']"
+   ]
+  },
+  {
+   "de": "3.8.0",
+   "para": "3.9.1",
+   "atributosNovos": [
+    "from",
+    "to"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "delayType +['RANDOM']",
+    "timeUnit +['MILLISECONDS']"
+   ]
+  },
+  {
+   "de": "3.9.1",
+   "para": "3.10.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "from",
+    "to"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "package": "IQ Bot Pre-processor",
+ "command": "ConcatenateImages",
+ "versoes": [
+  "3.35.1"
+ ],
+ "versaoMaisRecente": "3.35.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.35.1": {
+   "atributos": {
+    "concatenateType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "VERTICAL"
+     ]
+    },
+    "inputFilePath1": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "inputFilePath2": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "outputFolderPath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "386546a7-7c02-4ae5-bd88-6c1a57678ee9",
+    "commandName": "ConcatenateImages",
+    "packageName": "IQ Bot Pre-processor",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "inputFilePath1",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$File1PathName$"
+      }
+     },
+     {
+      "name": "inputFilePath2",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$File2PathName$"
+      }
+     },
+     {
+      "name": "outputFolderPath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$TemporaryFolder$/TempAI/Images"
+      }
+     },
+     {
+      "name": "concatenateType",
+      "value": {
+       "type": "STRING",
+       "string": "VERTICAL"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Status"
+    }
+   },
+   "exemploArquivo": "IQ Bot Pre-processor/3.35.1/ConcatenateImages.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

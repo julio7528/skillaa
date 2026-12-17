@@ -1,0 +1,406 @@
+{
+ "package": "Excel_MS",
+ "command": "FilterTableV2",
+ "versoes": [
+  "6.21.7",
+  "6.23.0"
+ ],
+ "versaoMaisRecente": "6.23.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "6.21.7": {
+   "atributos": {
+    "allCellColumnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "allCellColumnNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "allCellOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ColumnName",
+      "ColumnNumber"
+     ]
+    },
+    "cellRange": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "filterBasedOnNumberSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Text"
+     ]
+    },
+    "filterBasedOnText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "containsText",
+      "equalsText",
+      "notContainsText",
+      "notEqualsText"
+     ]
+    },
+    "filterBasedOnTextValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Anniversary",
+      "Flash",
+      "NO",
+      "NY",
+      "Paramount",
+      "TV",
+      "TVEpisode",
+      "TVSeason",
+      "XX",
+      "Y",
+      "x",
+      "xx"
+     ]
+    },
+    "filterOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FilterWorksheet"
+     ]
+    },
+    "removeExistingFilter": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "worksheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 17,
+   "ocorrencias": 142,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "bc2bb361-fa5a-498f-bc28-1de46cc4c696",
+    "commandName": "FilterTableV2",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filterOption",
+      "value": {
+       "type": "STRING",
+       "string": "FilterWorksheet"
+      }
+     },
+     {
+      "name": "worksheetName",
+      "value": {
+       "type": "STRING",
+       "expression": "$sAvailsTemplateWorksheetName$"
+      }
+     },
+     {
+      "name": "removeExistingFilter",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "cellRange",
+      "value": {
+       "type": "STRING",
+       "string": "All cells"
+      }
+     },
+     {
+      "name": "allCellOption",
+      "value": {
+       "type": "STRING",
+       "string": "ColumnNumber"
+      }
+     },
+     {
+      "name": "allCellColumnNumber",
+      "value": {
+       "type": "NUMBER",
+       "number": "8"
+      }
+     },
+     {
+      "name": "filterBasedOnNumberSelected",
+      "value": {
+       "type": "STRING",
+       "string": "Text"
+      }
+     },
+     {
+      "name": "filterBasedOnText",
+      "value": {
+       "type": "STRING",
+       "string": "containsText"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.21.7/FilterTableV2.20261105-154656-370.json"
+  },
+  "6.23.0": {
+   "atributos": {
+    "allCellColumnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A",
+      "B",
+      "CV"
+     ]
+    },
+    "allCellOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ColumnName"
+     ]
+    },
+    "cellRange": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "filterBasedOnNumberSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Text"
+     ]
+    },
+    "filterBasedOnText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "equalsText",
+      "notEqualsText"
+     ]
+    },
+    "filterBasedOnTextValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CP",
+      "CoCd",
+      "US"
+     ]
+    },
+    "filterOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FilterWorksheet"
+     ]
+    },
+    "removeExistingFilter": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "worksheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Sheet1"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "de9d2c28-f586-4048-957e-fe8c9657d3af",
+    "commandName": "FilterTableV2",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filterOption",
+      "value": {
+       "type": "STRING",
+       "string": "FilterWorksheet"
+      }
+     },
+     {
+      "name": "worksheetName",
+      "value": {
+       "type": "STRING",
+       "expression": "$CPFinalAgingSheetName$"
+      }
+     },
+     {
+      "name": "removeExistingFilter",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "cellRange",
+      "value": {
+       "type": "STRING",
+       "string": "All cells"
+      }
+     },
+     {
+      "name": "allCellOption",
+      "value": {
+       "type": "STRING",
+       "string": "ColumnName"
+      }
+     },
+     {
+      "name": "allCellColumnName",
+      "value": {
+       "type": "STRING",
+       "string": "CV"
+      }
+     },
+     {
+      "name": "filterBasedOnNumberSelected",
+      "value": {
+       "type": "STRING",
+       "string": "Text"
+      }
+     },
+     {
+      "name": "filterBasedOnText",
+      "value": {
+       "type": "STRING",
+       "string": "equalsText"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.0/FilterTableV2.20261105-155003-858-1.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "6.21.7",
+   "para": "6.23.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "allCellColumnNumber"
+   ],
+   "valoresNovos": [
+    "allCellColumnName +['A', 'B', 'CV']",
+    "filterBasedOnTextValue +['CP', 'CoCd', 'US']",
+    "worksheetName +['Sheet1']"
+   ]
+  }
+ ]
+}

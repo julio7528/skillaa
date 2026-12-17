@@ -1,0 +1,95 @@
+{
+ "package": "ActiveDirectory",
+ "command": "removeUsersFromGroup",
+ "versoes": [
+  "3.9.0"
+ ],
+ "versaoMaisRecente": "3.9.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.9.0": {
+   "atributos": {
+    "groupName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "mtvn"
+     ]
+    },
+    "users": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 14,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "6fa41833-2ca9-4b9a-8a39-98d7391f4fdb",
+    "commandName": "removeUsersFromGroup",
+    "packageName": "ActiveDirectory",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "users",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "groupName",
+      "value": {
+       "type": "STRING",
+       "string": "AC-TestDL(Users)"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "mtvn"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ActiveDirectory/3.9.0/removeUsersFromGroup.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,72 @@
+{
+ "package": "String",
+ "command": "ImportStringFromTextFile",
+ "versoes": [
+  "4.1.0-20210427-194725"
+ ],
+ "versaoMaisRecente": "4.1.0-20210427-194725",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "4.1.0-20210427-194725": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Nothin"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "1442a3de-3e80-4e30-b398-bae6e0e2b94a",
+    "commandName": "ImportStringFromTextFile",
+    "packageName": "String",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://%20$FileFullPathToLoad$"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "string": "Nothin"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "FileContent"
+    }
+   },
+   "exemploArquivo": "String/4.1.0-20210427-194725/ImportStringFromTextFile.20261105-155137-247.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

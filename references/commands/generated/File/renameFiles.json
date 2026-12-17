@@ -1,0 +1,1498 @@
+{
+ "package": "File",
+ "command": "renameFiles",
+ "versoes": [
+  "3.2.0-20201126-165151",
+  "3.2.0-20210118-185031",
+  "3.3.0-20210227-025452",
+  "4.0.0-20210504-152837",
+  "5.0.0-20210727-180900",
+  "6.2.0-20220118-133652",
+  "6.3.6-20220425-102827",
+  "6.4.0-20220615-171851",
+  "6.5.0-20221003-160340",
+  "6.6.1-20230105-072958",
+  "6.7.0",
+  "6.10.1",
+  "6.11.0",
+  "6.13.0",
+  "6.14.2",
+  "6.15.0",
+  "6.16.1"
+ ],
+ "versaoMaisRecente": "6.16.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.2.0-20201126-165151": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "newFileName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 18,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "12a1b5a0-e62b-4f8b-894f-6d032bb2d317",
+    "commandName": "renameFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vEmailSavePath$"
+      }
+     },
+     {
+      "name": "newFileName",
+      "value": {
+       "type": "STRING",
+       "expression": "$vSubject$$vDateTime$.eml"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/3.2.0-20201126-165151/renameFiles.20261105-154148-467.json"
+  },
+  "3.2.0-20210118-185031": {
+   "atributos": {
+    "dateValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Created"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE",
+      "FILEREGEX"
+     ],
+     "payload": [
+      "expression",
+      "fileRegex"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "newFileName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sizeValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Atleast"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 5,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "80f35bb9-3294-4060-b1f0-0832dc9b3d20",
+    "commandName": "renameFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILEREGEX",
+       "fileRegex": {
+        "folder": {
+         "type": "FILE",
+         "expression": "file://$CurrMnthFolderPath$"
+        },
+        "name": {
+         "type": "REGEX",
+         "list": [
+          {
+           "type": "...",
+           "expression": "..."
+          }
+         ],
+         "regexFlags": {
+          "caseInsensitive": false,
+          "dotAll": false,
+          "multiLine": false
+         }
+        }
+       }
+      }
+     },
+     {
+      "name": "newFileName",
+      "value": {
+       "type": "STRING",
+       "expression": "$ICRevNewFileName$"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/3.2.0-20210118-185031/renameFiles.20261105-155259-993.json"
+  },
+  "3.3.0-20210227-025452": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "newFileName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "947be841-d9d4-456c-a967-0266015ee8aa",
+    "commandName": "renameFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///C:/Residuals/500/Output/500Output.xlsx"
+      }
+     },
+     {
+      "name": "newFileName",
+      "value": {
+       "type": "STRING",
+       "expression": "$FilesInFolder{name}$.xlsx"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/3.3.0-20210227-025452/renameFiles.json"
+  },
+  "4.0.0-20210504-152837": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "newFileName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "a5bec3b2-8d12-44ba-991e-f8cc3647203d",
+    "commandName": "renameFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vAttachmentPath$"
+      }
+     },
+     {
+      "name": "newFileName",
+      "value": {
+       "type": "STRING",
+       "expression": "$vNewAttachmentName$_$vEmailDate$.pdf"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/4.0.0-20210504-152837/renameFiles.20261105-154116-673.json"
+  },
+  "5.0.0-20210727-180900": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "newFileName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "8e2ecb4a-5ff8-448f-928d-1eea5fce8fd3",
+    "commandName": "renameFiles",
+    "packageName": "File",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$inSAPMassUploadEmailFolderFile$$vStrUID$.eml"
+      }
+     },
+     {
+      "name": "newFileName",
+      "value": {
+       "type": "STRING",
+       "expression": "$inSAPMassUploadEmailFolderFile$$inInputFileName$_MassUploadEmailConfirmation.eml"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/5.0.0-20210727-180900/renameFiles.20261105-155335-512.json"
+  },
+  "6.2.0-20220118-133652": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "newFileName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "3a25d72e-e43f-4e5f-ad1f-adf881a2729d",
+    "commandName": "renameFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vEmailSavePath$"
+      }
+     },
+     {
+      "name": "newFileName",
+      "value": {
+       "type": "STRING",
+       "expression": "$vFormattedEmailSubject$_$vDateTime$.eml"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.2.0-20220118-133652/renameFiles.20261105-155155-767.json"
+  },
+  "6.3.6-20220425-102827": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "newFileName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Test"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "8ce86b19-0b81-4543-890e-016816dc1a71",
+    "commandName": "renameFiles",
+    "packageName": "File",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vStrLocalFolder$/Temp/$FilesInFolder{name}$.$FilesInFolder{extension}$"
+      }
+     },
+     {
+      "name": "newFileName",
+      "value": {
+       "type": "STRING",
+       "string": "Test"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.3.6-20220425-102827/renameFiles.20261105-154218-415.json"
+  },
+  "6.4.0-20220615-171851": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "newFileName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 9,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "f0b63274-5ed4-4faa-8199-c20c48b4b3f0",
+    "commandName": "renameFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$temp_LocalFolderPath_To_SaveEmail$/$EmailSubject$.msg"
+      }
+     },
+     {
+      "name": "newFileName",
+      "value": {
+       "type": "STRING",
+       "expression": "$vEmailLog_Row[5]$.msg"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.4.0-20220615-171851/renameFiles.json"
+  },
+  "6.5.0-20221003-160340": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "newFileName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "68765824-3d51-43ab-9e92-40095aeada77",
+    "commandName": "renameFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$CC_EP_InputFile$"
+      }
+     },
+     {
+      "name": "newFileName",
+      "value": {
+       "type": "STRING",
+       "expression": "$ConfigDict{\"Input file Path\"}$\\$InputFile_ArchiveName$"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.5.0-20221003-160340/renameFiles.20261105-154623-205.json"
+  },
+  "6.6.1-20230105-072958": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "newFileName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "a26e98c6-2af9-4fab-b99c-8c41a3659157",
+    "commandName": "renameFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$LocalFolder$/Temp/$Counter.Number:toString$/$FilesInFolder{name}$.$FilesInFolder{extension}$"
+      }
+     },
+     {
+      "name": "newFileName",
+      "value": {
+       "type": "STRING",
+       "expression": "$LocalFolder$\\Temp\\$Counter.Number:toString$\\$UpdatedFileName$.$FilesInFolder{extension}$"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.6.1-20230105-072958/renameFiles.20261105-154621-681.json"
+  },
+  "6.7.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "newFileName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 12,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "b18fd5d0-a138-4f8f-ba5c-dad953beb3a6",
+    "commandName": "renameFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$AdScreenshotFolder$/Google/$ExcelRow_Phase1[7]$"
+      }
+     },
+     {
+      "name": "newFileName",
+      "value": {
+       "type": "STRING",
+       "expression": "$AdScreenshotFolder$/Google/$Temp_ScreenshotName$"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.7.0/renameFiles.20261105-154225-189.json"
+  },
+  "6.10.1": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "newFileName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 9,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "9fda3112-a8aa-4247-9d56-4578700247de",
+    "commandName": "renameFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file:///C:/RPA/AD-01/FCC%20Orders%20and%20Invoices/InvoiceExport/$DateinString$/Temp/$FilesInFolder1{name}$.$FilesInFolder1{extension}$"
+      }
+     },
+     {
+      "name": "newFileName",
+      "value": {
+       "type": "STRING",
+       "expression": "C:\\RPA\\AD-01\\FCC Orders and Invoices\\InvoiceExport\\$DateinString$\\Temp\\$FilesInFolder1{name}$-$DateinString$.$FilesInFolder1{extension}$"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.10.1/renameFiles.json"
+  },
+  "6.11.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "newFileName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 27,
+   "botsDistintos": 19,
+   "exemplo": {
+    "uid": "c5301481-e937-45c5-a2f3-9a5b95001ac0",
+    "commandName": "renameFiles",
+    "packageName": "File",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file:///C:/Users/morenoa0304/OneDrive%20-%20Paramount/Documents/Music%20Audit%20Report/$WOMusicAuditReportFileName$.RV"
+      }
+     },
+     {
+      "name": "newFileName",
+      "value": {
+       "type": "STRING",
+       "expression": "$WOMusicAuditReportSaveLocation$$WOMusicAuditReportFileName$.REV"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.11.0/renameFiles.json"
+  },
+  "6.13.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "newFileName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 35,
+   "botsDistintos": 20,
+   "exemplo": {
+    "uid": "a999b5af-1cba-415f-8d80-0a1ebd97270d",
+    "commandName": "renameFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$OutputFolderPath$/$FileName$_$TempAdm$_$TempYear$_1.pdf"
+      }
+     },
+     {
+      "name": "newFileName",
+      "value": {
+       "type": "STRING",
+       "expression": "$FileName$_$TempAdm$_$TempYear$.pdf"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.13.0/renameFiles.json"
+  },
+  "6.14.2": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "newFileName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 8,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "660db948-3297-43b3-9216-33466cfbe0d8",
+    "commandName": "renameFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///D:/Sample/Material.txt"
+      }
+     },
+     {
+      "name": "newFileName",
+      "value": {
+       "type": "STRING",
+       "string": "D:\\Sample\\Material.json"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.14.2/renameFiles.json"
+  },
+  "6.15.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "newFileName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Old.txt",
+      "PreviousRunData.txt"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 21,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "e8849e70-1486-4f08-99ba-d704919bd220",
+    "commandName": "renameFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///D:/Kavitha%20K/K_PROJECT1/Output/evoucher-header-template.csv"
+      }
+     },
+     {
+      "name": "newFileName",
+      "value": {
+       "type": "STRING",
+       "expression": "evoucher-header-template_$FilesInFolder{name}$.csv"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.15.0/renameFiles.json"
+  },
+  "6.16.1": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "newFileName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "14ea4986-7842-45de-bd16-d5676e311dda",
+    "commandName": "renameFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$strFinal_OutputFileFullPath$"
+      }
+     },
+     {
+      "name": "newFileName",
+      "value": {
+       "type": "STRING",
+       "expression": "$strFileOutputNew$"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.16.1/renameFiles.20261105-150125-175.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.2.0-20201126-165151",
+   "para": "3.2.0-20210118-185031",
+   "atributosNovos": [
+    "dateValue",
+    "sizeValue"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.2.0-20210118-185031",
+   "para": "3.3.0-20210227-025452",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "dateValue",
+    "sizeValue"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.2.0-20220118-133652",
+   "para": "6.3.6-20220425-102827",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "newFileName +['Test']"
+   ]
+  },
+  {
+   "de": "6.14.2",
+   "para": "6.15.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "newFileName +['Old.txt', 'PreviousRunData.txt']"
+   ]
+  }
+ ]
+}

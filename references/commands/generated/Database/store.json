@@ -1,0 +1,143 @@
+{
+ "package": "Database",
+ "command": "store",
+ "versoes": [
+  "5.1.0"
+ ],
+ "versaoMaisRecente": "5.1.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.1.0": {
+   "atributos": {
+    "doExport": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "entryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 9,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "11d24311-a111-40f2-a808-4b0b9acd0b6d",
+    "commandName": "store",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "string": "[dbo].[SP_EAI_LIB_MANAGER_UPLOAD]"
+      }
+     },
+     {
+      "name": "entryList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "timeOut",
+      "value": {
+       "type": "NUMBER",
+       "number": "1200"
+      }
+     },
+     {
+      "name": "doExport",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "DICTIONARY",
+     "dictionary": [
+      {
+       "key": "@num_rows",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "numProcReturnRows"
+       }
+      }
+     ]
+    }
+   },
+   "exemploArquivo": "Database/5.1.0/store.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

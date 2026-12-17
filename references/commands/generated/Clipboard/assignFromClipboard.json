@@ -1,0 +1,111 @@
+{
+ "package": "Clipboard",
+ "command": "assignFromClipboard",
+ "versoes": [
+  "3.0.0-20210504-152804",
+  "3.4.0-20220416-233509",
+  "3.8.0",
+  "3.9.1"
+ ],
+ "versaoMaisRecente": "3.9.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.0.0-20210504-152804": {
+   "atributos": {},
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "e5c0ac11-1b62-4ff6-b6b3-f5b956360112",
+    "commandName": "assignFromClipboard",
+    "packageName": "Clipboard",
+    "disabled": false,
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vCurrentPayerID"
+    }
+   },
+   "exemploArquivo": "Clipboard/3.0.0-20210504-152804/assignFromClipboard.20261105-155103-360.json"
+  },
+  "3.4.0-20220416-233509": {
+   "atributos": {},
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "8cc647f2-90f7-420f-818b-d876249e3fd0",
+    "commandName": "assignFromClipboard",
+    "packageName": "Clipboard",
+    "disabled": true,
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "EmployeeTableValue"
+    }
+   },
+   "exemploArquivo": "Clipboard/3.4.0-20220416-233509/assignFromClipboard.json"
+  },
+  "3.8.0": {
+   "atributos": {},
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "85c816de-426e-49ea-9dee-8b48f430dbc9",
+    "commandName": "assignFromClipboard",
+    "packageName": "Clipboard",
+    "disabled": false,
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "strWorkflowData"
+    }
+   },
+   "exemploArquivo": "Clipboard/3.8.0/assignFromClipboard.20261105-145827-854.json"
+  },
+  "3.9.1": {
+   "atributos": {},
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "e4094548-1b8c-46f1-ac92-99ca7f2ca07e",
+    "commandName": "assignFromClipboard",
+    "packageName": "Clipboard",
+    "disabled": false,
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "sIPSuser"
+    }
+   },
+   "exemploArquivo": "Clipboard/3.9.1/assignFromClipboard.20261105-154531-084.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

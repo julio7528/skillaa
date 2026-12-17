@@ -1,0 +1,291 @@
+{
+ "package": "Excel",
+ "command": "SaveSpreadSheet",
+ "versoes": [
+  "2.8.0-20210504-153127",
+  "2.13.0-20220120-063927",
+  "2.15.0-20220416-234320",
+  "6.10.3-20220630-102036",
+  "6.15.0",
+  "6.18.1",
+  "6.20.0"
+ ],
+ "versaoMaisRecente": "6.20.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.8.0-20210504-153127": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "82e75c1a-d685-4f8b-b125-09aac559cb83",
+    "commandName": "SaveSpreadSheet",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Work Queue Data"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel/2.8.0-20210504-153127/SaveSpreadSheet.20261105-155149-340.json"
+  },
+  "2.13.0-20220120-063927": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "07198403-eb92-438a-8881-9d594a907092",
+    "commandName": "SaveSpreadSheet",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "StatusReport"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel/2.13.0-20220120-063927/SaveSpreadSheet.20261105-154756-091.json"
+  },
+  "2.15.0-20220416-234320": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "1dc1f519-3a3b-467d-9add-5ff7aca94947",
+    "commandName": "SaveSpreadSheet",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "OutputExcel"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel/2.15.0-20220416-234320/SaveSpreadSheet.20261105-154218-400.json"
+  },
+  "6.10.3-20220630-102036": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "0e7ede18-1e20-457d-86b5-5b90c55841ef",
+    "commandName": "SaveSpreadSheet",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel/6.10.3-20220630-102036/SaveSpreadSheet.20261105-154138-939.json"
+  },
+  "6.15.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 9,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "4dda584a-6c41-4d22-ae61-be2e20b541cb",
+    "commandName": "SaveSpreadSheet",
+    "packageName": "Excel",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "ExcelSession"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel/6.15.0/SaveSpreadSheet.20261105-150204-864.json"
+  },
+  "6.18.1": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 15,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "53620f7f-6843-4973-9207-a9376c115d59",
+    "commandName": "SaveSpreadSheet",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel/6.18.1/SaveSpreadSheet.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 15,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "14bd64a2-0878-40fd-a3af-6dd12a50e898",
+    "commandName": "SaveSpreadSheet",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel/6.20.0/SaveSpreadSheet.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

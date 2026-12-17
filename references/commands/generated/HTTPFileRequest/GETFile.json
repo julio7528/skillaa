@@ -1,0 +1,92 @@
+{
+ "package": "HTTPFileRequest",
+ "command": "GETFile",
+ "versoes": [
+  "2.0.0-20210916-210902"
+ ],
+ "versaoMaisRecente": "2.0.0-20210916-210902",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.0.0-20210916-210902": {
+   "atributos": {
+    "customHeaders": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "inputFile": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "uri": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 7,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "c7fe310f-ef48-46ac-91b4-2e6d63168b5b",
+    "commandName": "GETFile",
+    "packageName": "HTTPFileRequest",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "uri",
+      "value": {
+       "type": "STRING",
+       "expression": "https://rpapocdocumentintelligence.cognitiveservices.azure.com/documentintelligence/documentModels/prebuilt-read/analyzeResults/$RequestID$/pdf?api-version=2024-11-30"
+      }
+     },
+     {
+      "name": "customHeaders",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "inputFile",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$OutputFolderFileNameJSONFile$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "HTTPFileRequest/2.0.0-20210916-210902/GETFile.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

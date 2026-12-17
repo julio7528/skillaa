@@ -1,0 +1,732 @@
+{
+ "package": "Email",
+ "command": "ReplyAllEmail",
+ "versoes": [
+  "3.17.6",
+  "3.18.2",
+  "3.21.1",
+  "3.22.1"
+ ],
+ "versaoMaisRecente": "3.22.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.17.6": {
+   "atributos": {
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PLAINTEXT"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "excludeSender": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "testing"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS",
+      "OUTLOOK"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "2cb94ff5-bc72-481c-b22f-9b39e2a77ece",
+    "commandName": "ReplyAllEmail",
+    "packageName": "Email",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "excludeSender",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "PLAINTEXT"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "string": "testing"
+      }
+     },
+     {
+      "name": "goGreen",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.17.6/ReplyAllEmail.2.json"
+  },
+  "3.18.2": {
+   "atributos": {
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "excludeSender": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b3d40388-6277-4754-a425-81d01f6b4cee",
+    "commandName": "ReplyAllEmail",
+    "packageName": "Email",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "expression": "$Configuration{RPASupportMail}$"
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "excludeSender",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "expression": "$EmailDetails{emailSubject}$"
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "HTML"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "<P>Hi,</P>\n\n    <P>PR creation bot successfully created requisition - $PRNum$ for below email.<br><br>\n\nFor more information / any queries please reach to rpa_support@paramount.com; requests.rpasupport@viacom.com.</P>\n\nBest Regards,<br>\n$Username$,<br>\nAutomation A360 Bot.<br><br>\n\n    *** THIS IS A...(349 bytes)"
+      }
+     },
+     {
+      "name": "goGreen",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.18.2/ReplyAllEmail.20261105-154615-647.json"
+  },
+  "3.21.1": {
+   "atributos": {
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML",
+      "PLAINTEXT"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "excludeSender": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "requiresAuthentication": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMAIL_SERVER",
+      "EWS"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "useSecureConnection": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "09182bab-197b-45ff-8ace-9d887268d69f",
+    "commandName": "ReplyAllEmail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "string": "mark.groner@paramount.com"
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "excludeSender",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "PLAINTEXT"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "string": "Thank you for the email. It has not been added as a Knowledge source to Strategic Services Planning AI Copilot."
+      }
+     },
+     {
+      "name": "goGreen",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.21.1/ReplyAllEmail.20261105-154853-049.json"
+  },
+  "3.22.1": {
+   "atributos": {
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML",
+      "PLAINTEXT"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UTF-8"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "excludeSender": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fileList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "requiresAuthentication": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMAIL_SERVER",
+      "EWS"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "useSecureConnection": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "1fec09a5-75ce-4465-ae58-cad367dc2f20",
+    "commandName": "ReplyAllEmail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "excludeSender",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "fileList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "FILE",
+         "expression": "file://$Current_InputFile_FullPath$"
+        }
+       ]
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "HTML"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "$Configuration{\"BRE_ReplyEmail_Body\"}$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.22.1/ReplyAllEmail.20261105-154424-146.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.17.6",
+   "para": "3.18.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "bodyFormat +['HTML']"
+   ]
+  },
+  {
+   "de": "3.18.2",
+   "para": "3.21.1",
+   "atributosNovos": [
+    "requiresAuthentication",
+    "useSecureConnection"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "bodyFormat +['PLAINTEXT']",
+    "serverType +['EMAIL_SERVER']"
+   ]
+  },
+  {
+   "de": "3.21.1",
+   "para": "3.22.1",
+   "atributosNovos": [
+    "encoding",
+    "fileList"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  }
+ ]
+}

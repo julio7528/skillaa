@@ -1,0 +1,240 @@
+{
+ "package": "Datetime",
+ "command": "differenceBetweenDates",
+ "versoes": [
+  "2.15.0",
+  "2.16.1",
+  "2.17.3"
+ ],
+ "versaoMaisRecente": "2.17.3",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.15.0": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "target": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "unit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DAYS",
+      "HOURS"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 6,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "523a0442-a66f-4fce-a2dc-b71802e43aee",
+    "commandName": "differenceBetweenDates",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "DATETIME",
+       "expression": "$Date1$"
+      }
+     },
+     {
+      "name": "target",
+      "value": {
+       "type": "DATETIME",
+       "expression": "$Date2$"
+      }
+     },
+     {
+      "name": "unit",
+      "value": {
+       "type": "STRING",
+       "string": "DAYS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SampleNumber"
+    }
+   },
+   "exemploArquivo": "Datetime/2.15.0/differenceBetweenDates.json"
+  },
+  "2.16.1": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "target": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "unit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DAYS"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "6c6cf8e5-1505-40ac-a4fa-d2a603bb2259",
+    "commandName": "differenceBetweenDates",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "DATETIME",
+       "expression": "$dtDate1$"
+      }
+     },
+     {
+      "name": "target",
+      "value": {
+       "type": "DATETIME",
+       "expression": "$dtDate2$"
+      }
+     },
+     {
+      "name": "unit",
+      "value": {
+       "type": "STRING",
+       "string": "DAYS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "nDatedifference"
+    }
+   },
+   "exemploArquivo": "Datetime/2.16.1/differenceBetweenDates.20261105-154826-829.json"
+  },
+  "2.17.3": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "target": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "unit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DAYS"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "70a277b3-33f5-4c61-94ee-fba872e32446",
+    "commandName": "differenceBetweenDates",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "DATETIME",
+       "expression": "$CommentLastDate$"
+      }
+     },
+     {
+      "name": "target",
+      "value": {
+       "type": "DATETIME",
+       "expression": "$TodayDate$"
+      }
+     },
+     {
+      "name": "unit",
+      "value": {
+       "type": "STRING",
+       "string": "DAYS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "DateDifference"
+    }
+   },
+   "exemploArquivo": "Datetime/2.17.3/differenceBetweenDates.20261105-154443-260.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

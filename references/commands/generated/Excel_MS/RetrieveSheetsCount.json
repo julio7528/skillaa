@@ -1,0 +1,139 @@
+{
+ "package": "Excel_MS",
+ "command": "RetrieveSheetsCount",
+ "versoes": [
+  "5.7.0-20210419-191213",
+  "6.8.0-20220409-020138"
+ ],
+ "versaoMaisRecente": "6.8.0-20220409-020138",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.7.0-20210419-191213": {
+   "atributos": {
+    "excludeHiddenWorksheets": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "6cc0a615-473e-409d-af07-2923858f7056",
+    "commandName": "RetrieveSheetsCount",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "excludeHiddenWorksheets",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vSheetCount"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.7.0-20210419-191213/RetrieveSheetsCount.20261105-154201-599.json"
+  },
+  "6.8.0-20220409-020138": {
+   "atributos": {
+    "excludeHiddenWorksheets": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "6cc0a615-473e-409d-af07-2923858f7056",
+    "commandName": "RetrieveSheetsCount",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "excludeHiddenWorksheets",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vSheetCount"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.8.0-20220409-020138/RetrieveSheetsCount.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

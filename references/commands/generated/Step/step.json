@@ -1,0 +1,3307 @@
+{
+ "package": "Step",
+ "command": "step",
+ "versoes": [
+  "2.0.0-20200907-072944",
+  "2.0.0-20201023-202658",
+  "2.0.0-20201208-065513",
+  "2.0.0-20210128-041514",
+  "2.0.1-20210304-145803",
+  "2.0.2-20210504-153452",
+  "2.0.2-20210716-100543",
+  "2.1.0-20211016-070304",
+  "2.1.0-20220201-190609",
+  "2.3.0-20220509-062733",
+  "2.3.0-20220715-220724",
+  "2.4.0-20220929-044740",
+  "2.5.0-20230105-135537",
+  "2.6.0",
+  "2.7.0"
+ ],
+ "versaoMaisRecente": "2.7.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.0.0-20200907-072944": {
+   "atributos": {
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 8,
+   "botsDistintos": 1,
+   "exemplo": null,
+   "exemploArquivo": null
+  },
+  "2.0.0-20201023-202658": {
+   "atributos": {
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 329,
+   "botsDistintos": 100,
+   "exemplo": {
+    "uid": "8ff7aa87-ac45-4dbe-a9aa-6d538bdc42f4",
+    "commandName": "step",
+    "packageName": "Step",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "c8aecdad-6ed8-456a-bfc4-ede6380fc9be",
+      "commandName": "try",
+      "packageName": "ErrorHandler",
+      "disabled": false,
+      "children": [
+       {
+        "uid": "86987490-ff9d-4c0e-9713-3171f6e0db5b",
+        "commandName": "Comment",
+        "packageName": "Comment",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "comment",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         }
+        ]
+       },
+       {
+        "uid": "575b47c0-251e-4c8d-b519-cd55209f7133",
+        "commandName": "split",
+        "packageName": "String",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "sourceString",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "delimiter",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "isCaseSensitive",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "substrings",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         }
+        ],
+        "returnTo": {
+         "type": "VARIABLE",
+         "variableName": "lstTaskName"
+        }
+       },
+       {
+        "uid": "84bc75ed-8704-4db1-a56a-8a71ab09d635",
+        "commandName": "listSize",
+        "packageName": "List",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "sourceList",
+          "value": {
+           "type": "...",
+           "variableName": "..."
+          }
+         }
+        ],
+        "returnTo": {
+         "type": "VARIABLE",
+         "variableName": "vCounter"
+        }
+       },
+       {
+        "uid": "af8139ba-b75b-455b-b542-1aa9e3d286ac",
+        "commandName": "get",
+        "packageName": "List",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "sourceList",
+          "value": {
+           "type": "...",
+           "variableName": "..."
+          }
+         },
+         {
+          "name": "itemPositionNumber",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         }
+        ],
+        "returnTo": {
+         "type": "VARIABLE",
+         "variableName": "vTaskName"
+        }
+       },
+       {
+        "uid": "027f5300-6381-419d-96ab-3110d4b3740d",
+        "commandName": "Comment",
+        "packageName": "Comment",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "comment",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         }
+        ]
+       },
+       {
+        "uid": "2aaead80-b532-491b-8637-16b7794d28e1",
+        "commandName": "runApp",
+        "packageName": "Application",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "filePath",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "startInPath",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "parameters",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         }
+        ]
+       },
+       {
+        "uid": "6d12caed-8f0e-49c5-919c-af13662aeaa3",
+        "commandName": "waitForWindow",
+        "packageName": "Wait",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "waitType",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "window",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "waitTimeout",
+          "value": {
+           "type": "...",
+           "number": "..."
+          }
+         },
+         {
+          "name": "isThrowException",
+          "value": {
+           "type": "...",
+           "boolean": "..."
+          }
+         }
+        ]
+       },
+       {
+        "uid": "0a3632fd-9b59-4c8c-aba6-2383ec3d9bbc",
+        "commandName": "activateWindow",
+        "packageName": "Window",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "window",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         }
+        ]
+       }
+      ],
+      "branches": [
+       {
+        "uid": "5da4af38-92e8-4733-8b80-9e1c78ae5dda",
+        "commandName": "catch",
+        "packageName": "ErrorHandler",
+        "disabled": false,
+        "children": [
+         {
+          "uid": "23ca674f-22f0-4210-8591-3f61212cace2",
+          "commandName": "throw",
+          "packageName": "ErrorHandler",
+          "disabled": false,
+          "attributes": [
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           }
+          ]
+         }
+        ],
+        "attributes": [
+         {
+          "name": "exceptionType",
+          "value": {
+           "type": "...",
+           "exceptionName": "...",
+           "packageName": "..."
+          }
+         }
+        ],
+        "returns": {
+         "errorMessage": {
+          "type": "VARIABLE",
+          "variableName": "vExceptionMessage"
+         },
+         "errorLineNumber": {
+          "type": "VARIABLE",
+          "variableName": "vlineNumber"
+         }
+        }
+       }
+      ]
+     }
+    ],
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "Launch SAP"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Step/2.0.0-20201023-202658/step.json"
+  },
+  "2.0.0-20201208-065513": {
+   "atributos": {
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Recorder",
+      "Startup",
+      "UnGroupData"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 392,
+   "botsDistintos": 156,
+   "exemplo": {
+    "uid": "68f36983-8d19-44bf-9583-b8eae13d3ac4",
+    "commandName": "step",
+    "packageName": "Step",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "2a76b20e-4f96-4c43-9928-d9a1bf3f30a8",
+      "commandName": "find",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "expression": "$EmailDict{emailMessage}$"
+        }
+       },
+       {
+        "name": "find",
+        "value": {
+         "type": "STRING",
+         "string": "Ref:"
+        }
+       },
+       {
+        "name": "isCaseSensitive",
+        "value": {
+         "type": "STRING",
+         "string": "true"
+        }
+       },
+       {
+        "name": "isRegularExpression",
+        "value": {
+         "type": "STRING",
+         "string": "false"
+        }
+       },
+       {
+        "name": "startIndex",
+        "value": {
+         "type": "NUMBER",
+         "number": "1"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "vWatermarkStartIndex"
+      }
+     },
+     {
+      "uid": "39de6884-479d-47b3-8317-d263a0a79a93",
+      "commandName": "if",
+      "packageName": "If",
+      "disabled": false,
+      "children": [
+       {
+        "uid": "82896eb6-bdf0-4460-a43c-0eea5e4879bb",
+        "commandName": "assign",
+        "packageName": "String",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "sourceString",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         }
+        ],
+        "returnTo": {
+         "type": "VARIABLE",
+         "variableName": "vEmailWatermark"
+        }
+       }
+      ],
+      "branches": [
+       {
+        "uid": "2cc7c8a4-00ea-4d0a-82bf-354a9fea40ef",
+        "commandName": "else",
+        "packageName": "If",
+        "disabled": false,
+        "children": [
+         {
+          "uid": "17f44bae-8c3f-40eb-9cf3-6a12508f0a98",
+          "commandName": "subString",
+          "packageName": "String",
+          "disabled": false,
+          "attributes": [
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           }
+          ],
+          "returnTo": {
+           "type": "...",
+           "variableName": "..."
+          }
+         }
+        ]
+       }
+      ],
+      "attributes": [
+       {
+        "name": "condition",
+        "attributes": [
+         {
+          "name": "variable",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "operator",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "value",
+          "value": {
+           "type": "...",
+           "number": "..."
+          }
+         }
+        ],
+        "value": {
+         "type": "CONDITIONAL",
+         "conditionalName": "numberVariable",
+         "packageName": "Number"
+        }
+       }
+      ]
+     }
+    ],
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "Extract watermark"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Step/2.0.0-20201208-065513/step.json"
+  },
+  "2.0.0-20210128-041514": {
+   "atributos": {
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MAIN",
+      "Mapped",
+      "Process_Run_Date",
+      "Queries",
+      "otc4",
+      "otc5"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 9,
+   "ocorrencias": 470,
+   "botsDistintos": 53,
+   "exemplo": {
+    "uid": "5b864cb4-875e-4450-b0b7-6e5d89f42423",
+    "commandName": "step",
+    "packageName": "Step",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "fa5a07fb-4dd3-4568-8aa9-4393c85b44aa",
+      "commandName": "Comment",
+      "packageName": "Comment",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "comment",
+        "value": {
+         "type": "STRING",
+         "string": "Bot Name and Vendor Name will drive logging - and are required to be filled. Additionaly, these values should be passed to a subtask (if subtasks are expected) or passed from a parent task if this bot will be called as a subtask."
+        }
+       }
+      ]
+     },
+     {
+      "uid": "cd39079d-7970-486c-8f51-497af66d76b5",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "string": "AWS S3 File Management"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "sBotName"
+      }
+     },
+     {
+      "uid": "7cdb7915-39f1-444d-a89c-55b75e81e282",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "string": "Automation Anywhere"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "sVendorName"
+      }
+     },
+     {
+      "uid": "86290375-ab5c-482e-9a84-8b641e4e92be",
+      "commandName": "if",
+      "packageName": "If",
+      "disabled": false,
+      "children": [
+       {
+        "uid": "cccb83ae-4134-4184-9cf7-143111ee3c0d",
+        "commandName": "messageBox",
+        "packageName": "MessageBox",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "title",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "content",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "scrollLines",
+          "value": {
+           "type": "...",
+           "number": "..."
+          }
+         },
+         {
+          "name": "closeMsgBox",
+          "value": {
+           "type": "...",
+           "boolean": "..."
+          }
+         }
+        ]
+       },
+       {
+        "uid": "6c5e48fa-5a3e-4f27-b086-a152601cc46b",
+        "commandName": "stopTask",
+        "packageName": "TaskBot",
+        "disabled": false
+       }
+      ],
+      "branches": [],
+      "attributes": [
+       {
+        "attributes": [
+         {
+          "name": "variable",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "operator",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "value",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "matchCase",
+          "value": {
+           "type": "...",
+           "boolean": "..."
+          }
+         },
+         {
+          "name": "isIgnoreCarriage",
+          "value": {
+           "boolean": "...",
+           "type": "..."
+          }
+         }
+        ],
+        "name": "condition",
+        "operatorAttribute": {
+         "value": {
+          "type": "CONDITIONAL",
+          "conditionalName": "stringVariable",
+          "packageName": "String"
+         },
+         "attributes": [
+          {
+           "name": "...",
+           "value": "..."
+          },
+          {
+           "name": "...",
+           "value": "..."
+          },
+          {
+           "name": "...",
+           "value": "..."
+          },
+          {
+           "name": "...",
+           "value": "..."
+          },
+          {
+           "name": "...",
+           "value": "..."
+          }
+         ],
+         "operator": "OR"
+        },
+        "value": {
+         "type": "CONDITIONAL",
+         "conditionalName": "stringVariable",
+         "packageName": "String"
+        }
+       }
+      ]
+     }
+    ],
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "Verify Bot Name and Vendor Name"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Step/2.0.0-20210128-041514/step.json"
+  },
+  "2.0.1-20210304-145803": {
+   "atributos": {
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AddData",
+      "Attachments",
+      "CUSTOMER",
+      "Clean",
+      "CleanUp",
+      "DEMO",
+      "HOLDING",
+      "Initialize",
+      "LogOutChrome",
+      "OpenToDo",
+      "Review",
+      "UTest",
+      "Validation"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 16,
+   "ocorrencias": 480,
+   "botsDistintos": 82,
+   "exemplo": {
+    "uid": "c57a25ed-aacf-4dc9-886e-88efb6eaf93f",
+    "commandName": "step",
+    "packageName": "Step",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "d014ba4a-a4af-4fd6-ade6-f160c3f6852e",
+      "commandName": "if",
+      "packageName": "If",
+      "disabled": false,
+      "children": [
+       {
+        "uid": "31006a77-db2c-4a6f-bf2d-be2dc5be87d1",
+        "commandName": "assign",
+        "packageName": "String",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "sourceString",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         }
+        ],
+        "returnTo": {
+         "type": "VARIABLE",
+         "variableName": "vLookupMessageCode"
+        }
+       },
+       {
+        "uid": "6ece1db5-d32c-428e-b808-bc360c8bb516",
+        "commandName": "assign",
+        "packageName": "String",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "sourceString",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         }
+        ],
+        "returnTo": {
+         "type": "VARIABLE",
+         "variableName": "vLogDescription"
+        }
+       },
+       {
+        "uid": "9e5ee98e-4788-4a9b-8e9c-d1f1174c5b32",
+        "commandName": "replace",
+        "packageName": "String",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "sourceString",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "find",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "isCaseSensitive",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "isRegularExpression",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "startIndex",
+          "value": {
+           "type": "...",
+           "number": "..."
+          }
+         },
+         {
+          "name": "count",
+          "value": {
+           "type": "...",
+           "number": "..."
+          }
+         },
+         {
+          "name": "replaceWith",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         }
+        ],
+        "returnTo": {
+         "type": "VARIABLE",
+         "variableName": "vEmailBody-NoRecords"
+        }
+       },
+       {
+        "uid": "67052ca5-2535-489c-83ba-121c955861e7",
+        "commandName": "replace",
+        "packageName": "String",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "sourceString",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "find",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "isCaseSensitive",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "isRegularExpression",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "startIndex",
+          "value": {
+           "type": "...",
+           "number": "..."
+          }
+         },
+         {
+          "name": "count",
+          "value": {
+           "type": "...",
+           "number": "..."
+          }
+         },
+         {
+          "name": "replaceWith",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         }
+        ],
+        "returnTo": {
+         "type": "VARIABLE",
+         "variableName": "vEmailBody-NoRecords"
+        }
+       },
+       {
+        "uid": "abc6ca5d-e29b-48a2-b10b-ed0351b85f97",
+        "commandName": "assign",
+        "packageName": "String",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "sourceString",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         }
+        ],
+        "returnTo": {
+         "type": "VARIABLE",
+         "variableName": "vEmailBody-NoRecords"
+        }
+       }
+      ],
+      "branches": [],
+      "attributes": [
+       {
+        "name": "condition",
+        "attributes": [
+         {
+          "name": "variable",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "operator",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "value",
+          "value": {
+           "type": "...",
+           "number": "..."
+          }
+         }
+        ],
+        "value": {
+         "type": "CONDITIONAL",
+         "conditionalName": "numberVariable",
+         "packageName": "Number"
+        }
+       }
+      ]
+     }
+    ],
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "Get Items from the Queue"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Step/2.0.1-20210304-145803/step.json"
+  },
+  "2.0.2-20210504-153452": {
+   "atributos": {
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CLOSE",
+      "CLose",
+      "CleanUp",
+      "Deinit",
+      "Format",
+      "INITALIZE",
+      "Login",
+      "MAIN",
+      "NavigateToDocumentId",
+      "Post-Processing",
+      "Pre-Processing",
+      "Read_All_Line_From_File",
+      "Send",
+      "Setting_date",
+      "StartUp",
+      "Total_column",
+      "UTest",
+      "UTestParameters",
+      "VALIDATE",
+      "close",
+      "copy",
+      "main",
+      "parse",
+      "subtotal"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 29,
+   "ocorrencias": 895,
+   "botsDistintos": 170,
+   "exemplo": {
+    "uid": "2cea5127-ca2d-4690-bb03-7b7fe219560a",
+    "commandName": "step",
+    "packageName": "Step",
+    "children": [
+     {
+      "uid": "dab2c7be-9eda-4eff-8ad6-c446515e03b4",
+      "commandName": "Keystrokes",
+      "packageName": "Keystrokes",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "windowValue",
+        "value": {
+         "type": "WINDOW",
+         "expression": "$window-3$"
+        }
+       },
+       {
+        "name": "typeOfInputStringToType",
+        "value": {
+         "type": "STRING",
+         "string": "VALUE"
+        }
+       },
+       {
+        "name": "stringToType",
+        "value": {
+         "type": "STRING",
+         "string": "[ALT DOWN]S[ALT UP]"
+        }
+       },
+       {
+        "name": "delay",
+        "value": {
+         "type": "NUMBER",
+         "number": "10"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "9284b4d9-4fb1-4817-aa54-ede36c92a1e4",
+      "commandName": "delay",
+      "packageName": "Delay",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "delayType",
+        "value": {
+         "type": "STRING",
+         "string": "REGULAR"
+        }
+       },
+       {
+        "name": "delayTime",
+        "value": {
+         "type": "NUMBER",
+         "number": "10"
+        }
+       },
+       {
+        "name": "timeUnit",
+        "value": {
+         "type": "STRING",
+         "string": "SECONDS"
+        }
+       }
+      ]
+     }
+    ],
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "Send"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Step/2.0.2-20210504-153452/step.20261105-155214-424.json"
+  },
+  "2.0.2-20210716-100543": {
+   "atributos": {
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "B",
+      "C",
+      "CleanUp",
+      "Close",
+      "Connect",
+      "Continue",
+      "ConvertExeptionsToList",
+      "Currency",
+      "D",
+      "Disconnect",
+      "EXIT",
+      "Initialize",
+      "PROCESS",
+      "Replace",
+      "Send",
+      "StartUp",
+      "Status",
+      "test"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 21,
+   "ocorrencias": 697,
+   "botsDistintos": 36,
+   "exemplo": {
+    "uid": "406a9735-7096-442b-baae-fe23b7284c37",
+    "commandName": "step",
+    "packageName": "Step",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "d247dd7d-9b4e-4056-b00f-7766b770dd4e",
+      "commandName": "replace",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "expression": "$inException$"
+        }
+       },
+       {
+        "name": "find",
+        "value": {
+         "type": "STRING",
+         "string": "'"
+        }
+       },
+       {
+        "name": "isCaseSensitive",
+        "value": {
+         "type": "STRING",
+         "string": "false"
+        }
+       },
+       {
+        "name": "isRegularExpression",
+        "value": {
+         "type": "STRING",
+         "string": "false"
+        }
+       },
+       {
+        "name": "startIndex",
+        "value": {
+         "type": "NUMBER",
+         "number": "1"
+        }
+       },
+       {
+        "name": "count",
+        "value": {
+         "type": "NUMBER",
+         "number": "-1"
+        }
+       },
+       {
+        "name": "replaceWith",
+        "value": {
+         "type": "STRING",
+         "string": ""
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "inException"
+      }
+     },
+     {
+      "uid": "86f50022-385c-40d4-91da-fdad6269fee5",
+      "commandName": "replace",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "expression": "$inExceptionReason$"
+        }
+       },
+       {
+        "name": "find",
+        "value": {
+         "type": "STRING",
+         "string": "'"
+        }
+       },
+       {
+        "name": "isCaseSensitive",
+        "value": {
+         "type": "STRING",
+         "string": "false"
+        }
+       },
+       {
+        "name": "isRegularExpression",
+        "value": {
+         "type": "STRING",
+         "string": "false"
+        }
+       },
+       {
+        "name": "startIndex",
+        "value": {
+         "type": "NUMBER",
+         "number": "1"
+        }
+       },
+       {
+        "name": "count",
+        "value": {
+         "type": "NUMBER",
+         "number": "-1"
+        }
+       },
+       {
+        "name": "replaceWith",
+        "value": {
+         "type": "STRING",
+         "string": ""
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "inExceptionReason"
+      }
+     }
+    ],
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "Replace Single quote (')"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Step/2.0.2-20210716-100543/step.json"
+  },
+  "2.1.0-20211016-070304": {
+   "atributos": {
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ERPVendor_AccountControl",
+      "ERPVendor_CompanyCode",
+      "ERPVendor_TaxInformation",
+      "ERPVendor_ViacomFields",
+      "Input",
+      "Post-Processing",
+      "Pre-Processing"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 10,
+   "ocorrencias": 722,
+   "botsDistintos": 95,
+   "exemplo": {
+    "uid": "e21bb376-7f9f-4331-bb06-d112fe599ad6",
+    "commandName": "step",
+    "packageName": "Step",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "5f018ce8-ec91-4e47-9aa0-8429040d1db7",
+      "commandName": "CreateSpreadsheet",
+      "packageName": "Excel_MS",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "filePath",
+        "value": {
+         "type": "FILE",
+         "string": "file:///C:/Users/apasciucco/OneDrive%20-%20ViacomCBS/Documents/Automation%20Anywhere%20Files/Challenge%204_Invoices.xlsx"
+        }
+       },
+       {
+        "name": "sheetName",
+        "value": {
+         "type": "STRING",
+         "string": "Invoices"
+        }
+       },
+       {
+        "name": "passwordToOpen",
+        "value": {
+         "type": "CREDENTIAL",
+         "credential": {
+          "name": "",
+          "lockerName": "",
+          "attributeName": ""
+         }
+        }
+       },
+       {
+        "name": "passwordToEdit",
+        "value": {
+         "type": "CREDENTIAL",
+         "credential": {
+          "name": "",
+          "lockerName": "",
+          "attributeName": ""
+         }
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       },
+       "sessionTarget": "LOCAL"
+      }
+     },
+     {
+      "uid": "99dfe3b6-afc4-42ba-8ffe-a6f8ff820004",
+      "commandName": "SetCell",
+      "packageName": "Excel_MS",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "cellOption",
+        "value": {
+         "type": "STRING",
+         "string": "SPECIFIC_CELL"
+        }
+       },
+       {
+        "name": "cell",
+        "value": {
+         "type": "STRING",
+         "string": "A1"
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "STRING",
+         "string": "PO Document Name"
+        }
+       },
+       {
+        "name": "session",
+        "value": {
+         "type": "SESSION",
+         "sessionName": {
+          "type": "STRING",
+          "string": "Default"
+         }
+        }
+       }
+      ]
+     },
+     {
+      "uid": "bb8f9a3d-c85e-4324-8207-122e9e26f5f8",
+      "commandName": "SetCell",
+      "packageName": "Excel_MS",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "cellOption",
+        "value": {
+         "type": "STRING",
+         "string": "SPECIFIC_CELL"
+        }
+       },
+       {
+        "name": "cell",
+        "value": {
+         "type": "STRING",
+         "string": "B1"
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "STRING",
+         "string": "Date"
+        }
+       },
+       {
+        "name": "session",
+        "value": {
+         "type": "SESSION",
+         "sessionName": {
+          "type": "STRING",
+          "string": "Default"
+         }
+        }
+       }
+      ]
+     },
+     {
+      "uid": "f7bf215a-923f-4bdb-b867-a028cb1f60be",
+      "commandName": "SetCell",
+      "packageName": "Excel_MS",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "cellOption",
+        "value": {
+         "type": "STRING",
+         "string": "SPECIFIC_CELL"
+        }
+       },
+       {
+        "name": "cell",
+        "value": {
+         "type": "STRING",
+         "string": "C1"
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "STRING",
+         "string": "PO #"
+        }
+       },
+       {
+        "name": "session",
+        "value": {
+         "type": "SESSION",
+         "sessionName": {
+          "type": "STRING",
+          "string": "Default"
+         }
+        }
+       }
+      ]
+     },
+     {
+      "uid": "709b4402-0f7c-4fc9-aabb-07b954a55d66",
+      "commandName": "SetCell",
+      "packageName": "Excel_MS",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "cellOption",
+        "value": {
+         "type": "STRING",
+         "string": "SPECIFIC_CELL"
+        }
+       },
+       {
+        "name": "cell",
+        "value": {
+         "type": "STRING",
+         "string": "D1"
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "STRING",
+         "string": "Ship To"
+        }
+       },
+       {
+        "name": "session",
+        "value": {
+         "type": "SESSION",
+         "sessionName": {
+          "type": "STRING",
+          "string": "Default"
+         }
+        }
+       }
+      ]
+     },
+     {
+      "uid": "648154cc-8837-4e3c-8106-501e4d62ba50",
+      "commandName": "SetCell",
+      "packageName": "Excel_MS",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "cellOption",
+        "value": {
+         "type": "STRING",
+         "string": "SPECIFIC_CELL"
+        }
+       },
+       {
+        "name": "cell",
+        "value": {
+         "type": "STRING",
+         "string": "E1"
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "STRING",
+         "string": "Total Amount"
+        }
+       },
+       {
+        "name": "session",
+        "value": {
+         "type": "SESSION",
+         "sessionName": {
+          "type": "STRING",
+          "string": "Default"
+         }
+        }
+       }
+      ]
+     },
+     {
+      "uid": "057aa13a-8ed5-4982-b81d-06d5c6b94e68",
+      "commandName": "SelectRowColumnCellRange",
+      "packageName": "Excel_MS",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "selection",
+        "value": {
+         "type": "STRING",
+         "string": "Row"
+        }
+       },
+       {
+        "name": "rowSelection",
+        "value": {
+         "type": "STRING",
+         "string": "specificrow"
+        }
+       },
+       {
+        "name": "specificRowNumber",
+        "value": {
+         "type": "NUMBER",
+         "number": "1"
+        }
+       },
+       {
+        "name": "session",
+        "value": {
+         "type": "SESSION",
+         "sessionName": {
+          "type": "STRING",
+          "string": "Default"
+         }
+        }
+       }
+      ]
+     },
+     {
+      "uid": "27d54ff3-55ee-4570-a4a1-a9446b42b098",
+      "commandName": "Keystrokes",
+      "packageName": "Keystrokes",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "windowValue",
+        "value": {
+         "type": "WINDOW",
+         "expression": "$window-1$"
+        }
+       },
+       {
+        "name": "typeOfInputStringToType",
+        "value": {
+         "type": "STRING",
+         "string": "VALUE"
+        }
+       },
+       {
+        "name": "stringToType",
+        "value": {
+         "type": "STRING",
+         "string": "[CTRL DOWN]b[CTRL UP]"
+        }
+       },
+       {
+        "name": "delay",
+        "value": {
+         "type": "NUMBER",
+         "number": "10"
+        }
+       }
+      ]
+     }
+    ],
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "Create Output File"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Step/2.1.0-20211016-070304/step.json"
+  },
+  "2.1.0-20220201-190609": {
+   "atributos": {
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ExtractFreewheelFaxNo",
+      "Post-Processing",
+      "Pre-Processing"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 9,
+   "ocorrencias": 231,
+   "botsDistintos": 29,
+   "exemplo": null,
+   "exemploArquivo": null
+  },
+  "2.3.0-20220509-062733": {
+   "atributos": {
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Initialize",
+      "Post-Processing",
+      "Pre-Processing"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 507,
+   "botsDistintos": 58,
+   "exemplo": {
+    "uid": "d33cec84-3d02-4df8-aed2-d67e01a518aa",
+    "commandName": "step",
+    "packageName": "Step",
+    "children": [
+     {
+      "uid": "3cdad151-16db-4480-a4dc-eacc49453cae",
+      "commandName": "runTask",
+      "packageName": "TaskBot",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "taskbot",
+        "value": {
+         "type": "TASKBOT",
+         "taskbotInput": {
+          "type": "DICTIONARY",
+          "dictionary": [
+           {
+            "key": "...",
+            "value": "..."
+           }
+          ]
+         },
+         "taskbotFile": {
+          "type": "FILE",
+          "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/General/Get%20TaskBot%20Name"
+         }
+        }
+       },
+       {
+        "name": "repeatOption",
+        "value": {
+         "type": "STRING",
+         "string": "DO_NOT_REPEAT"
+        }
+       },
+       {
+        "name": "delayNextRepetition",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       },
+       {
+        "name": "continueOnError",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "DICTIONARY",
+       "dictionary": [
+        {
+         "key": "TaskBotName",
+         "value": {
+          "type": "VARIABLE",
+          "variableName": "TaskBotName"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "uid": "799b7a2a-bb3c-4fa7-992b-eecad75f488a",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "expression": "$@AAEnvironment$"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "Environment"
+      }
+     },
+     {
+      "uid": "bd2cf70b-785f-4fa0-82f9-5958ffbf442c",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "expression": "$LogDict{RunID}$"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "RunID"
+      }
+     },
+     {
+      "uid": "b4b6a095-d1c4-4ae2-ae8a-eef47da7a93f",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "expression": "$LogDict{LogsPath}$"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "LogFolderFileName"
+      }
+     },
+     {
+      "uid": "855f3456-f1b7-4ef1-9f22-d12a714aa957",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "expression": "$LogDict{Environment}$"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "Environment"
+      }
+     },
+     {
+      "uid": "62585563-1796-4b41-95ca-bdcafdc09bc5",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "expression": "$LogDict{ProcessName}$"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "ProcessName"
+      }
+     },
+     {
+      "uid": "4fd7c4eb-4fd8-4255-a4be-e9367ef790f0",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "expression": "$LogDict{UserName}$"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "Username"
+      }
+     },
+     {
+      "uid": "791c4704-a5e2-420b-89da-8d4b2570c166",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "expression": "$System:Machine$"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "MachineName"
+      }
+     }
+    ],
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "Initialize"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Step/2.3.0-20220509-062733/step.20261105-154222-483.json"
+  },
+  "2.3.0-20220715-220724": {
+   "atributos": {
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Create_Folder",
+      "Delete",
+      "Dev",
+      "Handle_Excel_Popup",
+      "Initialization",
+      "Initialize",
+      "Navigate_Paris_Data",
+      "Post-Processing",
+      "Pre-Processing",
+      "Process",
+      "Replace",
+      "Review",
+      "Set_Address_Paris_Data",
+      "Set_RI_Compensation",
+      "SignOut",
+      "Startup",
+      "check_Get_Popup_Message"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 23,
+   "ocorrencias": 726,
+   "botsDistintos": 76,
+   "exemplo": {
+    "uid": "716f63d8-8262-484c-9456-5234b3586f86",
+    "commandName": "step",
+    "packageName": "Step",
+    "children": [
+     {
+      "uid": "bebf5836-1c03-49a7-9ae0-19442dde02b4",
+      "commandName": "Comment",
+      "packageName": "Comment",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "comment",
+        "value": {
+         "type": "STRING",
+         "string": "Bot Metrics Start Date and Time Capture"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "0378983f-82be-420c-bc54-c0df69823456",
+      "commandName": "toString",
+      "packageName": "Datetime",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "source",
+        "value": {
+         "type": "VARIABLE",
+         "packageName": "System",
+         "variableName": "Date"
+        }
+       },
+       {
+        "name": "selectPattern",
+        "value": {
+         "type": "STRING",
+         "string": "CUSTOM"
+        }
+       },
+       {
+        "name": "patternInput",
+        "value": {
+         "type": "STRING",
+         "string": "MM-dd-yyyy HH:mm:ss"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "ProcessStartDateTime"
+      }
+     },
+     {
+      "uid": "608ea5d9-b965-4564-a10b-1753e5e89ac5",
+      "commandName": "Comment",
+      "packageName": "Comment",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "comment",
+        "value": {
+         "type": "STRING",
+         "string": "Get Current Run Environment - DEV/UAT/PROD"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "23c6a782-36a9-4fd5-aac4-31589a5b79ae",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "expression": "$@AAEnvironment$"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "Environment"
+      }
+     },
+     {
+      "uid": "1856f6d3-fb40-4578-8842-1b604ae87512",
+      "commandName": "Comment",
+      "packageName": "Comment",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "comment",
+        "value": {
+         "type": "STRING",
+         "string": "Get Task Name"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "c9efe15d-aecc-476d-852f-8c8763786f09",
+      "commandName": "runTask",
+      "packageName": "TaskBot",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "taskbot",
+        "value": {
+         "type": "TASKBOT",
+         "taskbotInput": {
+          "type": "DICTIONARY",
+          "dictionary": [
+           {
+            "key": "...",
+            "value": "..."
+           }
+          ]
+         },
+         "taskbotFile": {
+          "type": "FILE",
+          "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/General/Get%20TaskBot%20Name"
+         }
+        }
+       },
+       {
+        "name": "repeatOption",
+        "value": {
+         "type": "STRING",
+         "string": "DO_NOT_REPEAT"
+        }
+       },
+       {
+        "name": "delayNextRepetition",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       },
+       {
+        "name": "continueOnError",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "DICTIONARY",
+       "dictionary": [
+        {
+         "key": "TaskBotName",
+         "value": {
+          "type": "VARIABLE",
+          "variableName": "TaskBotName"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "uid": "9e181f5d-8e2c-4155-b908-d624a72887ed",
+      "commandName": "Comment",
+      "packageName": "Comment",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "comment",
+        "value": {
+         "type": "STRING",
+         "string": "Get UserName that is Logged in"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "5895ef51-3331-4165-937d-2c5b35a196ce",
+      "commandName": "systemInformation",
+      "packageName": "System",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "variableOption",
+        "value": {
+         "type": "STRING",
+         "string": "BY_SELECTION"
+        }
+       },
+       {
+        "name": "systemNameBySelection",
+        "value": {
+         "type": "STRING",
+         "string": "USERNAME",
+         "label": "USERNAME"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "Username"
+      }
+     }
+    ],
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "Load Environment Variables"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Step/2.3.0-20220715-220724/step.json"
+  },
+  "2.4.0-20220929-044740": {
+   "atributos": {
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Counter",
+      "Delete",
+      "Initialization",
+      "Initialize",
+      "Initializing",
+      "Logging",
+      "Matter",
+      "OAUTH2",
+      "Outlook",
+      "Post-Processing",
+      "Pre-Processing",
+      "Retry",
+      "browser",
+      "excel",
+      "initialize",
+      "reverse"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 27,
+   "ocorrencias": 1011,
+   "botsDistintos": 115,
+   "exemplo": {
+    "uid": "d310cec3-f164-4b23-bbc6-0a63364ce21c",
+    "commandName": "step",
+    "packageName": "Step",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "d4585c0b-971f-46ba-b319-a76b01aed73d",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": true,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "string": "D:\\HR04\\Broadcastseason file.xlsx"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "Broadcastfile"
+      }
+     },
+     {
+      "uid": "dda96314-794d-4aa7-b600-7d026eb87fb0",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": true,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "string": "D:\\HR04\\Broadcast season show.csv"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "BRFile_csv"
+      }
+     },
+     {
+      "uid": "16684427-0f71-448a-bc26-68a09d22bab5",
+      "commandName": "OpenSpreadsheet",
+      "packageName": "Excel_MS",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "excelSourceOption",
+        "value": {
+         "type": "STRING",
+         "string": "desktopfilepath"
+        }
+       },
+       {
+        "name": "filePath",
+        "value": {
+         "type": "FILE",
+         "expression": "file://$Broadcastfile$"
+        }
+       },
+       {
+        "name": "containsHeader",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       },
+       {
+        "name": "isSpecificSheet",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       },
+       {
+        "name": "fileAccessMode",
+        "value": {
+         "type": "STRING",
+         "string": "EDIT"
+        }
+       },
+       {
+        "name": "isSecure",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       },
+       {
+        "name": "loadAddIns",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       },
+       {
+        "name": "excludeHiddenSheets",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       },
+       "sessionTarget": "LOCAL"
+      }
+     },
+     {
+      "uid": "9070b1fe-b02f-4b12-96b4-223fb6ae92cc",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": true,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "string": "Provider=Microsoft.ACE.OLEDB.12.0;Data Source=\"\"D:\\HR04\\Showsheet.xlsx\";Extended Properties=\"Excel 12.0 Xml;HDR=YES\";"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "connection_String"
+      }
+     },
+     {
+      "uid": "fcd651a0-b77f-4363-9539-2025c51e3f5a",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": true,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "string": "Provider=Microsoft.ACE.OLEDB.12.0;Data Source=\"C:\\Users\\veerappa\\Desktop\\Copy of Automation Data.xlsx\";Extended Properties=\"Excel 12.0 Xml;HDR=YES\";"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "connection_String"
+      }
+     }
+    ],
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "hardcoding values for initial dev we will get it from Config after integrating"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Step/2.4.0-20220929-044740/step.json"
+  },
+  "2.5.0-20230105-135537": {
+   "atributos": {
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Approach-NEW",
+      "Approach-OLD",
+      "Attachements",
+      "DELETE",
+      "Description",
+      "Exit",
+      "Initialization",
+      "Initialize",
+      "Initilazation",
+      "Latest",
+      "Logging",
+      "Login",
+      "OrderID",
+      "Pre-Processing",
+      "Quantity",
+      "Screenshot",
+      "Test",
+      "Username",
+      "V2",
+      "formatting",
+      "initialize",
+      "outlook",
+      "temp",
+      "testing"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 36,
+   "ocorrencias": 2007,
+   "botsDistintos": 171,
+   "exemplo": {
+    "uid": "403f1e7d-644c-415b-b723-589fbf57e9ca",
+    "commandName": "step",
+    "packageName": "Step",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "fc6e2323-cab5-4b59-83a9-9c9474f9565d",
+      "commandName": "Comment",
+      "packageName": "Comment",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "comment",
+        "value": {
+         "type": "STRING",
+         "string": "Bot Metrics Start Date and Time Capture"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "4075c453-e55f-4a41-bc54-173a1aadf6d5",
+      "commandName": "toString",
+      "packageName": "Datetime",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "source",
+        "value": {
+         "type": "DATETIME",
+         "expression": "$System:Date$"
+        }
+       },
+       {
+        "name": "selectPattern",
+        "value": {
+         "type": "STRING",
+         "string": "CUSTOM"
+        }
+       },
+       {
+        "name": "patternInput",
+        "value": {
+         "type": "STRING",
+         "string": "MM-dd-yyyy HH:mm:ss"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "ProcessStartDateTime"
+      }
+     },
+     {
+      "uid": "0cff0d12-b844-445d-84a9-23ff4e42b136",
+      "commandName": "Comment",
+      "packageName": "Comment",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "comment",
+        "value": {
+         "type": "STRING",
+         "string": "Get Current Run Environment - DEV/UAT/PROD"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "056f0a7f-4190-43fe-9b05-d153654b4222",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "expression": "$@AAEnvironment$"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "Environment"
+      }
+     },
+     {
+      "uid": "1be77bff-3769-49f7-9b7d-b0359a2729cb",
+      "commandName": "Comment",
+      "packageName": "Comment",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "comment",
+        "value": {
+         "type": "STRING",
+         "string": "Get Task Name"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "76329534-e51f-4a5e-8bf1-f94093b4b454",
+      "commandName": "runTask",
+      "packageName": "TaskBot",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "taskbot",
+        "value": {
+         "type": "TASKBOT",
+         "taskbotInput": {
+          "type": "DICTIONARY",
+          "dictionary": [
+           {
+            "key": "...",
+            "value": "..."
+           }
+          ]
+         },
+         "taskbotFile": {
+          "type": "FILE",
+          "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/General/Get%20TaskBot%20Name"
+         }
+        }
+       },
+       {
+        "name": "repeatOption",
+        "value": {
+         "type": "STRING",
+         "string": "DO_NOT_REPEAT"
+        }
+       },
+       {
+        "name": "delayNextRepetition",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       },
+       {
+        "name": "continueOnError",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "DICTIONARY",
+       "dictionary": [
+        {
+         "key": "TaskBotName",
+         "value": {
+          "type": "VARIABLE",
+          "variableName": "TaskBotName"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "uid": "61f97777-c313-4169-81ed-7deaed7c7492",
+      "commandName": "Comment",
+      "packageName": "Comment",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "comment",
+        "value": {
+         "type": "STRING",
+         "string": "Get UserName that is Logged in"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "5cb5bf5f-bf78-4639-ae47-c0fb4aef9fa6",
+      "commandName": "systemInformation",
+      "packageName": "System",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "variableOption",
+        "value": {
+         "type": "STRING",
+         "string": "BY_SELECTION"
+        }
+       },
+       {
+        "name": "systemNameBySelection",
+        "value": {
+         "type": "STRING",
+         "string": "USERNAME",
+         "label": "USERNAME"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "Username"
+      }
+     }
+    ],
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "Load Environment Variables"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Step/2.5.0-20230105-135537/step.json"
+  },
+  "2.6.0": {
+   "atributos": {
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Accounting",
+      "Adobe",
+      "AppendixTab",
+      "Asana",
+      "Authentication",
+      "Balance",
+      "Brand",
+      "City",
+      "Classification",
+      "Client",
+      "Close",
+      "Connect",
+      "Continue",
+      "Controller",
+      "Country",
+      "Currency",
+      "Cust_salRateType",
+      "DMA",
+      "Date",
+      "Deal",
+      "Deals",
+      "Debug",
+      "Department",
+      "Disconnect"
+     ],
+     "valoresObservadosTruncados": 183
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 252,
+   "ocorrencias": 8892,
+   "botsDistintos": 668,
+   "exemplo": {
+    "uid": "ccce4294-207c-4b18-97d7-0a3ed0860300",
+    "commandName": "step",
+    "packageName": "Step",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "f5f15b28-73b5-4dbf-a9fa-d11c952698ec",
+      "commandName": "runTask",
+      "packageName": "TaskBot",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "taskbot",
+        "value": {
+         "type": "TASKBOT",
+         "taskbotInput": {
+          "type": "DICTIONARY",
+          "dictionary": [
+           {
+            "key": "...",
+            "value": "..."
+           },
+           {
+            "key": "...",
+            "value": "..."
+           },
+           {
+            "key": "...",
+            "value": "..."
+           },
+           {
+            "key": "...",
+            "value": "..."
+           },
+           {
+            "key": "...",
+            "value": "..."
+           }
+          ]
+         },
+         "taskbotFile": {
+          "type": "FILE",
+          "string": "repository:///Automation%20Anywhere/Bots/Sandbox/Claudio%20Venturini/CB%20-%20List%20with%20nbsp"
+         }
+        }
+       },
+       {
+        "name": "repeatOption",
+        "value": {
+         "type": "STRING",
+         "string": "DO_NOT_REPEAT"
+        }
+       },
+       {
+        "name": "delayNextRepetition",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       },
+       {
+        "name": "continueOnError",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       }
+      ]
+     }
+    ],
+    "attributes": [
+     {
+      "name": "title",
+      "value": {
+       "type": "STRING",
+       "string": "MVPD"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Step/2.6.0/step.6.json"
+  },
+  "2.7.0": {
+   "atributos": {
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Airtable",
+      "Alert",
+      "Archived",
+      "Asana",
+      "Australia",
+      "Authentication",
+      "Azure",
+      "Claude",
+      "Confluence",
+      "Currency",
+      "Delete",
+      "Download",
+      "EndDate",
+      "Exit",
+      "Extracting",
+      "General",
+      "GenerateOutput",
+      "HROps",
+      "HRP",
+      "Hunter",
+      "Initalization",
+      "Initialiazation",
+      "Initialization",
+      "Initialize"
+     ],
+     "valoresObservadosTruncados": 67
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 100,
+   "ocorrencias": 5996,
+   "botsDistintos": 432,
+   "exemplo": {
+    "uid": "d302584b-65bb-4c7d-8b55-9c74e69ac230",
+    "commandName": "step",
+    "packageName": "Step",
+    "children": [
+     {
+      "uid": "08d631a1-cb7b-4fee-bd78-c2fca68bf3bd",
+      "commandName": "Comment",
+      "packageName": "Comment",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "comment",
+        "value": {
+         "type": "STRING",
+         "string": "Possibility3 dev and QA"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "64e8debe-df5a-46ea-9752-bc4e48eed1c0",
+      "commandName": "ConnectV2",
+      "packageName": "Ftp",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "serverName",
+        "value": {
+         "type": "STRING",
+         "string": "eai-dev.viacomcbs.com"
+        }
+       },
+       {
+        "name": "serverPort",
+        "value": {
+         "type": "NUMBER",
+         "number": "7022"
+        }
+       },
+       {
+        "name": "serverType",
+        "value": {
+         "type": "STRING",
+         "string": "sftp"
+        }
+       },
+       {
+        "name": "authenticationType3",
+        "value": {
+         "type": "STRING",
+         "string": "user-pass"
+        }
+       },
+       {
+        "name": "username5",
+        "value": {
+         "type": "STRING",
+         "string": "kudumuk1216"
+        }
+       },
+       {
+        "name": "password5",
+        "value": {
+         "type": "STRING",
+         "string": "Mount@aug20267"
+        }
+       },
+       {
+        "name": "isReconnectEnabled",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": true
+        }
+       },
+       {
+        "name": "reconnectAttempts",
+        "value": {
+         "type": "STRING",
+         "string": "2"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "FtpSession"
+       },
+       "sessionTarget": "LOCAL"
+      }
+     },
+     {
+      "uid": "66921569-2187-44ec-8895-6b8c23a55f3e",
+      "commandName": "ConnectV2",
+      "packageName": "Ftp",
+      "disabled": true,
+      "attributes": [
+       {
+        "name": "serverName",
+        "value": {
+         "type": "STRING",
+         "string": "eai-qa.viacomcbs.com"
+        }
+       },
+       {
+        "name": "serverPort",
+        "value": {
+         "type": "NUMBER",
+         "number": "7022"
+        }
+       },
+       {
+        "name": "serverType",
+        "value": {
+         "type": "STRING",
+         "string": "sftp"
+        }
+       },
+       {
+        "name": "authenticationType3",
+        "value": {
+         "type": "STRING",
+         "string": "user-pass"
+        }
+       },
+       {
+        "name": "username5",
+        "value": {
+         "type": "STRING",
+         "string": "kudumuk1216"
+        }
+       },
+       {
+        "name": "password5",
+        "value": {
+         "type": "STRING",
+         "string": "Mount@aug20267"
+        }
+       },
+       {
+        "name": "isReconnectEnabled",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": true
+        }
+       },
+       {
+        "name": "reconnectAttempts",
+        "value": {
+         "type": "STRING",
+         "string": "2"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "FtpSession"
+       },
+       "sessionTarget": "LOCAL"
+      }
+     },
+     {
+      "uid": "bd2cb0a5-4ae1-440d-a9f7-6376aa81281a",
+      "commandName": "Comment",
+      "packageName": "Comment",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "comment",
+        "value": {
+         "type": "STRING",
+         "string": "Possibilty2 DEV QA"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "ee4c0f39-2891-403e-a484-98d42a8d3fef",
+      "commandName": "ConnectV2",
+      "packageName": "Ftp",
+      "disabled": true,
+      "attributes": [
+       {
+        "name": "serverName",
+        "value": {
+         "type": "STRING",
+         "string": "mftd01.paramount.com"
+        }
+       },
+       {
+        "name": "serverPort",
+        "value": {
+         "type": "NUMBER",
+         "number": "7022"
+        }
+       },
+       {
+        "name": "serverType",
+        "value": {
+         "type": "STRING",
+         "string": "sftp"
+        }
+       },
+       {
+        "name": "authenticationType3",
+        "value": {
+         "type": "STRING",
+         "string": "user-pass"
+        }
+       },
+       {
+        "name": "username5",
+        "value": {
+         "type": "STRING",
+         "string": "kudumuk1216"
+        }
+       },
+       {
+        "name": "password5",
+        "value": {
+         "type": "STRING",
+         "string": "Mount@aug20267"
+        }
+       },
+       {
+        "name": "isReconnectEnabled",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": true
+        }
+       },
+       {
+        "name": "reconnectAttempts",
+        "value": {
+         "type": "STRING",
+         "string": "2"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "FtpSession"
+       },
+       "sessionTarget": "LOCAL"
+      }
+     },
+     {
+      "uid": "313a1baf-923d-438d-b6ff-b9e71bdababc",
+      "commandName": "ConnectV2",
+      "packageName": "Ftp",
+      "disabled": true,
+      "attributes": [
+       {
+        "name": "serverName",
+        "value": {
+         "type": "STRING",
+         "string": "mftq01.paramount.com"
+        }
+       },
+       {
+        "name": "serverPort",
+        "value": {
+         "type": "NUMBER",
+         "number": "7022"
+        }
+       },
+       {
+        "name": "serverType",
+        "value": {
+         "type": "STRING",
+         "string": "sftp"
+        }
+       },
+       {
+        "name": "authenticationType3",
+        "value": {
+         "type": "STRING",
+         "string": "user-pass"
+        }
+       },
+       {
+        "name": "username5",
+        "value": {
+         "type": "STRING",
+         "string": "kudumuk1216"
+        }
+       },
+       {
+        "name": "password5",
+        "value": {
+         "type": "STRING",
+         "string": "Mount@aug20267"
+        }
+       },
+       {
+        "name": "isReconnectEnabled",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": true
+        }
+       },
+       {
+        "name": "reconnectAttempts",
+        "value": {
+         "type": "STRING",
+         "string": "2"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "FtpSession"
+       },
+       "sessionTarget": "LOCAL"
+      }
+     }
+    ],
+    "disabled": false,
+    "attributes": []
+   },
+   "exemploArquivo": "Step/2.7.0/step.6.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.0.0-20201023-202658",
+   "para": "2.0.0-20201208-065513",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "title +['Recorder', 'Startup', 'UnGroupData']"
+   ]
+  },
+  {
+   "de": "2.0.0-20201208-065513",
+   "para": "2.0.0-20210128-041514",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "title +['MAIN', 'Mapped', 'Process_Run_Date', 'Queries', 'otc4', 'otc5']"
+   ]
+  },
+  {
+   "de": "2.0.0-20210128-041514",
+   "para": "2.0.1-20210304-145803",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "title +['AddData', 'Attachments', 'CUSTOMER', 'Clean', 'CleanUp', 'DEMO', 'HOLDING', 'Initialize', 'LogOutChrome', 'OpenToDo', 'Review', 'UTest', 'Validation']"
+   ]
+  },
+  {
+   "de": "2.0.1-20210304-145803",
+   "para": "2.0.2-20210504-153452",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "title +['CLOSE', 'CLose', 'Deinit', 'Format', 'INITALIZE', 'Login', 'MAIN', 'NavigateToDocumentId', 'Post-Processing', 'Pre-Processing', 'Read_All_Line_From_File', 'Send', 'Setting_date', 'StartUp', 'Total_column', 'UTestParameters', 'VALIDATE', 'close', 'copy', 'main', 'parse', 'subtotal']"
+   ]
+  },
+  {
+   "de": "2.0.2-20210504-153452",
+   "para": "2.0.2-20210716-100543",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "title +['B', 'C', 'Close', 'Connect', 'Continue', 'ConvertExeptionsToList', 'Currency', 'D', 'Disconnect', 'EXIT', 'Initialize', 'PROCESS', 'Replace', 'Status', 'test']"
+   ]
+  },
+  {
+   "de": "2.0.2-20210716-100543",
+   "para": "2.1.0-20211016-070304",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "title +['ERPVendor_AccountControl', 'ERPVendor_CompanyCode', 'ERPVendor_TaxInformation', 'ERPVendor_ViacomFields', 'Input', 'Post-Processing', 'Pre-Processing']"
+   ]
+  },
+  {
+   "de": "2.1.0-20211016-070304",
+   "para": "2.1.0-20220201-190609",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "title +['ExtractFreewheelFaxNo']"
+   ]
+  },
+  {
+   "de": "2.1.0-20220201-190609",
+   "para": "2.3.0-20220509-062733",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "title +['Initialize']"
+   ]
+  },
+  {
+   "de": "2.3.0-20220509-062733",
+   "para": "2.3.0-20220715-220724",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "title +['Create_Folder', 'Delete', 'Dev', 'Handle_Excel_Popup', 'Initialization', 'Navigate_Paris_Data', 'Process', 'Replace', 'Review', 'Set_Address_Paris_Data', 'Set_RI_Compensation', 'SignOut', 'Startup', 'check_Get_Popup_Message']"
+   ]
+  },
+  {
+   "de": "2.3.0-20220715-220724",
+   "para": "2.4.0-20220929-044740",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "title +['Counter', 'Initializing', 'Logging', 'Matter', 'OAUTH2', 'Outlook', 'Retry', 'browser', 'excel', 'initialize', 'reverse']"
+   ]
+  },
+  {
+   "de": "2.4.0-20220929-044740",
+   "para": "2.5.0-20230105-135537",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "title +['Approach-NEW', 'Approach-OLD', 'Attachements', 'DELETE', 'Description', 'Exit', 'Initilazation', 'Latest', 'Login', 'OrderID', 'Quantity', 'Screenshot', 'Test', 'Username', 'V2', 'formatting', 'outlook', 'temp', 'testing']"
+   ]
+  },
+  {
+   "de": "2.5.0-20230105-135537",
+   "para": "2.6.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "title +['Accounting', 'Adobe', 'AppendixTab', 'Asana', 'Authentication', 'Balance', 'Brand', 'City', 'Classification', 'Client', 'Close', 'Connect', 'Continue', 'Controller', 'Country', 'Currency', 'Cust_salRateType', 'DMA', 'Date', 'Deal', 'Deals', 'Debug', 'Department', 'Disconnect']"
+   ]
+  },
+  {
+   "de": "2.6.0",
+   "para": "2.7.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "title +['Airtable', 'Alert', 'Archived', 'Australia', 'Azure', 'Claude', 'Confluence', 'Delete', 'Download', 'EndDate', 'Exit', 'Extracting', 'General', 'GenerateOutput', 'HROps', 'HRP', 'Hunter', 'Initalization', 'Initialiazation', 'Initialization', 'Initialize']"
+   ]
+  }
+ ]
+}

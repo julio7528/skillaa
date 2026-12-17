@@ -1,0 +1,31 @@
+{
+ "package": "GenAIPrompt",
+ "command": "GenAIPromptCommand",
+ "versoes": [
+  "8.0.2"
+ ],
+ "versaoMaisRecente": "8.0.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "8.0.2": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "d3440e5b-aac2-4074-b47a-f401c79095b6",
+    "commandName": "GenAIPromptCommand",
+    "packageName": "GenAIPrompt",
+    "disabled": true,
+    "attributes": []
+   },
+   "exemploArquivo": "GenAIPrompt/8.0.2/GenAIPromptCommand.20261105-145731-790.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

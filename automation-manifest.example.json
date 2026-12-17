@@ -1,0 +1,26 @@
+{
+  "description": "Example only. Replace IDs, paths, variables and contracts with verified Control Room exports.",
+  "bots": {
+    "child_lookup": {
+      "json": "examples/hierarchy/child_lookup.json",
+      "repository_file_id": "REPLACE_WITH_EXISTING_FILE_ID",
+      "depends_on": [],
+      "inputs": [
+        {
+          "name": "sName",
+          "type": "STRING"
+        }
+      ],
+      "outputs": []
+    },
+    "main_process": {
+      "json": "examples/hierarchy/main_process.json",
+      "repository_file_id": "REPLACE_WITH_EXISTING_FILE_ID",
+      "depends_on": [
+        "child_lookup"
+      ],
+      "inputs": [],
+      "outputs": []
+    }
+  }
+}

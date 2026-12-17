@@ -1,0 +1,31 @@
+{
+ "package": "GenAIRAGPackageMain",
+ "command": "UploadFiles",
+ "versoes": [
+  "1.0.0-20240613-132242"
+ ],
+ "versaoMaisRecente": "1.0.0-20240613-132242",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.0-20240613-132242": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "d4c7620e-ba5f-4020-9a54-6c57d9dce779",
+    "commandName": "UploadFiles",
+    "packageName": "GenAIRAGPackageMain",
+    "disabled": true,
+    "attributes": []
+   },
+   "exemploArquivo": "GenAIRAGPackageMain/1.0.0-20240613-132242/UploadFiles.20261105-145731-837.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

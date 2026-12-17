@@ -1,0 +1,981 @@
+{
+ "package": "Email",
+ "command": "move",
+ "versoes": [
+  "3.13.1-20220713-173156",
+  "3.14.3-20220923-220748",
+  "3.15.2-20221006-075826",
+  "3.16.2-20230106-082520",
+  "3.17.6",
+  "3.18.2",
+  "3.21.1",
+  "3.22.1",
+  "3.23.2",
+  "3.24.2",
+  "3.27.2",
+  "3.28.0",
+  "3.29.0",
+  "3.31.0",
+  "3.31.1",
+  "3.33.5",
+  "3.33.8"
+ ],
+ "versaoMaisRecente": "3.33.8",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.13.1-20220713-173156": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "8895cebc-5654-4461-86ff-3658c5724b1e",
+    "commandName": "move",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "Inbox/1.1 Requisiton ID/Completed Requested"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.13.1-20220713-173156/move.20261105-154621-542.json"
+  },
+  "3.14.3-20220923-220748": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "c6d4bcc4-61f1-457c-ae64-62a6e52c16b5",
+    "commandName": "move",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$IDictConfig{\"Global - Email - Archive Folder\"}$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.14.3-20220923-220748/move.20261105-154550-917.json"
+  },
+  "3.15.2-20221006-075826": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession",
+      "EmailSessionDeferred"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "ffa24345-b97f-456a-b8e6-949d0872757a",
+    "commandName": "move",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$CompletedEmailFolder$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.15.2-20221006-075826/move.20261105-154220-577.json"
+  },
+  "3.16.2-20230106-082520": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "8ffc2970-2bab-412f-9bd2-8168e9b9708c",
+    "commandName": "move",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "Inbox/HR-09/HR-09 Completed"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.16.2-20230106-082520/move.20261105-150010-024.json"
+  },
+  "3.17.6": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "ce5578df-5545-4830-a12b-b04039e2da99",
+    "commandName": "move",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "Inbox/PTP-19 Processed"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.17.6/move.20261105-150011-245.json"
+  },
+  "3.18.2": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 11,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "a5678f16-dcc1-41fa-ba85-58e222d9181b",
+    "commandName": "move",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$Config{\"Exception Folder\"}$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.18.2/move.json"
+  },
+  "3.21.1": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Archive"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 27,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "30779dd1-f522-47b0-8d30-074acc519f1e",
+    "commandName": "move",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "Inbox\\HR09\\HR-09Completed"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.21.1/move.json"
+  },
+  "3.22.1": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "856074c1-5df7-4870-90c2-29d25304a840",
+    "commandName": "move",
+    "packageName": "Email",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "Inbox/CBS/CBS Completed"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.22.1/move.json"
+  },
+  "3.23.2": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "a3714e70-1049-4837-9beb-f79a112d6c42",
+    "commandName": "move",
+    "packageName": "Email",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$Config{\"Completed Email folder\"}$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.23.2/move.20261105-154552-533.json"
+  },
+  "3.24.2": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 16,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "954bc134-47d0-47ab-9e78-3d559f1c7c7c",
+    "commandName": "move",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$Configuration{\"Global - PTP-MIE - Mail Completed Folder\"}$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.24.2/move.20261105-154432-853.json"
+  },
+  "3.27.2": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "fe120872-a61e-4bee-90f0-0661571d7b23",
+    "commandName": "move",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$Configuration{\"Outlook-SubFolder-Exception\"}$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.27.2/move.20261105-154441-693.json"
+  },
+  "3.28.0": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "ed425a67-6fc5-4a33-9799-97cb4e84898b",
+    "commandName": "move",
+    "packageName": "Email",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "Inbox/Businessmail"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.28.0/move.20261105-154856-382.json"
+  },
+  "3.29.0": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "8972b42f-a195-4802-872c-3e1507333fe9",
+    "commandName": "move",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$EmailReadInputFolder$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.29.0/move.20261105-155039-509.json"
+  },
+  "3.31.0": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 10,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "3cb9429b-112b-4127-866e-2e135b138f9c",
+    "commandName": "move",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$Configuration{Outlook-SubFolder-Archive}$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.31.0/move.json"
+  },
+  "3.31.1": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 11,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "6be6f739-cca7-41d7-913a-2651707d6d3b",
+    "commandName": "move",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$strOutlook-SubFolder-Completed$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.31.1/move.20261105-154313-998.json"
+  },
+  "3.33.5": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "f090a689-3da4-48ec-8184-424ba2162439",
+    "commandName": "move",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "Inbox/PGM/Completed"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.33.5/move.20261105-154617-698.json"
+  },
+  "3.33.8": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession",
+      "EmailSession_Exception"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 12,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "5d2f268e-27d5-42f1-a238-db88a5b48e15",
+    "commandName": "move",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession_Exception"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$InboxFolder$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.33.8/move.20261105-154905-073.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.14.3-20220923-220748",
+   "para": "3.15.2-20221006-075826",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['EmailSessionDeferred']"
+   ]
+  },
+  {
+   "de": "3.18.2",
+   "para": "3.21.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "folderPath +['Archive']"
+   ]
+  },
+  {
+   "de": "3.33.5",
+   "para": "3.33.8",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['EmailSession_Exception']"
+   ]
+  }
+ ]
+}

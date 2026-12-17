@@ -1,0 +1,739 @@
+{
+ "package": "Excel_MS",
+ "command": "CreateWorksheet",
+ "versoes": [
+  "5.7.0-20210419-191213",
+  "6.3.0-20211028-055115",
+  "6.8.0-20220409-020138",
+  "6.10.4-20220714-144826",
+  "6.11.0-20220919-135308",
+  "6.19.1",
+  "6.20.0",
+  "6.21.7",
+  "6.23.1"
+ ],
+ "versaoMaisRecente": "6.23.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.7.0-20210419-191213": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Summary"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYNAME"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 6,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "07699198-d953-4720-a1e5-d16d56316609",
+    "commandName": "CreateWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYNAME"
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "string": "Summary"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "ExcelReport"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.7.0-20210419-191213/CreateWorksheet.json"
+  },
+  "6.3.0-20211028-055115": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "QueueReport-OTC-11",
+      "QueueReport-OTC07",
+      "QueueReport-OTC10"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYNAME"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 9,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "358db012-c115-4dbc-aef5-cb840dda25bd",
+    "commandName": "CreateWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYNAME"
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "string": "QueueReport-OTC12.1Digital"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "QueueReport"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.3.0-20211028-055115/CreateWorksheet.20261105-155112-426.json"
+  },
+  "6.8.0-20220409-020138": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYNAME"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "51b9f974-809a-4d10-ae6f-7f91bc6fbaf6",
+    "commandName": "CreateWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYNAME"
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "expression": "$vDivisionRecord{Division}$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "expression": "$VRegional_Record{Region}$"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.8.0-20220409-020138/CreateWorksheet.json"
+  },
+  "6.10.4-20220714-144826": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYNAME"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "94a740f1-fd7c-4d14-bc2b-0fb72c9ffdc2",
+    "commandName": "CreateWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYNAME"
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "string": "QueueReport-OTC-10 IPS"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "QueueReport"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.10.4-20220714-144826/CreateWorksheet.20261105-155106-714.json"
+  },
+  "6.11.0-20220919-135308": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Contact",
+      "QueueReport-OTC09",
+      "QueueReport-OTC10ANC",
+      "Sheet2",
+      "Shows"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYNAME"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 26,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "eb39cff2-35bf-4f55-b9dc-c6d222b47429",
+    "commandName": "CreateWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYNAME"
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "expression": "$vSheetName$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "expression": "$VRegional_Record{Region12345}$"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.11.0-20220919-135308/CreateWorksheet.json"
+  },
+  "6.19.1": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Data",
+      "SummaryData"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYNAME"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 15,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "d3753b8f-c17f-4f96-aad2-d80161f7d76c",
+    "commandName": "CreateWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYNAME"
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "expression": "$VendorID$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.19.1/CreateWorksheet.20261105-154441-072.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Bundle",
+      "Single"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYNAME"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "84a40da3-8d83-4470-b8de-17bc3d83f3fc",
+    "commandName": "CreateWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYNAME"
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "string": "Bundle"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Outputsession"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.20.0/CreateWorksheet.20261105-154657-712-1.json"
+  },
+  "6.21.7": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYNAME"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 8,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "a367c7f3-b6ff-4b13-9bfb-6489c17a6089",
+    "commandName": "CreateWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYNAME"
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "expression": "$WorkingFile_MissignsGTI_SheetName$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "WorkingFile"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.21.7/CreateWorksheet.20261105-154655-783.json"
+  },
+  "6.23.1": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Sheet1"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYNAME"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "c5fed296-e964-44c5-b70b-70fcf6571b92",
+    "commandName": "CreateWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYNAME"
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "string": "Sheet1"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$vR598XLSession$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.1/CreateWorksheet.20261105-154128-536.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "5.7.0-20210419-191213",
+   "para": "6.3.0-20211028-055115",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sheetName +['QueueReport-OTC-11', 'QueueReport-OTC07', 'QueueReport-OTC10']"
+   ]
+  },
+  {
+   "de": "6.10.4-20220714-144826",
+   "para": "6.11.0-20220919-135308",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sheetName +['Contact', 'QueueReport-OTC09', 'QueueReport-OTC10ANC', 'Sheet2', 'Shows']"
+   ]
+  },
+  {
+   "de": "6.11.0-20220919-135308",
+   "para": "6.19.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sheetName +['Data', 'SummaryData']"
+   ]
+  },
+  {
+   "de": "6.19.1",
+   "para": "6.20.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sheetName +['Bundle', 'Single']"
+   ]
+  },
+  {
+   "de": "6.21.7",
+   "para": "6.23.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sheetName +['Sheet1']"
+   ]
+  }
+ ]
+}

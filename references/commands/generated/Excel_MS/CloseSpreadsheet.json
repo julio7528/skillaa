@@ -1,0 +1,1624 @@
+{
+ "package": "Excel_MS",
+ "command": "CloseSpreadsheet",
+ "versoes": [
+  "5.0.0-20200909-124042",
+  "5.1.1-20201126-171913",
+  "5.3.0-20201208-090251",
+  "5.4.0-20210117-080101",
+  "5.5.1-20210421-144038",
+  "5.7.0-20210419-191213",
+  "6.2.0-20210903-141520",
+  "6.3.0-20211028-055115",
+  "6.7.0-20220120-073818",
+  "6.8.0-20220409-020138",
+  "6.10.4-20220714-144826",
+  "6.11.0-20220919-135308",
+  "6.14.0-20221221-171419",
+  "6.15.1",
+  "6.16.4",
+  "6.17.0",
+  "6.19.1",
+  "6.20.0",
+  "6.21.7",
+  "6.23.0",
+  "6.23.1",
+  "6.23.2",
+  "6.23.5",
+  "6.23.7",
+  "6.23.12",
+  "6.23.14",
+  "6.23.16",
+  "6.23.20"
+ ],
+ "versaoMaisRecente": "6.23.20",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.0.0-20200909-124042": {
+   "atributos": {
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Config",
+      "Default",
+      "PF",
+      "PR",
+      "Survey"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 5,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "85c3a69e-e202-42db-92cd-660652b13ae4",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "PR"
+      }
+     },
+     {
+      "name": "isSave",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.0.0-20200909-124042/CloseSpreadsheet.2.json"
+  },
+  "5.1.1-20201126-171913": {
+   "atributos": {
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 16,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "bc132606-5e88-49aa-8df6-5b4b06a246b2",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Config"
+       }
+      }
+     },
+     {
+      "name": "isSave",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.1.1-20201126-171913/CloseSpreadsheet.json"
+  },
+  "5.3.0-20201208-090251": {
+   "atributos": {
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 23,
+   "botsDistintos": 16,
+   "exemplo": {
+    "uid": "43793414-0212-40d1-bfa2-56786b1a1728",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "isSave",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Write"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.3.0-20201208-090251/CloseSpreadsheet.json"
+  },
+  "5.4.0-20210117-080101": {
+   "atributos": {
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 36,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "4f3db7ce-dd06-46f7-bd00-5707c5c727eb",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$SessionEFTLog$"
+      }
+     },
+     {
+      "name": "isSave",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.4.0-20210117-080101/CloseSpreadsheet.json"
+  },
+  "5.5.1-20210421-144038": {
+   "atributos": {
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 7,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "d3c7600c-dcf8-45e0-b739-b815c4a79b13",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "isSave",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "DefaultEXL"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.5.1-20210421-144038/CloseSpreadsheet.json"
+  },
+  "5.7.0-20210419-191213": {
+   "atributos": {
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 71,
+   "botsDistintos": 46,
+   "exemplo": {
+    "uid": "e705dcec-0879-4521-a8da-b35651cbdfb8",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "isSave",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "InputHyp"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.7.0-20210419-191213/CloseSpreadsheet.json"
+  },
+  "6.2.0-20210903-141520": {
+   "atributos": {
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 7,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "197a42da-1b33-4419-bb53-a07af2e4016b",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "isSave",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "RepFile"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.2.0-20210903-141520/CloseSpreadsheet.20261105-154754-688.json"
+  },
+  "6.3.0-20211028-055115": {
+   "atributos": {
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 85,
+   "botsDistintos": 21,
+   "exemplo": {
+    "uid": "d1cb7e6c-25aa-4670-bd8f-c63fda05d297",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "isSave",
+      "value": {
+       "boolean": true,
+       "type": "BOOLEAN"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.3.0-20211028-055115/CloseSpreadsheet.json"
+  },
+  "6.7.0-20220120-073818": {
+   "atributos": {
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 12,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "46d3aed8-1a1b-44fa-a45d-82bd5c44d17c",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "isSave",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Rerun"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.7.0-20220120-073818/CloseSpreadsheet.json"
+  },
+  "6.8.0-20220409-020138": {
+   "atributos": {
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 13,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "a1994ef4-7993-4edf-a2dc-0f245444c84b",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "isSave",
+      "value": {
+       "boolean": true,
+       "type": "BOOLEAN"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.8.0-20220409-020138/CloseSpreadsheet.json"
+  },
+  "6.10.4-20220714-144826": {
+   "atributos": {
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 30,
+   "botsDistintos": 19,
+   "exemplo": {
+    "uid": "fb252841-5fe8-4883-ba31-48c3c1ff920e",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "isSave",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.10.4-20220714-144826/CloseSpreadsheet.20261105-150012-023.json"
+  },
+  "6.11.0-20220919-135308": {
+   "atributos": {
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 88,
+   "botsDistintos": 37,
+   "exemplo": {
+    "uid": "dd712815-a2fe-4ee4-b917-031704951688",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "isSave",
+      "value": {
+       "boolean": true,
+       "type": "BOOLEAN"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.11.0-20220919-135308/CloseSpreadsheet.json"
+  },
+  "6.14.0-20221221-171419": {
+   "atributos": {
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 38,
+   "botsDistintos": 25,
+   "exemplo": {
+    "uid": "3faa0df0-37ae-4c97-8932-d7e04fb865e1",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "isSave",
+      "value": {
+       "boolean": true,
+       "type": "BOOLEAN"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.14.0-20221221-171419/CloseSpreadsheet.json"
+  },
+  "6.15.1": {
+   "atributos": {
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "ed41b4d8-1d2c-4748-bfe7-92c0d609de92",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "isSave",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.15.1/CloseSpreadsheet.20261105-154600-039.json"
+  },
+  "6.16.4": {
+   "atributos": {
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 76,
+   "botsDistintos": 33,
+   "exemplo": {
+    "uid": "2cd314e7-ab9a-45c0-b8a4-9ad9df3651c3",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "isSave",
+      "value": {
+       "boolean": true,
+       "type": "BOOLEAN"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.16.4/CloseSpreadsheet.json"
+  },
+  "6.17.0": {
+   "atributos": {
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "ce412808-ff15-4615-8d77-c488bb3256bb",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "isSave",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.17.0/CloseSpreadsheet.20261105-153927-891.json"
+  },
+  "6.19.1": {
+   "atributos": {
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 194,
+   "botsDistintos": 64,
+   "exemplo": {
+    "uid": "7585b174-d53b-4028-9be4-00bc2b2f2624",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "isSave",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "ProdOutput"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.19.1/CloseSpreadsheet.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 183,
+   "botsDistintos": 89,
+   "exemplo": {
+    "uid": "07bf5919-ad51-4fae-8b0e-df53e46940d6",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "isSave",
+      "value": {
+       "boolean": true,
+       "type": "BOOLEAN"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.20.0/CloseSpreadsheet.json"
+  },
+  "6.21.7": {
+   "atributos": {
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 62,
+   "botsDistintos": 23,
+   "exemplo": {
+    "uid": "1b736db1-c5a4-4c8a-b159-23a0cfe589f1",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "isSave",
+      "value": {
+       "boolean": true,
+       "type": "BOOLEAN"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.21.7/CloseSpreadsheet.json"
+  },
+  "6.23.0": {
+   "atributos": {
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 65,
+   "botsDistintos": 36,
+   "exemplo": {
+    "uid": "3205bd97-082d-4dc1-90a5-392e4850bbbc",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "isSave",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$WOCOrderPrintOutConvert$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.0/CloseSpreadsheet.json"
+  },
+  "6.23.1": {
+   "atributos": {
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 57,
+   "botsDistintos": 25,
+   "exemplo": {
+    "uid": "aeff092e-df48-439a-8161-fbe36ed32a41",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "isSave",
+      "value": {
+       "boolean": true,
+       "type": "BOOLEAN"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.1/CloseSpreadsheet.json"
+  },
+  "6.23.2": {
+   "atributos": {
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 21,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "88c306ba-8a47-42e3-9fdc-92df8a57cbaf",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "isSave",
+      "value": {
+       "boolean": true,
+       "type": "BOOLEAN"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.2/CloseSpreadsheet.json"
+  },
+  "6.23.5": {
+   "atributos": {
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "0a82770d-de1c-4097-b0da-9d5bab0ff7a7",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "isSave",
+      "value": {
+       "boolean": true,
+       "type": "BOOLEAN"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.5/CloseSpreadsheet.20261105-154855-873.json"
+  },
+  "6.23.7": {
+   "atributos": {
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 31,
+   "botsDistintos": 20,
+   "exemplo": {
+    "uid": "149b322d-344a-4f35-9841-d9565f3afae3",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "isSave",
+      "value": {
+       "boolean": true,
+       "type": "BOOLEAN"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.7/CloseSpreadsheet.json"
+  },
+  "6.23.12": {
+   "atributos": {
+    "isDisplayErrorEnabled": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 8,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "4022024d-a69a-4307-ba87-a7b7da92031e",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "ExtractRecords"
+       }
+      }
+     },
+     {
+      "name": "isSave",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDisplayErrorEnabled",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.12/CloseSpreadsheet.json"
+  },
+  "6.23.14": {
+   "atributos": {
+    "isDisplayErrorEnabled": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 20,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "c9ed3685-76a9-45fa-8475-8480a07ff002",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     },
+     {
+      "name": "isSave",
+      "value": {
+       "boolean": true,
+       "type": "BOOLEAN"
+      }
+     },
+     {
+      "name": "isDisplayErrorEnabled",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.14/CloseSpreadsheet.json"
+  },
+  "6.23.16": {
+   "atributos": {
+    "isDisplayErrorEnabled": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 8,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "ea0f3d0c-684c-4726-8396-45e847b8b871",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "isSave",
+      "value": {
+       "boolean": true,
+       "type": "BOOLEAN"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     },
+     {
+      "name": "isDisplayErrorEnabled",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.16/CloseSpreadsheet.20261105-154854-091.json"
+  },
+  "6.23.20": {
+   "atributos": {
+    "isDisplayErrorEnabled": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSave": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 15,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "2e610518-b77e-40c2-a1bb-fff6fe5d6a70",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     },
+     {
+      "name": "isSave",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDisplayErrorEnabled",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.20/CloseSpreadsheet.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "6.23.7",
+   "para": "6.23.12",
+   "atributosNovos": [
+    "isDisplayErrorEnabled"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  }
+ ]
+}

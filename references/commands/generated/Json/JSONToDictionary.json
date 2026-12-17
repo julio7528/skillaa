@@ -1,0 +1,246 @@
+{
+ "package": "Json",
+ "command": "JSONToDictionary",
+ "versoes": [
+  "1.6.0",
+  "1.9.1",
+  "1.10.2",
+  "1.11.0"
+ ],
+ "versaoMaisRecente": "1.11.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.6.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "6c838fae-d560-4db3-880b-55230ef004eb",
+    "commandName": "JSONToDictionary",
+    "packageName": "Json",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "SnowCaseFieldsListItem"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "DICTIONARY",
+     "dictionary": [
+      {
+       "key": "u_case.short_description",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "sSnowCaseShortDescription"
+       }
+      },
+      {
+       "key": "u_case.priority",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "sSnowCasePriority"
+       }
+      },
+      {
+       "key": "u_case.number",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "sSnowCaseNumber"
+       }
+      },
+      {
+       "key": "u_case.state",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "sSnowCaseState"
+       }
+      },
+      {
+       "key": "u_case.sys_created_on",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "sSnowCaseCreatedDate"
+       }
+      },
+      {
+       "key": "u_case.opened_at",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "sSnowCaseOpenedDate"
+       }
+      },
+      {
+       "key": "u_case.assigned_to",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "sSnowCaseAssignedTo"
+       }
+      },
+      {
+       "key": "u_case.assignment_group",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "sSnowCaseAssignedGroup"
+       }
+      }
+     ]
+    }
+   },
+   "exemploArquivo": "Json/1.6.0/JSONToDictionary.20261105-154805-195.json"
+  },
+  "1.9.1": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "18ca1c8f-0002-4a0b-87b5-42b91bb79a89",
+    "commandName": "JSONToDictionary",
+    "packageName": "Json",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "dAIExtractedCompanyInfo"
+    }
+   },
+   "exemploArquivo": "Json/1.9.1/JSONToDictionary.20261105-154924-753.json"
+  },
+  "1.10.2": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "3d4eaabb-df27-4dbd-9df8-f7a371697043",
+    "commandName": "JSONToDictionary",
+    "packageName": "Json",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$JsonBodySession2$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "dQuestion1"
+    }
+   },
+   "exemploArquivo": "Json/1.10.2/JSONToDictionary.20261105-154911-150.json"
+  },
+  "1.11.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "de8d88e8-13fa-46cf-8c9c-de4f78492ad0",
+    "commandName": "JSONToDictionary",
+    "packageName": "Json",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$JSONSession2$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "CaseDict"
+    }
+   },
+   "exemploArquivo": "Json/1.11.0/JSONToDictionary.20261105-154532-608.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

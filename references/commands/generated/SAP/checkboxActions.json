@@ -1,0 +1,315 @@
+{
+ "package": "SAP",
+ "command": "checkboxActions",
+ "versoes": [
+  "2.4.0-20210504-153434",
+  "3.1.0-20210722-144736",
+  "3.6.0-20220505-215935",
+  "3.13.0"
+ ],
+ "versaoMaisRecente": "3.13.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.4.0-20210504-153434": {
+   "atributos": {
+    "action": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Check"
+     ]
+    },
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "6da72c4c-8a55-4af4-b9f1-0fc16d43a37a",
+    "commandName": "checkboxActions",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "S&DOrder"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[0]/usr/subSCREEN_3000_RESIZING_AREA:SAPLBUS_LOCATOR:2036/subSCREEN_1010_RIGHT_AREA:SAPLBUPA_DIALOG_JOEL:1000/ssubSCREEN_1000_WORKAREA_AREA:SAPLBUPA_DIALOG_JOEL:1100/ssubSCREEN_1100_MAIN_AREA:SAPLBUPA_DIALOG_JOEL:1102/tabsGS_SCREEN_1100_TABSTRIP/tabpSCREEN_1100_TAB_01/ssubSCREEN_1100_TABSTRIP_ARE...(401 bytes)"
+      }
+     },
+     {
+      "name": "action",
+      "value": {
+       "type": "STRING",
+       "string": "Check"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/2.4.0-20210504-153434/checkboxActions.20261105-155126-132.json"
+  },
+  "3.1.0-20210722-144736": {
+   "atributos": {
+    "action": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Check"
+     ]
+    },
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "fb780326-d0c9-4121-a56c-69fb0a515275",
+    "commandName": "checkboxActions",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[0]/usr/subSCREEN_3000_RESIZING_AREA:SAPLBUS_LOCATOR:2036/subSCREEN_1010_RIGHT_AREA:SAPLBUPA_DIALOG_JOEL:1000/ssubSCREEN_1000_WORKAREA_AREA:SAPLBUPA_DIALOG_JOEL:1100/ssubSCREEN_1100_MAIN_AREA:SAPLBUPA_DIALOG_JOEL:1102/tabsGS_SCREEN_1100_TABSTRIP/tabpSCREEN_1100_TAB_02/ssubSCREEN_1100_TABSTRIP_ARE...(398 bytes)"
+      }
+     },
+     {
+      "name": "action",
+      "value": {
+       "type": "STRING",
+       "string": "Check"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.1.0-20210722-144736/checkboxActions.20261105-155125-178.json"
+  },
+  "3.6.0-20220505-215935": {
+   "atributos": {
+    "action": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Check",
+      "Uncheck"
+     ]
+    },
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "027989df-2ee3-49d5-bf68-2a815efb730a",
+    "commandName": "checkboxActions",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Set Text"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[0]/usr/chkX_MERK"
+      }
+     },
+     {
+      "name": "action",
+      "value": {
+       "type": "STRING",
+       "string": "Uncheck"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.6.0-20220505-215935/checkboxActions.20261105-153944-715.json"
+  },
+  "3.13.0": {
+   "atributos": {
+    "action": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Check",
+      "Uncheck"
+     ]
+    },
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 10,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "abd8836c-4baa-45b7-90d7-ff3115225cc3",
+    "commandName": "checkboxActions",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "expression": "$vSession1$"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[0]/usr/chkX_SHBV"
+      }
+     },
+     {
+      "name": "action",
+      "value": {
+       "type": "STRING",
+       "string": "Uncheck"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.13.0/checkboxActions.20261105-153940-748.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.4.0-20210504-153434",
+   "para": "3.1.0-20210722-144736",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['Default']"
+   ]
+  },
+  {
+   "de": "3.1.0-20210722-144736",
+   "para": "3.6.0-20220505-215935",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "action +['Uncheck']"
+   ]
+  }
+ ]
+}

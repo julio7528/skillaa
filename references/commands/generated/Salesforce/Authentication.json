@@ -1,0 +1,558 @@
+{
+ "package": "Salesforce",
+ "command": "Authentication",
+ "versoes": [
+  "1.0.4-20220921-170743",
+  "2.1.0",
+  "2.7.0",
+  "2.8.0"
+ ],
+ "versaoMaisRecente": "2.8.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.4-20220921-170743": {
+   "atributos": {
+    "apiVersion": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "clientID": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "clientSecret": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "environment": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "test"
+     ]
+    },
+    "password": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "username": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "5cc0025c-1933-4eab-8597-5fd8069ef669",
+    "commandName": "Authentication",
+    "packageName": "Salesforce",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "clientID",
+      "value": {
+       "type": "STRING",
+       "string": "3MVG9Nc1qcZ7BbZ1CKGS8whE45YmVJon6C_5bUwEH7Rck4j.TcjoWoEu67ak.SNBF39PBDRbLRZ5uEaD3UY3l"
+      }
+     },
+     {
+      "name": "clientSecret",
+      "value": {
+       "type": "STRING",
+       "string": "0A026D85449DAFDF91126125C82C35FA452E451B04D618B92B77CA4AD7582E13"
+      }
+     },
+     {
+      "name": "username",
+      "value": {
+       "type": "STRING",
+       "string": "svc.aabotdev01@viacom.com.tcsdev"
+      }
+     },
+     {
+      "name": "password",
+      "value": {
+       "type": "STRING",
+       "string": "Automation@123UuxYZmS62fA4F4ti2o5JaUp6F"
+      }
+     },
+     {
+      "name": "apiVersion",
+      "value": {
+       "type": "STRING",
+       "string": "56"
+      }
+     },
+     {
+      "name": "environment",
+      "value": {
+       "type": "STRING",
+       "string": "test"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Data"
+    }
+   },
+   "exemploArquivo": "Salesforce/1.0.4-20220921-170743/Authentication.20261105-150052-676.json"
+  },
+  "2.1.0": {
+   "atributos": {
+    "apiVersion": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AuthenticateViaPackage"
+     ]
+    },
+    "clientID": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "clientSecret": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "environment": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "login",
+      "test"
+     ]
+    },
+    "password": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "username": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 23,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "f9f51b34-8552-4926-a442-9a909328d4bb",
+    "commandName": "Authentication",
+    "packageName": "Salesforce",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "AuthenticateViaPackage"
+      }
+     },
+     {
+      "name": "clientID",
+      "value": {
+       "type": "STRING",
+       "string": "3MVG9GnaLrwG9TQRhEiQ2_rdZO7TNDh9vGlrMv0FyfVemQnZ65DxZReMrzgOHGR1I3TK2OIYauafmOfXzZB7v"
+      }
+     },
+     {
+      "name": "clientSecret",
+      "value": {
+       "type": "STRING",
+       "string": "2737E9D283AF85A16A92939D2944D1AE5F6BD1AFC3A71D2CBA4E3A5589637507"
+      }
+     },
+     {
+      "name": "username",
+      "value": {
+       "type": "STRING",
+       "string": "steven.winn@paramount.com.vcrmuat"
+      }
+     },
+     {
+      "name": "password",
+      "value": {
+       "type": "STRING",
+       "string": "TestPass3utYtUUGzWGKdgNcOxliz3zRBj"
+      }
+     },
+     {
+      "name": "environment",
+      "value": {
+       "type": "STRING",
+       "string": "test"
+      }
+     },
+     {
+      "name": "apiVersion",
+      "value": {
+       "type": "STRING",
+       "string": "60"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Salesforce/2.1.0/Authentication.20261105-154949-009.json"
+  },
+  "2.7.0": {
+   "atributos": {
+    "apiVersion": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "connection": {
+     "tipos": [
+      "OAUTHCONNECTION"
+     ],
+     "payload": [
+      "oauthConnection"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "userInstanceUrl": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "b6f4a1d4-050b-4d3c-aeb9-17f23fa1692f",
+    "commandName": "Authentication",
+    "packageName": "Salesforce",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "AuthenticateViaControlRoom"
+      }
+     },
+     {
+      "name": "connection",
+      "value": {
+       "type": "OAUTHCONNECTION",
+       "oauthConnection": {
+        "connectionName": "HRAdvisorSalesforce",
+        "isShared": true
+       }
+      }
+     },
+     {
+      "name": "userInstanceUrl",
+      "value": {
+       "type": "STRING",
+       "string": "https://dhrpo.my.salesforce.com"
+      }
+     },
+     {
+      "name": "apiVersion",
+      "value": {
+       "type": "STRING",
+       "string": "65"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SalesforceAuthenticationResult"
+    }
+   },
+   "exemploArquivo": "Salesforce/2.7.0/Authentication.20261105-154905-398.json"
+  },
+  "2.8.0": {
+   "atributos": {
+    "apiVersion": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "connection": {
+     "tipos": [
+      "OAUTHCONNECTION"
+     ],
+     "payload": [
+      "oauthConnection"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "userInstanceUrl": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "b6f4a1d4-050b-4d3c-aeb9-17f23fa1692f",
+    "commandName": "Authentication",
+    "packageName": "Salesforce",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "AuthenticateViaControlRoom"
+      }
+     },
+     {
+      "name": "connection",
+      "value": {
+       "type": "OAUTHCONNECTION",
+       "oauthConnection": {
+        "connectionName": "HRAdvisorSalesforce_AskHR",
+        "isShared": true
+       }
+      }
+     },
+     {
+      "name": "userInstanceUrl",
+      "value": {
+       "type": "STRING",
+       "string": "https://dhrpo.my.salesforce.com"
+      }
+     },
+     {
+      "name": "apiVersion",
+      "value": {
+       "type": "STRING",
+       "string": "65"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SalesforceAuthenticationResult"
+    }
+   },
+   "exemploArquivo": "Salesforce/2.8.0/Authentication.20261105-154905-088.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "1.0.4-20220921-170743",
+   "para": "2.1.0",
+   "atributosNovos": [
+    "authType"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "environment +['login']"
+   ]
+  },
+  {
+   "de": "2.1.0",
+   "para": "2.7.0",
+   "atributosNovos": [
+    "connection",
+    "userInstanceUrl"
+   ],
+   "atributosAusentes": [
+    "clientID",
+    "clientSecret",
+    "environment",
+    "password",
+    "username"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

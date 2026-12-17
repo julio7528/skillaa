@@ -1,0 +1,1070 @@
+{
+ "package": "ServiceNow",
+ "command": "Update_Record",
+ "versoes": [
+  "1.0.4-20230104-180202",
+  "1.1.1",
+  "2.3.0",
+  "2.5.1",
+  "2.6.2",
+  "2.9.1"
+ ],
+ "versaoMaisRecente": "2.9.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.4-20230104-180202": {
+   "atributos": {
+    "fieldType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "getAllSnowData"
+     ]
+    },
+    "sys_id": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "tableFieldsEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "tableName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "incident",
+      "pm_project",
+      "pm_project_task",
+      "sn_hr_core_hr_advisor"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 26,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "96c528c4-f64c-473d-893f-74b13a00d5de",
+    "commandName": "Update_Record",
+    "packageName": "ServiceNow",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableName",
+      "value": {
+       "type": "STRING",
+       "string": "sn_hr_core_hr_advisor"
+      }
+     },
+     {
+      "name": "sys_id",
+      "value": {
+       "type": "STRING",
+       "expression": "$SNOWData{sys_id}$"
+      }
+     },
+     {
+      "name": "fieldType",
+      "value": {
+       "type": "STRING",
+       "string": "SELECT_ATTRIBUTE_TYPE_ENTRYLIST"
+      }
+     },
+     {
+      "name": "tableFieldsEntryList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ServiceNow/1.0.4-20230104-180202/Update_Record.20261105-154905-470.json"
+  },
+  "1.1.1": {
+   "atributos": {
+    "fieldType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "sys_id": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "tableFieldsEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "tableName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "samp_sw_subscription"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "e7f7d859-a78c-426f-8c7a-c61b1625831f",
+    "commandName": "Update_Record",
+    "packageName": "ServiceNow",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "tableName",
+      "value": {
+       "type": "STRING",
+       "string": "samp_sw_subscription"
+      }
+     },
+     {
+      "name": "sys_id",
+      "value": {
+       "type": "STRING",
+       "expression": "$Recordr_id$"
+      }
+     },
+     {
+      "name": "fieldType",
+      "value": {
+       "type": "STRING",
+       "string": "SELECT_ATTRIBUTE_TYPE_ENTRYLIST"
+      }
+     },
+     {
+      "name": "tableFieldsEntryList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ServiceNow/1.1.1/Update_Record.20261105-154930-838.json"
+  },
+  "2.3.0": {
+   "atributos": {
+    "fieldType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "getAllSnowData",
+      "updateSnowRecord"
+     ]
+    },
+    "sys_id": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "tableFieldsEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "tableName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 41,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "3bbe4ce0-8cd8-47e5-b20c-f652f305f09b",
+    "commandName": "Update_Record",
+    "packageName": "ServiceNow",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableName",
+      "value": {
+       "type": "STRING",
+       "expression": "$sSnowTableForWorkforceAdmin$"
+      }
+     },
+     {
+      "name": "sys_id",
+      "value": {
+       "type": "STRING",
+       "expression": "$sSnowSysID$"
+      }
+     },
+     {
+      "name": "fieldType",
+      "value": {
+       "type": "STRING",
+       "string": "SELECT_ATTRIBUTE_TYPE_ENTRYLIST"
+      }
+     },
+     {
+      "name": "tableFieldsEntryList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "updateSnowRecord"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ServiceNow/2.3.0/Update_Record.json"
+  },
+  "2.5.1": {
+   "atributos": {
+    "fieldType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "sys_id": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "tableFieldsEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "tableName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "sn_hr_core_hr_advisor"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "82a266ac-3f48-45ac-b6da-9848b5856a3e",
+    "commandName": "Update_Record",
+    "packageName": "ServiceNow",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableName",
+      "value": {
+       "type": "STRING",
+       "string": "sn_hr_core_hr_advisor"
+      }
+     },
+     {
+      "name": "sys_id",
+      "value": {
+       "type": "STRING",
+       "expression": "$SNOWData{sys_id}$"
+      }
+     },
+     {
+      "name": "fieldType",
+      "value": {
+       "type": "STRING",
+       "string": "SELECT_ATTRIBUTE_TYPE_ENTRYLIST"
+      }
+     },
+     {
+      "name": "tableFieldsEntryList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ServiceNow/2.5.1/Update_Record.20261105-154905-980.json"
+  },
+  "2.6.2": {
+   "atributos": {
+    "fieldType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "getAllSnowData"
+     ]
+    },
+    "sys_id": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "tableFieldsDictionary": {
+     "tipos": [
+      "DICTIONARY"
+     ],
+     "payload": [
+      "dictionary"
+     ]
+    },
+    "tableFieldsEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "tableName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "cmdb_ci_business_app",
+      "sc_task",
+      "sys_user"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 26,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "75334522-33b6-4df7-a2f0-f7d65ac47a82",
+    "commandName": "Update_Record",
+    "packageName": "ServiceNow",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "tableName",
+      "value": {
+       "type": "STRING",
+       "string": "sys_user"
+      }
+     },
+     {
+      "name": "sys_id",
+      "value": {
+       "type": "STRING",
+       "expression": "$UserSysID$"
+      }
+     },
+     {
+      "name": "fieldType",
+      "value": {
+       "type": "STRING",
+       "string": "SELECT_ATTRIBUTE_TYPE_DICTIONARY"
+      }
+     },
+     {
+      "name": "tableFieldsDictionary",
+      "value": {
+       "type": "DICTIONARY",
+       "dictionary": [
+        {
+         "key": "u_sentiment",
+         "value": {
+          "type": "STRING",
+          "expression": "$sSentiment$"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "getAllSnowData"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ServiceNow/2.6.2/Update_Record.json"
+  },
+  "2.9.1": {
+   "atributos": {
+    "fieldType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "sys_id": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "tableFieldsEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "tableName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "eaaac893-b7de-4b29-87e3-d8d97331f917",
+    "commandName": "Update_Record",
+    "packageName": "ServiceNow",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableName",
+      "value": {
+       "type": "STRING",
+       "expression": "$str_TableName$"
+      }
+     },
+     {
+      "name": "sys_id",
+      "value": {
+       "type": "STRING",
+       "expression": "$SampleString$"
+      }
+     },
+     {
+      "name": "fieldType",
+      "value": {
+       "type": "STRING",
+       "string": "SELECT_ATTRIBUTE_TYPE_ENTRYLIST"
+      }
+     },
+     {
+      "name": "tableFieldsEntryList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ServiceNow/2.9.1/Update_Record.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "1.0.4-20230104-180202",
+   "para": "1.1.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "tableName +['samp_sw_subscription']"
+   ]
+  },
+  {
+   "de": "1.1.1",
+   "para": "2.3.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['getAllSnowData', 'updateSnowRecord']"
+   ]
+  },
+  {
+   "de": "2.3.0",
+   "para": "2.5.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['Default']",
+    "tableName +['sn_hr_core_hr_advisor']"
+   ]
+  },
+  {
+   "de": "2.5.1",
+   "para": "2.6.2",
+   "atributosNovos": [
+    "tableFieldsDictionary"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['getAllSnowData']",
+    "tableName +['cmdb_ci_business_app', 'sc_task', 'sys_user']"
+   ]
+  },
+  {
+   "de": "2.6.2",
+   "para": "2.9.1",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "tableFieldsDictionary"
+   ],
+   "valoresNovos": [
+    "sessionName +['Default']"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,613 @@
+{
+ "package": "DataTable",
+ "command": "deleteColumn",
+ "versoes": [
+  "4.0.0-20211011-142205",
+  "4.5.1-20220509-073253",
+  "4.8.0",
+  "4.11.0",
+  "4.12.1",
+  "4.14.0",
+  "4.15.2"
+ ],
+ "versaoMaisRecente": "4.15.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "4.0.0-20211011-142205": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "selectedType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "index"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "4b79f8ed-ef55-45a6-9846-6fee601e4747",
+    "commandName": "deleteColumn",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTableLinearData"
+      }
+     },
+     {
+      "name": "selectedType",
+      "value": {
+       "type": "STRING",
+       "string": "index"
+      }
+     },
+     {
+      "name": "columnIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "12"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.0.0-20211011-142205/deleteColumn.20261105-155100-379.json"
+  },
+  "4.5.1-20220509-073253": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "assigned_networks",
+      "external_user_login",
+      "is_admin",
+      "primary_network",
+      "role_id",
+      "role_name",
+      "status",
+      "user_id",
+      "user_name"
+     ]
+    },
+    "selectedType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "index",
+      "name"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 10,
+   "ocorrencias": 14,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "4b79f8ed-ef55-45a6-9846-6fee601e4747",
+    "commandName": "deleteColumn",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTableLatamData"
+      }
+     },
+     {
+      "name": "selectedType",
+      "value": {
+       "type": "STRING",
+       "string": "index"
+      }
+     },
+     {
+      "name": "columnIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "17"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.5.1-20220509-073253/deleteColumn.20261105-155105-027.json"
+  },
+  "4.8.0": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Key"
+     ]
+    },
+    "selectedType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "index",
+      "name"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 53,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "c39349c3-e8a5-46d8-887d-fe49dc6a033e",
+    "commandName": "deleteColumn",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "LastSpreadsheet"
+      }
+     },
+     {
+      "name": "selectedType",
+      "value": {
+       "type": "STRING",
+       "string": "index"
+      }
+     },
+     {
+      "name": "columnIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "8"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.8.0/deleteColumn.20261105-154701-063.json"
+  },
+  "4.11.0": {
+   "atributos": {
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "next_page",
+      "next_page.offset",
+      "next_page.path",
+      "next_page.uri"
+     ]
+    },
+    "selectedType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "name"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 15,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "f40473e5-92ea-410f-864d-37170feec787",
+    "commandName": "deleteColumn",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "AsanaBodyData"
+      }
+     },
+     {
+      "name": "selectedType",
+      "value": {
+       "type": "STRING",
+       "string": "name"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "string": "next_page.path"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.11.0/deleteColumn.20261105-154804-361.json"
+  },
+  "4.12.1": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "selectedType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "index"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 9,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "cbdd88e0-8865-43ba-bfbe-640fbf2576a3",
+    "commandName": "deleteColumn",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "FinalTable"
+      }
+     },
+     {
+      "name": "selectedType",
+      "value": {
+       "type": "STRING",
+       "string": "index"
+      }
+     },
+     {
+      "name": "columnIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.12.1/deleteColumn.20261105-154108-648.json"
+  },
+  "4.14.0": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "selectedType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "index",
+      "name"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "b3afe08a-c643-40cf-9a0f-a61dc9b3ce63",
+    "commandName": "deleteColumn",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "OutputTable"
+      }
+     },
+     {
+      "name": "selectedType",
+      "value": {
+       "type": "STRING",
+       "string": "name"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "expression": "$HeaderTableRow[0]$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.14.0/deleteColumn.20261105-145752-227.json"
+  },
+  "4.15.2": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "selectedType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "index",
+      "name"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "43a0c25a-7261-4f60-82b9-d86262a4accf",
+    "commandName": "deleteColumn",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "LineItemsTableData"
+      }
+     },
+     {
+      "name": "selectedType",
+      "value": {
+       "type": "STRING",
+       "string": "index"
+      }
+     },
+     {
+      "name": "columnIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.15.2/deleteColumn.20261105-153947-849.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "4.0.0-20211011-142205",
+   "para": "4.5.1-20220509-073253",
+   "atributosNovos": [
+    "columnName"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "selectedType +['name']"
+   ]
+  },
+  {
+   "de": "4.5.1-20220509-073253",
+   "para": "4.8.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "columnName +['Key']"
+   ]
+  },
+  {
+   "de": "4.8.0",
+   "para": "4.11.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "columnIndex"
+   ],
+   "valoresNovos": [
+    "columnName +['next_page', 'next_page.offset', 'next_page.path', 'next_page.uri']"
+   ]
+  },
+  {
+   "de": "4.11.0",
+   "para": "4.12.1",
+   "atributosNovos": [
+    "columnIndex"
+   ],
+   "atributosAusentes": [
+    "columnName"
+   ],
+   "valoresNovos": [
+    "selectedType +['index']"
+   ]
+  },
+  {
+   "de": "4.12.1",
+   "para": "4.14.0",
+   "atributosNovos": [
+    "columnName"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "selectedType +['name']"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,613 @@
+{
+ "package": "String",
+ "command": "length",
+ "versoes": [
+  "3.1.0-20201014-043052",
+  "3.1.0-20201126-165909",
+  "3.2.0-20210118-185827",
+  "3.3.0-20210227-030040",
+  "4.1.0-20210427-194725",
+  "5.0.0-20211011-142159",
+  "5.3.0-20220118-134628",
+  "5.4.2-20220412-134724",
+  "5.5.2-20221006-094641",
+  "5.7.1",
+  "5.8.0",
+  "5.9.0",
+  "5.11.3",
+  "5.12.2"
+ ],
+ "versaoMaisRecente": "5.12.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.1.0-20201014-043052": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "0e4f8b71-e40e-4106-aa73-9b0ee1f8b378",
+    "commandName": "length",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vSearchTerm1$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vSearchTermlng"
+    }
+   },
+   "exemploArquivo": "String/3.1.0-20201014-043052/length.20261105-155201-484.json"
+  },
+  "3.1.0-20201126-165909": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 19,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "7df95fed-53d4-4878-bd22-a278658d8b3b",
+    "commandName": "length",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vPath$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vLength"
+    }
+   },
+   "exemploArquivo": "String/3.1.0-20201126-165909/length.20261105-154143-376.json"
+  },
+  "3.2.0-20210118-185827": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 13,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "3614f820-76fe-4539-b8c8-fe0f76e7cca9",
+    "commandName": "length",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$l_loop_value$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "l_length"
+    }
+   },
+   "exemploArquivo": "String/3.2.0-20210118-185827/length.json"
+  },
+  "3.3.0-20210227-030040": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 16,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "e992fe5b-ad04-4924-93c3-d30ac8cc81c0",
+    "commandName": "length",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vO_VendorStringGreaterthanThreshold$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vVendorStringLenght"
+    }
+   },
+   "exemploArquivo": "String/3.3.0-20210227-030040/length.20261105-154000-212.json"
+  },
+  "4.1.0-20210427-194725": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 27,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "d01d5a3e-d506-4285-ad8c-5d86216d2ecc",
+    "commandName": "length",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vDocNumberTemp$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vDocNumberTempLength"
+    }
+   },
+   "exemploArquivo": "String/4.1.0-20210427-194725/length.20261105-154550-089.json"
+  },
+  "5.0.0-20211011-142159": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "e3f8632f-1815-4be7-a46e-db14b2164d6f",
+    "commandName": "length",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrSeacrhTermCheck$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vStrSearchTermCount"
+    }
+   },
+   "exemploArquivo": "String/5.0.0-20211011-142159/length.20261105-155207-938.json"
+  },
+  "5.3.0-20220118-134628": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "0e3a0421-cb03-4737-9f22-7ec256730dbe",
+    "commandName": "length",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$workItem{\"TAX NUMBER\"}$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vTaxNumberlength"
+    }
+   },
+   "exemploArquivo": "String/5.3.0-20220118-134628/length.20261105-155209-572.json"
+  },
+  "5.4.2-20220412-134724": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 17,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "81515795-8e98-4df2-8b21-99d32d5c6400",
+    "commandName": "length",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrCollectorName$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vNumCollectorLength"
+    }
+   },
+   "exemploArquivo": "String/5.4.2-20220412-134724/length.20261105-155105-194.json"
+  },
+  "5.5.2-20221006-094641": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 14,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "dc15273a-09c0-464d-a5c3-475437b9089e",
+    "commandName": "length",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$workItem{PONumber}$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "POLength"
+    }
+   },
+   "exemploArquivo": "String/5.5.2-20221006-094641/length.json"
+  },
+  "5.7.1": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 48,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "d57768eb-7966-4694-8240-b8cb2ec834f0",
+    "commandName": "length",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$Resource_FirstName$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "FLengthTemp"
+    }
+   },
+   "exemploArquivo": "String/5.7.1/length.20261105-154249-519.json"
+  },
+  "5.8.0": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "1d012690-052e-4a1f-acf8-84f91a3ad953",
+    "commandName": "length",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$Response$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Length"
+    }
+   },
+   "exemploArquivo": "String/5.8.0/length.json"
+  },
+  "5.9.0": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 48,
+   "botsDistintos": 22,
+   "exemplo": {
+    "uid": "64c465dc-f009-4509-9f4c-e37ad4487dea",
+    "commandName": "length",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$AttachmentName$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Length"
+    }
+   },
+   "exemploArquivo": "String/5.9.0/length.json"
+  },
+  "5.11.3": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 46,
+   "botsDistintos": 19,
+   "exemplo": {
+    "uid": "3abc3ef5-3588-43bc-8580-4c2bc94b3298",
+    "commandName": "length",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$System:Month.Number:toString$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "nTempLen"
+    }
+   },
+   "exemploArquivo": "String/5.11.3/length.json"
+  },
+  "5.12.2": {
+   "atributos": {
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 10,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "675fd188-9835-470d-a522-f3bde07adc4f",
+    "commandName": "length",
+    "packageName": "String",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrTitle$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Length"
+    }
+   },
+   "exemploArquivo": "String/5.12.2/length.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

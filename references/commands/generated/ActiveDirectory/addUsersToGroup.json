@@ -1,0 +1,99 @@
+{
+ "package": "ActiveDirectory",
+ "command": "addUsersToGroup",
+ "versoes": [
+  "3.9.0"
+ ],
+ "versaoMaisRecente": "3.9.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.9.0": {
+   "atributos": {
+    "groupName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PG-RPA"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AA",
+      "mtvn"
+     ]
+    },
+    "users": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 6,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "322acd02-2dfa-4cc3-9dc4-c7a756d21099",
+    "commandName": "addUsersToGroup",
+    "packageName": "ActiveDirectory",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "users",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "groupName",
+      "value": {
+       "type": "STRING",
+       "string": "AC-TestDL(Users)"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "mtvn"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ActiveDirectory/3.9.0/addUsersToGroup.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

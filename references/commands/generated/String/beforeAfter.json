@@ -1,0 +1,3962 @@
+{
+ "package": "String",
+ "command": "beforeAfter",
+ "versoes": [
+  "3.1.0-20201014-043052",
+  "3.1.0-20201126-165909",
+  "3.2.0-20210118-185827",
+  "3.3.0-20210227-030040",
+  "4.1.0-20210427-194725",
+  "4.3.0-20210722-144812",
+  "5.0.0-20211011-142159",
+  "5.3.0-20220118-134628",
+  "5.4.2-20220412-134724",
+  "5.5.2-20221006-094641",
+  "5.7.1",
+  "5.8.0",
+  "5.9.0",
+  "5.11.3",
+  "5.12.2",
+  "5.12.6"
+ ],
+ "versaoMaisRecente": "5.12.6",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.1.0-20201014-043052": {
+   "atributos": {
+    "afterOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "OutputSharePath"
+     ]
+    },
+    "afterStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "beforeAfterCondition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AND",
+      "OR"
+     ]
+    },
+    "beforeOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "beforeStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "getCharacters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AFTER",
+      "BEFORE",
+      "BEFOREAFTER"
+     ]
+    },
+    "ifNoMatchFound": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMPTY",
+      "SOURCE"
+     ]
+    },
+    "noOfCharsToGet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "removeEnter": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimSpaces": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 21,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "fb2802a4-b1fe-4877-9770-f85b898e125e",
+    "commandName": "beforeAfter",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vBotName$"
+      }
+     },
+     {
+      "name": "trimSpaces",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "removeEnter",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "ifNoMatchFound",
+      "value": {
+       "type": "STRING",
+       "string": "SOURCE"
+      }
+     },
+     {
+      "name": "beforeAfterCondition",
+      "value": {
+       "type": "STRING",
+       "string": "OR"
+      }
+     },
+     {
+      "name": "getCharacters",
+      "value": {
+       "type": "STRING",
+       "string": "BEFORE"
+      }
+     },
+     {
+      "name": "beforeString",
+      "value": {
+       "type": "STRING",
+       "string": "Anywhere\\"
+      }
+     },
+     {
+      "name": "beforeOccurrence",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vBotName"
+    }
+   },
+   "exemploArquivo": "String/3.1.0-20201014-043052/beforeAfter.json"
+  },
+  "3.1.0-20201126-165909": {
+   "atributos": {
+    "afterOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "afterStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "State",
+      "items"
+     ]
+    },
+    "beforeAfterCondition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AND",
+      "OR"
+     ]
+    },
+    "beforeOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "beforeStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Found"
+     ]
+    },
+    "getCharacters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AFTER",
+      "BEFORE",
+      "BEFOREAFTER"
+     ]
+    },
+    "ifNoMatchFound": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMPTY",
+      "SOURCE"
+     ]
+    },
+    "noOfChars": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "noOfCharsToGet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL",
+      "ONLY"
+     ]
+    },
+    "removeEnter": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimSpaces": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 116,
+   "botsDistintos": 27,
+   "exemplo": {
+    "uid": "9a609fb3-b154-4e7e-8e9d-4d20a3771a9d",
+    "commandName": "beforeAfter",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$prompt-assignment$"
+      }
+     },
+     {
+      "name": "getCharacters",
+      "value": {
+       "type": "STRING",
+       "string": "BEFOREAFTER"
+      }
+     },
+     {
+      "name": "beforeStringInBeforeAfter",
+      "value": {
+       "type": "STRING",
+       "string": "Net 90"
+      }
+     },
+     {
+      "name": "beforeOccurrenceInBeforeAfter",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "beforeAfterCondition",
+      "value": {
+       "type": "STRING",
+       "string": "OR"
+      }
+     },
+     {
+      "name": "afterStringInBeforeAfter",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "afterOccurrenceInBeforeAfter",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "ifNoMatchFound",
+      "value": {
+       "type": "STRING",
+       "string": "EMPTY"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "prompt-assignment"
+    }
+   },
+   "exemploArquivo": "String/3.1.0-20201126-165909/beforeAfter.20261105-154153-028.json"
+  },
+  "3.2.0-20210118-185827": {
+   "atributos": {
+    "afterOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "OutputSharePath"
+     ]
+    },
+    "afterStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "AUTHORIZED",
+      "Entries",
+      "v"
+     ]
+    },
+    "beforeAfterCondition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AND",
+      "OR"
+     ]
+    },
+    "beforeOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CR",
+      "TAX"
+     ]
+    },
+    "beforeStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "name"
+     ]
+    },
+    "getCharacters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AFTER",
+      "BEFORE",
+      "BEFOREAFTER"
+     ]
+    },
+    "ifNoMatchFound": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMPTY",
+      "SOURCE"
+     ]
+    },
+    "noOfCharsToGet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "removeEnter": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimSpaces": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 14,
+   "ocorrencias": 62,
+   "botsDistintos": 19,
+   "exemplo": {
+    "uid": "67b0ff40-65a6-49e5-b41e-b2b313d5c771",
+    "commandName": "beforeAfter",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vIntroYear$"
+      }
+     },
+     {
+      "name": "trimSpaces",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "removeEnter",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "ifNoMatchFound",
+      "value": {
+       "type": "STRING",
+       "string": "SOURCE"
+      }
+     },
+     {
+      "name": "beforeAfterCondition",
+      "value": {
+       "type": "STRING",
+       "string": "OR"
+      }
+     },
+     {
+      "name": "getCharacters",
+      "value": {
+       "type": "STRING",
+       "string": "BEFORE"
+      }
+     },
+     {
+      "name": "beforeString",
+      "value": {
+       "type": "STRING",
+       "string": "/"
+      }
+     },
+     {
+      "name": "beforeOccurrence",
+      "value": {
+       "type": "NUMBER",
+       "number": "2"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vIntroYear"
+    }
+   },
+   "exemploArquivo": "String/3.2.0-20210118-185827/beforeAfter.json"
+  },
+  "3.3.0-20210227-030040": {
+   "atributos": {
+    "afterOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "afterStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "beforeAfterCondition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AND"
+     ]
+    },
+    "beforeOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "beforeStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "getCharacters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AFTER",
+      "BEFORE",
+      "BEFOREAFTER"
+     ]
+    },
+    "ifNoMatchFound": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMPTY",
+      "SOURCE"
+     ]
+    },
+    "noOfCharsToGet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "removeEnter": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimSpaces": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 20,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "b30cefaa-4604-4b5f-a9dd-6d1be1903e0d",
+    "commandName": "beforeAfter",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vPOTableCellIndex$"
+      }
+     },
+     {
+      "name": "getCharacters",
+      "value": {
+       "type": "STRING",
+       "string": "BEFORE"
+      }
+     },
+     {
+      "name": "beforeString",
+      "value": {
+       "type": "STRING",
+       "string": ","
+      }
+     },
+     {
+      "name": "beforeOccurrence",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "ifNoMatchFound",
+      "value": {
+       "type": "STRING",
+       "string": "EMPTY"
+      }
+     },
+     {
+      "name": "noOfCharsToGet",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     },
+     {
+      "name": "trimSpaces",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "removeEnter",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vPOTableCellColumn"
+    }
+   },
+   "exemploArquivo": "String/3.3.0-20210227-030040/beforeAfter.20261105-155017-629.json"
+  },
+  "4.1.0-20210427-194725": {
+   "atributos": {
+    "afterOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "LbltyPrjRe"
+     ]
+    },
+    "afterStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "beforeAfterCondition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AND",
+      "OR"
+     ]
+    },
+    "beforeOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "beforeStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Email"
+     ]
+    },
+    "getCharacters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AFTER",
+      "BEFORE",
+      "BEFOREAFTER"
+     ]
+    },
+    "ifNoMatchFound": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMPTY",
+      "SOURCE"
+     ]
+    },
+    "noOfCharsToGet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "removeEnter": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimSpaces": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 13,
+   "ocorrencias": 134,
+   "botsDistintos": 37,
+   "exemplo": {
+    "uid": "9b21a071-15f2-4b17-b72c-cb54c446c297",
+    "commandName": "beforeAfter",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrCleanItemData$"
+      }
+     },
+     {
+      "name": "getCharacters",
+      "value": {
+       "type": "STRING",
+       "string": "BEFOREAFTER"
+      }
+     },
+     {
+      "name": "beforeStringInBeforeAfter",
+      "value": {
+       "type": "STRING",
+       "string": "Utility Invoice (Yes/No): No"
+      }
+     },
+     {
+      "name": "beforeOccurrenceInBeforeAfter",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "beforeAfterCondition",
+      "value": {
+       "type": "STRING",
+       "string": "OR"
+      }
+     },
+     {
+      "name": "afterStringInBeforeAfter",
+      "value": {
+       "type": "STRING",
+       "string": "/>"
+      }
+     },
+     {
+      "name": "afterOccurrenceInBeforeAfter",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "ifNoMatchFound",
+      "value": {
+       "type": "STRING",
+       "string": "SOURCE"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "prompt-assignment"
+    }
+   },
+   "exemploArquivo": "String/4.1.0-20210427-194725/beforeAfter.json"
+  },
+  "4.3.0-20210722-144812": {
+   "atributos": {
+    "afterOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "items"
+     ]
+    },
+    "afterStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "beforeAfterCondition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AND"
+     ]
+    },
+    "beforeOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "beforeStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "getCharacters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AFTER",
+      "BEFORE",
+      "BEFOREAFTER"
+     ]
+    },
+    "ifNoMatchFound": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMPTY",
+      "SOURCE"
+     ]
+    },
+    "noOfChars": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "noOfCharsToGet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL",
+      "ONLY"
+     ]
+    },
+    "removeEnter": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimSpaces": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 7,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "9b0f3908-6e8a-45ad-ac5d-54f4fc4c2622",
+    "commandName": "beforeAfter",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrRowCount$"
+      }
+     },
+     {
+      "name": "getCharacters",
+      "value": {
+       "type": "STRING",
+       "string": "AFTER"
+      }
+     },
+     {
+      "name": "afterString",
+      "value": {
+       "type": "STRING",
+       "string": "items"
+      }
+     },
+     {
+      "name": "afterOccurrence",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "ifNoMatchFound",
+      "value": {
+       "type": "STRING",
+       "string": "EMPTY"
+      }
+     },
+     {
+      "name": "noOfCharsToGet",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     },
+     {
+      "name": "trimSpaces",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "removeEnter",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vStrRowCount"
+    }
+   },
+   "exemploArquivo": "String/4.3.0-20210722-144812/beforeAfter.20261105-155336-524.json"
+  },
+  "5.0.0-20211011-142159": {
+   "atributos": {
+    "afterOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "beforeOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "getCharacters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AFTER",
+      "BEFORE"
+     ]
+    },
+    "ifNoMatchFound": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMPTY"
+     ]
+    },
+    "noOfCharsToGet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "removeEnter": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimSpaces": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "c028a0a8-509f-4c64-b5e0-f5ea95f5d166",
+    "commandName": "beforeAfter",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vGrouping$"
+      }
+     },
+     {
+      "name": "getCharacters",
+      "value": {
+       "type": "STRING",
+       "string": "BEFORE"
+      }
+     },
+     {
+      "name": "beforeString",
+      "value": {
+       "type": "STRING",
+       "string": ","
+      }
+     },
+     {
+      "name": "beforeOccurrence",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "ifNoMatchFound",
+      "value": {
+       "type": "STRING",
+       "string": "EMPTY"
+      }
+     },
+     {
+      "name": "noOfCharsToGet",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     },
+     {
+      "name": "trimSpaces",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "removeEnter",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vLegalGrouping"
+    }
+   },
+   "exemploArquivo": "String/5.0.0-20211011-142159/beforeAfter.20261105-155209-806.json"
+  },
+  "5.3.0-20220118-134628": {
+   "atributos": {
+    "afterOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "afterStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Other"
+     ]
+    },
+    "beforeAfterCondition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AND",
+      "OR"
+     ]
+    },
+    "beforeOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "beforeStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "getCharacters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AFTER",
+      "BEFORE",
+      "BEFOREAFTER"
+     ]
+    },
+    "ifNoMatchFound": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMPTY",
+      "SOURCE"
+     ]
+    },
+    "noOfCharsToGet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "removeEnter": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimSpaces": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 29,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "c2fe746b-bf91-4c44-b31a-458f1910bd2a",
+    "commandName": "beforeAfter",
+    "packageName": "String",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$EmployeeTableValue$"
+      }
+     },
+     {
+      "name": "getCharacters",
+      "value": {
+       "type": "STRING",
+       "string": "BEFOREAFTER"
+      }
+     },
+     {
+      "name": "beforeStringInBeforeAfter",
+      "value": {
+       "type": "STRING",
+       "string": "User ID"
+      }
+     },
+     {
+      "name": "beforeOccurrenceInBeforeAfter",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "beforeAfterCondition",
+      "value": {
+       "type": "STRING",
+       "string": "AND"
+      }
+     },
+     {
+      "name": "afterStringInBeforeAfter",
+      "value": {
+       "type": "STRING",
+       "string": "User Login"
+      }
+     },
+     {
+      "name": "afterOccurrenceInBeforeAfter",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "ifNoMatchFound",
+      "value": {
+       "type": "STRING",
+       "string": "EMPTY"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExtractedUserID"
+    }
+   },
+   "exemploArquivo": "String/5.3.0-20220118-134628/beforeAfter.json"
+  },
+  "5.4.2-20220412-134724": {
+   "atributos": {
+    "afterOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "T"
+     ]
+    },
+    "afterStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Dates"
+     ]
+    },
+    "beforeAfterCondition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AND",
+      "OR"
+     ]
+    },
+    "beforeOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "for"
+     ]
+    },
+    "beforeStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Email",
+      "VIN"
+     ]
+    },
+    "getCharacters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AFTER",
+      "BEFORE",
+      "BEFOREAFTER"
+     ]
+    },
+    "ifNoMatchFound": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMPTY",
+      "SOURCE"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "noOfCharsToGet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "removeEnter": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimSpaces": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 21,
+   "ocorrencias": 122,
+   "botsDistintos": 19,
+   "exemplo": {
+    "uid": "77116b1f-88b9-40e1-b3fc-6f8eb2a4f619",
+    "commandName": "beforeAfter",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$EmailMessage$"
+      }
+     },
+     {
+      "name": "getCharacters",
+      "value": {
+       "type": "STRING",
+       "string": "BEFOREAFTER"
+      }
+     },
+     {
+      "name": "beforeStringInBeforeAfter",
+      "value": {
+       "type": "STRING",
+       "string": "Dates :-"
+      }
+     },
+     {
+      "name": "beforeOccurrenceInBeforeAfter",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "beforeAfterCondition",
+      "value": {
+       "type": "STRING",
+       "string": "AND"
+      }
+     },
+     {
+      "name": "afterStringInBeforeAfter",
+      "value": {
+       "type": "STRING",
+       "string": "Sale Shows"
+      }
+     },
+     {
+      "name": "afterOccurrenceInBeforeAfter",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "ifNoMatchFound",
+      "value": {
+       "type": "STRING",
+       "string": "EMPTY"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Dates"
+    }
+   },
+   "exemploArquivo": "String/5.4.2-20220412-134724/beforeAfter.json"
+  },
+  "5.5.2-20221006-094641": {
+   "atributos": {
+    "afterOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "afterStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "beforeAfterCondition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AND"
+     ]
+    },
+    "beforeOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "beforeStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "getCharacters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AFTER",
+      "BEFORE",
+      "BEFOREAFTER"
+     ]
+    },
+    "ifNoMatchFound": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMPTY",
+      "SOURCE"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "noOfChars": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "noOfCharsToGet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL",
+      "ONLY"
+     ]
+    },
+    "removeEnter": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "trimSpaces": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 12,
+   "ocorrencias": 39,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "c44fbf76-deaa-4c78-a67f-c8f129be0d42",
+    "commandName": "beforeAfter",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$Temporarydata$"
+      }
+     },
+     {
+      "name": "getCharacters",
+      "value": {
+       "type": "STRING",
+       "string": "BEFOREAFTER"
+      }
+     },
+     {
+      "name": "beforeStringInBeforeAfter",
+      "value": {
+       "type": "STRING",
+       "string": "Supplier:"
+      }
+     },
+     {
+      "name": "beforeOccurrenceInBeforeAfter",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "beforeAfterCondition",
+      "value": {
+       "type": "STRING",
+       "string": "AND"
+      }
+     },
+     {
+      "name": "afterStringInBeforeAfter",
+      "value": {
+       "type": "STRING",
+       "string": "("
+      }
+     },
+     {
+      "name": "afterOccurrenceInBeforeAfter",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "ifNoMatchFound",
+      "value": {
+       "type": "STRING",
+       "string": "EMPTY"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SupplierNumber"
+    }
+   },
+   "exemploArquivo": "String/5.5.2-20221006-094641/beforeAfter.json"
+  },
+  "5.7.1": {
+   "atributos": {
+    "afterOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Invoice"
+     ]
+    },
+    "afterStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Requisition",
+      "ent",
+      "selected"
+     ]
+    },
+    "beforeAfterCondition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AND"
+     ]
+    },
+    "beforeOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "of"
+     ]
+    },
+    "beforeStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Document",
+      "creditor",
+      "www."
+     ]
+    },
+    "getCharacters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AFTER",
+      "BEFORE",
+      "BEFOREAFTER"
+     ]
+    },
+    "ifNoMatchFound": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMPTY",
+      "SOURCE"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "noOfChars": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "noOfCharsToGet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL",
+      "ONLY"
+     ]
+    },
+    "removeEnter": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimSpaces": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 23,
+   "ocorrencias": 64,
+   "botsDistintos": 32,
+   "exemplo": {
+    "uid": "cf0ccb1b-e460-4393-96a6-64117620ad5a",
+    "commandName": "beforeAfter",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$ExternalIPAddress$"
+      }
+     },
+     {
+      "name": "getCharacters",
+      "value": {
+       "type": "STRING",
+       "string": "BEFOREAFTER"
+      }
+     },
+     {
+      "name": "beforeStringInBeforeAfter",
+      "value": {
+       "type": "STRING",
+       "string": "<body>"
+      }
+     },
+     {
+      "name": "beforeOccurrenceInBeforeAfter",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "beforeAfterCondition",
+      "value": {
+       "type": "STRING",
+       "string": "AND"
+      }
+     },
+     {
+      "name": "afterStringInBeforeAfter",
+      "value": {
+       "type": "STRING",
+       "string": "</body>"
+      }
+     },
+     {
+      "name": "afterOccurrenceInBeforeAfter",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "ifNoMatchFound",
+      "value": {
+       "type": "STRING",
+       "string": "EMPTY"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExternalIPAddress"
+    }
+   },
+   "exemploArquivo": "String/5.7.1/beforeAfter.json"
+  },
+  "5.8.0": {
+   "atributos": {
+    "afterOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "afterStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "of"
+     ]
+    },
+    "beforeAfterCondition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AND",
+      "OR"
+     ]
+    },
+    "beforeOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "of"
+     ]
+    },
+    "beforeStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "to"
+     ]
+    },
+    "getCharacters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AFTER",
+      "BEFORE",
+      "BEFOREAFTER"
+     ]
+    },
+    "ifNoMatchFound": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMPTY",
+      "SOURCE"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "noOfCharsToGet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "removeEnter": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimSpaces": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 14,
+   "ocorrencias": 44,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "36a8b950-7a23-43c8-adf9-4a23d2b323e1",
+    "commandName": "beforeAfter",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vJsonSiteId$"
+      }
+     },
+     {
+      "name": "getCharacters",
+      "value": {
+       "type": "STRING",
+       "string": "BEFOREAFTER"
+      }
+     },
+     {
+      "name": "beforeStringInBeforeAfter",
+      "value": {
+       "type": "STRING",
+       "string": "\"id\":\""
+      }
+     },
+     {
+      "name": "beforeOccurrenceInBeforeAfter",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "beforeAfterCondition",
+      "value": {
+       "type": "STRING",
+       "string": "AND"
+      }
+     },
+     {
+      "name": "afterStringInBeforeAfter",
+      "value": {
+       "type": "STRING",
+       "string": "\",\"lastModifiedDateTime\":"
+      }
+     },
+     {
+      "name": "afterOccurrenceInBeforeAfter",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "ifNoMatchFound",
+      "value": {
+       "type": "STRING",
+       "string": "EMPTY"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vSiteId"
+    }
+   },
+   "exemploArquivo": "String/5.8.0/beforeAfter.json"
+  },
+  "5.9.0": {
+   "atributos": {
+    "afterOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Content",
+      "Docusign",
+      "Previous",
+      "Process"
+     ]
+    },
+    "afterStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Completion",
+      "EIN",
+      "INACTIVE",
+      "Receives",
+      "v",
+      "v1"
+     ]
+    },
+    "beforeAfterCondition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AND",
+      "OR"
+     ]
+    },
+    "beforeOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "beforeString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A",
+      "C",
+      "Co",
+      "Com",
+      "Count",
+      "PRINT",
+      "from",
+      "number"
+     ]
+    },
+    "beforeStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Document",
+      "Vendor",
+      "number"
+     ]
+    },
+    "getCharacters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AFTER",
+      "BEFORE",
+      "BEFOREAFTER"
+     ]
+    },
+    "ifNoMatchFound": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMPTY",
+      "SOURCE"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "noOfCharsToGet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL",
+      "UPTO"
+     ]
+    },
+    "noOfCharsUpto": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "removeEnter": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimSpaces": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 55,
+   "ocorrencias": 389,
+   "botsDistintos": 108,
+   "exemplo": {
+    "uid": "d2127b71-dd99-45c1-ae9e-f6ed5bbe4200",
+    "commandName": "beforeAfter",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$descriptionJson$"
+      }
+     },
+     {
+      "name": "getCharacters",
+      "value": {
+       "type": "STRING",
+       "string": "BEFOREAFTER"
+      }
+     },
+     {
+      "name": "beforeStringInBeforeAfter",
+      "value": {
+       "type": "STRING",
+       "string": "'text':'"
+      }
+     },
+     {
+      "name": "beforeOccurrenceInBeforeAfter",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$countCounter$"
+      }
+     },
+     {
+      "name": "beforeAfterCondition",
+      "value": {
+       "type": "STRING",
+       "string": "OR"
+      }
+     },
+     {
+      "name": "afterStringInBeforeAfter",
+      "value": {
+       "type": "STRING",
+       "string": "'"
+      }
+     },
+     {
+      "name": "afterOccurrenceInBeforeAfter",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "ifNoMatchFound",
+      "value": {
+       "type": "STRING",
+       "string": "EMPTY"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "descriptionText"
+    }
+   },
+   "exemploArquivo": "String/5.9.0/beforeAfter.json"
+  },
+  "5.11.3": {
+   "atributos": {
+    "afterOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "T",
+      "Total"
+     ]
+    },
+    "afterStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Adm",
+      "Advertiser",
+      "Product",
+      "Year",
+      "for",
+      "item"
+     ]
+    },
+    "beforeAfterCondition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AND",
+      "OR"
+     ]
+    },
+    "beforeOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Info",
+      "PRINT",
+      "WOC"
+     ]
+    },
+    "beforeStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Adm",
+      "Document",
+      "From",
+      "No",
+      "for",
+      "from"
+     ]
+    },
+    "getCharacters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AFTER",
+      "BEFORE",
+      "BEFOREAFTER"
+     ]
+    },
+    "ifNoMatchFound": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMPTY",
+      "SOURCE"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "noOfChars": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "noOfCharsToGet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL",
+      "ONLY",
+      "UPTO"
+     ]
+    },
+    "noOfCharsUpto": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "removeEnter": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "trimSpaces": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 52,
+   "ocorrencias": 497,
+   "botsDistintos": 82,
+   "exemplo": {
+    "uid": "88474f6e-53db-4a1c-a316-0c3f89a0a0b0",
+    "commandName": "beforeAfter",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$WOCExcelStartEndDatesRow[0]$"
+      }
+     },
+     {
+      "name": "getCharacters",
+      "value": {
+       "type": "STRING",
+       "string": "BEFOREAFTER"
+      }
+     },
+     {
+      "name": "beforeStringInBeforeAfter",
+      "value": {
+       "type": "STRING",
+       "string": "C/P/E:"
+      }
+     },
+     {
+      "name": "beforeOccurrenceInBeforeAfter",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "beforeAfterCondition",
+      "value": {
+       "type": "STRING",
+       "string": "AND"
+      }
+     },
+     {
+      "name": "afterStringInBeforeAfter",
+      "value": {
+       "type": "STRING",
+       "string": "Start/End"
+      }
+     },
+     {
+      "name": "afterOccurrenceInBeforeAfter",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "ifNoMatchFound",
+      "value": {
+       "type": "STRING",
+       "string": "EMPTY"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelWOCOrderStartEndDates"
+    }
+   },
+   "exemploArquivo": "String/5.11.3/beforeAfter.json"
+  },
+  "5.12.2": {
+   "atributos": {
+    "afterOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "afterStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "beforeAfterCondition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AND",
+      "OR"
+     ]
+    },
+    "beforeOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "beforeStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "getCharacters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AFTER",
+      "BEFORE",
+      "BEFOREAFTER"
+     ]
+    },
+    "ifNoMatchFound": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMPTY"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "noOfCharsToGet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "removeEnter": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimSpaces": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 55,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "ef1cf022-8a66-48a6-a4fd-1096249f8442",
+    "commandName": "beforeAfter",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$Totalrecords$"
+      }
+     },
+     {
+      "name": "getCharacters",
+      "value": {
+       "type": "STRING",
+       "string": "BEFORE"
+      }
+     },
+     {
+      "name": "beforeString",
+      "value": {
+       "type": "STRING",
+       "string": "of "
+      }
+     },
+     {
+      "name": "beforeOccurrence",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "ifNoMatchFound",
+      "value": {
+       "type": "STRING",
+       "string": "EMPTY"
+      }
+     },
+     {
+      "name": "noOfCharsToGet",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "trimSpaces",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Totalrecords"
+    }
+   },
+   "exemploArquivo": "String/5.12.2/beforeAfter.json"
+  },
+  "5.12.6": {
+   "atributos": {
+    "afterOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "afterString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "End"
+     ]
+    },
+    "afterStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "beforeAfterCondition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AND",
+      "OR"
+     ]
+    },
+    "beforeOccurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeOccurrenceInBeforeAfter": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "beforeString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "beforeStringInBeforeAfter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "getCharacters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AFTER",
+      "BEFORE",
+      "BEFOREAFTER"
+     ]
+    },
+    "ifNoMatchFound": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMPTY",
+      "SOURCE"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "noOfCharsToGet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "removeEnter": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimSpaces": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 34,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "5542ba28-28fb-4027-bc27-17400b076cab",
+    "commandName": "beforeAfter",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$TokenAPIResponse{Body}$"
+      }
+     },
+     {
+      "name": "getCharacters",
+      "value": {
+       "type": "STRING",
+       "string": "BEFOREAFTER"
+      }
+     },
+     {
+      "name": "beforeStringInBeforeAfter",
+      "value": {
+       "type": "STRING",
+       "string": "\"bearerToken\":\""
+      }
+     },
+     {
+      "name": "beforeOccurrenceInBeforeAfter",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "beforeAfterCondition",
+      "value": {
+       "type": "STRING",
+       "string": "AND"
+      }
+     },
+     {
+      "name": "afterStringInBeforeAfter",
+      "value": {
+       "type": "STRING",
+       "string": "\""
+      }
+     },
+     {
+      "name": "afterOccurrenceInBeforeAfter",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "ifNoMatchFound",
+      "value": {
+       "type": "STRING",
+       "string": "EMPTY"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Token"
+    }
+   },
+   "exemploArquivo": "String/5.12.6/beforeAfter.20261105-154903-188.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.1.0-20201014-043052",
+   "para": "3.1.0-20201126-165909",
+   "atributosNovos": [
+    "noOfChars"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "afterStringInBeforeAfter +['State', 'items']",
+    "beforeStringInBeforeAfter +['Found']",
+    "noOfCharsToGet +['ONLY']"
+   ]
+  },
+  {
+   "de": "3.1.0-20201126-165909",
+   "para": "3.2.0-20210118-185827",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "noOfChars"
+   ],
+   "valoresNovos": [
+    "afterString +['OutputSharePath']",
+    "afterStringInBeforeAfter +['AUTHORIZED', 'Entries', 'v']",
+    "beforeString +['CR', 'TAX']",
+    "beforeStringInBeforeAfter +['name']"
+   ]
+  },
+  {
+   "de": "3.3.0-20210227-030040",
+   "para": "4.1.0-20210427-194725",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "afterString +['LbltyPrjRe']",
+    "beforeAfterCondition +['OR']",
+    "beforeStringInBeforeAfter +['Email']"
+   ]
+  },
+  {
+   "de": "4.1.0-20210427-194725",
+   "para": "4.3.0-20210722-144812",
+   "atributosNovos": [
+    "noOfChars"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "afterString +['items']",
+    "noOfCharsToGet +['ONLY']"
+   ]
+  },
+  {
+   "de": "4.3.0-20210722-144812",
+   "para": "5.0.0-20211011-142159",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "afterOccurrenceInBeforeAfter",
+    "afterStringInBeforeAfter",
+    "beforeAfterCondition",
+    "beforeOccurrenceInBeforeAfter",
+    "beforeStringInBeforeAfter",
+    "noOfChars"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "5.0.0-20211011-142159",
+   "para": "5.3.0-20220118-134628",
+   "atributosNovos": [
+    "afterOccurrenceInBeforeAfter",
+    "afterStringInBeforeAfter",
+    "beforeAfterCondition",
+    "beforeOccurrenceInBeforeAfter",
+    "beforeStringInBeforeAfter"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "getCharacters +['BEFOREAFTER']",
+    "ifNoMatchFound +['SOURCE']"
+   ]
+  },
+  {
+   "de": "5.3.0-20220118-134628",
+   "para": "5.4.2-20220412-134724",
+   "atributosNovos": [
+    "isCaseSensitive"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "afterString +['T']",
+    "afterStringInBeforeAfter +['Dates']",
+    "beforeString +['for']",
+    "beforeStringInBeforeAfter +['Email', 'VIN']"
+   ]
+  },
+  {
+   "de": "5.4.2-20220412-134724",
+   "para": "5.5.2-20221006-094641",
+   "atributosNovos": [
+    "noOfChars"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "noOfCharsToGet +['ONLY']"
+   ]
+  },
+  {
+   "de": "5.5.2-20221006-094641",
+   "para": "5.7.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "afterString +['Invoice']",
+    "afterStringInBeforeAfter +['Requisition', 'ent', 'selected']",
+    "beforeString +['of']",
+    "beforeStringInBeforeAfter +['Document', 'creditor', 'www.']"
+   ]
+  },
+  {
+   "de": "5.7.1",
+   "para": "5.8.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "noOfChars"
+   ],
+   "valoresNovos": [
+    "afterStringInBeforeAfter +['of']",
+    "beforeAfterCondition +['OR']",
+    "beforeStringInBeforeAfter +['to']"
+   ]
+  },
+  {
+   "de": "5.8.0",
+   "para": "5.9.0",
+   "atributosNovos": [
+    "noOfCharsUpto"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "afterString +['Content', 'Docusign', 'Previous', 'Process']",
+    "afterStringInBeforeAfter +['Completion', 'EIN', 'INACTIVE', 'Receives', 'v', 'v1']",
+    "beforeString +['A', 'C', 'Co', 'Com', 'Count', 'PRINT', 'from', 'number']",
+    "beforeStringInBeforeAfter +['Document', 'Vendor', 'number']",
+    "noOfCharsToGet +['UPTO']"
+   ]
+  },
+  {
+   "de": "5.9.0",
+   "para": "5.11.3",
+   "atributosNovos": [
+    "noOfChars"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "afterString +['T', 'Total']",
+    "afterStringInBeforeAfter +['Adm', 'Advertiser', 'Product', 'Year', 'for', 'item']",
+    "beforeString +['Info', 'WOC']",
+    "beforeStringInBeforeAfter +['Adm', 'From', 'No', 'for', 'from']",
+    "noOfCharsToGet +['ONLY']"
+   ]
+  },
+  {
+   "de": "5.11.3",
+   "para": "5.12.2",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "noOfChars",
+    "noOfCharsUpto"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "5.12.2",
+   "para": "5.12.6",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "afterString +['End']",
+    "ifNoMatchFound +['SOURCE']"
+   ]
+  }
+ ]
+}

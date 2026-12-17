@@ -1,0 +1,535 @@
+{
+ "package": "DataTable",
+ "command": "changeColumnType",
+ "versoes": [
+  "4.0.0-20211011-142205",
+  "4.5.1-20220509-073253",
+  "4.10.0",
+  "4.12.1"
+ ],
+ "versaoMaisRecente": "4.12.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "4.0.0-20211011-142205": {
+   "atributos": {
+    "changeOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "INDEX"
+     ]
+    },
+    "changeType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Datetime"
+     ]
+    },
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "customFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "formatType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "custom"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "b3a894a6-6120-447f-806e-dc3c07404853",
+    "commandName": "changeColumnType",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTableLinearData"
+      }
+     },
+     {
+      "name": "changeOptions",
+      "value": {
+       "type": "STRING",
+       "string": "INDEX"
+      }
+     },
+     {
+      "name": "columnIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "12"
+      }
+     },
+     {
+      "name": "changeType",
+      "value": {
+       "type": "STRING",
+       "string": "Datetime"
+      }
+     },
+     {
+      "name": "formatType",
+      "value": {
+       "type": "STRING",
+       "string": "custom"
+      }
+     },
+     {
+      "name": "customFormat",
+      "value": {
+       "type": "STRING",
+       "string": "dd/MM/yyyy"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vTableLinearData"
+    }
+   },
+   "exemploArquivo": "DataTable/4.0.0-20211011-142205/changeColumnType.20261105-155100-372.json"
+  },
+  "4.5.1-20220509-073253": {
+   "atributos": {
+    "changeOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "INDEX"
+     ]
+    },
+    "changeType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Datetime"
+     ]
+    },
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "customFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "dd-MM-yyyy"
+     ]
+    },
+    "formatType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "custom"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 5,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "19b8e8a1-1db3-4ab8-863d-ccf22c89112b",
+    "commandName": "changeColumnType",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTableLatamData"
+      }
+     },
+     {
+      "name": "changeOptions",
+      "value": {
+       "type": "STRING",
+       "string": "INDEX"
+      }
+     },
+     {
+      "name": "columnIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "17"
+      }
+     },
+     {
+      "name": "changeType",
+      "value": {
+       "type": "STRING",
+       "string": "Datetime"
+      }
+     },
+     {
+      "name": "formatType",
+      "value": {
+       "type": "STRING",
+       "string": "custom"
+      }
+     },
+     {
+      "name": "customFormat",
+      "value": {
+       "type": "STRING",
+       "string": "dd/MM/yyyy"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vTableLatamData"
+    }
+   },
+   "exemploArquivo": "DataTable/4.5.1-20220509-073253/changeColumnType.20261105-155105-018.json"
+  },
+  "4.10.0": {
+   "atributos": {
+    "changeOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NAME"
+     ]
+    },
+    "changeType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Number"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "TOTAL",
+      "Total"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "904d8455-01f0-4a47-8e90-59850e9cc1f9",
+    "commandName": "changeColumnType",
+    "packageName": "DataTable",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "Salesforce_export"
+      }
+     },
+     {
+      "name": "changeOptions",
+      "value": {
+       "type": "STRING",
+       "string": "NAME"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "string": "TOTAL"
+      }
+     },
+     {
+      "name": "changeType",
+      "value": {
+       "type": "STRING",
+       "string": "Number"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Salesforce_export"
+    }
+   },
+   "exemploArquivo": "DataTable/4.10.0/changeColumnType.2.json"
+  },
+  "4.12.1": {
+   "atributos": {
+    "changeOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "INDEX"
+     ]
+    },
+    "changeType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Datetime"
+     ]
+    },
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "customFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "formatType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "custom"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "22c2a16c-b9fc-4ede-be18-6aec716225dd",
+    "commandName": "changeColumnType",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTableDigitalData"
+      }
+     },
+     {
+      "name": "changeOptions",
+      "value": {
+       "type": "STRING",
+       "string": "INDEX"
+      }
+     },
+     {
+      "name": "columnIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "9"
+      }
+     },
+     {
+      "name": "changeType",
+      "value": {
+       "type": "STRING",
+       "string": "Datetime"
+      }
+     },
+     {
+      "name": "formatType",
+      "value": {
+       "type": "STRING",
+       "string": "custom"
+      }
+     },
+     {
+      "name": "customFormat",
+      "value": {
+       "type": "STRING",
+       "string": "MM/dd/yyyy"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vTableDigitalData"
+    }
+   },
+   "exemploArquivo": "DataTable/4.12.1/changeColumnType.20261105-155112-544.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "4.0.0-20211011-142205",
+   "para": "4.5.1-20220509-073253",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "customFormat +['dd-MM-yyyy']"
+   ]
+  },
+  {
+   "de": "4.5.1-20220509-073253",
+   "para": "4.10.0",
+   "atributosNovos": [
+    "columnName"
+   ],
+   "atributosAusentes": [
+    "columnIndex",
+    "customFormat",
+    "formatType"
+   ],
+   "valoresNovos": [
+    "changeOptions +['NAME']",
+    "changeType +['Number']"
+   ]
+  },
+  {
+   "de": "4.10.0",
+   "para": "4.12.1",
+   "atributosNovos": [
+    "columnIndex",
+    "customFormat",
+    "formatType"
+   ],
+   "atributosAusentes": [
+    "columnName"
+   ],
+   "valoresNovos": [
+    "changeOptions +['INDEX']",
+    "changeType +['Datetime']"
+   ]
+  }
+ ]
+}

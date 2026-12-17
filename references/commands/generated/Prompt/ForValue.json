@@ -1,0 +1,403 @@
+{
+ "package": "Prompt",
+ "command": "ForValue",
+ "versoes": [
+  "2.2.0-20210405-141524",
+  "2.3.0-20211013-175724",
+  "2.8.0",
+  "2.9.0",
+  "2.11.0"
+ ],
+ "versaoMaisRecente": "2.11.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20210405-141524": {
+   "atributos": {
+    "encryptKeystroke": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "promptMessage": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "windowCaption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "225f7462-4cca-42c1-9dc6-38749239f30a",
+    "commandName": "ForValue",
+    "packageName": "Prompt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowCaption",
+      "value": {
+       "type": "STRING",
+       "string": "Source File path"
+      }
+     },
+     {
+      "name": "promptMessage",
+      "value": {
+       "type": "STRING",
+       "string": "Please provide Source file path"
+      }
+     },
+     {
+      "name": "encryptKeystroke",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ifilepath"
+    }
+   },
+   "exemploArquivo": "Prompt/2.2.0-20210405-141524/ForValue.20261105-155318-455.json"
+  },
+  "2.3.0-20211013-175724": {
+   "atributos": {
+    "encryptKeystroke": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "promptMessage": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "windowCaption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "a3b9ba1d-1e2e-445f-87a1-4c3412e0370b",
+    "commandName": "ForValue",
+    "packageName": "Prompt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowCaption",
+      "value": {
+       "type": "STRING",
+       "string": "PTP-12 Vendor Training"
+      }
+     },
+     {
+      "name": "promptMessage",
+      "value": {
+       "type": "STRING",
+       "string": "Please enter Vendor Folder Path(From Input Folder)"
+      }
+     },
+     {
+      "name": "encryptKeystroke",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vStrVendorFolder"
+    }
+   },
+   "exemploArquivo": "Prompt/2.3.0-20211013-175724/ForValue.20261105-154436-516.json"
+  },
+  "2.8.0": {
+   "atributos": {
+    "encryptKeystroke": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "promptMessage": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "windowCaption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b0ca4027-cb4b-44ad-b088-a34602b07020",
+    "commandName": "ForValue",
+    "packageName": "Prompt",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "windowCaption",
+      "value": {
+       "type": "STRING",
+       "string": "Extracted Date"
+      }
+     },
+     {
+      "name": "promptMessage",
+      "value": {
+       "type": "STRING",
+       "string": "Extracted Date"
+      }
+     },
+     {
+      "name": "encryptKeystroke",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExtractedDate"
+    }
+   },
+   "exemploArquivo": "Prompt/2.8.0/ForValue.20261105-145932-183.json"
+  },
+  "2.9.0": {
+   "atributos": {
+    "encryptKeystroke": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "promptMessage": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "windowCaption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Doc"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 11,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "f890d40e-6e05-4c7d-b467-7184f9a664ce",
+    "commandName": "ForValue",
+    "packageName": "Prompt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowCaption",
+      "value": {
+       "type": "STRING",
+       "string": "ENTER Bank detalis"
+      }
+     },
+     {
+      "name": "promptMessage",
+      "value": {
+       "type": "STRING",
+       "expression": "$DocNumber$ - Provide IBAN"
+      }
+     },
+     {
+      "name": "encryptKeystroke",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ListItem"
+    }
+   },
+   "exemploArquivo": "Prompt/2.9.0/ForValue.20261105-154514-068.json"
+  },
+  "2.11.0": {
+   "atributos": {
+    "encryptKeystroke": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "promptMessage": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "windowCaption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Test"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 16,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "0b00932f-31ed-426c-8457-e38f6ae19067",
+    "commandName": "ForValue",
+    "packageName": "Prompt",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "windowCaption",
+      "value": {
+       "type": "STRING",
+       "string": "Enter The Value"
+      }
+     },
+     {
+      "name": "promptMessage",
+      "value": {
+       "type": "STRING",
+       "string": "Please Enter "
+      }
+     },
+     {
+      "name": "encryptKeystroke",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SampleString"
+    }
+   },
+   "exemploArquivo": "Prompt/2.11.0/ForValue.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.8.0",
+   "para": "2.9.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "windowCaption +['Doc']"
+   ]
+  },
+  {
+   "de": "2.9.0",
+   "para": "2.11.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "windowCaption +['Test']"
+   ]
+  }
+ ]
+}

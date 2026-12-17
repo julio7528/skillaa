@@ -1,0 +1,140 @@
+{
+ "package": "Google Sheets v1",
+ "command": "Open",
+ "versoes": [
+  "2.18.1"
+ ],
+ "versaoMaisRecente": "2.18.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.18.1": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "id": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isSpecificWorksheet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYID"
+     ]
+    },
+    "userEmailAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "worksheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HG_WoW_Changes"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 7,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "cfb866c5-d14a-41a1-a074-25078a35bc87",
+    "commandName": "Open",
+    "packageName": "Google Sheets v1",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "userEmailAddress",
+      "value": {
+       "type": "STRING",
+       "string": "svc.rpagapps@paramount.com"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYID"
+      }
+     },
+     {
+      "name": "id",
+      "value": {
+       "type": "STRING",
+       "string": "1botXn5qZeYfTEChsjSkoynfZ7oPFnxGWx-GZeyGQpAU"
+      }
+     },
+     {
+      "name": "isSpecificWorksheet",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Google Sheets v1/2.18.1/Open.20261105-154215-083.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

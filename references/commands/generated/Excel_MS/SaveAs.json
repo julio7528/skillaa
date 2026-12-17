@@ -1,0 +1,291 @@
+{
+ "package": "Excel_MS",
+ "command": "SaveAs",
+ "versoes": [
+  "6.19.1",
+  "6.20.0",
+  "6.21.7",
+  "6.23.0"
+ ],
+ "versaoMaisRecente": "6.23.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "6.19.1": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "6f19b6ff-65a3-49c5-868c-02297a4b6cf1",
+    "commandName": "SaveAs",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$MasterFile_Updated_FullPath$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "MaintenanceWeeklyFinancial"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.19.1/SaveAs.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 11,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "dbb319c8-797c-4442-b5a3-d07057d8447c",
+    "commandName": "SaveAs",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file:///C:/Users/morenoa0304/OneDrive%20-%20Paramount/Master%20Control%20-%20Whats-On-6Week-Schedule/2025/CBSL%20Transmissions%20Report%20$SystemVariablesPackage:CurrentYear$-$SystemVariablesPackage:CurrentMonth$-$SystemVariablesPackage:CurrentDay$.xlsm"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "PromoReportMaster"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.20.0/SaveAs.json"
+  },
+  "6.21.7": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 7,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "ea2c91bc-c223-4d19-8be3-5a330eecf65a",
+    "commandName": "SaveAs",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$sProcessedFolder$/$sUploadTemplateName$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "F4"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.21.7/SaveAs.20261105-154656-074.json"
+  },
+  "6.23.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "5db6716c-bf0a-4001-94e6-1c1f6bad5baa",
+    "commandName": "SaveAs",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///C:/Users/morenoa0304/OneDrive%20-%20Paramount/Documents/2025-06-09_TerminationReport_WOUpdated.xlsx"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "WONameLookup"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.0/SaveAs.20261105-145746-356.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,132 @@
+{
+ "package": "Email",
+ "command": "saveAllAtatchments",
+ "versoes": [
+  "3.33.5"
+ ],
+ "versaoMaisRecente": "3.33.5",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.33.5": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "enableStatusNoUpdate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Inbox"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "72885dd5-a40c-41f5-845f-49ffba7eae4c",
+    "commandName": "saveAllAtatchments",
+    "packageName": "Email",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "readStatus",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     },
+     {
+      "name": "enableStatusNoUpdate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "folder",
+      "value": {
+       "type": "STRING",
+       "string": "Inbox"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$LocalFolder$\\Input"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.33.5/saveAllAtatchments.20261105-154617-710.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,322 @@
+{
+ "package": "XML",
+ "command": "getSingleNode",
+ "versoes": [
+  "2.1.0-20201014-043121",
+  "2.2.0-20210118-185847",
+  "2.3.0-20210227-030102",
+  "3.13.0"
+ ],
+ "versaoMaisRecente": "3.13.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0-20201014-043121": {
+   "atributos": {
+    "attributeName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ConfigRead"
+     ]
+    },
+    "xPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 41,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "84d76294-6a39-436f-aaef-9bc1644faa1f",
+    "commandName": "getSingleNode",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "ConfigRead"
+      }
+     },
+     {
+      "name": "xPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vEnvironment$/Folder/InputFolder"
+      }
+     },
+     {
+      "name": "attributeName",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vInputFolder"
+    }
+   },
+   "exemploArquivo": "XML/2.1.0-20201014-043121/getSingleNode.json"
+  },
+  "2.2.0-20210118-185847": {
+   "atributos": {
+    "attributeName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ConfigRead"
+     ]
+    },
+    "xPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 232,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "2d02db43-43da-4fe0-a907-6019690e33fc",
+    "commandName": "getSingleNode",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "ConfigRead"
+      }
+     },
+     {
+      "name": "xPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vEnvironment$/Folder/InputFolder"
+      }
+     },
+     {
+      "name": "attributeName",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vInputFolder"
+    }
+   },
+   "exemploArquivo": "XML/2.2.0-20210118-185847/getSingleNode.json"
+  },
+  "2.3.0-20210227-030102": {
+   "atributos": {
+    "attributeName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "xPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 16,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "7bb19bd3-a3de-44b8-a7af-cb8559fb342f",
+    "commandName": "getSingleNode",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Extracting the PDF Output"
+      }
+     },
+     {
+      "name": "xPath",
+      "value": {
+       "type": "STRING",
+       "string": "/form:Documents/_Invoice:_Invoice/_Street1"
+      }
+     },
+     {
+      "name": "attributeName",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "OStreet"
+    }
+   },
+   "exemploArquivo": "XML/2.3.0-20210227-030102/getSingleNode.20261105-154121-030.json"
+  },
+  "3.13.0": {
+   "atributos": {
+    "attributeName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ConfigRead"
+     ]
+    },
+    "xPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 59,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "bc2f7d7a-f264-4f83-a4e6-609233acac50",
+    "commandName": "getSingleNode",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "ConfigRead"
+      }
+     },
+     {
+      "name": "xPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vEnvironment$/ProcessName"
+      }
+     },
+     {
+      "name": "attributeName",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vProcessName"
+    }
+   },
+   "exemploArquivo": "XML/3.13.0/getSingleNode.20261105-154546-273.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.3.0-20210227-030102",
+   "para": "3.13.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['ConfigRead']"
+   ]
+  }
+ ]
+}

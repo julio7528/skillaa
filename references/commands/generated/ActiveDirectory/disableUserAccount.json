@@ -1,0 +1,85 @@
+{
+ "package": "ActiveDirectory",
+ "command": "disableUserAccount",
+ "versoes": [
+  "3.9.0"
+ ],
+ "versaoMaisRecente": "3.9.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.9.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "mtvn"
+     ]
+    },
+    "userName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "userNameOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BY_USER_NAME"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "47cd2c8e-1358-4fef-9500-db308c062ca9",
+    "commandName": "disableUserAccount",
+    "packageName": "ActiveDirectory",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "userNameOption",
+      "value": {
+       "type": "STRING",
+       "string": "BY_USER_NAME"
+      }
+     },
+     {
+      "name": "userName",
+      "value": {
+       "type": "STRING",
+       "expression": "$SampleString$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ActiveDirectory/3.9.0/disableUserAccount.2.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

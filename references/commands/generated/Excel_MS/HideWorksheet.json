@@ -1,0 +1,115 @@
+{
+ "package": "Excel_MS",
+ "command": "HideWorksheet",
+ "versoes": [
+  "6.20.0",
+  "6.23.7"
+ ],
+ "versaoMaisRecente": "6.23.7",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "6.20.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "workSheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 11,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "34a99dd0-8402-43f6-9115-949a5d157d74",
+    "commandName": "HideWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "workSheetName",
+      "value": {
+       "type": "STRING",
+       "expression": "$WorkSheetNames$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ExcelAdvancedSession$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.20.0/HideWorksheet.20261105-154108-451.json"
+  },
+  "6.23.7": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "workSheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "e6645211-86cc-4e20-b93e-3b007ac9e24d",
+    "commandName": "HideWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "workSheetName",
+      "value": {
+       "type": "STRING",
+       "expression": "$WorkSheetName$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ExcelAdvancedSession$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.7/HideWorksheet.20261105-154110-230.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,151 @@
+{
+ "package": "List",
+ "command": "assignToDataTable",
+ "versoes": [
+  "2.15.0",
+  "2.16.2"
+ ],
+ "versaoMaisRecente": "2.16.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.15.0": {
+   "atributos": {
+    "positionSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "firstPosition"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "toTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "bad931dd-5ad7-4a28-8fdc-316611b362d0",
+    "commandName": "assignToDataTable",
+    "packageName": "List",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "LstTitles"
+      }
+     },
+     {
+      "name": "toTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "outTableTitles"
+      }
+     },
+     {
+      "name": "positionSelected",
+      "value": {
+       "type": "STRING",
+       "string": "firstPosition"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "List/2.15.0/assignToDataTable.json"
+  },
+  "2.16.2": {
+   "atributos": {
+    "positionSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "firstPosition"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "toTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "4ca76cc1-34f4-45b2-80a0-598f7b2e131a",
+    "commandName": "assignToDataTable",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "listOfCollectorEmailAddresses"
+      }
+     },
+     {
+      "name": "toTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "dtCollectorEmailAddresses"
+      }
+     },
+     {
+      "name": "positionSelected",
+      "value": {
+       "type": "STRING",
+       "string": "firstPosition"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "List/2.16.2/assignToDataTable.20261105-155114-038.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

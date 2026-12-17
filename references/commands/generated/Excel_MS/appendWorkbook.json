@@ -1,0 +1,221 @@
+{
+ "package": "Excel_MS",
+ "command": "appendWorkbook",
+ "versoes": [
+  "6.14.0-20221221-171419",
+  "6.19.1",
+  "6.20.0"
+ ],
+ "versaoMaisRecente": "6.20.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "6.14.0-20221221-171419": {
+   "atributos": {
+    "fromWorkBookPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isSecure": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "ce62a82c-b28e-4794-a7bb-cbb03c64ab49",
+    "commandName": "appendWorkbook",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "fromWorkBookPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$Report_Full_Path$"
+      }
+     },
+     {
+      "name": "isSecure",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "OutputReport"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.14.0-20221221-171419/appendWorkbook.20261105-145910-649.json"
+  },
+  "6.19.1": {
+   "atributos": {
+    "fromWorkBookPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isSecure": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "9baab5f6-c094-432f-b630-c6ba958d054d",
+    "commandName": "appendWorkbook",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "fromWorkBookPath",
+      "value": {
+       "type": "STRING",
+       "string": "C:\\Graphite-DailyOpenTasks\\Configuration\\GraphiteDailyMetrics-Config.xlsx"
+      }
+     },
+     {
+      "name": "isSecure",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.19.1/appendWorkbook.20261105-145821-270.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "fromWorkBookPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isSecure": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "dc6357ed-206a-443f-8949-715afb338916",
+    "commandName": "appendWorkbook",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "fromWorkBookPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$Report_Full_Path$"
+      }
+     },
+     {
+      "name": "isSecure",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "OutputReport"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.20.0/appendWorkbook.20261105-154357-172.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

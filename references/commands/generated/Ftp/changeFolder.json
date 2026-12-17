@@ -1,0 +1,230 @@
+{
+ "package": "Ftp",
+ "command": "changeFolder",
+ "versoes": [
+  "2.13.0",
+  "2.14.0",
+  "2.15.1"
+ ],
+ "versaoMaisRecente": "2.15.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.13.0": {
+   "atributos": {
+    "navigateTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "specific"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "specificFolder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "3c113433-8fd3-429a-89d8-c65deeddeadb",
+    "commandName": "changeFolder",
+    "packageName": "Ftp",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "FtpSession"
+       }
+      }
+     },
+     {
+      "name": "navigateTo",
+      "value": {
+       "type": "STRING",
+       "string": "specific"
+      }
+     },
+     {
+      "name": "specificFolder",
+      "value": {
+       "type": "STRING",
+       "string": "test/toRandstad"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Ftp/2.13.0/changeFolder.20261105-150054-565.json"
+  },
+  "2.14.0": {
+   "atributos": {
+    "navigateTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "specific"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "specificFolder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "07f3aeec-876f-4982-a9dc-f67103a36352",
+    "commandName": "changeFolder",
+    "packageName": "Ftp",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "FtpSession"
+       }
+      }
+     },
+     {
+      "name": "navigateTo",
+      "value": {
+       "type": "STRING",
+       "string": "specific"
+      }
+     },
+     {
+      "name": "specificFolder",
+      "value": {
+       "type": "STRING",
+       "string": "/vouchers/larrymiller"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Ftp/2.14.0/changeFolder.json"
+  },
+  "2.15.1": {
+   "atributos": {
+    "navigateTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "specific"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "specificFolder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 9,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "ba0c6db2-0ca8-415c-82b4-dda23819572f",
+    "commandName": "changeFolder",
+    "packageName": "Ftp",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "ViacomFtpSession"
+       }
+      }
+     },
+     {
+      "name": "navigateTo",
+      "value": {
+       "type": "STRING",
+       "string": "specific"
+      }
+     },
+     {
+      "name": "specificFolder",
+      "value": {
+       "type": "STRING",
+       "expression": "/HOME/$tblTableRow[1]$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Ftp/2.15.1/changeFolder.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

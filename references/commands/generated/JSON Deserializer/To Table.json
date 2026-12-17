@@ -1,0 +1,81 @@
+{
+ "package": "JSON Deserializer",
+ "command": "To Table",
+ "versoes": [
+  "1.0.0-20201204-091535"
+ ],
+ "versaoMaisRecente": "1.0.0-20201204-091535",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.0-20201204-091535": {
+   "atributos": {
+    "inputJsonType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "jsonfile",
+      "jsonstring"
+     ]
+    },
+    "jsonFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "jsonString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 124,
+   "botsDistintos": 50,
+   "exemplo": {
+    "uid": "aef509c9-3ddb-468e-a3b6-1026f46c49cb",
+    "commandName": "To Table",
+    "packageName": "JSON Deserializer",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "inputJsonType",
+      "value": {
+       "type": "STRING",
+       "string": "jsonstring"
+      }
+     },
+     {
+      "name": "jsonString",
+      "value": {
+       "type": "STRING",
+       "expression": "$dSFResponse{Body}$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "tblRecordData"
+    }
+   },
+   "exemploArquivo": "JSON Deserializer/1.0.0-20201204-091535/To Table.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,7537 @@
+{
+ "package": "Loop",
+ "command": "loop.commands.start",
+ "versoes": [
+  "2.1.0-20200831-031540",
+  "2.1.0-20201014-042808",
+  "2.1.0-20201126-165429",
+  "2.1.0-20210118-185321",
+  "2.2.0-20210227-025721",
+  "3.0.0-20210504-152940",
+  "3.0.0-20210722-144335",
+  "3.1.0-20211011-141812",
+  "3.4.0-20220127-062837",
+  "3.5.0-20220416-233919",
+  "3.6.0-20220928-191723",
+  "3.7.4-20230214-021503",
+  "3.7.5-20230316-155504",
+  "3.8.1-20231117-175130",
+  "3.9.2-20241212-064706",
+  "3.10.0-20251030-061555"
+ ],
+ "versaoMaisRecente": "3.10.0-20251030-061555",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0-20200831-031540": {
+   "atributos": {
+    "iterator": {
+     "tipos": [
+      "ITERATOR"
+     ],
+     "payload": [
+      "iteratorName",
+      "packageName",
+      "returnTo:VARIABLE"
+     ],
+     "aninhado": [
+      "iteratorName=CsvTxt:iterators.csvtxt",
+      "iteratorName=Database:iterators.resultset",
+      "iteratorName=Excel_MS:loop.iterators.excel"
+     ]
+    },
+    "iterator.loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "iterator.readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "iterator.readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "iterator.session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Bonus",
+      "Default",
+      "DefaultDB"
+     ]
+    },
+    "loopType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ITERATOR"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 7,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "2213bff7-99ee-4bde-97db-0e9256b21d31",
+    "commandName": "loop.commands.start",
+    "packageName": "Loop",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "64a0435a-45b7-44f0-b091-07c073ba487e",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "string": ""
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "l_division_str"
+      }
+     },
+     {
+      "uid": "c03da3bc-02ba-46f5-af14-1a1204f9ab7f",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "string": ""
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "l_department_str"
+      }
+     },
+     {
+      "uid": "f0de1f36-a37e-41f1-80ab-a18281756bc8",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "string": ""
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "l_location_code_str"
+      }
+     },
+     {
+      "uid": "1a80c74e-16a7-41d0-9a91-71e29bd5cfbd",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "string": ""
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "l_sup_str"
+      }
+     },
+     {
+      "uid": "96c224e0-3b22-431a-9f76-dd1d69092831",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "string": ""
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "l_JOB_TITLE_str"
+      }
+     },
+     {
+      "uid": "f2cac9c9-ad95-4601-b5fa-230b448d8109",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "string": ""
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "l_JOB_FUNCTION_str"
+      }
+     },
+     {
+      "uid": "7bb92929-f665-4a85-8601-231f7ee69be8",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "string": ""
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "l_EXECUTIVE1_str"
+      }
+     },
+     {
+      "uid": "1abb9f39-0c25-4f8a-93ec-0050a30671ee",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "string": ""
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "l_EXECUTIVE2_str"
+      }
+     }
+    ],
+    "attributes": [
+     {
+      "name": "loopType",
+      "value": {
+       "type": "STRING",
+       "string": "ITERATOR"
+      }
+     },
+     {
+      "name": "iterator",
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "l_emp_record"
+      },
+      "attributes": [
+       {
+        "name": "session",
+        "value": {
+         "type": "STRING",
+         "string": "Default"
+        }
+       },
+       {
+        "name": "loopSelection",
+        "value": {
+         "type": "STRING",
+         "string": "ALL_ROWS"
+        }
+       },
+       {
+        "name": "readOption",
+        "value": {
+         "type": "STRING",
+         "string": "READ_CELL_TEXT"
+        }
+       },
+       {
+        "name": "readOption_readCellText_Help",
+        "value": {
+         "type": "STRING"
+        }
+       }
+      ],
+      "value": {
+       "type": "ITERATOR",
+       "iteratorName": "loop.iterators.excel",
+       "packageName": "Excel_MS"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Loop/2.1.0-20200831-031540/loop.commands.start.2.json"
+  },
+  "2.1.0-20201014-042808": {
+   "atributos": {
+    "checkConditionAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Number:numberVariable",
+      "conditionalName=String:stringVariable",
+      "conditionalName=Window:windowNotExists"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "NEQ"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "number",
+      "string"
+     ],
+     "valoresObservados": [
+      "NotExtracted"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "condition.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator": {
+     "tipos": [
+      "ITERATOR"
+     ],
+     "payload": [
+      "iteratorName",
+      "packageName",
+      "returnTo:VARIABLE"
+     ],
+     "aninhado": [
+      "iteratorName=Email:loop.iterators.email",
+      "iteratorName=Excel_MS:loop.iterators.excel",
+      "iteratorName=File:loop.iterators.files",
+      "iteratorName=List:list.iterators.list",
+      "iteratorName=Loop:loop.iterators.times"
+     ]
+    },
+    "iterator.folder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Inbox"
+     ]
+    },
+    "iterator.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator.forOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "all"
+     ]
+    },
+    "iterator.from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.list": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "iterator.messageFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PLAINTEXT"
+     ]
+    },
+    "iterator.readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "iterator.readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "iterator.readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UNREAD"
+     ]
+    },
+    "iterator.session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "iterator.sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    },
+    "iterator.subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.times": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "loopType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ITERATOR",
+      "WHILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 12,
+   "ocorrencias": 53,
+   "botsDistintos": 23,
+   "exemplo": {
+    "uid": "84955ce3-3899-4fe6-ab6c-aadea35c9b70",
+    "commandName": "loop.commands.start",
+    "packageName": "Loop",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "facb5f8c-c9b0-4d27-acf8-b4ced8c3687e",
+      "commandName": "GetSingleColumnName",
+      "packageName": "Excel_MS",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "session",
+        "value": {
+         "type": "SESSION",
+         "sessionName": {
+          "type": "STRING",
+          "expression": "$m-excel-sessions-dict{Read}$"
+         }
+        }
+       },
+       {
+        "name": "activeCell",
+        "value": {
+         "type": "STRING",
+         "string": "true"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "m-excel-column-name"
+      }
+     },
+     {
+      "uid": "471bbbde-aaa1-4dc7-9558-21059eb19a6b",
+      "commandName": "GetSingleRowNumber",
+      "packageName": "Excel_MS",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "session",
+        "value": {
+         "type": "SESSION",
+         "sessionName": {
+          "type": "STRING",
+          "expression": "$m-excel-sessions-dict{Read}$"
+         }
+        }
+       },
+       {
+        "name": "activeCell",
+        "value": {
+         "type": "STRING",
+         "string": "true"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "m-excel-row-number"
+      }
+     },
+     {
+      "uid": "b6bd4389-dc73-4aec-9524-900a4537cff3",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "expression": "$Loop-Counter-1.LegacyAutomation:getIncrementedNumber.Number:toString$"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "Loop-Counter-1"
+      }
+     },
+     {
+      "uid": "8ea5aabe-7dfb-4ecd-803e-0248bce47b18",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "expression": "$m-excel-column-name$$m-excel-row-number$"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "vHeaderColEnd"
+      }
+     },
+     {
+      "uid": "19714d9a-b56b-4397-9962-da678ae7e750",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "expression": "$vHeaderColEnd.LegacyAutomation:parseVariableOperation$"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "vHeaderColEnd"
+      }
+     },
+     {
+      "uid": "4f03ee04-dae4-4eec-bf5c-c1ae673ba80f",
+      "commandName": "GoToCell",
+      "packageName": "Excel_MS",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "session",
+        "value": {
+         "type": "SESSION",
+         "expression": "$m-excel-sessions-dict{Read}$"
+        }
+       },
+       {
+        "name": "cellOption",
+        "value": {
+         "type": "STRING",
+         "string": "ActiveCell"
+        }
+       },
+       {
+        "name": "selection",
+        "value": {
+         "type": "STRING",
+         "string": "OneCellRight"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "312519e6-b72c-4b6e-b372-df4fd8e2d36a",
+      "commandName": "GetSingleCell",
+      "packageName": "Excel_MS",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "session",
+        "value": {
+         "type": "SESSION",
+         "expression": "$m-excel-sessions-dict{Read}$"
+        }
+       },
+       {
+        "name": "activeCell",
+        "value": {
+         "type": "STRING",
+         "string": "true"
+        }
+       },
+       {
+        "name": "readOption",
+        "value": {
+         "type": "STRING",
+         "string": "READ_CELL_VALUE"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "vNullCheckColumn"
+      }
+     },
+     {
+      "uid": "11fe0e80-e721-4263-a7f4-0b4dfeb80eb7",
+      "commandName": "if",
+      "packageName": "If",
+      "disabled": false,
+      "children": [
+       {
+        "uid": "d03d75e6-3e79-4035-b242-4ca3604eec38",
+        "commandName": "loop.commands.break",
+        "packageName": "Loop",
+        "disabled": false
+       }
+      ],
+      "branches": [],
+      "attributes": [
+       {
+        "name": "condition",
+        "attributes": [
+         {
+          "name": "variable",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "operator",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "value",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "matchCase",
+          "value": {
+           "type": "...",
+           "boolean": "..."
+          }
+         },
+         {
+          "name": "isIgnoreCarriage",
+          "value": {
+           "type": "...",
+           "boolean": "..."
+          }
+         }
+        ],
+        "value": {
+         "type": "CONDITIONAL",
+         "conditionalName": "stringVariable",
+         "packageName": "String"
+        }
+       }
+      ]
+     }
+    ],
+    "attributes": [
+     {
+      "name": "loopType",
+      "value": {
+       "type": "STRING",
+       "string": "WHILE"
+      }
+     },
+     {
+      "name": "condition",
+      "attributes": [
+       {
+        "name": "variable",
+        "value": {
+         "type": "NUMBER",
+         "number": "1"
+        }
+       },
+       {
+        "name": "operator",
+        "value": {
+         "type": "STRING",
+         "string": "EQ"
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "NUMBER",
+         "number": "1"
+        }
+       }
+      ],
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "numberVariable",
+       "packageName": "Number"
+      }
+     },
+     {
+      "name": "checkConditionAtEnd",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Loop/2.1.0-20201014-042808/loop.commands.start.7.json"
+  },
+  "2.1.0-20201126-165429": {
+   "atributos": {
+    "checkConditionAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=String:stringVariable",
+      "conditionalName=Window:windowExists"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator": {
+     "tipos": [
+      "ITERATOR"
+     ],
+     "payload": [
+      "iteratorName",
+      "packageName",
+      "returnTo:VARIABLE"
+     ],
+     "aninhado": [
+      "iteratorName=DataTable:iteratorTableRow",
+      "iteratorName=Database:iterators.resultset",
+      "iteratorName=Dictionary:dictionary.iterators.keys",
+      "iteratorName=Dictionary:dictionary.iterators.values",
+      "iteratorName=Email:loop.iterators.email",
+      "iteratorName=Excel:loop.iterators.excel",
+      "iteratorName=Excel_MS:loop.iterators.excel",
+      "iteratorName=File:loop.iterators.files",
+      "iteratorName=List:list.iterators.list",
+      "iteratorName=Loop:loop.iterators.times"
+     ]
+    },
+    "iterator.folder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator.forOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "all"
+     ]
+    },
+    "iterator.from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.list": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "iterator.messageFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PLAINTEXT"
+     ]
+    },
+    "iterator.readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "iterator.readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "iterator.readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UNREAD"
+     ]
+    },
+    "iterator.session": {
+     "tipos": [
+      "SESSION",
+      "STRING"
+     ],
+     "payload": [
+      "sessionName",
+      "string"
+     ],
+     "valoresObservados": [
+      "DB_Read"
+     ]
+    },
+    "iterator.sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession-Address"
+     ]
+    },
+    "iterator.sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.times": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "loopType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ITERATOR",
+      "WHILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 12,
+   "ocorrencias": 134,
+   "botsDistintos": 58,
+   "exemplo": {
+    "uid": "260fed1d-484c-4906-9108-4bb6b7215f7b",
+    "commandName": "loop.commands.start",
+    "packageName": "Loop",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "232c1be4-421f-40a1-bf4a-debaf1584884",
+      "commandName": "assignToNumber",
+      "packageName": "Number",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "input",
+        "value": {
+         "type": "NUMBER",
+         "expression": "$vLoopCounter$+1"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "vLoopCounter"
+      }
+     },
+     {
+      "uid": "00869503-d4bb-400c-b2b5-eb7f01258b8e",
+      "commandName": "delay",
+      "packageName": "Delay",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "delayType",
+        "value": {
+         "type": "STRING",
+         "string": "REGULAR"
+        }
+       },
+       {
+        "name": "delayTime",
+        "value": {
+         "type": "NUMBER",
+         "expression": "$vMediumDelay$"
+        }
+       },
+       {
+        "name": "timeUnit",
+        "value": {
+         "type": "STRING",
+         "string": "SECONDS"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "7af51889-7529-46b5-ad84-8d3beb7ff14c",
+      "commandName": "if",
+      "packageName": "If",
+      "disabled": false,
+      "children": [
+       {
+        "uid": "991869ec-ec0f-4a60-82a4-29f28d101822",
+        "commandName": "runTask",
+        "packageName": "TaskBot",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "taskbot",
+          "value": {
+           "type": "...",
+           "taskbotInput": "...",
+           "taskbotFile": "..."
+          }
+         },
+         {
+          "name": "repeatOption",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "delayNextRepetition",
+          "value": {
+           "type": "...",
+           "boolean": "..."
+          }
+         },
+         {
+          "name": "continueOnError",
+          "value": {
+           "type": "...",
+           "boolean": "..."
+          }
+         }
+        ]
+       },
+       {
+        "uid": "10fd26bb-789b-4c51-981c-183981471668",
+        "commandName": "assign",
+        "packageName": "String",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "sourceString",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         }
+        ],
+        "returnTo": {
+         "type": "VARIABLE",
+         "variableName": "vLogDescription"
+        }
+       },
+       {
+        "uid": "e3a45d21-9b0d-4ee9-9de8-746327369867",
+        "commandName": "loop.commands.break",
+        "packageName": "Loop",
+        "disabled": false
+       }
+      ],
+      "branches": [],
+      "attributes": [
+       {
+        "name": "condition",
+        "attributes": [
+         {
+          "name": "window",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "waitTimeout",
+          "value": {
+           "type": "...",
+           "number": "..."
+          }
+         }
+        ],
+        "value": {
+         "type": "CONDITIONAL",
+         "conditionalName": "windowExists",
+         "packageName": "Window"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "7caae87b-7dd4-4e4a-9bdf-9f0a5475f2c0",
+      "commandName": "delay",
+      "packageName": "Delay",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "delayType",
+        "value": {
+         "type": "STRING",
+         "string": "REGULAR"
+        }
+       },
+       {
+        "name": "delayTime",
+        "value": {
+         "type": "NUMBER",
+         "expression": "$vMediumDelay$"
+        }
+       },
+       {
+        "name": "timeUnit",
+        "value": {
+         "type": "STRING",
+         "string": "SECONDS"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "f7ec068d-cfa7-4113-9963-83890c7ecf95",
+      "commandName": "if",
+      "packageName": "If",
+      "disabled": false,
+      "children": [
+       {
+        "uid": "3436fcf6-d7e1-4fc1-bc92-6b1922f1008f",
+        "commandName": "throw",
+        "packageName": "ErrorHandler",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "message",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "exceptionType",
+          "value": {
+           "type": "...",
+           "exceptionName": "...",
+           "packageName": "..."
+          }
+         }
+        ]
+       }
+      ],
+      "branches": [],
+      "attributes": [
+       {
+        "name": "condition",
+        "attributes": [
+         {
+          "name": "variable",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "operator",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "value",
+          "value": {
+           "type": "...",
+           "number": "..."
+          }
+         }
+        ],
+        "value": {
+         "type": "CONDITIONAL",
+         "conditionalName": "numberVariable",
+         "packageName": "Number"
+        }
+       }
+      ]
+     }
+    ],
+    "attributes": [
+     {
+      "name": "loopType",
+      "value": {
+       "type": "STRING",
+       "string": "WHILE"
+      }
+     },
+     {
+      "name": "condition",
+      "attributes": [
+       {
+        "name": "variable",
+        "value": {
+         "type": "STRING",
+         "expression": "$vNull$"
+        }
+       },
+       {
+        "name": "operator",
+        "value": {
+         "type": "STRING",
+         "string": "EQ"
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "STRING",
+         "string": ""
+        }
+       },
+       {
+        "name": "matchCase",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       },
+       {
+        "name": "isIgnoreCarriage",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       }
+      ],
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "stringVariable",
+       "packageName": "String"
+      }
+     },
+     {
+      "name": "checkConditionAtEnd",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Loop/2.1.0-20201126-165429/loop.commands.start.20261105-155201-717.json"
+  },
+  "2.1.0-20210118-185321": {
+   "atributos": {
+    "checkConditionAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Boolean:booleanVariable",
+      "conditionalName=Datetime:dateVariable",
+      "conditionalName=String:stringVariable",
+      "conditionalName=Window:windowExists",
+      "conditionalName=Window:windowNotExists"
+     ]
+    },
+    "condition.destDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "condition.destDateTime": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.destFixedDate": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "NEQ"
+     ]
+    },
+    "condition.sourceDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "condition.sourceDateTime": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "packageName",
+      "variableName"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "BOOLEAN",
+      "STRING"
+     ],
+     "payload": [
+      "boolean",
+      "expression",
+      "string"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "BOOLEAN",
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator": {
+     "tipos": [
+      "ITERATOR"
+     ],
+     "payload": [
+      "iteratorName",
+      "packageName",
+      "returnTo:VARIABLE"
+     ],
+     "aninhado": [
+      "iteratorName=CsvTxt:iterators.csvtxt",
+      "iteratorName=DataTable:iteratorTableRow",
+      "iteratorName=Dictionary:dictionary.iterators.keys",
+      "iteratorName=Email:loop.iterators.email",
+      "iteratorName=File:loop.iterators.files",
+      "iteratorName=Folder:loop.iterators.folder",
+      "iteratorName=List:list.iterators.list",
+      "iteratorName=Loop:loop.iterators.times"
+     ]
+    },
+    "iterator.folder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Inbox"
+     ]
+    },
+    "iterator.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "iterator.forOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "all"
+     ]
+    },
+    "iterator.from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.list": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.messageFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML",
+      "PLAINTEXT"
+     ]
+    },
+    "iterator.readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UNREAD"
+     ]
+    },
+    "iterator.session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator.sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession",
+      "ReadEmail"
+     ]
+    },
+    "iterator.since": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.times": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "loopType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ITERATOR",
+      "WHILE"
+     ]
+    },
+    "operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AND"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 27,
+   "ocorrencias": 196,
+   "botsDistintos": 91,
+   "exemplo": {
+    "uid": "1d86fa95-b73e-4861-a10a-6fd1b1a0833b",
+    "commandName": "loop.commands.start",
+    "packageName": "Loop",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "8603b7af-8408-4837-87e9-280d1ee99c11",
+      "commandName": "messageBox",
+      "packageName": "MessageBox",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "title",
+        "value": {
+         "type": "STRING",
+         "string": "Automation Anywhere Enterprise Client"
+        }
+       },
+       {
+        "name": "content",
+        "value": {
+         "type": "STRING",
+         "expression": "$l_split_file_names{name}$"
+        }
+       },
+       {
+        "name": "scrollLines",
+        "value": {
+         "type": "NUMBER",
+         "number": "30"
+        }
+       },
+       {
+        "name": "closeMsgBox",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": true
+        }
+       },
+       {
+        "name": "timeOut",
+        "value": {
+         "type": "NUMBER",
+         "number": "3"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "0e8ce3a8-1d87-4346-825c-7c2ae03f8b28",
+      "commandName": "IQBotUpload",
+      "packageName": "IQ Bot",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "SelectLearningInstance",
+        "value": {
+         "type": "STRING",
+         "string": "FromServer"
+        }
+       },
+       {
+        "name": "learningInstanceFromGateWay",
+        "value": {
+         "type": "STRING",
+         "string": "77bbbac7-2873-4372-8a8c-01c6a83eea12",
+         "label": "Residuals 500 Report"
+        }
+       },
+       {
+        "name": "filePath",
+        "value": {
+         "type": "FILE",
+         "expression": "file:///C:/Email/Split%20File/$l_split_file_names{name}$.pdf"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "l_reaponse"
+      }
+     },
+     {
+      "uid": "173213ca-724f-43cc-9755-d7b356eff5c8",
+      "commandName": "messageBox",
+      "packageName": "MessageBox",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "title",
+        "value": {
+         "type": "STRING",
+         "string": "Automation Anywhere Enterprise Client"
+        }
+       },
+       {
+        "name": "content",
+        "value": {
+         "type": "STRING",
+         "expression": "$l_reaponse$"
+        }
+       },
+       {
+        "name": "scrollLines",
+        "value": {
+         "type": "NUMBER",
+         "number": "30"
+        }
+       },
+       {
+        "name": "closeMsgBox",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": true
+        }
+       },
+       {
+        "name": "timeOut",
+        "value": {
+         "type": "NUMBER",
+         "number": "3"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "942650c4-f5a6-441d-ad97-81f1cce05817",
+      "commandName": "delay",
+      "packageName": "Delay",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "delayType",
+        "value": {
+         "type": "STRING",
+         "string": "REGULAR"
+        }
+       },
+       {
+        "name": "delayTime",
+        "value": {
+         "type": "NUMBER",
+         "number": "5"
+        }
+       },
+       {
+        "name": "timeUnit",
+        "value": {
+         "type": "STRING",
+         "string": "SECONDS"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "dda7c0ad-4249-468a-be8f-b4c0310f252a",
+      "commandName": "IQBotDownload",
+      "packageName": "IQ Bot",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "SelectLearningInstance",
+        "value": {
+         "type": "STRING",
+         "string": "FromServer"
+        }
+       },
+       {
+        "name": "learningInstanceFromGateWay",
+        "value": {
+         "type": "STRING",
+         "string": "77bbbac7-2873-4372-8a8c-01c6a83eea12",
+         "label": "Residuals 500 Report"
+        }
+       },
+       {
+        "name": "docType",
+        "value": {
+         "type": "STRING",
+         "string": "SUCCESS"
+        }
+       },
+       {
+        "name": "outDir",
+        "value": {
+         "type": "STRING",
+         "string": "C:\\Email\\Response"
+        }
+       },
+       {
+        "name": "deleteAfterDownload",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": true
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "l_dwn_res"
+      }
+     }
+    ],
+    "attributes": [
+     {
+      "name": "loopType",
+      "value": {
+       "type": "STRING",
+       "string": "ITERATOR"
+      }
+     },
+     {
+      "name": "iterator",
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "l_split_file_names"
+      },
+      "attributes": [
+       {
+        "name": "folderPath",
+        "value": {
+         "type": "STRING",
+         "string": "C:\\Email\\Split File"
+        }
+       }
+      ],
+      "value": {
+       "type": "ITERATOR",
+       "iteratorName": "loop.iterators.files",
+       "packageName": "File"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Loop/2.1.0-20210118-185321/loop.commands.start.json"
+  },
+  "2.2.0-20210227-025721": {
+   "atributos": {
+    "checkConditionAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Boolean:booleanVariable",
+      "conditionalName=String:stringVariable"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "NEQ"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "BOOLEAN",
+      "STRING"
+     ],
+     "payload": [
+      "boolean",
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "False"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "BOOLEAN",
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator": {
+     "tipos": [
+      "ITERATOR"
+     ],
+     "payload": [
+      "iteratorName",
+      "packageName",
+      "returnTo:VARIABLE"
+     ],
+     "aninhado": [
+      "iteratorName=CsvTxt:iterators.csvtxt",
+      "iteratorName=DataTable:iteratorTableRow",
+      "iteratorName=Excel:loop.iterators.excel",
+      "iteratorName=File:loop.iterators.files",
+      "iteratorName=List:list.iterators.list",
+      "iteratorName=Loop:loop.iterators.times",
+      "iteratorName=XML:iterators.xml"
+     ]
+    },
+    "iterator.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.forOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "all"
+     ]
+    },
+    "iterator.list": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "iterator.session": {
+     "tipos": [
+      "SESSION",
+      "STRING"
+     ],
+     "payload": [
+      "sessionName",
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "iterator.sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.times": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "loopType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ITERATOR",
+      "WHILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 16,
+   "ocorrencias": 166,
+   "botsDistintos": 54,
+   "exemplo": {
+    "uid": "11117059-59df-4c7b-9d22-835562071a23",
+    "commandName": "loop.commands.start",
+    "packageName": "Loop",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "87522564-904c-4dde-b82a-87641a101017",
+      "commandName": "messageBox",
+      "packageName": "MessageBox",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "title",
+        "value": {
+         "type": "STRING",
+         "string": "Looping through Excel"
+        }
+       },
+       {
+        "name": "content",
+        "value": {
+         "type": "STRING",
+         "expression": "$ExcelRow[0]$,$ExcelRow[1]$,$ExcelRow[2]$"
+        }
+       },
+       {
+        "name": "scrollLines",
+        "value": {
+         "type": "NUMBER",
+         "number": "30"
+        }
+       },
+       {
+        "name": "closeMsgBox",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": true
+        }
+       },
+       {
+        "name": "timeOut",
+        "value": {
+         "type": "NUMBER",
+         "number": "2"
+        }
+       }
+      ]
+     }
+    ],
+    "attributes": [
+     {
+      "name": "loopType",
+      "value": {
+       "type": "STRING",
+       "string": "ITERATOR"
+      }
+     },
+     {
+      "name": "iterator",
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "ExcelRow"
+      },
+      "attributes": [
+       {
+        "name": "loopSelection",
+        "value": {
+         "type": "STRING",
+         "string": "ALL_ROWS"
+        }
+       },
+       {
+        "name": "session",
+        "value": {
+         "type": "SESSION",
+         "sessionName": {
+          "type": "STRING",
+          "string": "ExcelSession"
+         }
+        }
+       }
+      ],
+      "value": {
+       "type": "ITERATOR",
+       "iteratorName": "loop.iterators.excel",
+       "packageName": "Excel"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Loop/2.2.0-20210227-025721/loop.commands.start.4.json"
+  },
+  "3.0.0-20210504-152940": {
+   "atributos": {
+    "checkConditionAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Boolean:booleanVariable",
+      "conditionalName=DataTable:tableRowCondition",
+      "conditionalName=Number:numberVariable",
+      "conditionalName=String:stringVariable",
+      "conditionalName=Window:windowExists",
+      "conditionalName=Window:windowNotExists"
+     ]
+    },
+    "condition.condition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "GT"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "GTE",
+      "NEQ"
+     ]
+    },
+    "condition.rowCount": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "boolean",
+      "expression",
+      "number"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator": {
+     "tipos": [
+      "ITERATOR"
+     ],
+     "payload": [
+      "iteratorName",
+      "packageName",
+      "returnTo:VARIABLE"
+     ],
+     "aninhado": [
+      "iteratorName=CsvTxt:iterators.csvtxt",
+      "iteratorName=DataTable:iteratorTableRow",
+      "iteratorName=Database:iterators.resultset",
+      "iteratorName=Dictionary:dictionary.iterators.keys",
+      "iteratorName=Email:loop.iterators.email",
+      "iteratorName=Excel:loop.iterators.excel",
+      "iteratorName=Excel_MS:loop.iterators.excel",
+      "iteratorName=File:loop.iterators.files",
+      "iteratorName=Folder:loop.iterators.folder",
+      "iteratorName=List:list.iterators.list",
+      "iteratorName=Loop:loop.iterators.times",
+      "iteratorName=XML:iterators.xml"
+     ]
+    },
+    "iterator.folder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Inbox"
+     ]
+    },
+    "iterator.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator.forOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "all"
+     ]
+    },
+    "iterator.from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.isToUseLocalTimezone": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "iterator.list": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "iterator.messageFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML",
+      "PLAINTEXT"
+     ]
+    },
+    "iterator.readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "iterator.readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "iterator.readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UNREAD"
+     ]
+    },
+    "iterator.session": {
+     "tipos": [
+      "SESSION",
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "sessionName",
+      "string"
+     ],
+     "valoresObservados": [
+      "ConfigCSV",
+      "ExcelDB"
+     ]
+    },
+    "iterator.sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    },
+    "iterator.sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PPC"
+     ]
+    },
+    "iterator.times": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "loopType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ITERATOR",
+      "WHILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 25,
+   "ocorrencias": 467,
+   "botsDistintos": 150,
+   "exemplo": {
+    "uid": "b2a8017e-6ca3-45b0-88cf-8dbf9c9b34ff",
+    "commandName": "loop.commands.start",
+    "packageName": "Loop",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "2101ddea-97ed-44d8-a140-d9996d47577e",
+      "commandName": "if",
+      "packageName": "If",
+      "disabled": false,
+      "children": [
+       {
+        "uid": "696c4d50-801d-4142-9012-ab350e4e77cc",
+        "commandName": "throw",
+        "packageName": "ErrorHandler",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "message",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "exceptionType",
+          "value": {
+           "type": "...",
+           "exceptionName": "...",
+           "packageName": "..."
+          }
+         }
+        ]
+       }
+      ],
+      "branches": [],
+      "attributes": [
+       {
+        "name": "condition",
+        "attributes": [
+         {
+          "name": "variable",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "operator",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "value",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "matchCase",
+          "value": {
+           "type": "...",
+           "boolean": "..."
+          }
+         },
+         {
+          "name": "isIgnoreCarriage",
+          "value": {
+           "type": "...",
+           "boolean": "..."
+          }
+         }
+        ],
+        "value": {
+         "type": "CONDITIONAL",
+         "conditionalName": "stringVariable",
+         "packageName": "String"
+        }
+       }
+      ]
+     }
+    ],
+    "attributes": [
+     {
+      "name": "loopType",
+      "value": {
+       "type": "STRING",
+       "string": "ITERATOR"
+      }
+     },
+     {
+      "name": "iterator",
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "vStrListItemToAddress"
+      },
+      "attributes": [
+       {
+        "name": "list",
+        "value": {
+         "type": "VARIABLE",
+         "variableName": "vStrSplitToAddess"
+        }
+       },
+       {
+        "name": "forOptions",
+        "value": {
+         "type": "STRING",
+         "string": "all"
+        }
+       }
+      ],
+      "value": {
+       "type": "ITERATOR",
+       "iteratorName": "list.iterators.list",
+       "packageName": "List"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Loop/3.0.0-20210504-152940/loop.commands.start.5.json"
+  },
+  "3.0.0-20210722-144335": {
+   "atributos": {
+    "checkConditionAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Window:windowExists",
+      "conditionalName=Window:windowNotExists"
+     ]
+    },
+    "condition.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator": {
+     "tipos": [
+      "ITERATOR"
+     ],
+     "payload": [
+      "iteratorName",
+      "packageName",
+      "returnTo:VARIABLE"
+     ],
+     "aninhado": [
+      "iteratorName=CsvTxt:iterators.csvtxt",
+      "iteratorName=DataTable:iteratorTableRow",
+      "iteratorName=Email:loop.iterators.email",
+      "iteratorName=Excel:loop.iterators.excel",
+      "iteratorName=File:loop.iterators.files",
+      "iteratorName=List:list.iterators.list",
+      "iteratorName=Loop:loop.iterators.times"
+     ]
+    },
+    "iterator.folder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator.forOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "all"
+     ]
+    },
+    "iterator.from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.isToUseLocalTimezone": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "iterator.list": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "iterator.messageFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML"
+     ]
+    },
+    "iterator.readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "iterator.session": {
+     "tipos": [
+      "SESSION",
+      "STRING"
+     ],
+     "payload": [
+      "sessionName",
+      "string"
+     ],
+     "valoresObservados": [
+      "OutputFileProcessing"
+     ]
+    },
+    "iterator.sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.times": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "loopType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ITERATOR",
+      "WHILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 10,
+   "ocorrencias": 57,
+   "botsDistintos": 27,
+   "exemplo": {
+    "uid": "44c03b7f-ef68-4f56-8705-42192f4b337a",
+    "commandName": "loop.commands.start",
+    "packageName": "Loop",
+    "children": [
+     {
+      "uid": "a3ead9bc-2e47-43b7-ba9a-33245cbca728",
+      "commandName": "messageBox",
+      "packageName": "MessageBox",
+      "disabled": true,
+      "attributes": [
+       {
+        "name": "title",
+        "value": {
+         "type": "STRING",
+         "string": "Work Queue Processing 1st catch **SE*****"
+        }
+       },
+       {
+        "name": "content",
+        "value": {
+         "type": "STRING",
+         "string": "inside loop while"
+        }
+       },
+       {
+        "name": "scrollLines",
+        "value": {
+         "type": "NUMBER",
+         "number": "30"
+        }
+       },
+       {
+        "name": "closeMsgBox",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       }
+      ]
+     },
+     {
+      "uid": "e37a471d-5723-4727-a720-d21862853b7f",
+      "commandName": "if",
+      "packageName": "If",
+      "children": [
+       {
+        "uid": "26bbd6d3-ec6d-47af-b129-99fe1a0938f8",
+        "commandName": "closeWindow",
+        "packageName": "Window",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "window",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         }
+        ]
+       }
+      ],
+      "branches": [
+       {
+        "uid": "a4163ac3-fc71-4e27-83d1-5f0480a6465b",
+        "commandName": "elseIf",
+        "packageName": "If",
+        "children": [
+         {
+          "uid": "e1be13ed-4934-4510-bd60-725ba3ad829f",
+          "commandName": "closeWindow",
+          "packageName": "Window",
+          "disabled": false,
+          "attributes": [
+           {
+            "name": "...",
+            "value": "..."
+           }
+          ]
+         }
+        ],
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "condition",
+          "attributes": [
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           }
+          ],
+          "value": {
+           "type": "...",
+           "conditionalName": "...",
+           "packageName": "..."
+          }
+         }
+        ]
+       },
+       {
+        "uid": "17e446d6-f0de-4af6-9ceb-bdc0df5acd1f",
+        "commandName": "elseIf",
+        "packageName": "If",
+        "children": [
+         {
+          "uid": "a858dda5-528a-4f05-a995-cc4a15adbba5",
+          "commandName": "closeWindow",
+          "packageName": "Window",
+          "disabled": false,
+          "attributes": [
+           {
+            "name": "...",
+            "value": "..."
+           }
+          ]
+         }
+        ],
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "condition",
+          "attributes": [
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           }
+          ],
+          "value": {
+           "type": "...",
+           "conditionalName": "...",
+           "packageName": "..."
+          }
+         }
+        ]
+       },
+       {
+        "uid": "56a521af-c87d-4f00-ba7a-ba77b2a06a18",
+        "commandName": "elseIf",
+        "packageName": "If",
+        "children": [
+         {
+          "uid": "9c0c9ac5-3a8c-4c61-9360-a32e39edc022",
+          "commandName": "closeWindow",
+          "packageName": "Window",
+          "disabled": false,
+          "attributes": [
+           {
+            "name": "...",
+            "value": "..."
+           }
+          ]
+         }
+        ],
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "condition",
+          "attributes": [
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           }
+          ],
+          "value": {
+           "type": "...",
+           "conditionalName": "...",
+           "packageName": "..."
+          }
+         }
+        ]
+       }
+      ],
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "condition",
+        "attributes": [
+         {
+          "name": "window",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "waitTimeout",
+          "value": {
+           "type": "...",
+           "number": "..."
+          }
+         }
+        ],
+        "value": {
+         "type": "CONDITIONAL",
+         "conditionalName": "windowExists",
+         "packageName": "Window"
+        }
+       }
+      ]
+     }
+    ],
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "loopType",
+      "value": {
+       "type": "STRING",
+       "string": "WHILE"
+      }
+     },
+     {
+      "name": "condition",
+      "attributes": [
+       {
+        "name": "window",
+        "value": {
+         "type": "WINDOW",
+         "expression": "$window-4$"
+        }
+       },
+       {
+        "name": "waitTimeout",
+        "value": {
+         "type": "NUMBER",
+         "number": "3"
+        }
+       }
+      ],
+      "operatorAttribute": {
+       "attributes": [
+        {
+         "name": "window",
+         "value": {
+          "type": "WINDOW",
+          "expression": "$window-5$"
+         }
+        },
+        {
+         "name": "waitTimeout",
+         "value": {
+          "type": "NUMBER",
+          "number": "3"
+         }
+        }
+       ],
+       "operatorAttribute": {
+        "attributes": [
+         {
+          "name": "window",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "waitTimeout",
+          "value": {
+           "type": "...",
+           "number": "..."
+          }
+         }
+        ],
+        "operatorAttribute": {
+         "attributes": [
+          {
+           "name": "...",
+           "value": "..."
+          },
+          {
+           "name": "...",
+           "value": "..."
+          }
+         ],
+         "operator": "OR",
+         "value": {
+          "type": "CONDITIONAL",
+          "conditionalName": "windowExists",
+          "packageName": "Window"
+         }
+        },
+        "operator": "OR",
+        "value": {
+         "type": "CONDITIONAL",
+         "conditionalName": "windowExists",
+         "packageName": "Window"
+        }
+       },
+       "operator": "OR",
+       "value": {
+        "type": "CONDITIONAL",
+        "conditionalName": "windowExists",
+        "packageName": "Window"
+       }
+      },
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "windowExists",
+       "packageName": "Window"
+      }
+     },
+     {
+      "name": "checkConditionAtEnd",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Loop/3.0.0-20210722-144335/loop.commands.start.20261105-155337-740.json"
+  },
+  "3.1.0-20211011-141812": {
+   "atributos": {
+    "checkConditionAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Boolean:booleanVariable",
+      "conditionalName=Number:numberVariable",
+      "conditionalName=String:stringVariable",
+      "conditionalName=Window:windowExists"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "NOTINCLUDE"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "boolean",
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "SECURITY_DB_NO_USERS"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator": {
+     "tipos": [
+      "ITERATOR"
+     ],
+     "payload": [
+      "iteratorName",
+      "packageName",
+      "returnTo:VARIABLE"
+     ],
+     "aninhado": [
+      "iteratorName=CsvTxt:iterators.csvtxt",
+      "iteratorName=DataTable:iteratorTableRow",
+      "iteratorName=Email:loop.iterators.email",
+      "iteratorName=Excel:loop.iterators.excel",
+      "iteratorName=File:loop.iterators.files",
+      "iteratorName=List:list.iterators.list",
+      "iteratorName=Loop:loop.iterators.times",
+      "iteratorName=XML:iterators.xml"
+     ]
+    },
+    "iterator.folder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "iterator.forOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "all"
+     ]
+    },
+    "iterator.from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.isToUseLocalTimezone": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "iterator.list": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "iterator.messageFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PLAINTEXT"
+     ]
+    },
+    "iterator.readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "iterator.session": {
+     "tipos": [
+      "SESSION",
+      "STRING"
+     ],
+     "payload": [
+      "sessionName",
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "iterator.sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator.sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator.times": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "loopType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ITERATOR",
+      "WHILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 19,
+   "ocorrencias": 150,
+   "botsDistintos": 44,
+   "exemplo": {
+    "uid": "452e9492-72de-431e-8d96-8e75f5fd250d",
+    "commandName": "loop.commands.start",
+    "packageName": "Loop",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "03402835-989b-4910-a46e-628c0f3dd1c3",
+      "commandName": "Comment",
+      "packageName": "Comment",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "comment",
+        "value": {
+         "type": "STRING",
+         "string": "set rec fields"
+        }
+       }
+      ]
+     }
+    ],
+    "attributes": [
+     {
+      "name": "loopType",
+      "value": {
+       "type": "STRING",
+       "string": "ITERATOR"
+      }
+     },
+     {
+      "name": "iterator",
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "vRecQueueReportOTC09"
+      },
+      "attributes": [
+       {
+        "name": "sourceTable",
+        "value": {
+         "type": "VARIABLE",
+         "variableName": "vTableQueueReport-OTC10"
+        }
+       }
+      ],
+      "value": {
+       "type": "ITERATOR",
+       "iteratorName": "iteratorTableRow",
+       "packageName": "DataTable"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Loop/3.1.0-20211011-141812/loop.commands.start.json"
+  },
+  "3.4.0-20220127-062837": {
+   "atributos": {
+    "checkConditionAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Number:numberVariable",
+      "conditionalName=String:stringVariable"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "NOTINCLUDE"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "SECURITY_DB_NO_USERS"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator": {
+     "tipos": [
+      "ITERATOR"
+     ],
+     "payload": [
+      "iteratorName",
+      "packageName",
+      "returnTo:VARIABLE"
+     ],
+     "aninhado": [
+      "iteratorName=CsvTxt:iterators.csvtxt",
+      "iteratorName=DataTable:iteratorTableRow",
+      "iteratorName=Dictionary:dictionary.iterators.keys",
+      "iteratorName=Dictionary:dictionary.iterators.values",
+      "iteratorName=Email:loop.iterators.email",
+      "iteratorName=Excel:loop.iterators.excel",
+      "iteratorName=File:loop.iterators.files",
+      "iteratorName=List:list.iterators.list",
+      "iteratorName=Loop:loop.iterators.times",
+      "iteratorName=XML:iterators.xml"
+     ]
+    },
+    "iterator.folder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator.forOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "all"
+     ]
+    },
+    "iterator.from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.isToUseLocalTimezone": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "iterator.list": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "iterator.messageFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML"
+     ]
+    },
+    "iterator.readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "iterator.session": {
+     "tipos": [
+      "SESSION",
+      "STRING"
+     ],
+     "payload": [
+      "sessionName",
+      "string"
+     ],
+     "valoresObservados": [
+      "Freewheel",
+      "XML"
+     ]
+    },
+    "iterator.sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ReadEmail"
+     ]
+    },
+    "iterator.sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator.times": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "loopType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ITERATOR",
+      "WHILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 19,
+   "ocorrencias": 113,
+   "botsDistintos": 22,
+   "exemplo": {
+    "uid": "5616e225-12b8-4425-a7fc-e486c7da2a0a",
+    "commandName": "loop.commands.start",
+    "packageName": "Loop",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "0ff5b772-9e1e-486f-b888-3925c3821888",
+      "commandName": "runTask",
+      "packageName": "TaskBot",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "taskbot",
+        "value": {
+         "type": "TASKBOT",
+         "taskbotInput": {
+          "type": "DICTIONARY",
+          "dictionary": [
+           {
+            "key": "...",
+            "value": "..."
+           }
+          ]
+         },
+         "taskbotFile": {
+          "type": "FILE",
+          "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/General/Kill%20Process%20-%20Using%20Process%20IDs"
+         }
+        }
+       },
+       {
+        "name": "repeatOption",
+        "value": {
+         "type": "STRING",
+         "string": "DO_NOT_REPEAT"
+        }
+       },
+       {
+        "name": "delayNextRepetition",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       },
+       {
+        "name": "continueOnError",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       }
+      ]
+     }
+    ],
+    "attributes": [
+     {
+      "name": "loopType",
+      "value": {
+       "type": "STRING",
+       "string": "ITERATOR"
+      }
+     },
+     {
+      "name": "iterator",
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "vStrListItemActiveProcess"
+      },
+      "attributes": [
+       {
+        "name": "list",
+        "value": {
+         "type": "VARIABLE",
+         "variableName": "vListActiveProcesses"
+        }
+       },
+       {
+        "name": "forOptions",
+        "value": {
+         "type": "STRING",
+         "string": "all"
+        }
+       }
+      ],
+      "value": {
+       "type": "ITERATOR",
+       "iteratorName": "list.iterators.list",
+       "packageName": "List"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Loop/3.4.0-20220127-062837/loop.commands.start.4.json"
+  },
+  "3.5.0-20220416-233919": {
+   "atributos": {
+    "checkConditionAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Boolean:booleanVariable",
+      "conditionalName=String:stringVariable"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "NEQ"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "BOOLEAN",
+      "STRING"
+     ],
+     "payload": [
+      "boolean",
+      "string"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "BOOLEAN",
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator": {
+     "tipos": [
+      "ITERATOR"
+     ],
+     "payload": [
+      "iteratorName",
+      "packageName",
+      "returnTo:VARIABLE"
+     ],
+     "aninhado": [
+      "iteratorName=CsvTxt:iterators.csvtxt",
+      "iteratorName=DataTable:iteratorTableRow",
+      "iteratorName=Dictionary:dictionary.iterators.values",
+      "iteratorName=Email:loop.iterators.email",
+      "iteratorName=Excel_MS:loop.iterators.excel",
+      "iteratorName=File:loop.iterators.files",
+      "iteratorName=Folder:loop.iterators.folder",
+      "iteratorName=List:list.iterators.list",
+      "iteratorName=Loop:loop.iterators.times",
+      "iteratorName=XML:iterators.xml"
+     ]
+    },
+    "iterator.enableStatusNoUpdate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "iterator.folder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Inbox"
+     ]
+    },
+    "iterator.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "iterator.forOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "all"
+     ]
+    },
+    "iterator.from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.isToUseLocalTimezone": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "iterator.list": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "iterator.messageFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML"
+     ]
+    },
+    "iterator.readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_VALUE"
+     ]
+    },
+    "iterator.readOption_readCellValue_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "iterator.readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL",
+      "UNREAD"
+     ]
+    },
+    "iterator.session": {
+     "tipos": [
+      "SESSION",
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "sessionName",
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "Freewheel"
+     ]
+    },
+    "iterator.sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    },
+    "iterator.sortBy": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "LATEST_FIRST"
+     ]
+    },
+    "iterator.sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Airtable"
+     ]
+    },
+    "iterator.times": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "loopType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ITERATOR",
+      "WHILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 18,
+   "ocorrencias": 429,
+   "botsDistintos": 93,
+   "exemplo": {
+    "uid": "5f505ef4-8e59-47ff-833a-57017d3c1d5b",
+    "commandName": "loop.commands.start",
+    "packageName": "Loop",
+    "disabled": true,
+    "children": [
+     {
+      "uid": "a8d72501-836f-4fc8-81c3-24b2a48445e6",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": true,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "expression": "$TempVendorPayStatus$<tr><td>$TableRow{VendorID}$</td><td>$TableRow{PaymentStatus}$</td></tr>"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "TempVendorPayStatus"
+      }
+     }
+    ],
+    "attributes": [
+     {
+      "name": "loopType",
+      "value": {
+       "type": "STRING",
+       "string": "ITERATOR"
+      }
+     },
+     {
+      "name": "iterator",
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "TableRow"
+      },
+      "attributes": [
+       {
+        "name": "sourceTable",
+        "value": {
+         "type": "VARIABLE",
+         "variableName": "Vendor_Payment"
+        }
+       }
+      ],
+      "value": {
+       "type": "ITERATOR",
+       "iteratorName": "iteratorTableRow",
+       "packageName": "DataTable"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Loop/3.5.0-20220416-233919/loop.commands.start.json"
+  },
+  "3.6.0-20220928-191723": {
+   "atributos": {
+    "checkConditionAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Number:numberVariable",
+      "conditionalName=String:stringVariable"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "LT",
+      "NOTINCLUDE"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Completed"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator": {
+     "tipos": [
+      "ITERATOR"
+     ],
+     "payload": [
+      "iteratorName",
+      "packageName",
+      "returnTo:VARIABLE"
+     ],
+     "aninhado": [
+      "iteratorName=CsvTxt:iterators.csvtxt",
+      "iteratorName=DataTable:iteratorTableRow",
+      "iteratorName=Database:iterators.resultset",
+      "iteratorName=Email:loop.iterators.email",
+      "iteratorName=Excel_MS:loop.iterators.excel",
+      "iteratorName=File:loop.iterators.files",
+      "iteratorName=Folder:loop.iterators.folder",
+      "iteratorName=List:list.iterators.list",
+      "iteratorName=Loop:loop.iterators.times"
+     ]
+    },
+    "iterator.folder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator.forOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "all"
+     ]
+    },
+    "iterator.from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.fromRow": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "iterator.isToUseLocalTimezone": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "iterator.list": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS",
+      "SPECIFIC_ROWS"
+     ]
+    },
+    "iterator.messageFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PLAINTEXT"
+     ]
+    },
+    "iterator.readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "iterator.readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "iterator.readOption_readCellValue_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "iterator.readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UNREAD"
+     ]
+    },
+    "iterator.session": {
+     "tipos": [
+      "SESSION",
+      "STRING"
+     ],
+     "payload": [
+      "sessionName",
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "Default-2"
+     ]
+    },
+    "iterator.sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    },
+    "iterator.sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.times": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "iterator.toRow": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "loopType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ITERATOR",
+      "WHILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 17,
+   "ocorrencias": 365,
+   "botsDistintos": 85,
+   "exemplo": {
+    "uid": "33a2add1-47df-40e4-ab0f-4b1bdfe25ae2",
+    "commandName": "loop.commands.start",
+    "packageName": "Loop",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "548bca2b-5765-41bd-bd96-f5b6392e2885",
+      "commandName": "loop.commands.break",
+      "packageName": "Loop",
+      "disabled": false
+     }
+    ],
+    "attributes": [
+     {
+      "name": "loopType",
+      "value": {
+       "type": "STRING",
+       "string": "ITERATOR"
+      }
+     },
+     {
+      "name": "iterator",
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "rec"
+      },
+      "attributes": [
+       {
+        "name": "sourceTable",
+        "value": {
+         "type": "VARIABLE",
+         "variableName": "BroadcastSeson_Table"
+        }
+       }
+      ],
+      "value": {
+       "type": "ITERATOR",
+       "iteratorName": "iteratorTableRow",
+       "packageName": "DataTable"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Loop/3.6.0-20220928-191723/loop.commands.start.json"
+  },
+  "3.7.4-20230214-021503": {
+   "atributos": {
+    "checkConditionAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Number:numberVariable"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "LT"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator": {
+     "tipos": [
+      "ITERATOR"
+     ],
+     "payload": [
+      "iteratorName",
+      "packageName",
+      "returnTo:DICTIONARY",
+      "returnTo:VARIABLE"
+     ],
+     "aninhado": [
+      "iteratorName=DataTable:iteratorTableRow",
+      "iteratorName=Dictionary:dictionary.iterators.values",
+      "iteratorName=Email:loop.iterators.email",
+      "iteratorName=Excel:loop.iterators.excel",
+      "iteratorName=File:loop.iterators.files",
+      "iteratorName=Folder:loop.iterators.folder",
+      "iteratorName=List:list.iterators.list",
+      "iteratorName=Loop:loop.iterators.times"
+     ]
+    },
+    "iterator.folder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "iterator.forOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "all"
+     ]
+    },
+    "iterator.from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.isToUseLocalTimezone": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "iterator.list": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "iterator.messageFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML"
+     ]
+    },
+    "iterator.readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "iterator.session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "iterator.sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    },
+    "iterator.since": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.times": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "loopType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ITERATOR",
+      "WHILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 14,
+   "ocorrencias": 113,
+   "botsDistintos": 37,
+   "exemplo": {
+    "uid": "5bda5af6-1093-456a-99d8-0a3df1563d9c",
+    "commandName": "loop.commands.start",
+    "packageName": "Loop",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "6829419f-cd52-4125-87fa-7001510dc26c",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "expression": "$ExtractedUniqUrlRec[0]$"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "ExtractedCsvUrl"
+      }
+     },
+     {
+      "uid": "81f70e88-c0f7-41f0-b92a-d63feab436e2",
+      "commandName": "if",
+      "packageName": "If",
+      "disabled": false,
+      "children": [
+       {
+        "uid": "7acf6253-4b73-4265-bd20-e5e87354b9d8",
+        "commandName": "findbrokenLinks",
+        "packageName": "Browser",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "url",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "scope",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "filePath",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "appendToExistingFile",
+          "value": {
+           "type": "...",
+           "boolean": "..."
+          }
+         },
+         {
+          "name": "encoding",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "parallelThreads",
+          "value": {
+           "type": "...",
+           "number": "..."
+          }
+         },
+         {
+          "name": "timeout",
+          "value": {
+           "type": "...",
+           "number": "..."
+          }
+         },
+         {
+          "name": "version",
+          "value": {
+           "type": "...",
+           "number": "..."
+          }
+         }
+        ]
+       }
+      ],
+      "branches": [],
+      "attributes": [
+       {
+        "attributes": [
+         {
+          "name": "variable",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "operator",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "value",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "matchCase",
+          "value": {
+           "type": "...",
+           "boolean": "..."
+          }
+         },
+         {
+          "name": "isIgnoreCarriage",
+          "value": {
+           "type": "...",
+           "boolean": "..."
+          }
+         }
+        ],
+        "operatorAttribute": {
+         "operator": "OR",
+         "value": {
+          "type": "CONDITIONAL",
+          "conditionalName": "stringVariable",
+          "packageName": "String"
+         },
+         "attributes": [
+          {
+           "name": "...",
+           "value": "..."
+          },
+          {
+           "name": "...",
+           "value": "..."
+          },
+          {
+           "name": "...",
+           "value": "..."
+          },
+          {
+           "name": "...",
+           "value": "..."
+          },
+          {
+           "name": "...",
+           "value": "..."
+          }
+         ],
+         "operatorAttribute": {
+          "operator": "OR",
+          "value": {
+           "type": "...",
+           "conditionalName": "...",
+           "packageName": "..."
+          },
+          "attributes": [
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           }
+          ],
+          "operatorAttribute": {
+           "operator": "...",
+           "value": "...",
+           "groupAttribute": "..."
+          }
+         }
+        },
+        "name": "condition",
+        "value": {
+         "type": "CONDITIONAL",
+         "conditionalName": "stringVariable",
+         "packageName": "String"
+        }
+       }
+      ]
+     }
+    ],
+    "attributes": [
+     {
+      "name": "loopType",
+      "value": {
+       "type": "STRING",
+       "string": "ITERATOR"
+      }
+     },
+     {
+      "name": "iterator",
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "ExtractedUniqUrlRec"
+      },
+      "attributes": [
+       {
+        "name": "sourceTable",
+        "value": {
+         "type": "VARIABLE",
+         "variableName": "ExtractedUniqUrl"
+        }
+       }
+      ],
+      "value": {
+       "type": "ITERATOR",
+       "iteratorName": "iteratorTableRow",
+       "packageName": "DataTable"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Loop/3.7.4-20230214-021503/loop.commands.start.3.json"
+  },
+  "3.7.5-20230316-155504": {
+   "atributos": {
+    "checkConditionAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Boolean:booleanVariable",
+      "conditionalName=Number:numberVariable",
+      "conditionalName=String:stringVariable"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "NEQ"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "boolean",
+      "number",
+      "string"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "iterator": {
+     "tipos": [
+      "ITERATOR"
+     ],
+     "payload": [
+      "iteratorName",
+      "packageName",
+      "returnTo:DICTIONARY",
+      "returnTo:VARIABLE"
+     ],
+     "aninhado": [
+      "iteratorName=DataTable:iteratorTableRow",
+      "iteratorName=Dictionary:dictionary.iterators.keys",
+      "iteratorName=Dictionary:dictionary.iterators.values",
+      "iteratorName=Email:loop.iterators.email",
+      "iteratorName=Excel_MS:loop.iterators.excel",
+      "iteratorName=File:loop.iterators.files",
+      "iteratorName=List:list.iterators.list",
+      "iteratorName=Loop:iterator.table.record",
+      "iteratorName=Loop:loop.iterators.times"
+     ]
+    },
+    "iterator.folder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Inbox"
+     ]
+    },
+    "iterator.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator.forOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "all"
+     ]
+    },
+    "iterator.from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.isToUseLocalTimezone": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "iterator.list": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "iterator.messageFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML"
+     ]
+    },
+    "iterator.readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "iterator.readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "iterator.record": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "iterator.sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    },
+    "iterator.since": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.times": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "loopType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ITERATOR",
+      "WHILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 19,
+   "ocorrencias": 316,
+   "botsDistintos": 88,
+   "exemplo": {
+    "uid": "f56b4ea7-b9d8-4604-856d-e3403c4cce46",
+    "commandName": "loop.commands.start",
+    "packageName": "Loop",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "cfb7c3fd-2ed1-4bef-9ae2-ac55626f35c1",
+      "commandName": "loop.commands.start",
+      "packageName": "Loop",
+      "disabled": false,
+      "children": [
+       {
+        "uid": "3d72596a-81d8-4470-ab7a-aaa55c990991",
+        "commandName": "if",
+        "packageName": "If",
+        "disabled": false,
+        "children": [
+         {
+          "uid": "d4f2dae7-723e-45d6-b1f5-5a6ff82f8abe",
+          "commandName": "toString",
+          "packageName": "Number",
+          "disabled": false,
+          "attributes": [
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           }
+          ],
+          "returnTo": {
+           "type": "...",
+           "variableName": "..."
+          }
+         },
+         {
+          "uid": "20fd7360-4219-4a36-96f5-4dd01ed8166f",
+          "commandName": "SetCell",
+          "packageName": "Excel_MS",
+          "disabled": false,
+          "attributes": [
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           }
+          ]
+         },
+         {
+          "uid": "5539c191-0574-43cb-a637-bec56e57590e",
+          "commandName": "increment",
+          "packageName": "Number",
+          "disabled": false,
+          "attributes": [
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           }
+          ],
+          "returnTo": {
+           "type": "...",
+           "variableName": "..."
+          }
+         },
+         {
+          "uid": "4cd93a65-8615-4e93-9e90-67fa50225eaa",
+          "commandName": "toString",
+          "packageName": "Number",
+          "disabled": false,
+          "attributes": [
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           }
+          ],
+          "returnTo": {
+           "type": "...",
+           "variableName": "..."
+          }
+         },
+         {
+          "uid": "7d769adb-242a-4a7c-b881-4eb9ab185d37",
+          "commandName": "loop.commands.continue",
+          "packageName": "Loop",
+          "disabled": false,
+          "attributes": []
+         }
+        ],
+        "branches": [],
+        "attributes": [
+         {
+          "attributes": [
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           }
+          ],
+          "operatorAttribute": {
+           "operator": "...",
+           "value": "...",
+           "attributes": "...",
+           "operatorAttribute": "..."
+          },
+          "name": "condition",
+          "value": {
+           "type": "...",
+           "conditionalName": "...",
+           "packageName": "..."
+          }
+         }
+        ]
+       }
+      ],
+      "attributes": [
+       {
+        "name": "loopType",
+        "value": {
+         "type": "STRING",
+         "string": "ITERATOR"
+        }
+       },
+       {
+        "name": "iterator",
+        "returnTo": {
+         "type": "VARIABLE",
+         "variableName": "FactoringCompletedTableRow"
+        },
+        "attributes": [
+         {
+          "name": "sourceTable",
+          "value": {
+           "type": "...",
+           "variableName": "..."
+          }
+         }
+        ],
+        "value": {
+         "type": "ITERATOR",
+         "iteratorName": "iteratorTableRow",
+         "packageName": "DataTable"
+        }
+       }
+      ]
+     }
+    ],
+    "attributes": [
+     {
+      "name": "loopType",
+      "value": {
+       "type": "STRING",
+       "string": "ITERATOR"
+      }
+     },
+     {
+      "name": "iterator",
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "ExcelFactoringTableRow"
+      },
+      "attributes": [
+       {
+        "name": "loopSelection",
+        "value": {
+         "type": "STRING",
+         "string": "ALL_ROWS"
+        }
+       },
+       {
+        "name": "readOption",
+        "value": {
+         "type": "STRING",
+         "string": "READ_CELL_TEXT"
+        }
+       },
+       {
+        "name": "session",
+        "value": {
+         "type": "SESSION",
+         "sessionName": {
+          "type": "STRING",
+          "string": "Default"
+         }
+        }
+       }
+      ],
+      "value": {
+       "type": "ITERATOR",
+       "iteratorName": "loop.iterators.excel",
+       "packageName": "Excel_MS"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Loop/3.7.5-20230316-155504/loop.commands.start.5.json"
+  },
+  "3.8.1-20231117-175130": {
+   "atributos": {
+    "checkConditionAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Boolean:booleanVariable",
+      "conditionalName=DataTable:tableRowCondition",
+      "conditionalName=Datetime:dateVariable",
+      "conditionalName=File:fileNotExists",
+      "conditionalName=Number:numberVariable",
+      "conditionalName=Recorder:capture",
+      "conditionalName=String:stringVariable",
+      "conditionalName=Window:windowExists",
+      "conditionalName=Window:windowNotExists"
+     ]
+    },
+    "condition.advancedWait": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BASIC"
+     ]
+    },
+    "condition.condition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "GT"
+     ]
+    },
+    "condition.destDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "condition.destDateTime": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "NEQ"
+     ]
+    },
+    "condition.rowCount": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.sourceDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "condition.sourceDateTime": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "boolean",
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "YTD"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator": {
+     "tipos": [
+      "ITERATOR"
+     ],
+     "payload": [
+      "iteratorName",
+      "packageName",
+      "returnTo:DICTIONARY",
+      "returnTo:VARIABLE"
+     ],
+     "aninhado": [
+      "iteratorName=CsvTxt:iterators.csvtxt",
+      "iteratorName=DataTable:iteratorTableRow",
+      "iteratorName=Database:iterators.resultset",
+      "iteratorName=Dictionary:dictionary.iterators.keys",
+      "iteratorName=Email:loop.iterators.email",
+      "iteratorName=Excel_MS:loop.iterators.excel",
+      "iteratorName=File:loop.iterators.files",
+      "iteratorName=Folder:loop.iterators.folder",
+      "iteratorName=List:list.iterators.list",
+      "iteratorName=Loop:iterator.table.record",
+      "iteratorName=Loop:loop.iterators.times"
+     ]
+    },
+    "iterator.folder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator.forOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "all"
+     ]
+    },
+    "iterator.from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.includeAllSubfolders": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "iterator.isToUseLocalTimezone": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "iterator.list": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "iterator.messageFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML"
+     ]
+    },
+    "iterator.readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "iterator.readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "iterator.record": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.session": {
+     "tipos": [
+      "SESSION",
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "sessionName",
+      "string"
+     ],
+     "valoresObservados": [
+      "ConfigCSV",
+      "Default"
+     ]
+    },
+    "iterator.sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    },
+    "iterator.sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.times": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "loopType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ITERATOR",
+      "WHILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [
+    "anchor"
+   ],
+   "variantesDeFormato": 41,
+   "ocorrencias": 2870,
+   "botsDistintos": 583,
+   "exemplo": {
+    "uid": "78229c32-801b-4f9a-91e5-05fd67c5be85",
+    "commandName": "loop.commands.start",
+    "packageName": "Loop",
+    "children": [
+     {
+      "uid": "f3b9a375-98d8-405d-98da-0bbf24fbef72",
+      "commandName": "runTask",
+      "packageName": "TaskBot",
+      "disabled": true,
+      "attributes": [
+       {
+        "name": "taskbot",
+        "value": {
+         "type": "TASKBOT",
+         "taskbotInput": {
+          "type": "DICTIONARY",
+          "dictionary": [
+           {
+            "key": "...",
+            "value": "..."
+           }
+          ]
+         },
+         "taskbotFile": {
+          "type": "FILE",
+          "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/General/Kill%20Process%20-%20Using%20Process%20IDs"
+         }
+        }
+       },
+       {
+        "name": "repeatOption",
+        "value": {
+         "type": "STRING",
+         "string": "DO_NOT_REPEAT"
+        }
+       },
+       {
+        "name": "delayNextRepetition",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       },
+       {
+        "name": "continueOnError",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       }
+      ]
+     }
+    ],
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "loopType",
+      "value": {
+       "type": "STRING",
+       "string": "ITERATOR"
+      }
+     },
+     {
+      "name": "iterator",
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "ActiveProcess"
+      },
+      "attributes": [
+       {
+        "name": "list",
+        "value": {
+         "type": "VARIABLE",
+         "variableName": "ActiveProcesses"
+        }
+       },
+       {
+        "name": "forOptions",
+        "value": {
+         "type": "STRING",
+         "string": "all"
+        }
+       }
+      ],
+      "value": {
+       "type": "ITERATOR",
+       "iteratorName": "list.iterators.list",
+       "packageName": "List"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Loop/3.8.1-20231117-175130/loop.commands.start.json"
+  },
+  "3.9.2-20241212-064706": {
+   "atributos": {
+    "checkConditionAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Boolean:booleanVariable",
+      "conditionalName=Recorder:captureObjectNotExist",
+      "conditionalName=String:stringVariable",
+      "conditionalName=Window:windowExists",
+      "conditionalName=Window:windowNotExists"
+     ]
+    },
+    "condition.advancedWait": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BASIC"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "NEQ"
+     ]
+    },
+    "condition.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "BOOLEAN",
+      "STRING"
+     ],
+     "payload": [
+      "boolean",
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "BOOLEAN",
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator": {
+     "tipos": [
+      "ITERATOR"
+     ],
+     "payload": [
+      "iteratorName",
+      "packageName",
+      "returnTo:DICTIONARY",
+      "returnTo:VARIABLE"
+     ],
+     "aninhado": [
+      "iteratorName=CsvTxt:iterators.csvtxt",
+      "iteratorName=DataTable:iteratorTableRow",
+      "iteratorName=Database:iterators.resultset",
+      "iteratorName=Dictionary:dictionary.iterators.keys",
+      "iteratorName=Dictionary:dictionary.iterators.values",
+      "iteratorName=Email:loop.iterators.email",
+      "iteratorName=Excel_MS:loop.iterators.excel",
+      "iteratorName=File:loop.iterators.files",
+      "iteratorName=Folder:loop.iterators.folder",
+      "iteratorName=List:list.iterators.list",
+      "iteratorName=Loop:iterator.table.record",
+      "iteratorName=Loop:loop.iterators.times"
+     ]
+    },
+    "iterator.enableStatusNoUpdate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "iterator.folder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator.forOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "all"
+     ]
+    },
+    "iterator.from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.fromRow": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "iterator.includeAllSubfolders": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "iterator.isToUseLocalTimezone": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "iterator.list": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS",
+      "SPECIFIC_ROWS"
+     ]
+    },
+    "iterator.messageFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML"
+     ]
+    },
+    "iterator.readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "iterator.readOption_readCellValue_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "iterator.readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL",
+      "UNREAD"
+     ]
+    },
+    "iterator.record": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.session": {
+     "tipos": [
+      "SESSION",
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "sessionName",
+      "string"
+     ],
+     "valoresObservados": [
+      "AggregateFile",
+      "Default"
+     ]
+    },
+    "iterator.sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    },
+    "iterator.sortBy": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "LATEST_FIRST"
+     ]
+    },
+    "iterator.sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator.times": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "iterator.toRow": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "loopType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ITERATOR",
+      "WHILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [
+    "anchor"
+   ],
+   "variantesDeFormato": 27,
+   "ocorrencias": 1039,
+   "botsDistintos": 185,
+   "exemplo": {
+    "uid": "a013956a-dfc5-4f48-bb4b-f1e498419932",
+    "commandName": "loop.commands.start",
+    "packageName": "Loop",
+    "children": [
+     {
+      "uid": "c7b2c10c-67b2-4542-af55-cf38cbb16a34",
+      "commandName": "messageBox",
+      "packageName": "MessageBox",
+      "disabled": true,
+      "attributes": [
+       {
+        "name": "title",
+        "value": {
+         "type": "STRING",
+         "string": "Automation Anywhere Enterprise Client"
+        }
+       },
+       {
+        "name": "content",
+        "value": {
+         "type": "STRING",
+         "expression": "$CustomerNamesListItem$"
+        }
+       },
+       {
+        "name": "scrollLines",
+        "value": {
+         "type": "NUMBER",
+         "number": "30"
+        }
+       },
+       {
+        "name": "closeMsgBox",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       }
+      ]
+     },
+     {
+      "uid": "a2f4057a-37fa-4cc2-a573-b50bba1230ac",
+      "commandName": "setCellValue",
+      "packageName": "DataTable",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "table",
+        "value": {
+         "type": "VARIABLE",
+         "variableName": "ExistingCustomersList"
+        }
+       },
+       {
+        "name": "rowPosition",
+        "value": {
+         "type": "NUMBER",
+         "expression": "$TempRowIndex$"
+        }
+       },
+       {
+        "name": "columnType",
+        "value": {
+         "type": "STRING",
+         "string": "colName"
+        }
+       },
+       {
+        "name": "columnName",
+        "value": {
+         "type": "STRING",
+         "string": "HoldingCompanyName"
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "STRING",
+         "expression": "$HoldingCompanyName$"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "9bd9de5d-531b-486a-a0b7-d1418fcf4e03",
+      "commandName": "setCellValue",
+      "packageName": "DataTable",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "table",
+        "value": {
+         "type": "VARIABLE",
+         "variableName": "ExistingCustomersList"
+        }
+       },
+       {
+        "name": "rowPosition",
+        "value": {
+         "type": "NUMBER",
+         "expression": "$TempRowIndex$"
+        }
+       },
+       {
+        "name": "columnType",
+        "value": {
+         "type": "STRING",
+         "string": "colName"
+        }
+       },
+       {
+        "name": "columnName",
+        "value": {
+         "type": "STRING",
+         "string": "CustomerName"
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "STRING",
+         "expression": "$CustomerNamesListItem$"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "1834c7cd-9499-4530-929c-db369dd94dc2",
+      "commandName": "insertRow",
+      "packageName": "DataTable",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "table",
+        "value": {
+         "type": "VARIABLE",
+         "variableName": "ExistingCustomersList"
+        }
+       },
+       {
+        "name": "positionSelection",
+        "value": {
+         "type": "STRING",
+         "string": "lastPosition"
+        }
+       },
+       {
+        "name": "rowRecord",
+        "value": {
+         "type": "VARIABLE",
+         "variableName": "ExistingCustomersListRec"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "77904fa1-7903-4cf3-bf2b-03d9f89d0b04",
+      "commandName": "increment",
+      "packageName": "Number",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "source",
+        "value": {
+         "type": "NUMBER",
+         "expression": "$TempRowIndex$"
+        }
+       },
+       {
+        "name": "by",
+        "value": {
+         "type": "NUMBER",
+         "number": "1"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "TempRowIndex"
+      }
+     }
+    ],
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "loopType",
+      "value": {
+       "type": "STRING",
+       "string": "ITERATOR"
+      }
+     },
+     {
+      "name": "iterator",
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "CustomerNamesListItem"
+      },
+      "attributes": [
+       {
+        "name": "list",
+        "value": {
+         "type": "VARIABLE",
+         "variableName": "CustomerNamesList"
+        }
+       },
+       {
+        "name": "forOptions",
+        "value": {
+         "type": "STRING",
+         "string": "all"
+        }
+       }
+      ],
+      "value": {
+       "type": "ITERATOR",
+       "iteratorName": "list.iterators.list",
+       "packageName": "List"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Loop/3.9.2-20241212-064706/loop.commands.start.json"
+  },
+  "3.10.0-20251030-061555": {
+   "atributos": {
+    "checkConditionAtEnd": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Boolean:booleanVariable",
+      "conditionalName=Number:numberVariable",
+      "conditionalName=Recorder:capture",
+      "conditionalName=Recorder:captureObjectNotExist",
+      "conditionalName=String:stringVariable",
+      "conditionalName=Window:windowNotExists"
+     ]
+    },
+    "condition.advancedWait": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BASIC"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "LT"
+     ]
+    },
+    "condition.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "boolean",
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "iterator": {
+     "tipos": [
+      "ITERATOR"
+     ],
+     "payload": [
+      "iteratorName",
+      "packageName",
+      "returnTo:DICTIONARY",
+      "returnTo:VARIABLE"
+     ],
+     "aninhado": [
+      "iteratorName=DataTable:iteratorTableRow",
+      "iteratorName=Database:iterators.resultset",
+      "iteratorName=Dictionary:dictionary.iterators.keys",
+      "iteratorName=Dictionary:dictionary.iterators.values",
+      "iteratorName=Email:loop.iterators.email",
+      "iteratorName=Excel_MS:loop.iterators.excel",
+      "iteratorName=File:loop.iterators.files",
+      "iteratorName=Folder:loop.iterators.folder",
+      "iteratorName=List:list.iterators.list",
+      "iteratorName=Loop:iterator.table.record",
+      "iteratorName=Loop:loop.iterators.times"
+     ]
+    },
+    "iterator.enableStatusNoUpdate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "iterator.folder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "iterator.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "iterator.forOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "all"
+     ]
+    },
+    "iterator.from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.includeAllSubfolders": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "iterator.isToUseLocalTimezone": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "iterator.list": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "iterator.messageFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PLAINTEXT"
+     ]
+    },
+    "iterator.readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "iterator.readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UNREAD"
+     ]
+    },
+    "iterator.record": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "iterator.sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    },
+    "iterator.sortBy": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "OLDEST_FIRST"
+     ]
+    },
+    "iterator.sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "iterator.subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "iterator.times": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "loopType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ITERATOR",
+      "WHILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [],
+   "camposExtras": [
+    "anchor"
+   ],
+   "variantesDeFormato": 29,
+   "ocorrencias": 836,
+   "botsDistintos": 192,
+   "exemplo": {
+    "uid": "ec9b2004-3b9e-4128-a830-215fd3ede2bb",
+    "commandName": "loop.commands.start",
+    "packageName": "Loop",
+    "children": [
+     {
+      "uid": "79c3e014-83f9-4ff3-b7df-84cfca1161be",
+      "commandName": "runTask",
+      "packageName": "TaskBot",
+      "disabled": true,
+      "attributes": [
+       {
+        "name": "taskbot",
+        "value": {
+         "type": "TASKBOT",
+         "taskbotInput": {
+          "type": "DICTIONARY",
+          "dictionary": [
+           {
+            "key": "...",
+            "value": "..."
+           }
+          ]
+         },
+         "taskbotFile": {
+          "type": "FILE",
+          "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/General/Kill%20Process%20-%20Using%20Process%20IDs"
+         }
+        }
+       },
+       {
+        "name": "repeatOption",
+        "value": {
+         "type": "STRING",
+         "string": "DO_NOT_REPEAT"
+        }
+       },
+       {
+        "name": "delayNextRepetition",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       },
+       {
+        "name": "continueOnError",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       }
+      ]
+     }
+    ],
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "loopType",
+      "value": {
+       "type": "STRING",
+       "string": "ITERATOR"
+      }
+     },
+     {
+      "name": "iterator",
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "ActiveProcess"
+      },
+      "attributes": [
+       {
+        "name": "list",
+        "value": {
+         "type": "VARIABLE",
+         "variableName": "ActiveProcesses"
+        }
+       },
+       {
+        "name": "forOptions",
+        "value": {
+         "type": "STRING",
+         "string": "all"
+        }
+       }
+      ],
+      "value": {
+       "type": "ITERATOR",
+       "iteratorName": "list.iterators.list",
+       "packageName": "List"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Loop/3.10.0-20251030-061555/loop.commands.start.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.1.0-20200831-031540",
+   "para": "2.1.0-20201014-042808",
+   "atributosNovos": [
+    "checkConditionAtEnd",
+    "condition",
+    "condition.isIgnoreCarriage",
+    "condition.matchCase",
+    "condition.operator",
+    "condition.value",
+    "condition.variable",
+    "condition.waitTimeout",
+    "condition.window",
+    "iterator.folder",
+    "iterator.folderPath",
+    "iterator.forOptions",
+    "iterator.from",
+    "iterator.list",
+    "iterator.messageFormat",
+    "iterator.readStatus",
+    "iterator.sessionName",
+    "iterator.subject",
+    "iterator.times"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "loopType +['WHILE']"
+   ]
+  },
+  {
+   "de": "2.1.0-20201014-042808",
+   "para": "2.1.0-20201126-165429",
+   "atributosNovos": [
+    "iterator.sourceMap",
+    "iterator.sourceTable"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "iterator.session +['DB_Read']",
+    "iterator.sessionName +['EmailSession-Address']"
+   ]
+  },
+  {
+   "de": "2.1.0-20201126-165429",
+   "para": "2.1.0-20210118-185321",
+   "atributosNovos": [
+    "condition.destDateOption",
+    "condition.destDateTime",
+    "condition.destFixedDate",
+    "condition.sourceDateOption",
+    "condition.sourceDateTime",
+    "iterator.since",
+    "operator"
+   ],
+   "atributosAusentes": [
+    "iterator.loopSelection",
+    "iterator.readOption",
+    "iterator.readOption_readCellText_Help"
+   ],
+   "valoresNovos": [
+    "condition.operator +['NEQ']",
+    "iterator.folder +['Inbox']",
+    "iterator.messageFormat +['HTML']",
+    "iterator.sessionName +['EmailSession', 'ReadEmail']"
+   ]
+  },
+  {
+   "de": "2.1.0-20210118-185321",
+   "para": "2.2.0-20210227-025721",
+   "atributosNovos": [
+    "iterator.loopSelection"
+   ],
+   "atributosAusentes": [
+    "condition.destDateOption",
+    "condition.destDateTime",
+    "condition.destFixedDate",
+    "condition.sourceDateOption",
+    "condition.sourceDateTime",
+    "condition.waitTimeout",
+    "condition.window",
+    "iterator.folder",
+    "iterator.from",
+    "iterator.messageFormat",
+    "iterator.readStatus",
+    "iterator.sessionName",
+    "iterator.since",
+    "iterator.sourceMap",
+    "iterator.subject",
+    "operator"
+   ],
+   "valoresNovos": [
+    "condition.value +['False']",
+    "iterator.session +['Default']"
+   ]
+  },
+  {
+   "de": "2.2.0-20210227-025721",
+   "para": "3.0.0-20210504-152940",
+   "atributosNovos": [
+    "condition.condition",
+    "condition.rowCount",
+    "condition.table",
+    "condition.waitTimeout",
+    "condition.window",
+    "iterator.folder",
+    "iterator.from",
+    "iterator.isToUseLocalTimezone",
+    "iterator.messageFormat",
+    "iterator.readOption",
+    "iterator.readOption_readCellText_Help",
+    "iterator.readStatus",
+    "iterator.sessionName",
+    "iterator.sourceMap",
+    "iterator.subject"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "condition.operator +['GTE']",
+    "iterator.session +['ConfigCSV', 'ExcelDB']"
+   ]
+  },
+  {
+   "de": "3.0.0-20210504-152940",
+   "para": "3.0.0-20210722-144335",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "condition.condition",
+    "condition.isIgnoreCarriage",
+    "condition.matchCase",
+    "condition.operator",
+    "condition.rowCount",
+    "condition.table",
+    "condition.value",
+    "condition.variable",
+    "iterator.readOption",
+    "iterator.readOption_readCellText_Help",
+    "iterator.sourceMap"
+   ],
+   "valoresNovos": [
+    "iterator.readStatus +['ALL']",
+    "iterator.session +['OutputFileProcessing']"
+   ]
+  },
+  {
+   "de": "3.0.0-20210722-144335",
+   "para": "3.1.0-20211011-141812",
+   "atributosNovos": [
+    "condition.isIgnoreCarriage",
+    "condition.matchCase",
+    "condition.operator",
+    "condition.value",
+    "condition.variable"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "iterator.messageFormat +['PLAINTEXT']",
+    "iterator.session +['Default']"
+   ]
+  },
+  {
+   "de": "3.1.0-20211011-141812",
+   "para": "3.4.0-20220127-062837",
+   "atributosNovos": [
+    "iterator.sourceMap"
+   ],
+   "atributosAusentes": [
+    "condition.waitTimeout",
+    "condition.window"
+   ],
+   "valoresNovos": [
+    "iterator.messageFormat +['HTML']",
+    "iterator.session +['Freewheel', 'XML']",
+    "iterator.sessionName +['ReadEmail']"
+   ]
+  },
+  {
+   "de": "3.4.0-20220127-062837",
+   "para": "3.5.0-20220416-233919",
+   "atributosNovos": [
+    "iterator.enableStatusNoUpdate",
+    "iterator.readOption",
+    "iterator.readOption_readCellValue_Help",
+    "iterator.sortBy"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "condition.operator +['NEQ']",
+    "iterator.folder +['Inbox']",
+    "iterator.readStatus +['UNREAD']",
+    "iterator.session +['Default']",
+    "iterator.sessionName +['EmailSession']",
+    "iterator.subject +['Airtable']"
+   ]
+  },
+  {
+   "de": "3.5.0-20220416-233919",
+   "para": "3.6.0-20220928-191723",
+   "atributosNovos": [
+    "iterator.fromRow",
+    "iterator.readOption_readCellText_Help",
+    "iterator.toRow"
+   ],
+   "atributosAusentes": [
+    "iterator.enableStatusNoUpdate",
+    "iterator.sortBy",
+    "iterator.sourceMap"
+   ],
+   "valoresNovos": [
+    "condition.operator +['LT', 'NOTINCLUDE']",
+    "condition.value +['Completed']",
+    "iterator.loopSelection +['SPECIFIC_ROWS']",
+    "iterator.messageFormat +['PLAINTEXT']",
+    "iterator.readOption +['READ_CELL_TEXT']",
+    "iterator.session +['Default-2']"
+   ]
+  },
+  {
+   "de": "3.6.0-20220928-191723",
+   "para": "3.7.4-20230214-021503",
+   "atributosNovos": [
+    "iterator.since",
+    "iterator.sourceMap"
+   ],
+   "atributosAusentes": [
+    "condition.isIgnoreCarriage",
+    "condition.matchCase",
+    "iterator.fromRow",
+    "iterator.readOption",
+    "iterator.readOption_readCellText_Help",
+    "iterator.readOption_readCellValue_Help",
+    "iterator.toRow"
+   ],
+   "valoresNovos": [
+    "iterator.messageFormat +['HTML']",
+    "iterator.readStatus +['ALL']"
+   ]
+  },
+  {
+   "de": "3.7.4-20230214-021503",
+   "para": "3.7.5-20230316-155504",
+   "atributosNovos": [
+    "condition.isIgnoreCarriage",
+    "condition.matchCase",
+    "iterator.readOption",
+    "iterator.record"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "condition.operator +['EQ', 'NEQ']",
+    "iterator.folder +['Inbox']"
+   ]
+  },
+  {
+   "de": "3.7.5-20230316-155504",
+   "para": "3.8.1-20231117-175130",
+   "atributosNovos": [
+    "condition.advancedWait",
+    "condition.condition",
+    "condition.destDateOption",
+    "condition.destDateTime",
+    "condition.rowCount",
+    "condition.sourceDateOption",
+    "condition.sourceDateTime",
+    "condition.sourceFilePath",
+    "condition.table",
+    "condition.uiObject",
+    "condition.wait",
+    "condition.waitTimeout",
+    "condition.window",
+    "iterator.includeAllSubfolders"
+   ],
+   "atributosAusentes": [
+    "iterator.since"
+   ],
+   "valoresNovos": [
+    "condition.value +['YTD']",
+    "iterator.readOption +['READ_CELL_VALUE']",
+    "iterator.session +['ConfigCSV', 'Default']"
+   ]
+  },
+  {
+   "de": "3.8.1-20231117-175130",
+   "para": "3.9.2-20241212-064706",
+   "atributosNovos": [
+    "iterator.enableStatusNoUpdate",
+    "iterator.fromRow",
+    "iterator.readOption_readCellValue_Help",
+    "iterator.sortBy",
+    "iterator.toRow"
+   ],
+   "atributosAusentes": [
+    "condition.condition",
+    "condition.destDateOption",
+    "condition.destDateTime",
+    "condition.rowCount",
+    "condition.sourceDateOption",
+    "condition.sourceDateTime",
+    "condition.sourceFilePath",
+    "condition.table"
+   ],
+   "valoresNovos": [
+    "condition.value +['false']",
+    "iterator.loopSelection +['SPECIFIC_ROWS']",
+    "iterator.readStatus +['UNREAD']",
+    "iterator.session +['AggregateFile']"
+   ]
+  },
+  {
+   "de": "3.9.2-20241212-064706",
+   "para": "3.10.0-20251030-061555",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "iterator.fromRow",
+    "iterator.readOption_readCellValue_Help",
+    "iterator.toRow"
+   ],
+   "valoresNovos": [
+    "condition.operator +['LT']",
+    "iterator.messageFormat +['PLAINTEXT']",
+    "iterator.sortBy +['OLDEST_FIRST']"
+   ]
+  }
+ ]
+}

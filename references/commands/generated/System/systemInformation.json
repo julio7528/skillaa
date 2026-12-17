@@ -1,0 +1,1243 @@
+{
+ "package": "System",
+ "command": "systemInformation",
+ "versoes": [
+  "3.0.0-20200921-090225",
+  "3.1.0-20210122-195716",
+  "3.2.0-20210223-115227",
+  "3.3.0-20210419-071503",
+  "3.4.0-20210728-133940",
+  "3.5.0-20211013-180046",
+  "3.8.0-20220118-154749",
+  "3.9.2-20220421-100102",
+  "3.10.0-20220921-062556",
+  "3.11.2-20230106-081933",
+  "3.12.0",
+  "3.14.0",
+  "3.16.0",
+  "3.17.0",
+  "3.18.0",
+  "3.18.2"
+ ],
+ "versaoMaisRecente": "3.18.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.0.0-20200921-090225": {
+   "atributos": {
+    "systemNameBySelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "label",
+      "string"
+     ],
+     "valoresObservados": [
+      "COMPUTERNAME",
+      "USERNAME"
+     ]
+    },
+    "systemNameByText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "USERNAME"
+     ]
+    },
+    "variableOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BY_SELECTION",
+      "BY_TEXT"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 40,
+   "botsDistintos": 27,
+   "exemplo": {
+    "uid": "06c96bfd-7503-4873-8e60-916c26d20117",
+    "commandName": "systemInformation",
+    "packageName": "System",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "variableOption",
+      "value": {
+       "type": "STRING",
+       "string": "BY_SELECTION"
+      }
+     },
+     {
+      "name": "systemNameBySelection",
+      "value": {
+       "type": "STRING",
+       "string": "USERNAME",
+       "label": "USERNAME"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "v_Username"
+    }
+   },
+   "exemploArquivo": "System/3.0.0-20200921-090225/systemInformation.json"
+  },
+  "3.1.0-20210122-195716": {
+   "atributos": {
+    "systemNameBySelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "label",
+      "string"
+     ],
+     "valoresObservados": [
+      "COMPUTERNAME",
+      "USERNAME"
+     ]
+    },
+    "systemNameByText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "USERNAME"
+     ]
+    },
+    "variableOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BY_SELECTION",
+      "BY_TEXT"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 38,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "bf6359cc-6099-4ac4-b952-06e6e0cb87af",
+    "commandName": "systemInformation",
+    "packageName": "System",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "systemNameBySelection",
+      "value": {
+       "type": "STRING",
+       "string": "USERNAME",
+       "label": "USERNAME"
+      }
+     },
+     {
+      "name": "variableOption",
+      "value": {
+       "type": "STRING",
+       "string": "BY_SELECTION"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "m-string-1"
+    }
+   },
+   "exemploArquivo": "System/3.1.0-20210122-195716/systemInformation.json"
+  },
+  "3.2.0-20210223-115227": {
+   "atributos": {
+    "systemNameBySelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "label",
+      "string"
+     ],
+     "valoresObservados": [
+      "OneDrive",
+      "USERNAME"
+     ]
+    },
+    "systemNameByText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "USERNAME"
+     ]
+    },
+    "variableOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BY_SELECTION",
+      "BY_TEXT"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 10,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "87d329c8-bf1a-4635-94ab-cdc5b3b1a2a3",
+    "commandName": "systemInformation",
+    "packageName": "System",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "variableOption",
+      "value": {
+       "type": "STRING",
+       "string": "BY_SELECTION"
+      }
+     },
+     {
+      "name": "systemNameBySelection",
+      "value": {
+       "type": "STRING",
+       "string": "USERNAME",
+       "label": "USERNAME"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "username"
+    }
+   },
+   "exemploArquivo": "System/3.2.0-20210223-115227/systemInformation.json"
+  },
+  "3.3.0-20210419-071503": {
+   "atributos": {
+    "systemNameBySelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "label",
+      "string"
+     ],
+     "valoresObservados": [
+      "USERNAME"
+     ]
+    },
+    "systemNameByText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "USERNAME"
+     ]
+    },
+    "variableOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BY_SELECTION",
+      "BY_TEXT"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 37,
+   "botsDistintos": 35,
+   "exemplo": {
+    "uid": "2b0af4b4-4507-43ca-860e-242daec65355",
+    "commandName": "systemInformation",
+    "packageName": "System",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "variableOption",
+      "value": {
+       "type": "STRING",
+       "string": "BY_SELECTION"
+      }
+     },
+     {
+      "name": "systemNameBySelection",
+      "value": {
+       "type": "STRING",
+       "string": "USERNAME",
+       "label": "USERNAME"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "username"
+    }
+   },
+   "exemploArquivo": "System/3.3.0-20210419-071503/systemInformation.json"
+  },
+  "3.4.0-20210728-133940": {
+   "atributos": {
+    "systemNameBySelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "label",
+      "string"
+     ],
+     "valoresObservados": [
+      "USERNAME"
+     ]
+    },
+    "variableOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BY_SELECTION"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 11,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "aaa1bfc8-b3e7-4e62-8622-b69e5119d6c7",
+    "commandName": "systemInformation",
+    "packageName": "System",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "variableOption",
+      "value": {
+       "type": "STRING",
+       "string": "BY_SELECTION"
+      }
+     },
+     {
+      "name": "systemNameBySelection",
+      "value": {
+       "type": "STRING",
+       "string": "USERNAME",
+       "label": "USERNAME"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vLoggedInUserName"
+    }
+   },
+   "exemploArquivo": "System/3.4.0-20210728-133940/systemInformation.20261105-154116-517.json"
+  },
+  "3.5.0-20211013-180046": {
+   "atributos": {
+    "systemNameBySelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "label",
+      "string"
+     ],
+     "valoresObservados": [
+      "USERNAME"
+     ]
+    },
+    "systemNameByText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "USERNAME"
+     ]
+    },
+    "variableOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BY_SELECTION",
+      "BY_TEXT"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 48,
+   "botsDistintos": 44,
+   "exemplo": {
+    "uid": "54c517fb-6313-4cd0-b84c-3be84c7c7bad",
+    "commandName": "systemInformation",
+    "packageName": "System",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "variableOption",
+      "value": {
+       "type": "STRING",
+       "string": "BY_SELECTION"
+      }
+     },
+     {
+      "name": "systemNameBySelection",
+      "value": {
+       "type": "STRING",
+       "string": "USERNAME",
+       "label": "USERNAME"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vStrUserName"
+    }
+   },
+   "exemploArquivo": "System/3.5.0-20211013-180046/systemInformation.json"
+  },
+  "3.8.0-20220118-154749": {
+   "atributos": {
+    "systemNameBySelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "label",
+      "string"
+     ],
+     "valoresObservados": [
+      "USERNAME"
+     ]
+    },
+    "variableOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BY_SELECTION"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 5,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "a51c8c5c-ea13-4dd3-b5db-5c4cac88aa2f",
+    "commandName": "systemInformation",
+    "packageName": "System",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "variableOption",
+      "value": {
+       "type": "STRING",
+       "string": "BY_SELECTION"
+      }
+     },
+     {
+      "name": "systemNameBySelection",
+      "value": {
+       "type": "STRING",
+       "string": "USERNAME",
+       "label": "USERNAME"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "inUserName"
+    }
+   },
+   "exemploArquivo": "System/3.8.0-20220118-154749/systemInformation.20261105-150017-523.json"
+  },
+  "3.9.2-20220421-100102": {
+   "atributos": {
+    "systemNameBySelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "label",
+      "string"
+     ],
+     "valoresObservados": [
+      "USERNAME"
+     ]
+    },
+    "variableOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BY_SELECTION"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 25,
+   "botsDistintos": 24,
+   "exemplo": {
+    "uid": "5895ef51-3331-4165-937d-2c5b35a196ce",
+    "commandName": "systemInformation",
+    "packageName": "System",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "variableOption",
+      "value": {
+       "type": "STRING",
+       "string": "BY_SELECTION"
+      }
+     },
+     {
+      "name": "systemNameBySelection",
+      "value": {
+       "type": "STRING",
+       "string": "USERNAME",
+       "label": "USERNAME"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Username"
+    }
+   },
+   "exemploArquivo": "System/3.9.2-20220421-100102/systemInformation.json"
+  },
+  "3.10.0-20220921-062556": {
+   "atributos": {
+    "systemNameBySelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "label",
+      "string"
+     ],
+     "valoresObservados": [
+      "USERNAME"
+     ]
+    },
+    "variableOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BY_SELECTION"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 25,
+   "botsDistintos": 22,
+   "exemplo": {
+    "uid": "21680932-ca09-4aaf-862e-ad49555891be",
+    "commandName": "systemInformation",
+    "packageName": "System",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "variableOption",
+      "value": {
+       "type": "STRING",
+       "string": "BY_SELECTION"
+      }
+     },
+     {
+      "name": "systemNameBySelection",
+      "value": {
+       "type": "STRING",
+       "string": "USERNAME",
+       "label": "USERNAME"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vStrUserName"
+    }
+   },
+   "exemploArquivo": "System/3.10.0-20220921-062556/systemInformation.20261105-154219-993.json"
+  },
+  "3.11.2-20230106-081933": {
+   "atributos": {
+    "systemNameBySelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "label",
+      "string"
+     ],
+     "valoresObservados": [
+      "USERNAME"
+     ]
+    },
+    "systemNameByText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "USERNAME"
+     ]
+    },
+    "variableOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BY_SELECTION",
+      "BY_TEXT"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 18,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "c5c9e9a3-8252-4f47-8271-983715519acf",
+    "commandName": "systemInformation",
+    "packageName": "System",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "variableOption",
+      "value": {
+       "type": "STRING",
+       "string": "BY_SELECTION"
+      }
+     },
+     {
+      "name": "systemNameBySelection",
+      "value": {
+       "type": "STRING",
+       "string": "USERNAME",
+       "label": "USERNAME"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Username"
+    }
+   },
+   "exemploArquivo": "System/3.11.2-20230106-081933/systemInformation.json"
+  },
+  "3.12.0": {
+   "atributos": {
+    "systemNameBySelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "label",
+      "string"
+     ],
+     "valoresObservados": [
+      "USERNAME"
+     ]
+    },
+    "variableOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BY_SELECTION"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 36,
+   "botsDistintos": 35,
+   "exemplo": {
+    "uid": "fab104a5-ed71-48c1-a981-59e375b8d149",
+    "commandName": "systemInformation",
+    "packageName": "System",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "variableOption",
+      "value": {
+       "type": "STRING",
+       "string": "BY_SELECTION"
+      }
+     },
+     {
+      "name": "systemNameBySelection",
+      "value": {
+       "type": "STRING",
+       "string": "USERNAME",
+       "label": "USERNAME"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Username"
+    }
+   },
+   "exemploArquivo": "System/3.12.0/systemInformation.json"
+  },
+  "3.14.0": {
+   "atributos": {
+    "systemNameBySelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "label",
+      "string"
+     ],
+     "valoresObservados": [
+      "USERNAME"
+     ]
+    },
+    "systemNameByText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "USERNAME"
+     ]
+    },
+    "variableOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BY_SELECTION",
+      "BY_TEXT"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 206,
+   "botsDistintos": 198,
+   "exemplo": {
+    "uid": "c08dc899-9a6f-4ca1-bd76-1211e8b9ce6c",
+    "commandName": "systemInformation",
+    "packageName": "System",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "variableOption",
+      "value": {
+       "type": "STRING",
+       "string": "BY_SELECTION"
+      }
+     },
+     {
+      "name": "systemNameBySelection",
+      "value": {
+       "type": "STRING",
+       "string": "USERNAME",
+       "label": "USERNAME"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Username"
+    }
+   },
+   "exemploArquivo": "System/3.14.0/systemInformation.json"
+  },
+  "3.16.0": {
+   "atributos": {
+    "systemNameBySelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "label",
+      "string"
+     ],
+     "valoresObservados": [
+      "USERNAME"
+     ]
+    },
+    "variableOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BY_SELECTION"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 180,
+   "botsDistintos": 123,
+   "exemplo": {
+    "uid": "940045f4-4d69-4168-b463-b596dccaab43",
+    "commandName": "systemInformation",
+    "packageName": "System",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "variableOption",
+      "value": {
+       "type": "STRING",
+       "string": "BY_SELECTION"
+      }
+     },
+     {
+      "name": "systemNameBySelection",
+      "value": {
+       "type": "STRING",
+       "string": "USERNAME",
+       "label": "USERNAME"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Username"
+    }
+   },
+   "exemploArquivo": "System/3.16.0/systemInformation.json"
+  },
+  "3.17.0": {
+   "atributos": {
+    "systemNameBySelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "label",
+      "string"
+     ],
+     "valoresObservados": [
+      "USERNAME"
+     ]
+    },
+    "variableOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BY_SELECTION"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 13,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "a5643bfb-f792-4d19-ad46-edff938aa0de",
+    "commandName": "systemInformation",
+    "packageName": "System",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "variableOption",
+      "value": {
+       "type": "STRING",
+       "string": "BY_SELECTION"
+      }
+     },
+     {
+      "name": "systemNameBySelection",
+      "value": {
+       "type": "STRING",
+       "string": "USERNAME",
+       "label": "USERNAME"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Username"
+    }
+   },
+   "exemploArquivo": "System/3.17.0/systemInformation.20261105-154110-096.json"
+  },
+  "3.18.0": {
+   "atributos": {
+    "systemNameBySelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "label",
+      "string"
+     ],
+     "valoresObservados": [
+      "USERNAME"
+     ]
+    },
+    "variableOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BY_SELECTION"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 56,
+   "botsDistintos": 56,
+   "exemplo": {
+    "uid": "8dab7c09-9817-4b02-9a6c-59f18fde7b8f",
+    "commandName": "systemInformation",
+    "packageName": "System",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "variableOption",
+      "value": {
+       "type": "STRING",
+       "string": "BY_SELECTION"
+      }
+     },
+     {
+      "name": "systemNameBySelection",
+      "value": {
+       "type": "STRING",
+       "string": "USERNAME",
+       "label": "USERNAME"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "strUsername"
+    }
+   },
+   "exemploArquivo": "System/3.18.0/systemInformation.json"
+  },
+  "3.18.2": {
+   "atributos": {
+    "systemNameBySelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "label",
+      "string"
+     ],
+     "valoresObservados": [
+      "USERNAME",
+      "USERPROFILE"
+     ]
+    },
+    "variableOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BY_SELECTION"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 21,
+   "botsDistintos": 21,
+   "exemplo": {
+    "uid": "2fef65e7-7275-489c-8dfa-9492f9afeeba",
+    "commandName": "systemInformation",
+    "packageName": "System",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "variableOption",
+      "value": {
+       "type": "STRING",
+       "string": "BY_SELECTION"
+      }
+     },
+     {
+      "name": "systemNameBySelection",
+      "value": {
+       "type": "STRING",
+       "string": "USERNAME",
+       "label": "USERNAME"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Username"
+    }
+   },
+   "exemploArquivo": "System/3.18.2/systemInformation.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.1.0-20210122-195716",
+   "para": "3.2.0-20210223-115227",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "systemNameBySelection +['OneDrive']"
+   ]
+  },
+  {
+   "de": "3.3.0-20210419-071503",
+   "para": "3.4.0-20210728-133940",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "systemNameByText"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.4.0-20210728-133940",
+   "para": "3.5.0-20211013-180046",
+   "atributosNovos": [
+    "systemNameByText"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "variableOption +['BY_TEXT']"
+   ]
+  },
+  {
+   "de": "3.5.0-20211013-180046",
+   "para": "3.8.0-20220118-154749",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "systemNameByText"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.10.0-20220921-062556",
+   "para": "3.11.2-20230106-081933",
+   "atributosNovos": [
+    "systemNameByText"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "variableOption +['BY_TEXT']"
+   ]
+  },
+  {
+   "de": "3.11.2-20230106-081933",
+   "para": "3.12.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "systemNameByText"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.12.0",
+   "para": "3.14.0",
+   "atributosNovos": [
+    "systemNameByText"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "variableOption +['BY_TEXT']"
+   ]
+  },
+  {
+   "de": "3.14.0",
+   "para": "3.16.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "systemNameByText"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.18.0",
+   "para": "3.18.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "systemNameBySelection +['USERPROFILE']"
+   ]
+  }
+ ]
+}

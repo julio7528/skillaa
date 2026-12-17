@@ -1,0 +1,290 @@
+{
+ "package": "Excel",
+ "command": "DeleteCells",
+ "versoes": [
+  "6.20.0",
+  "6.23.0",
+  "6.23.8"
+ ],
+ "versaoMaisRecente": "6.23.8",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "6.20.0": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A1"
+     ]
+    },
+    "deleteOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EntireRow"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "be76ab05-09ee-402d-b5e3-d1e2c215cf45",
+    "commandName": "DeleteCells",
+    "packageName": "Excel",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cell",
+      "value": {
+       "type": "STRING",
+       "string": "A1"
+      }
+     },
+     {
+      "name": "deleteOption",
+      "value": {
+       "type": "STRING",
+       "string": "EntireRow"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel/6.20.0/DeleteCells.20261105-154547-450.json"
+  },
+  "6.23.0": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A1"
+     ]
+    },
+    "deleteOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EntireRow"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "01208601-a166-4028-9e59-e561bdb0454a",
+    "commandName": "DeleteCells",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cell",
+      "value": {
+       "type": "STRING",
+       "string": "A1"
+      }
+     },
+     {
+      "name": "deleteOption",
+      "value": {
+       "type": "STRING",
+       "string": "EntireRow"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel/6.23.0/DeleteCells.20261105-154658-360.json"
+  },
+  "6.23.8": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "deleteOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EntireRow"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "34c12605-1373-4041-a507-b242efa3d27c",
+    "commandName": "DeleteCells",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cell",
+      "value": {
+       "type": "STRING",
+       "expression": "E$RowNumber.Number:toString$"
+      }
+     },
+     {
+      "name": "deleteOption",
+      "value": {
+       "type": "STRING",
+       "string": "EntireRow"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel/6.23.8/DeleteCells.20261105-154926-174.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

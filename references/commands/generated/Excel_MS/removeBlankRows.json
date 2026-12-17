@@ -1,0 +1,508 @@
+{
+ "package": "Excel_MS",
+ "command": "removeBlankRows",
+ "versoes": [
+  "6.7.0-20220120-073818",
+  "6.10.4-20220714-144826",
+  "6.20.0",
+  "6.23.0",
+  "6.23.1",
+  "6.23.16"
+ ],
+ "versaoMaisRecente": "6.23.16",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "6.7.0-20220120-073818": {
+   "atributos": {
+    "beginningRowNumberprovided": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "RowNumber"
+     ]
+    },
+    "fromBeginningOfTheSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SpecificRow"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "startRowNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "toEndOfTheFilledSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EndOfSheet"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "2c4a250e-266f-4ee0-a78c-47ab2c603be2",
+    "commandName": "removeBlankRows",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "fromBeginningOfTheSheet",
+      "value": {
+       "type": "STRING",
+       "string": "SpecificRow"
+      }
+     },
+     {
+      "name": "beginningRowNumberprovided",
+      "value": {
+       "type": "STRING",
+       "string": "RowNumber"
+      }
+     },
+     {
+      "name": "startRowNumber",
+      "value": {
+       "type": "NUMBER",
+       "number": "2"
+      }
+     },
+     {
+      "name": "toEndOfTheFilledSheet",
+      "value": {
+       "type": "STRING",
+       "string": "EndOfSheet"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.7.0-20220120-073818/removeBlankRows.20261105-155336-140.json"
+  },
+  "6.10.4-20220714-144826": {
+   "atributos": {
+    "fromBeginningOfTheSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BeginningOfSheet"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "toEndOfTheFilledSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EndOfSheet"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "9d582c17-0900-4bf6-bdc8-6f7643fdc7fc",
+    "commandName": "removeBlankRows",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "fromBeginningOfTheSheet",
+      "value": {
+       "type": "STRING",
+       "string": "BeginningOfSheet"
+      }
+     },
+     {
+      "name": "toEndOfTheFilledSheet",
+      "value": {
+       "type": "STRING",
+       "string": "EndOfSheet"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "BusinessConfig_Session"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.10.4-20220714-144826/removeBlankRows.20261105-154225-566.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "fromBeginningOfTheSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BeginningOfSheet"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "toEndOfTheFilledSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EndOfSheet"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "ebc2f4f5-00aa-4501-b933-40bf9b9c7ad8",
+    "commandName": "removeBlankRows",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "fromBeginningOfTheSheet",
+      "value": {
+       "string": "BeginningOfSheet",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "toEndOfTheFilledSheet",
+      "value": {
+       "string": "EndOfSheet",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.20.0/removeBlankRows.20261105-154441-765.json"
+  },
+  "6.23.0": {
+   "atributos": {
+    "fromBeginningOfTheSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BeginningOfSheet"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "toEndOfTheFilledSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EndOfSheet"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "fa46b9d6-eb66-4de7-8039-aee4db031021",
+    "commandName": "removeBlankRows",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "fromBeginningOfTheSheet",
+      "value": {
+       "type": "STRING",
+       "string": "BeginningOfSheet"
+      }
+     },
+     {
+      "name": "toEndOfTheFilledSheet",
+      "value": {
+       "type": "STRING",
+       "string": "EndOfSheet"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ExcelTextAdvancedSession$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.0/removeBlankRows.20261105-150010-953.json"
+  },
+  "6.23.1": {
+   "atributos": {
+    "fromBeginningOfTheSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BeginningOfSheet"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "toEndOfTheFilledSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EndOfSheet"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "fa84545b-755d-4b99-8151-45bcae08cd3e",
+    "commandName": "removeBlankRows",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "fromBeginningOfTheSheet",
+      "value": {
+       "type": "STRING",
+       "string": "BeginningOfSheet"
+      }
+     },
+     {
+      "name": "toEndOfTheFilledSheet",
+      "value": {
+       "type": "STRING",
+       "string": "EndOfSheet"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ExcelAdvancedSession$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.1/removeBlankRows.20261105-155023-018.json"
+  },
+  "6.23.16": {
+   "atributos": {
+    "fromBeginningOfTheSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BeginningOfSheet"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "toEndOfTheFilledSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EndOfSheet"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "90e97d0f-af90-4033-be56-ad3cadc9a3da",
+    "commandName": "removeBlankRows",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "fromBeginningOfTheSheet",
+      "value": {
+       "string": "BeginningOfSheet",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "toEndOfTheFilledSheet",
+      "value": {
+       "string": "EndOfSheet",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.16/removeBlankRows.20261105-154920-556.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "6.7.0-20220120-073818",
+   "para": "6.10.4-20220714-144826",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "beginningRowNumberprovided",
+    "startRowNumber"
+   ],
+   "valoresNovos": [
+    "fromBeginningOfTheSheet +['BeginningOfSheet']"
+   ]
+  }
+ ]
+}

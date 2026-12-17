@@ -1,0 +1,69 @@
+{
+ "package": "ActiveDirectory",
+ "command": "getUserProperty",
+ "versoes": [
+  "3.9.0"
+ ],
+ "versaoMaisRecente": "3.9.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.9.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "userNameOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BY_USER_NAME"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "54b1a5c2-6a56-4472-811d-ff828e84d1e7",
+    "commandName": "getUserProperty",
+    "packageName": "ActiveDirectory",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "userNameOption",
+      "value": {
+       "string": "BY_USER_NAME",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ActiveDirectory/3.9.0/getUserProperty.20261105-145933-700.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

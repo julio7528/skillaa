@@ -1,0 +1,1660 @@
+{
+ "package": "Datetime",
+ "command": "assign",
+ "versoes": [
+  "2.2.0-20201126-165136",
+  "2.2.0-20210118-185018",
+  "2.2.0-20210227-025439",
+  "2.2.0-20210504-152815",
+  "2.2.0-20210722-143808",
+  "2.3.0-20211011-141659",
+  "2.7.0-20220118-153714",
+  "2.8.8-20220628-071423",
+  "2.10.3-20220919-051216",
+  "2.11.1-20230104-114826",
+  "2.12.1",
+  "2.14.0",
+  "2.15.0",
+  "2.16.1",
+  "2.17.3"
+ ],
+ "versaoMaisRecente": "2.17.3",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20201126-165136": {
+   "atributos": {
+    "dateTime": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "packageName",
+      "variableName"
+     ]
+    },
+    "option": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "variable"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "7cc6dcd6-e3b4-4668-8e25-c3aaf6fb30f9",
+    "commandName": "assign",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "option",
+      "value": {
+       "type": "STRING",
+       "string": "variable"
+      }
+     },
+     {
+      "name": "dateTime",
+      "value": {
+       "type": "VARIABLE",
+       "packageName": "System",
+       "variableName": "Date"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vToday"
+    }
+   },
+   "exemploArquivo": "Datetime/2.2.0-20201126-165136/assign.20261105-154200-248.json"
+  },
+  "2.2.0-20210118-185018": {
+   "atributos": {
+    "customFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "dateTime": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "packageName",
+      "variableName"
+     ]
+    },
+    "formatType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "custom"
+     ]
+    },
+    "option": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant",
+      "variable"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 6,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "1dbb65e4-4277-4f0c-ae91-6fcdba535a51",
+    "commandName": "assign",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "option",
+      "value": {
+       "type": "STRING",
+       "string": "variable"
+      }
+     },
+     {
+      "name": "dateTime",
+      "value": {
+       "type": "VARIABLE",
+       "packageName": "System",
+       "variableName": "Date"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vDatetime"
+    }
+   },
+   "exemploArquivo": "Datetime/2.2.0-20210118-185018/assign.20261105-155231-709.json"
+  },
+  "2.2.0-20210227-025439": {
+   "atributos": {
+    "customFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "formatType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "custom"
+     ]
+    },
+    "option": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "846a1c2a-e41e-4460-a66a-420381a08f99",
+    "commandName": "assign",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "option",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "expression": "$vDeferredTime$"
+      }
+     },
+     {
+      "name": "formatType",
+      "value": {
+       "type": "STRING",
+       "string": "custom"
+      }
+     },
+     {
+      "name": "customFormat",
+      "value": {
+       "type": "STRING",
+       "string": "MM/dd/yyyy HH:mm:ss"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vLastDeferedTime"
+    }
+   },
+   "exemploArquivo": "Datetime/2.2.0-20210227-025439/assign.20261105-154124-571.json"
+  },
+  "2.2.0-20210504-152815": {
+   "atributos": {
+    "customFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "dateTime": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "packageName",
+      "variableName"
+     ]
+    },
+    "formatType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "custom",
+      "preBuilt"
+     ]
+    },
+    "option": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant",
+      "variable"
+     ]
+    },
+    "preBuiltFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ISO_LOCAL_DATE_TIME",
+      "RFC_1123_DATE_TIME"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 55,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "64d573e7-2f8b-4852-8158-d54507f535c8",
+    "commandName": "assign",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "option",
+      "value": {
+       "type": "STRING",
+       "string": "variable"
+      }
+     },
+     {
+      "name": "dateTime",
+      "value": {
+       "type": "VARIABLE",
+       "packageName": "System",
+       "variableName": "Date"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "temp_SendTime"
+    }
+   },
+   "exemploArquivo": "Datetime/2.2.0-20210504-152815/assign.json"
+  },
+  "2.2.0-20210722-143808": {
+   "atributos": {
+    "dateTime": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "packageName",
+      "variableName"
+     ]
+    },
+    "formatType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "preBuilt"
+     ]
+    },
+    "option": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant",
+      "variable"
+     ]
+    },
+    "preBuiltFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ISO_DATE_TIME"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 8,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "d082632a-4364-4a42-a71d-775f67305b1a",
+    "commandName": "assign",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "option",
+      "value": {
+       "type": "STRING",
+       "string": "variable"
+      }
+     },
+     {
+      "name": "dateTime",
+      "value": {
+       "type": "VARIABLE",
+       "packageName": "System",
+       "variableName": "Date"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vDate_Report_FromDate"
+    }
+   },
+   "exemploArquivo": "Datetime/2.2.0-20210722-143808/assign.20261105-154116-476.json"
+  },
+  "2.3.0-20211011-141659": {
+   "atributos": {
+    "customFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "formatType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "custom"
+     ]
+    },
+    "option": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 12,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "04064977-c738-4c9e-bda1-3ae38d8d3a19",
+    "commandName": "assign",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "option",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "expression": "$inLoadedDateStartRange$ 00:00:00"
+      }
+     },
+     {
+      "name": "formatType",
+      "value": {
+       "type": "STRING",
+       "string": "custom"
+      }
+     },
+     {
+      "name": "customFormat",
+      "value": {
+       "type": "STRING",
+       "string": "yyyy-MM-dd HH:mm:ss"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vDateLoadStart"
+    }
+   },
+   "exemploArquivo": "Datetime/2.3.0-20211011-141659/assign.json"
+  },
+  "2.7.0-20220118-153714": {
+   "atributos": {
+    "customFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "formatType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "custom"
+     ]
+    },
+    "option": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 10,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "f5d4dcff-a0ba-421f-b39f-757a6d24aebe",
+    "commandName": "assign",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "option",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "expression": "$vRecInputData{\"Document Date\"}$"
+      }
+     },
+     {
+      "name": "formatType",
+      "value": {
+       "type": "STRING",
+       "string": "custom"
+      }
+     },
+     {
+      "name": "customFormat",
+      "value": {
+       "type": "STRING",
+       "string": "M/d/yyyy"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vDateTimeTempVariable"
+    }
+   },
+   "exemploArquivo": "Datetime/2.7.0-20220118-153714/assign.20261105-155105-067.json"
+  },
+  "2.8.8-20220628-071423": {
+   "atributos": {
+    "customFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "M-dd-yyyy",
+      "MM-dd-yyyy"
+     ]
+    },
+    "formatType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "custom"
+     ]
+    },
+    "option": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 8,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "1cdba3d6-9808-4165-a6d1-eaca8b8f4f36",
+    "commandName": "assign",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "option",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "expression": "$inLoadedDateStartRange$ 00:00:00"
+      }
+     },
+     {
+      "name": "formatType",
+      "value": {
+       "type": "STRING",
+       "string": "custom"
+      }
+     },
+     {
+      "name": "customFormat",
+      "value": {
+       "type": "STRING",
+       "string": "MM/dd/yyyy HH:mm:ss"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vDateLoadStart"
+    }
+   },
+   "exemploArquivo": "Datetime/2.8.8-20220628-071423/assign.20261105-155106-687.json"
+  },
+  "2.10.3-20220919-051216": {
+   "atributos": {
+    "customFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "yyyyMMdd"
+     ]
+    },
+    "formatType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "custom",
+      "preBuilt"
+     ]
+    },
+    "option": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant"
+     ]
+    },
+    "preBuiltFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BASIC_ISO_DATE"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 28,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "cf60701f-6442-486e-876d-9569bb95dd30",
+    "commandName": "assign",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "option",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "expression": "$VIN_TableRow[2]$"
+      }
+     },
+     {
+      "name": "formatType",
+      "value": {
+       "type": "STRING",
+       "string": "custom"
+      }
+     },
+     {
+      "name": "customFormat",
+      "value": {
+       "type": "STRING",
+       "string": "M/d/yyyy"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "date"
+    }
+   },
+   "exemploArquivo": "Datetime/2.10.3-20220919-051216/assign.json"
+  },
+  "2.11.1-20230104-114826": {
+   "atributos": {
+    "customFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "yyyy-MMM-dd"
+     ]
+    },
+    "formatType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "custom"
+     ]
+    },
+    "option": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 13,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "28f9ab12-7aa5-4051-b20c-8f47840d4aca",
+    "commandName": "assign",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "option",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "expression": "$Prolease_TableRow[22]$"
+      }
+     },
+     {
+      "name": "formatType",
+      "value": {
+       "type": "STRING",
+       "string": "custom"
+      }
+     },
+     {
+      "name": "customFormat",
+      "value": {
+       "type": "STRING",
+       "string": "M/dd/yyyy"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Org_date"
+    }
+   },
+   "exemploArquivo": "Datetime/2.11.1-20230104-114826/assign.20261105-154540-268.json"
+  },
+  "2.12.1": {
+   "atributos": {
+    "customFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "M.dd.yyyy"
+     ]
+    },
+    "formatType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "custom",
+      "preBuilt"
+     ]
+    },
+    "option": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant"
+     ]
+    },
+    "preBuiltFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ISO_LOCAL_DATE"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 21,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "830b4fb1-062c-47a2-a325-d4aff5cb11f0",
+    "commandName": "assign",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "option",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "expression": "$OldReleasesDate$"
+      }
+     },
+     {
+      "name": "formatType",
+      "value": {
+       "type": "STRING",
+       "string": "custom"
+      }
+     },
+     {
+      "name": "customFormat",
+      "value": {
+       "type": "STRING",
+       "string": "MM/dd/yyyy"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "dOldReleasesDate"
+    }
+   },
+   "exemploArquivo": "Datetime/2.12.1/assign.json"
+  },
+  "2.14.0": {
+   "atributos": {
+    "customFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "M.dd.yyyy",
+      "MMMM",
+      "dd-MMM-yyyy",
+      "yyyy-M-dd",
+      "yyyy-MM-dd",
+      "yyyyMMdd",
+      "yyyyMMddhhmmss"
+     ]
+    },
+    "formatType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "custom",
+      "preBuilt"
+     ]
+    },
+    "option": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant"
+     ]
+    },
+    "preBuiltFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "RFC_1123_DATE_TIME"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "September"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 11,
+   "ocorrencias": 61,
+   "botsDistintos": 15,
+   "exemplo": {
+    "uid": "c4b10bcf-fa90-4b43-aa58-a64a3d2c62aa",
+    "commandName": "assign",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "option",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "expression": "$Date$"
+      }
+     },
+     {
+      "name": "formatType",
+      "value": {
+       "type": "STRING",
+       "string": "custom"
+      }
+     },
+     {
+      "name": "customFormat",
+      "value": {
+       "type": "STRING",
+       "string": "yyyy-M-dd"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Date_beforeForamting"
+    }
+   },
+   "exemploArquivo": "Datetime/2.14.0/assign.json"
+  },
+  "2.15.0": {
+   "atributos": {
+    "customFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MM-dd-yyyy"
+     ]
+    },
+    "dateTime": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "formatType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "custom",
+      "preBuilt"
+     ]
+    },
+    "option": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant",
+      "variable"
+     ]
+    },
+    "preBuiltFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ISO_LOCAL_DATE",
+      "RFC_1123_DATE_TIME"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 83,
+   "botsDistintos": 33,
+   "exemplo": {
+    "uid": "5d69ba5a-1433-4386-bd5a-b559c362f64a",
+    "commandName": "assign",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "option",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "expression": "01/$Requested_Month$/$CurrentYear$"
+      }
+     },
+     {
+      "name": "formatType",
+      "value": {
+       "type": "STRING",
+       "string": "custom"
+      }
+     },
+     {
+      "name": "customFormat",
+      "value": {
+       "type": "STRING",
+       "string": "dd/MMMM/yyyy"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ReqMonth"
+    }
+   },
+   "exemploArquivo": "Datetime/2.15.0/assign.json"
+  },
+  "2.16.1": {
+   "atributos": {
+    "customFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "MM-dd-yyyy",
+      "yyyy-M-dd",
+      "yyyy-MM-dd",
+      "yyyy.MM.dd"
+     ]
+    },
+    "formatType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "custom",
+      "preBuilt"
+     ]
+    },
+    "option": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant"
+     ]
+    },
+    "preBuiltFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ISO_INSTANT",
+      "RFC_1123_DATE_TIME"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 68,
+   "botsDistintos": 44,
+   "exemplo": {
+    "uid": "7c7b3121-ca7e-4e29-897e-2b4fd5b4ba81",
+    "commandName": "assign",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "option",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "expression": "$DateFolder$"
+      }
+     },
+     {
+      "name": "formatType",
+      "value": {
+       "type": "STRING",
+       "string": "custom"
+      }
+     },
+     {
+      "name": "customFormat",
+      "value": {
+       "type": "STRING",
+       "string": "MM-dd-yyyy"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "dDate"
+    }
+   },
+   "exemploArquivo": "Datetime/2.16.1/assign.20261105-155022-785.json"
+  },
+  "2.17.3": {
+   "atributos": {
+    "customFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "yyyy-MM-dd"
+     ]
+    },
+    "formatType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "custom",
+      "preBuilt"
+     ]
+    },
+    "option": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant"
+     ]
+    },
+    "preBuiltFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "RFC_1123_DATE_TIME"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 20,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "86c81588-fa5c-4630-a4d3-e54b18348a01",
+    "commandName": "assign",
+    "packageName": "Datetime",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "option",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "expression": "$strAssessment_Period_Start_Date__c$"
+      }
+     },
+     {
+      "name": "formatType",
+      "value": {
+       "type": "STRING",
+       "string": "custom"
+      }
+     },
+     {
+      "name": "customFormat",
+      "value": {
+       "type": "STRING",
+       "string": "MMMM d, yyyy"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "dtStart"
+    }
+   },
+   "exemploArquivo": "Datetime/2.17.3/assign.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.2.0-20201126-165136",
+   "para": "2.2.0-20210118-185018",
+   "atributosNovos": [
+    "customFormat",
+    "formatType",
+    "source"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "option +['constant']"
+   ]
+  },
+  {
+   "de": "2.2.0-20210118-185018",
+   "para": "2.2.0-20210227-025439",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "dateTime"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "2.2.0-20210227-025439",
+   "para": "2.2.0-20210504-152815",
+   "atributosNovos": [
+    "dateTime",
+    "preBuiltFormat"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "formatType +['preBuilt']",
+    "option +['variable']"
+   ]
+  },
+  {
+   "de": "2.2.0-20210504-152815",
+   "para": "2.2.0-20210722-143808",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "customFormat"
+   ],
+   "valoresNovos": [
+    "preBuiltFormat +['ISO_DATE_TIME']"
+   ]
+  },
+  {
+   "de": "2.2.0-20210722-143808",
+   "para": "2.3.0-20211011-141659",
+   "atributosNovos": [
+    "customFormat"
+   ],
+   "atributosAusentes": [
+    "dateTime",
+    "preBuiltFormat"
+   ],
+   "valoresNovos": [
+    "formatType +['custom']"
+   ]
+  },
+  {
+   "de": "2.7.0-20220118-153714",
+   "para": "2.8.8-20220628-071423",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "customFormat +['M-dd-yyyy', 'MM-dd-yyyy']"
+   ]
+  },
+  {
+   "de": "2.8.8-20220628-071423",
+   "para": "2.10.3-20220919-051216",
+   "atributosNovos": [
+    "preBuiltFormat"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "customFormat +['yyyyMMdd']",
+    "formatType +['preBuilt']"
+   ]
+  },
+  {
+   "de": "2.10.3-20220919-051216",
+   "para": "2.11.1-20230104-114826",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "preBuiltFormat"
+   ],
+   "valoresNovos": [
+    "customFormat +['yyyy-MMM-dd']"
+   ]
+  },
+  {
+   "de": "2.11.1-20230104-114826",
+   "para": "2.12.1",
+   "atributosNovos": [
+    "preBuiltFormat"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "customFormat +['M.dd.yyyy']",
+    "formatType +['preBuilt']"
+   ]
+  },
+  {
+   "de": "2.12.1",
+   "para": "2.14.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "customFormat +['MMMM', 'dd-MMM-yyyy', 'yyyy-M-dd', 'yyyy-MM-dd', 'yyyyMMdd', 'yyyyMMddhhmmss']",
+    "preBuiltFormat +['RFC_1123_DATE_TIME']",
+    "source +['September']"
+   ]
+  },
+  {
+   "de": "2.14.0",
+   "para": "2.15.0",
+   "atributosNovos": [
+    "dateTime"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "customFormat +['MM-dd-yyyy']",
+    "option +['variable']",
+    "preBuiltFormat +['ISO_LOCAL_DATE']"
+   ]
+  },
+  {
+   "de": "2.15.0",
+   "para": "2.16.1",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "dateTime"
+   ],
+   "valoresNovos": [
+    "customFormat +['yyyy-M-dd', 'yyyy-MM-dd', 'yyyy.MM.dd']",
+    "preBuiltFormat +['ISO_INSTANT']"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,251 @@
+{
+ "package": "Forms",
+ "command": "uiformGetValue",
+ "versoes": [
+  "2.23.6-20211115-062705",
+  "2.29.1-20230403-101855",
+  "3.0.0",
+  "4.4.5"
+ ],
+ "versaoMaisRecente": "4.4.5",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.23.6-20211115-062705": {
+   "atributos": {
+    "formElementId": {
+     "tipos": [
+      "FORMELEMENT"
+     ],
+     "payload": [
+      "formElementId",
+      "formElementType"
+     ]
+    },
+    "formVar": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "a1b72370-d4d1-46f5-af2b-0558b18a4bfe",
+    "commandName": "uiformGetValue",
+    "packageName": "Forms",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "formVar",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "TrainingForm"
+      }
+     },
+     {
+      "name": "formElementId",
+      "value": {
+       "type": "FORMELEMENT",
+       "formElementId": "TextArea0",
+       "formElementType": "TextArea"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vStrTempValue"
+    }
+   },
+   "exemploArquivo": "Forms/2.23.6-20211115-062705/uiformGetValue.20261105-154436-496.json"
+  },
+  "2.29.1-20230403-101855": {
+   "atributos": {
+    "formElementId": {
+     "tipos": [
+      "FORMELEMENT"
+     ],
+     "payload": [
+      "formElementId",
+      "formElementType"
+     ]
+    },
+    "formVar": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 7,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "ed0a3a64-1c01-429b-bf54-e8aa34a23dc6",
+    "commandName": "uiformGetValue",
+    "packageName": "Forms",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "formVar",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "IRForm"
+      }
+     },
+     {
+      "name": "formElementId",
+      "value": {
+       "type": "FORMELEMENT",
+       "formElementId": "Dynamic0",
+       "formElementType": "Dynamic"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "DynamicRecord"
+    }
+   },
+   "exemploArquivo": "Forms/2.29.1-20230403-101855/uiformGetValue.20261105-154803-271.json"
+  },
+  "3.0.0": {
+   "atributos": {
+    "formElementId": {
+     "tipos": [
+      "FORMELEMENT"
+     ],
+     "payload": [
+      "formElementId",
+      "formElementType"
+     ]
+    },
+    "formVar": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 7,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "c686ef5f-609d-4092-bad7-2d51d51edb3a",
+    "commandName": "uiformGetValue",
+    "packageName": "Forms",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "formVar",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ContractDoc"
+      }
+     },
+     {
+      "name": "formElementId",
+      "value": {
+       "type": "FORMELEMENT",
+       "formElementId": "Folder0",
+       "formElementType": "Folder"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExportFolderPath"
+    }
+   },
+   "exemploArquivo": "Forms/3.0.0/uiformGetValue.20261105-154436-432.json"
+  },
+  "4.4.5": {
+   "atributos": {
+    "formElementId": {
+     "tipos": [
+      "FORMELEMENT"
+     ],
+     "payload": [
+      "formElementId",
+      "formElementType"
+     ]
+    },
+    "formVar": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 6,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "f8d0a69e-49bf-4b1d-b95b-96a95b566801",
+    "commandName": "uiformGetValue",
+    "packageName": "Forms",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "formVar",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "myForm"
+      }
+     },
+     {
+      "name": "formElementId",
+      "value": {
+       "type": "FORMELEMENT",
+       "formElementId": "RadioButtonGroup0_0",
+       "formElementType": "Radio"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "MIEProcess"
+    }
+   },
+   "exemploArquivo": "Forms/4.4.5/uiformGetValue.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

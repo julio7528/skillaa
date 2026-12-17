@@ -1,0 +1,116 @@
+{
+ "package": "Slack",
+ "command": "Post Message to Channel",
+ "versoes": [
+  "1.0.0-20210824-093750"
+ ],
+ "versaoMaisRecente": "1.0.0-20210824-093750",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.0-20210824-093750": {
+   "atributos": {
+    "channel": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "C02KPAY9U01",
+      "C064W4MPAKY",
+      "C06K45EMJN5",
+      "C06ST1264AE",
+      "C0734E6SAN9",
+      "D03RHNLRTBK",
+      "D07KVDEL4AZ",
+      "W011CK3D6EB"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AskingQuestion",
+      "Default"
+     ]
+    },
+    "text": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "timestamp": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 12,
+   "ocorrencias": 32,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "03e09a20-bd1d-43f0-8af6-cdf308f0ee3d",
+    "commandName": "Post Message to Channel",
+    "packageName": "Slack",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "AskingQuestion"
+      }
+     },
+     {
+      "name": "channel",
+      "value": {
+       "type": "STRING",
+       "string": "C06ST1264AE"
+      }
+     },
+     {
+      "name": "text",
+      "value": {
+       "type": "STRING",
+       "expression": "<@$ListItemUser$>: $ProcessFolder$/Users/$ListItemUser$/Archive/$RunID$-$ListItemUser$ Question.txt\\n"
+      }
+     },
+     {
+      "name": "timestamp",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SampleString"
+    }
+   },
+   "exemploArquivo": "Slack/1.0.0-20210824-093750/Post Message to Channel.20261105-154851-820.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,78 @@
+{
+ "package": "MSWordPackage",
+ "command": "CreateDocument",
+ "versoes": [
+  "1.0.11-20200503-114430"
+ ],
+ "versaoMaisRecente": "1.0.11-20200503-114430",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.11-20200503-114430": {
+   "atributos": {
+    "fileName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "paragraph": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "c437ac6d-70b8-4076-af8f-5d149c801daa",
+    "commandName": "CreateDocument",
+    "packageName": "MSWordPackage",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "STRING",
+       "expression": "C:\\Users\\svc.aabotprd21\\Paramount\\HR Job Description AI - Documents\\$ExcelRow[3]$"
+      }
+     },
+     {
+      "name": "fileName",
+      "value": {
+       "type": "STRING",
+       "expression": "$ExcelRow[3]$ - $ExcelRow[2]$.docx"
+      }
+     },
+     {
+      "name": "paragraph",
+      "value": {
+       "type": "STRING",
+       "expression": "$AIResponse$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "MSWordPackage/1.0.11-20200503-114430/CreateDocument.20261105-154837-576.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

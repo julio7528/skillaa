@@ -1,0 +1,162 @@
+{
+ "package": "msword",
+ "command": "insertText",
+ "versoes": [
+  "1.3.0"
+ ],
+ "versaoMaisRecente": "1.3.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.3.0": {
+   "atributos": {
+    "fontBold": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fontItalic": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fontName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "fontUnderlined": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "htmlContent": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "position": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "End"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "textType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "html"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "26956684-ed50-4a0f-ba90-07fc6b37bc80",
+    "commandName": "insertText",
+    "packageName": "msword",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "WriteWordDocSession"
+       }
+      }
+     },
+     {
+      "name": "position",
+      "value": {
+       "type": "STRING",
+       "string": "End"
+      }
+     },
+     {
+      "name": "textType",
+      "value": {
+       "type": "STRING",
+       "string": "html"
+      }
+     },
+     {
+      "name": "htmlContent",
+      "value": {
+       "type": "STRING",
+       "expression": "<p>Title of This Work:&nbsp;$constSpaceCharacter$$recCopyrightData{\"Title of This Work\"}$</p>"
+      }
+     },
+     {
+      "name": "fontName",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "fontBold",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "fontItalic",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "fontUnderlined",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "msword/1.3.0/insertText.20261105-154229-636.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

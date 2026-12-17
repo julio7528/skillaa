@@ -1,0 +1,2928 @@
+{
+ "package": "Excel_MS",
+ "command": "GetSingleCell",
+ "versoes": [
+  "5.0.0-20200909-124042",
+  "5.1.1-20201126-171913",
+  "5.3.0-20201208-090251",
+  "5.4.0-20210117-080101",
+  "5.7.0-20210419-191213",
+  "6.3.0-20211028-055115",
+  "6.7.0-20220120-073818",
+  "6.8.0-20220409-020138",
+  "6.10.4-20220714-144826",
+  "6.11.0-20220919-135308",
+  "6.14.0-20221221-171419",
+  "6.16.4",
+  "6.19.1",
+  "6.20.0",
+  "6.21.7",
+  "6.23.0",
+  "6.23.1",
+  "6.23.2",
+  "6.23.7",
+  "6.23.12",
+  "6.23.14",
+  "6.23.16",
+  "6.23.20"
+ ],
+ "versaoMaisRecente": "6.23.20",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.0.0-20200909-124042": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "B2",
+      "B3",
+      "C2",
+      "C3",
+      "D2",
+      "D3",
+      "E2",
+      "E3",
+      "F2",
+      "F3",
+      "H2",
+      "H3",
+      "I2",
+      "I3",
+      "J2",
+      "J3",
+      "K2",
+      "K3",
+      "L2",
+      "L3",
+      "M2",
+      "M3",
+      "N2",
+      "N3"
+     ],
+     "valoresObservadosTruncados": 31
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Config"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 31,
+   "ocorrencias": 31,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "7b6776df-cae2-412c-a0d2-368ca4bed073",
+    "commandName": "GetSingleCell",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Config"
+      }
+     },
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cell",
+      "value": {
+       "type": "STRING",
+       "string": "L2"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "readOption_readCellText_Help",
+      "value": {
+       "type": "STRING"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "l_peer_file_path"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.0.0-20200909-124042/GetSingleCell.10.json"
+  },
+  "5.1.1-20201126-171913": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B7",
+      "B8"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 32,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "d8dcde59-421f-478c-b17d-a535409cdef4",
+    "commandName": "GetSingleCell",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Read"
+       }
+      }
+     },
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cell",
+      "value": {
+       "type": "STRING",
+       "expression": "$vHdriManageDocument$$vLineItemRow$"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vDocNum"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.1.1-20201126-171913/GetSingleCell.json"
+  },
+  "5.3.0-20201208-090251": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A2",
+      "A33",
+      "B2",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C2",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C29",
+      "C3",
+      "C30",
+      "C35",
+      "C4",
+      "C5"
+     ],
+     "valoresObservadosTruncados": 33
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "readOption_readCellValue_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 37,
+   "ocorrencias": 62,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "02b5b741-1662-4dbf-8f3e-5ad4a16345a2",
+    "commandName": "GetSingleCell",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cell",
+      "value": {
+       "type": "STRING",
+       "string": "C2"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "readOption_readCellText_Help",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "In"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "V_Amount"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.3.0-20201208-090251/GetSingleCell.json"
+  },
+  "5.4.0-20210117-080101": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A3",
+      "B10",
+      "B12",
+      "B13",
+      "B14",
+      "B3",
+      "B6",
+      "B7",
+      "B8",
+      "B9",
+      "C2",
+      "C6",
+      "C7",
+      "D21",
+      "D29",
+      "D32",
+      "D38",
+      "D49"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "readOption_readCellValue_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 25,
+   "ocorrencias": 141,
+   "botsDistintos": 17,
+   "exemplo": {
+    "uid": "8b1b7ce3-3dbd-4c9e-ad66-884a13bec7de",
+    "commandName": "GetSingleCell",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "EFT"
+       }
+      }
+     },
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cell",
+      "value": {
+       "type": "STRING",
+       "expression": "J$Loop-Counter-2$"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vDocNum"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.4.0-20210117-080101/GetSingleCell.json"
+  },
+  "5.7.0-20210419-191213": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A1",
+      "AC10",
+      "AI10",
+      "AJ10",
+      "AK10",
+      "AL10",
+      "AM10",
+      "AO10",
+      "AQ10",
+      "AU10",
+      "B1",
+      "B10",
+      "B15",
+      "B16",
+      "B8",
+      "BA10",
+      "C8",
+      "E8",
+      "F7",
+      "G16",
+      "G28",
+      "G30",
+      "G32",
+      "G34"
+     ],
+     "valoresObservadosTruncados": 34
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "readOption_readCellValue_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 37,
+   "ocorrencias": 58,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "03e29271-eafe-4820-a263-01f7c9580f5f",
+    "commandName": "GetSingleCell",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cell",
+      "value": {
+       "type": "STRING",
+       "string": "G34"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "readOption_readCellText_Help",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Cover"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "l_VendorID"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.7.0-20210419-191213/GetSingleCell.20261105-155334-675.json"
+  },
+  "6.3.0-20211028-055115": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A13",
+      "AC10",
+      "AD10",
+      "AI10",
+      "AJ10",
+      "AK10",
+      "AL10",
+      "AM10",
+      "AN10",
+      "AN9",
+      "AO10",
+      "AP10",
+      "AQ10",
+      "AR10",
+      "AT10",
+      "AU10",
+      "AX10",
+      "B10",
+      "B13",
+      "B3",
+      "B8",
+      "BA10",
+      "BD10",
+      "C10"
+     ],
+     "valoresObservadosTruncados": 70
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "readOption_readCellValue_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 81,
+   "ocorrencias": 275,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "d5accbf3-668d-427d-8fd9-80c478e93c47",
+    "commandName": "GetSingleCell",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cell",
+      "value": {
+       "type": "STRING",
+       "expression": "A$SWNRowCounter.Number:toString$"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "readOption_readCellText_Help",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "SWNXLAll"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SWNVIN"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.3.0-20211028-055115/GetSingleCell.json"
+  },
+  "6.7.0-20220120-073818": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "readOption_readCellValue_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 27,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "b7b76773-72c4-4ebf-bc27-86739fb7a6dd",
+    "commandName": "GetSingleCell",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cell",
+      "value": {
+       "type": "STRING",
+       "expression": "$vExcelCellAddress$"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "readOption_readCellText_Help",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Rerun"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vExcelCellContents"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.7.0-20220120-073818/GetSingleCell.json"
+  },
+  "6.8.0-20220409-020138": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "B3"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "readOption_readCellValue_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 11,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "832816ed-9138-4487-8ca9-8107cff392af",
+    "commandName": "GetSingleCell",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cell",
+      "value": {
+       "type": "STRING",
+       "expression": "$strLastNameCellAddress$$NumCount.Number:toString$"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_VALUE"
+      }
+     },
+     {
+      "name": "readOption_readCellValue_Help",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "APISession"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "strEmpLastName"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.8.0-20220409-020138/GetSingleCell.20261105-154756-250.json"
+  },
+  "6.10.4-20220714-144826": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A3",
+      "B1"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "readOption_readCellValue_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 6,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "6b1663aa-8dfb-4a36-832c-95623d69e527",
+    "commandName": "GetSingleCell",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cell",
+      "value": {
+       "type": "STRING",
+       "string": "A3"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "readOption_readCellText_Help",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "S1"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vStrAgingDate"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.10.4-20220714-144826/GetSingleCell.20261105-155106-593.json"
+  },
+  "6.11.0-20220919-135308": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A1",
+      "A3",
+      "B3"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 6,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "3118273c-0286-4975-9eca-0e0130622bb1",
+    "commandName": "GetSingleCell",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cell",
+      "value": {
+       "type": "STRING",
+       "string": "A1"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "readOption_readCellText_Help",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Check"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vExcelCellContent_A1"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.11.0-20220919-135308/GetSingleCell.20261105-154540-789.json"
+  },
+  "6.14.0-20221221-171419": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "readOption_readCellValue_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 17,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "25a559c4-934d-47cc-a09b-40dfa2d01944",
+    "commandName": "GetSingleCell",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cell",
+      "value": {
+       "type": "STRING",
+       "expression": "A$Counter.Number:toString$"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_VALUE"
+      }
+     },
+     {
+      "name": "readOption_readCellValue_Help",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "CellName"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.14.0-20221221-171419/GetSingleCell.20261105-154757-594.json"
+  },
+  "6.16.4": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "E1",
+      "F1",
+      "G1",
+      "H1",
+      "I1",
+      "K1",
+      "M1",
+      "O1",
+      "Q1",
+      "R1"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 24,
+   "ocorrencias": 32,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "2fe8308e-0951-4da8-bbc6-33fa1c35fe53",
+    "commandName": "GetSingleCell",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cell",
+      "value": {
+       "type": "STRING",
+       "string": "A1"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "DefaultSession"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "TempExcelCellValue"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.16.4/GetSingleCell.20261105-154431-092.json"
+  },
+  "6.19.1": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A2",
+      "C22",
+      "C7",
+      "C8",
+      "H18",
+      "I22",
+      "L16",
+      "M11",
+      "M2",
+      "O11",
+      "O12",
+      "O15",
+      "O21",
+      "O7",
+      "O8",
+      "P12",
+      "P15",
+      "P21",
+      "P54"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 28,
+   "ocorrencias": 65,
+   "botsDistintos": 15,
+   "exemplo": {
+    "uid": "35c413e0-7092-4aa4-a298-7d4c33dce033",
+    "commandName": "GetSingleCell",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cell",
+      "value": {
+       "type": "STRING",
+       "string": "A2"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Input_Excel"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Current_Year_Quarter"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.19.1/GetSingleCell.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A1",
+      "A2",
+      "AC9",
+      "AD9",
+      "AK9",
+      "B10",
+      "B11",
+      "B12",
+      "B13",
+      "B14",
+      "B2",
+      "B3",
+      "B4",
+      "B6",
+      "B7",
+      "B8",
+      "B9",
+      "C2",
+      "C6",
+      "C7",
+      "D2",
+      "D21",
+      "D29",
+      "D32"
+     ],
+     "valoresObservadosTruncados": 31
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "readOption_readCellValue_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 76,
+   "ocorrencias": 337,
+   "botsDistintos": 56,
+   "exemplo": {
+    "uid": "3a2aa264-a353-40cb-905a-d3840d860d94",
+    "commandName": "GetSingleCell",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "expression": "$ExcelDatesSession$"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelStartDate"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.20.0/GetSingleCell.json"
+  },
+  "6.21.7": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A1",
+      "A2",
+      "A3",
+      "B11"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 142,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "5e4e44bf-7eb2-4c0e-aba8-2bbecabe6726",
+    "commandName": "GetSingleCell",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cell",
+      "value": {
+       "type": "STRING",
+       "string": "A3"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "S1"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "AgingDate"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.21.7/GetSingleCell.20261105-155115-725.json"
+  },
+  "6.23.0": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A1",
+      "A3",
+      "B1",
+      "B10",
+      "B11",
+      "B16",
+      "B19",
+      "B1996",
+      "B20",
+      "B9",
+      "C1",
+      "C10",
+      "C11",
+      "C16",
+      "C19",
+      "C20",
+      "C5",
+      "C9",
+      "D1",
+      "D10",
+      "D11",
+      "D16",
+      "D19",
+      "D20"
+     ],
+     "valoresObservadosTruncados": 73
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 79,
+   "ocorrencias": 132,
+   "botsDistintos": 21,
+   "exemplo": {
+    "uid": "ec0f5b80-c0e3-4686-a35c-63c604d4309a",
+    "commandName": "GetSingleCell",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "OrderEmailSendDetails"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "WOAdvertiserNumber"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.0/GetSingleCell.json"
+  },
+  "6.23.1": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A1",
+      "A3",
+      "B1"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 35,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "44e5be43-bb25-4c25-9abc-38e8fa8753ce",
+    "commandName": "GetSingleCell",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cell",
+      "value": {
+       "type": "STRING",
+       "expression": "$StatusColmn$$CurrentRowNo.Number:toString$"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Temp"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.1/GetSingleCell.json"
+  },
+  "6.23.2": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "c6bab6f5-2b25-42c4-9188-96db9f102ff9",
+    "commandName": "GetSingleCell",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cell",
+      "value": {
+       "type": "STRING",
+       "expression": "C$strAPPXLRowNumber$"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$AcceptablePhraseSession$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "strMatchedAcceptablePhrase"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.2/GetSingleCell.20261105-154957-045.json"
+  },
+  "6.23.7": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A2",
+      "H2",
+      "K10",
+      "K8",
+      "K9",
+      "M10",
+      "M2",
+      "M8",
+      "M9",
+      "N2"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 13,
+   "ocorrencias": 88,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "c921704a-d428-41bf-b0c2-8e4a3b29791f",
+    "commandName": "GetSingleCell",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ExcelAdvancedSession$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Vendor"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.7/GetSingleCell.20261105-154110-215.json"
+  },
+  "6.23.12": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "3790c214-07a8-4643-b542-2662b5452041",
+    "commandName": "GetSingleCell",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cell",
+      "value": {
+       "type": "STRING",
+       "expression": "B$nStartRow.Number:toString$"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$OutputExcel$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "sTempCellValue"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.12/GetSingleCell.20261105-154911-124.json"
+  },
+  "6.23.14": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A2"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 10,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "59b95afa-c7de-4d6e-a7f4-1f3c08023046",
+    "commandName": "GetSingleCell",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cell",
+      "value": {
+       "type": "STRING",
+       "string": "A2"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "LastRunDate"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.14/GetSingleCell.json"
+  },
+  "6.23.16": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A3"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 5,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "bff4f663-6284-493e-9d6a-ff3e27a7bfc6",
+    "commandName": "GetSingleCell",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cell",
+      "value": {
+       "type": "STRING",
+       "string": "A3"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "S1"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "AgingDate"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.16/GetSingleCell.20261105-155114-133.json"
+  },
+  "6.23.20": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "C5",
+      "C6",
+      "C7"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_VALUE"
+     ]
+    },
+    "readOption_readCellValue_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "9be783b1-7c47-4e10-b7ec-c1bd55792358",
+    "commandName": "GetSingleCell",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cell",
+      "value": {
+       "type": "STRING",
+       "string": "C5"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_VALUE"
+      }
+     },
+     {
+      "name": "readOption_readCellValue_Help",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ProjectDesc"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.20/GetSingleCell.20261105-154127-984.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "5.0.0-20200909-124042",
+   "para": "5.1.1-20201126-171913",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "activeCell +['true']",
+    "cell +['B4', 'B5', 'B7', 'B8']",
+    "readOption +['READ_CELL_VALUE']"
+   ]
+  },
+  {
+   "de": "5.1.1-20201126-171913",
+   "para": "5.3.0-20201208-090251",
+   "atributosNovos": [
+    "readOption_readCellValue_Help"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "cell +['A2', 'A33', 'C10', 'C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17', 'C18', 'C19', 'C2', 'C20', 'C21', 'C22', 'C23', 'C29', 'C3', 'C30', 'C35', 'C4', 'C5']"
+   ]
+  },
+  {
+   "de": "5.3.0-20201208-090251",
+   "para": "5.4.0-20210117-080101",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "cell +['A3', 'B10', 'B12', 'B13', 'B14', 'B3', 'B6', 'B7', 'B8', 'B9', 'C6', 'C7', 'D21', 'D29', 'D32', 'D38', 'D49']"
+   ]
+  },
+  {
+   "de": "5.4.0-20210117-080101",
+   "para": "5.7.0-20210419-191213",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "cell +['A1', 'AC10', 'AI10', 'AJ10', 'AK10', 'AL10', 'AM10', 'AO10', 'AQ10', 'AU10', 'B1', 'B15', 'B16', 'BA10', 'C8', 'E8', 'F7', 'G16', 'G28', 'G30', 'G32', 'G34']"
+   ]
+  },
+  {
+   "de": "5.7.0-20210419-191213",
+   "para": "6.3.0-20211028-055115",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "cell +['A13', 'AD10', 'AN10', 'AN9', 'AP10', 'AR10', 'AT10', 'AX10', 'B13', 'B3', 'BD10', 'C10']"
+   ]
+  },
+  {
+   "de": "6.3.0-20211028-055115",
+   "para": "6.7.0-20220120-073818",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "activeCell +['true']"
+   ]
+  },
+  {
+   "de": "6.7.0-20220120-073818",
+   "para": "6.8.0-20220409-020138",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "cell +['B3']"
+   ]
+  },
+  {
+   "de": "6.8.0-20220409-020138",
+   "para": "6.10.4-20220714-144826",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "cell +['A3', 'B1']"
+   ]
+  },
+  {
+   "de": "6.10.4-20220714-144826",
+   "para": "6.11.0-20220919-135308",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "readOption_readCellValue_Help"
+   ],
+   "valoresNovos": [
+    "cell +['A1', 'B3']"
+   ]
+  },
+  {
+   "de": "6.11.0-20220919-135308",
+   "para": "6.14.0-20221221-171419",
+   "atributosNovos": [
+    "readOption_readCellValue_Help"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "activeCell +['true']",
+    "readOption +['READ_CELL_VALUE']"
+   ]
+  },
+  {
+   "de": "6.14.0-20221221-171419",
+   "para": "6.16.4",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "readOption_readCellText_Help",
+    "readOption_readCellValue_Help"
+   ],
+   "valoresNovos": [
+    "cell +['A1', 'B1', 'C1', 'D1', 'E1', 'F1', 'G1', 'H1', 'I1', 'K1', 'M1', 'O1', 'Q1', 'R1']"
+   ]
+  },
+  {
+   "de": "6.16.4",
+   "para": "6.19.1",
+   "atributosNovos": [
+    "readOption_readCellText_Help"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "cell +['A2', 'C22', 'C7', 'C8', 'H18', 'I22', 'L16', 'M11', 'M2', 'O11', 'O12', 'O15', 'O21', 'O7', 'O8', 'P12', 'P15', 'P21', 'P54']"
+   ]
+  },
+  {
+   "de": "6.19.1",
+   "para": "6.20.0",
+   "atributosNovos": [
+    "readOption_readCellValue_Help"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "cell +['A1', 'AC9', 'AD9', 'AK9', 'B10', 'B11', 'B12', 'B13', 'B14', 'B2', 'B3', 'B4', 'B6', 'B7', 'B8', 'B9', 'C2', 'C6', 'D2', 'D21', 'D29', 'D32']"
+   ]
+  },
+  {
+   "de": "6.20.0",
+   "para": "6.21.7",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "readOption_readCellText_Help",
+    "readOption_readCellValue_Help"
+   ],
+   "valoresNovos": [
+    "cell +['A3']"
+   ]
+  },
+  {
+   "de": "6.21.7",
+   "para": "6.23.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "cell +['B1', 'B10', 'B16', 'B19', 'B1996', 'B20', 'B9', 'C1', 'C10', 'C11', 'C16', 'C19', 'C20', 'C5', 'C9', 'D1', 'D10', 'D11', 'D16', 'D19', 'D20']"
+   ]
+  },
+  {
+   "de": "6.23.2",
+   "para": "6.23.7",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "activeCell +['true']",
+    "cell +['A2', 'H2', 'K10', 'K8', 'K9', 'M10', 'M2', 'M8', 'M9', 'N2']",
+    "readOption +['READ_CELL_VALUE']"
+   ]
+  },
+  {
+   "de": "6.23.12",
+   "para": "6.23.14",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "cell +['A2']"
+   ]
+  },
+  {
+   "de": "6.23.14",
+   "para": "6.23.16",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "cell +['A3']"
+   ]
+  },
+  {
+   "de": "6.23.16",
+   "para": "6.23.20",
+   "atributosNovos": [
+    "readOption_readCellValue_Help"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "cell +['C5', 'C6', 'C7']",
+    "readOption +['READ_CELL_VALUE']"
+   ]
+  }
+ ]
+}

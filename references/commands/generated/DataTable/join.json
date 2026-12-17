@@ -1,0 +1,117 @@
+{
+ "package": "DataTable",
+ "command": "join",
+ "versoes": [
+  "4.7.2-20230106-071425"
+ ],
+ "versaoMaisRecente": "4.7.2-20230106-071425",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "4.7.2-20230106-071425": {
+   "atributos": {
+    "firstColumnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "firstTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "joinType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "INNER_JOIN"
+     ]
+    },
+    "secondColumnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "secondTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "cbf4bbde-fbcc-4b7e-92e2-2d90afe28c63",
+    "commandName": "join",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "firstTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "seriesTable"
+      }
+     },
+     {
+      "name": "firstColumnName",
+      "value": {
+       "type": "STRING",
+       "string": "Series UUID"
+      }
+     },
+     {
+      "name": "secondTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "seasonTable"
+      }
+     },
+     {
+      "name": "secondColumnName",
+      "value": {
+       "type": "STRING",
+       "string": "Parent UUID"
+      }
+     },
+     {
+      "name": "joinType",
+      "value": {
+       "type": "STRING",
+       "string": "INNER_JOIN"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "seriesSeasonTable"
+    }
+   },
+   "exemploArquivo": "DataTable/4.7.2-20230106-071425/join.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

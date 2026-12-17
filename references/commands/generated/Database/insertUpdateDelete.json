@@ -1,0 +1,1153 @@
+{
+ "package": "Database",
+ "command": "insertUpdateDelete",
+ "versoes": [
+  "2.4.0-20210124-164040",
+  "3.1.1-20210526-115136",
+  "4.1.1-20210821-042230",
+  "4.2.1-20211114-020840",
+  "4.8.0-20220504-130202",
+  "4.10.5-20221119-112148",
+  "4.11.3-20230104-151847",
+  "4.12.2",
+  "5.1.0",
+  "5.2.1",
+  "5.3.0",
+  "5.4.0",
+  "5.5.2",
+  "5.5.3",
+  "5.6.1",
+  "5.6.3",
+  "5.6.6"
+ ],
+ "versaoMaisRecente": "5.6.6",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.4.0-20210124-164040": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "ExcelasDB"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 8,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "1ce6d175-cc97-4c8c-b688-112862ba1753",
+    "commandName": "insertUpdateDelete",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "ExcelasDB"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "INSERT INTO [$inSheetName$$$]([Run_ID],[State],[KeyValue],[ItemData],[Priority],[Status],[Tags],[Resource],[Attempt],[Exception],[ExceptionReason],[Loaded_DateTime],[Last_Updated_DateTime],[Deferred_DateTime],[Completed_DateTime])VALUES ('$inRun_ID$','$inState$','$inKeyValue$','$inItemData$','$inPri...(498 bytes)"
+      }
+     },
+     {
+      "name": "timeOut",
+      "value": {
+       "type": "NUMBER",
+       "number": "100"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/2.4.0-20210124-164040/insertUpdateDelete.json"
+  },
+  "3.1.1-20210526-115136": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "ExcelasDB",
+      "FilecheckinQueue",
+      "SQLServerConnect",
+      "setstatus"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 11,
+   "ocorrencias": 77,
+   "botsDistintos": 15,
+   "exemplo": {
+    "uid": "47711418-46f7-4a4a-9bef-10c11b63bb55",
+    "commandName": "insertUpdateDelete",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "SQLServerConnect"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "select * into #T$System:Machine$_$vCurrentDateTime$ from [QueueData_ProcessID]"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/3.1.1-20210526-115136/insertUpdateDelete.json"
+  },
+  "4.1.1-20210821-042230": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "ExcelasDB"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 26,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "277c3cf2-e7f4-480f-a3b8-40aca51c2573",
+    "commandName": "insertUpdateDelete",
+    "packageName": "Database",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "string": "UPDATE QueueData_PTP04 SET State = 'Completed' WHERE State = 'Pending' AND KeyValue = '03/01/2024 - TEST1'"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.1.1-20210821-042230/insertUpdateDelete.json"
+  },
+  "4.2.1-20211114-020840": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "QueueUpdate"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 11,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "81752a27-206e-42d0-8f70-f487e0494932",
+    "commandName": "insertUpdateDelete",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "string": "insert into [Sheet1$] values ('963','Roger','Sales');"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.2.1-20211114-020840/insertUpdateDelete.json"
+  },
+  "4.8.0-20220504-130202": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SQLServerConnect"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "dd340c8e-ba5f-4f58-8065-715610482a9d",
+    "commandName": "insertUpdateDelete",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "SQLServerConnect"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "UPDATE [A360Data].[dbo].[VMActions] SET [Last_Updated_Date_Time] = GETDATE(), [Last_VMRestart_Date_Time] = GETDATE(),[VMRestartStatus]='Restart Attempted Successfully' where [VMName] = '$System:Machine$' "
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.8.0-20220504-130202/insertUpdateDelete.20261105-154801-264.json"
+  },
+  "4.10.5-20221119-112148": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 70,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "63fe31b3-67c0-498d-9142-1ecb9e091b65",
+    "commandName": "insertUpdateDelete",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "INSERT INTO [Notifications$$] ([Schedule Number],[Number Days],[Timing],[Milestone],[Frequency],[Send To],[Template Name],[Message])VALUES ('$VGlobalScheduleNumber$','90','before','EOT','One-Time','AssetOwner','EOT 90 Day Reminder','The lease will expire in 90 days')"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.10.5-20221119-112148/insertUpdateDelete.json"
+  },
+  "4.11.3-20230104-151847": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "cb7efa6d-5a2f-4114-9192-e12ad54a0898",
+    "commandName": "insertUpdateDelete",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "INSERT INTO [Sheet1$$] ([URL]) VALUES ('$SearchResult$')"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.11.3-20230104-151847/insertUpdateDelete.20261105-154225-749.json"
+  },
+  "4.12.2": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "ExcelasDB"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 16,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "1ce6d175-cc97-4c8c-b688-112862ba1753",
+    "commandName": "insertUpdateDelete",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "ExcelasDB"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "INSERT INTO [$inSheetName$$$]([Run_ID],[State],[KeyValue],[ItemData],[Priority],[Status],[Tags],[Resource],[Attempt],[Exception],[ExceptionReason],[Loaded_DateTime],[Last_Updated_DateTime],[Deferred_DateTime],[Completed_DateTime])VALUES ('$inRun_ID$','$inState$','$inKeyValue$','$inItemData$','$inPri...(498 bytes)"
+      }
+     },
+     {
+      "name": "timeOut",
+      "value": {
+       "type": "NUMBER",
+       "number": "30"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.12.2/insertUpdateDelete.json"
+  },
+  "5.1.0": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 19,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "2ebc8446-b7e0-41a1-b0e9-d270d466d5c9",
+    "commandName": "insertUpdateDelete",
+    "packageName": "Database",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "string": "delete from Material_Status_Staging"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.1.0/insertUpdateDelete.json"
+  },
+  "5.2.1": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 30,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "6f361c41-7c4b-496d-af0d-adfa5f9dcf3d",
+    "commandName": "insertUpdateDelete",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "$SQLQuery$"
+      }
+     },
+     {
+      "name": "timeOut",
+      "value": {
+       "type": "NUMBER",
+       "number": "50"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.2.1/insertUpdateDelete.20261105-154842-205.json"
+  },
+  "5.3.0": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 19,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "5bf220d8-d53b-4850-8090-27a53ffe8d6e",
+    "commandName": "insertUpdateDelete",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "$strUpdateSql$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.3.0/insertUpdateDelete.json"
+  },
+  "5.4.0": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 137,
+   "botsDistintos": 39,
+   "exemplo": {
+    "uid": "ec8424fc-8026-49be-9ff9-df6b282c8eb3",
+    "commandName": "insertUpdateDelete",
+    "packageName": "Database",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "UPDATE [$ControlSheetName$$$] SET [F63] = \"$DocumentNumber$\" WHERE [F2]=\"$CorpTaxCode$\" AND [F6]=\"$State$\""
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.4.0/insertUpdateDelete.json"
+  },
+  "5.5.2": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 62,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "55688d11-c427-4b33-94b3-e1e760bef765",
+    "commandName": "insertUpdateDelete",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "INSERT INTO [Sheet1$$] (Task,Gid,dueOn) VALUES ('$sAsanaTaskName$','$sAsanaTaskGid$','$sAsanaTaskDueOn$')"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "JiraSnow"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.5.2/insertUpdateDelete.20261105-154805-038.json"
+  },
+  "5.5.3": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 85,
+   "botsDistintos": 16,
+   "exemplo": {
+    "uid": "1177f062-988f-40f8-984b-69d369cb6dcf",
+    "commandName": "insertUpdateDelete",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "INSERT INTO [Sheet1$$] (Gid,RaidTypeOracle,Model,Status) VALUES ('$sAsanaTaskGid$','$sAsanaSnowApprovalStatus$','$sAsanaSnowAPMNumber$','$sAsanaTaskName$')"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "tvmsnowasana"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.5.3/insertUpdateDelete.json"
+  },
+  "5.6.1": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 31,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "eb8b3c00-93ff-4c37-92b8-cd80fb0967b9",
+    "commandName": "insertUpdateDelete",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "string": "TRUNCATE TABLE [dbo].[SNOWEmployeeData]"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "DB"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.6.1/insertUpdateDelete.json"
+  },
+  "5.6.3": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 15,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "af6e2bb9-573c-46c1-b23a-248bc2a2d7b1",
+    "commandName": "insertUpdateDelete",
+    "packageName": "Database",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "$Snowflake_SQL_Query$"
+      }
+     },
+     {
+      "name": "timeOut",
+      "value": {
+       "type": "NUMBER",
+       "number": "9999"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$DatabaseSession$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.6.3/insertUpdateDelete.20261105-155042-695.json"
+  },
+  "5.6.6": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 18,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "632098bc-dc62-4d1b-a511-fea5c6a6315d",
+    "commandName": "insertUpdateDelete",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "string": "INSERT INTO stg.AvailsAsyncRequestEvent (SearchId, EventStatus, ErrorStage, Detail, Actor)\nSELECT SearchId, 'Failed - Processing', 'timeout',\n 'Not completed within 24 hours (was ' + Status + '). Last error: ' + ISNULL(ErrorDetail, 'none'), 'AABot'\nFROM stg.AvailsAsyncRequest\nWHERE Status <> 'Comple...(446 bytes)"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.6.6/insertUpdateDelete.20261105-154903-352.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.4.0-20210124-164040",
+   "para": "3.1.1-20210526-115136",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['Default', 'FilecheckinQueue', 'SQLServerConnect', 'setstatus']"
+   ]
+  },
+  {
+   "de": "4.1.1-20210821-042230",
+   "para": "4.2.1-20211114-020840",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "timeOut"
+   ],
+   "valoresNovos": [
+    "session +['QueueUpdate']"
+   ]
+  },
+  {
+   "de": "4.2.1-20211114-020840",
+   "para": "4.8.0-20220504-130202",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['SQLServerConnect']"
+   ]
+  },
+  {
+   "de": "4.8.0-20220504-130202",
+   "para": "4.10.5-20221119-112148",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['Default']"
+   ]
+  },
+  {
+   "de": "4.11.3-20230104-151847",
+   "para": "4.12.2",
+   "atributosNovos": [
+    "timeOut"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['ExcelasDB']"
+   ]
+  },
+  {
+   "de": "5.4.0",
+   "para": "5.5.2",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "timeOut"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "5.5.2",
+   "para": "5.5.3",
+   "atributosNovos": [
+    "timeOut"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "5.6.3",
+   "para": "5.6.6",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "timeOut"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

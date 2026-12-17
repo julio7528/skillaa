@@ -1,0 +1,687 @@
+{
+ "package": "Excel_MS",
+ "command": "GetSingleRowNumber",
+ "versoes": [
+  "5.1.1-20201126-171913",
+  "5.4.0-20210117-080101",
+  "6.16.4",
+  "6.19.1",
+  "6.20.0",
+  "6.21.7",
+  "6.23.2",
+  "6.23.7",
+  "6.23.16"
+ ],
+ "versaoMaisRecente": "6.23.16",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.1.1-20201126-171913": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "471bbbde-aaa1-4dc7-9558-21059eb19a6b",
+    "commandName": "GetSingleRowNumber",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "expression": "$m-excel-sessions-dict{Read}$"
+       }
+      }
+     },
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "m-excel-row-number"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.1.1-20201126-171913/GetSingleRowNumber.json"
+  },
+  "5.4.0-20210117-080101": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 20,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "31ebd7db-7b48-4854-8137-e3e6f2fd4f07",
+    "commandName": "GetSingleRowNumber",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$SessionEFTLog$"
+      }
+     },
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "m-excel-row-number"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.4.0-20210117-080101/GetSingleRowNumber.json"
+  },
+  "6.16.4": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "a8cbdc6a-f21b-45ae-a5b2-d4004b03d2c6",
+    "commandName": "GetSingleRowNumber",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "sLastBlankRow"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.16.4/GetSingleRowNumber.20261105-154251-146.json"
+  },
+  "6.19.1": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 11,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "18c79ab7-ea5c-4536-a9c2-5af4fc2f559e",
+    "commandName": "GetSingleRowNumber",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "GeneratedReport"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "LastRowNumber"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.19.1/GetSingleRowNumber.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 10,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "c84fdaa5-f9c5-42cd-8cd6-6bc6cf5a3a3e",
+    "commandName": "GetSingleRowNumber",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "PromoDiscount"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "PmDisc-Start_RowNumber"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.20.0/GetSingleRowNumber.json"
+  },
+  "6.21.7": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 111,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "c8dd6a4d-07fb-4aa2-9047-fdcbcad1decf",
+    "commandName": "GetSingleRowNumber",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "PromoDiscount"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "PmDisc-Start_RowNumber"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.21.7/GetSingleRowNumber.20261105-154655-818.json"
+  },
+  "6.23.2": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "cc9cc349-ae21-4050-88b3-863628c87b05",
+    "commandName": "GetSingleRowNumber",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cell",
+      "value": {
+       "type": "STRING",
+       "expression": "$lstListItem$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$AcceptablePhraseSession$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "strAPPXLRowNumber"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.2/GetSingleRowNumber.20261105-154957-052.json"
+  },
+  "6.23.7": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "5c351742-5bc1-4690-8751-3f9e40213c04",
+    "commandName": "GetSingleRowNumber",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Merge"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "LastRow"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.7/GetSingleRowNumber.20261105-154132-513.json"
+  },
+  "6.23.16": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "cell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 11,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "aad56cfb-449d-4bb5-8194-0d989a2c85de",
+    "commandName": "GetSingleRowNumber",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "RowNumber"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.16/GetSingleRowNumber.20261105-154854-102.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "5.1.1-20201126-171913",
+   "para": "5.4.0-20210117-080101",
+   "atributosNovos": [
+    "cell"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "activeCell +['false']"
+   ]
+  },
+  {
+   "de": "5.4.0-20210117-080101",
+   "para": "6.16.4",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "cell"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.19.1",
+   "para": "6.20.0",
+   "atributosNovos": [
+    "cell"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "activeCell +['false']"
+   ]
+  },
+  {
+   "de": "6.23.2",
+   "para": "6.23.7",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "cell"
+   ],
+   "valoresNovos": [
+    "activeCell +['true']"
+   ]
+  },
+  {
+   "de": "6.23.7",
+   "para": "6.23.16",
+   "atributosNovos": [
+    "cell"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "activeCell +['false']"
+   ]
+  }
+ ]
+}

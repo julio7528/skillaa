@@ -1,0 +1,499 @@
+{
+ "package": "Number",
+ "command": "randomNumber",
+ "versoes": [
+  "2.3.0-20210118-185335",
+  "3.2.0-20211011-141826",
+  "3.5.0-20220416-233938",
+  "3.6.0-20220928-104414",
+  "3.9.1",
+  "3.10.0"
+ ],
+ "versaoMaisRecente": "3.10.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.3.0-20210118-185335": {
+   "atributos": {
+    "fromVal": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "toVal": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "e058b543-3b10-400d-bfa9-165e7ab30ad4",
+    "commandName": "randomNumber",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "fromVal",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "toVal",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$m-list-size$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "m-random-index"
+    }
+   },
+   "exemploArquivo": "Number/2.3.0-20210118-185335/randomNumber.json"
+  },
+  "3.2.0-20211011-141826": {
+   "atributos": {
+    "fromVal": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "isRequiredPrecision": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "precision": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "toVal": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "49360234-86e6-44c0-abad-e36696a8622c",
+    "commandName": "randomNumber",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "fromVal",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "toVal",
+      "value": {
+       "type": "NUMBER",
+       "number": "1000"
+      }
+     },
+     {
+      "name": "isRequiredPrecision",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "precision",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vNumRandom"
+    }
+   },
+   "exemploArquivo": "Number/3.2.0-20211011-141826/randomNumber.20261105-145909-780.json"
+  },
+  "3.5.0-20220416-233938": {
+   "atributos": {
+    "fromVal": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "isRequiredPrecision": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "precision": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "toVal": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "907a2a90-6121-478a-849b-24f59440a1cc",
+    "commandName": "randomNumber",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "fromVal",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "toVal",
+      "value": {
+       "type": "NUMBER",
+       "number": "1000"
+      }
+     },
+     {
+      "name": "isRequiredPrecision",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "precision",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vNumRandom"
+    }
+   },
+   "exemploArquivo": "Number/3.5.0-20220416-233938/randomNumber.20261105-155105-186.json"
+  },
+  "3.6.0-20220928-104414": {
+   "atributos": {
+    "fromVal": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "isRequiredPrecision": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "precision": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "toVal": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "21df5d31-d729-4eeb-88c8-17ad195b1aee",
+    "commandName": "randomNumber",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "fromVal",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "toVal",
+      "value": {
+       "type": "NUMBER",
+       "number": "1000"
+      }
+     },
+     {
+      "name": "isRequiredPrecision",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "precision",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vNumRandom"
+    }
+   },
+   "exemploArquivo": "Number/3.6.0-20220928-104414/randomNumber.20261105-155100-210.json"
+  },
+  "3.9.1": {
+   "atributos": {
+    "fromVal": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "isRequiredPrecision": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "toVal": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "49a3ecc4-4a3f-472d-b711-7b775fce79d7",
+    "commandName": "randomNumber",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "fromVal",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "toVal",
+      "value": {
+       "type": "NUMBER",
+       "number": "999"
+      }
+     },
+     {
+      "name": "isRequiredPrecision",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "nDocusignEnvelopeDocumentID"
+    }
+   },
+   "exemploArquivo": "Number/3.9.1/randomNumber.json"
+  },
+  "3.10.0": {
+   "atributos": {
+    "fromVal": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "isRequiredPrecision": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "toVal": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "449e60c8-971e-42ca-8e65-373a8ffdfb5e",
+    "commandName": "randomNumber",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "fromVal",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "toVal",
+      "value": {
+       "type": "NUMBER",
+       "number": "1000"
+      }
+     },
+     {
+      "name": "isRequiredPrecision",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "strRandomNumber"
+    }
+   },
+   "exemploArquivo": "Number/3.10.0/randomNumber.20261105-154215-233.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.3.0-20210118-185335",
+   "para": "3.2.0-20211011-141826",
+   "atributosNovos": [
+    "isRequiredPrecision",
+    "precision"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.6.0-20220928-104414",
+   "para": "3.9.1",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "precision"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

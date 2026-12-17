@@ -1,0 +1,91 @@
+{
+ "package": "Database",
+ "command": "begin",
+ "versoes": [
+  "4.2.1-20211114-020840",
+  "5.2.1"
+ ],
+ "versaoMaisRecente": "5.2.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "4.2.1-20211114-020840": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "b56dff76-b863-4291-a7f6-d9ba828d28dd",
+    "commandName": "begin",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.2.1-20211114-020840/begin.json"
+  },
+  "5.2.1": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "ac5053ab-51c3-43ab-ad54-1275c13cf8f9",
+    "commandName": "begin",
+    "packageName": "Database",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.2.1/begin.20261105-154842-185.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

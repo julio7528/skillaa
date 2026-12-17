@@ -1,0 +1,368 @@
+{
+ "package": "OCR",
+ "command": "captureWindow",
+ "versoes": [
+  "2.10.0-20220502-204318",
+  "2.12.1",
+  "2.16.3"
+ ],
+ "versaoMaisRecente": "2.16.3",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.10.0-20220502-204318": {
+   "atributos": {
+    "checkFilterText": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "checkTrimText": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "loadProfile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "ocrLocale": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "English"
+     ]
+    },
+    "waitBeforeCapture": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "ebf291a7-91db-4450-88e0-e9c488c1cd79",
+    "commandName": "captureWindow",
+    "packageName": "OCR",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window1$"
+      }
+     },
+     {
+      "name": "waitBeforeCapture",
+      "value": {
+       "type": "NUMBER",
+       "number": "300"
+      }
+     },
+     {
+      "name": "checkFilterText",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "checkTrimText",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "loadProfile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "ocrLocale",
+      "value": {
+       "type": "STRING",
+       "string": "English"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "TempOCRExtract"
+    }
+   },
+   "exemploArquivo": "OCR/2.10.0-20220502-204318/captureWindow.20261105-154757-723.json"
+  },
+  "2.12.1": {
+   "atributos": {
+    "checkFilterText": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "checkTrimText": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "loadProfile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "ocrLocale": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "waitBeforeCapture": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "bd54c340-7bbe-41af-b62c-6f01aaf5d3a8",
+    "commandName": "captureWindow",
+    "packageName": "OCR",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window1$"
+      }
+     },
+     {
+      "name": "waitBeforeCapture",
+      "value": {
+       "type": "NUMBER",
+       "number": "300"
+      }
+     },
+     {
+      "name": "checkFilterText",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "checkTrimText",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "loadProfile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "ocrLocale",
+      "value": {
+       "type": "STRING",
+       "string": "Based on Locale"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExtractText"
+    }
+   },
+   "exemploArquivo": "OCR/2.12.1/captureWindow.20261105-154836-676.json"
+  },
+  "2.16.3": {
+   "atributos": {
+    "checkFilterText": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "checkTrimText": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "loadProfile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "ocrLocale": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "waitBeforeCapture": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "9f674257-7b81-4678-bd9c-bc42c5b56840",
+    "commandName": "captureWindow",
+    "packageName": "OCR",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window1$"
+      }
+     },
+     {
+      "name": "waitBeforeCapture",
+      "value": {
+       "type": "NUMBER",
+       "number": "300"
+      }
+     },
+     {
+      "name": "checkFilterText",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "checkTrimText",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "loadProfile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "ocrLocale",
+      "value": {
+       "type": "STRING",
+       "string": "Based on Locale"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ScreenText"
+    }
+   },
+   "exemploArquivo": "OCR/2.16.3/captureWindow.20261105-150201-242.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

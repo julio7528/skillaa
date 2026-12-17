@@ -1,0 +1,248 @@
+{
+ "package": "Salesforce",
+ "command": "Execute_SOQL",
+ "versoes": [
+  "1.0.4-20220921-170743",
+  "2.1.0",
+  "2.7.0"
+ ],
+ "versaoMaisRecente": "2.7.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.4-20220921-170743": {
+   "atributos": {
+    "includeDeleted": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "No"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "soqlQuery": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "7b04ebbf-4eb0-45c1-938b-cf50b3639b41",
+    "commandName": "Execute_SOQL",
+    "packageName": "Salesforce",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "soqlQuery",
+      "value": {
+       "type": "STRING",
+       "string": "select Id, Name, Email from contact where id = ''"
+      }
+     },
+     {
+      "name": "includeDeleted",
+      "value": {
+       "type": "STRING",
+       "string": "No"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Datalist"
+    }
+   },
+   "exemploArquivo": "Salesforce/1.0.4-20220921-170743/Execute_SOQL.20261105-150052-677.json"
+  },
+  "2.1.0": {
+   "atributos": {
+    "includeDeleted": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "No"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "soqlQuery": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 28,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "d0b0b509-13f8-48c6-9e2e-c2089dad7175",
+    "commandName": "Execute_SOQL",
+    "packageName": "Salesforce",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "soqlQuery",
+      "value": {
+       "type": "STRING",
+       "expression": "$SOQL_query$"
+      }
+     },
+     {
+      "name": "includeDeleted",
+      "value": {
+       "type": "STRING",
+       "string": "No"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SalesForce_data"
+    }
+   },
+   "exemploArquivo": "Salesforce/2.1.0/Execute_SOQL.json"
+  },
+  "2.7.0": {
+   "atributos": {
+    "includeDeleted": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "No"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "soqlQuery": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "611c8755-3ff1-4811-9ead-88534cfd7d02",
+    "commandName": "Execute_SOQL",
+    "packageName": "Salesforce",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "soqlQuery",
+      "value": {
+       "type": "STRING",
+       "expression": "$NewCasesQuery$"
+      }
+     },
+     {
+      "name": "includeDeleted",
+      "value": {
+       "type": "STRING",
+       "string": "No"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SF_Cases_New"
+    }
+   },
+   "exemploArquivo": "Salesforce/2.7.0/Execute_SOQL.20261105-154921-832.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

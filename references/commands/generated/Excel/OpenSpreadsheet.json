@@ -1,0 +1,2118 @@
+{
+ "package": "Excel",
+ "command": "OpenSpreadsheet",
+ "versoes": [
+  "2.4.0-20201126-165604",
+  "2.4.0-20210118-185451",
+  "2.8.0-20210504-153127",
+  "2.9.0-20210722-144618",
+  "2.10.0-20211011-142046",
+  "2.13.0-20220120-063927",
+  "2.15.0-20220416-234320",
+  "6.10.3-20220630-102036",
+  "6.11.0-20220919-135307",
+  "6.15.0",
+  "6.18.1",
+  "6.20.0",
+  "6.23.0",
+  "6.23.8",
+  "6.23.15"
+ ],
+ "versaoMaisRecente": "6.23.15",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.4.0-20201126-165604": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fileAccessMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EDIT",
+      "READ_ONLY"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isSecure": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSpecificSheet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ExtractionField",
+      "ReadExcel",
+      "ReadExcelConfig"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 26,
+   "botsDistintos": 15,
+   "exemplo": {
+    "uid": "a1476723-cc06-4903-9a05-3f8402209781",
+    "commandName": "OpenSpreadsheet",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$IStrExtractedFieldSheetPath$"
+      }
+     },
+     {
+      "name": "isSpecificSheet",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "fileAccessMode",
+      "value": {
+       "type": "STRING",
+       "string": "EDIT"
+      }
+     },
+     {
+      "name": "isSecure",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "ExtractionField"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel/2.4.0-20201126-165604/OpenSpreadsheet.20261105-155208-174.json"
+  },
+  "2.4.0-20210118-185451": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fileAccessMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EDIT"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "isSecure": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSpecificSheet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PDF_DETAILS"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "6f557a75-2777-49a7-b11d-07f0efa05082",
+    "commandName": "OpenSpreadsheet",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vExtractedFieldSheetPath$"
+      }
+     },
+     {
+      "name": "isSpecificSheet",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "fileAccessMode",
+      "value": {
+       "type": "STRING",
+       "string": "EDIT"
+      }
+     },
+     {
+      "name": "isSecure",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Read Pdf"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel/2.4.0-20210118-185451/OpenSpreadsheet.20261105-155407-718.json"
+  },
+  "2.8.0-20210504-153127": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fileAccessMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EDIT",
+      "READ_ONLY"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "isSecure": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSpecificSheet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CompanyCountryMap",
+      "Default",
+      "EmailRegion",
+      "ExcelSession",
+      "ReadConfigExcel",
+      "ReadExcelConfig"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SampleData"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 23,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "75412cfd-d894-4b7b-a842-6adf50900ec7",
+    "commandName": "OpenSpreadsheet",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file:///C:/Users/$username$/ViacomCBS/ViacomCBS-RPAProcessing-PRD%20-%20PRD/Library/General/PreDeploymentCheckBot/SampleExcelRead.xlsx"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isSpecificSheet",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "string": "SampleData"
+      }
+     },
+     {
+      "name": "fileAccessMode",
+      "value": {
+       "type": "STRING",
+       "string": "READ_ONLY"
+      }
+     },
+     {
+      "name": "isSecure",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "ExcelSession"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel/2.8.0-20210504-153127/OpenSpreadsheet.json"
+  },
+  "2.9.0-20210722-144618": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fileAccessMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_ONLY"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isSecure": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSpecificSheet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "QueueData_PTP12"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "fd784f6b-8de3-4177-8645-178bb25b5cdf",
+    "commandName": "OpenSpreadsheet",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vStrExcelQueueFolderFile$"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isSpecificSheet",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "string": "QueueData_PTP12"
+      }
+     },
+     {
+      "name": "fileAccessMode",
+      "value": {
+       "type": "STRING",
+       "string": "READ_ONLY"
+      }
+     },
+     {
+      "name": "isSecure",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel/2.9.0-20210722-144618/OpenSpreadsheet.20261105-154436-227.json"
+  },
+  "2.10.0-20211011-142046": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fileAccessMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EDIT"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isSecure": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSpecificSheet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "vReadInputData"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "7da59f2b-686a-4ba3-a82e-0debb87eb286",
+    "commandName": "OpenSpreadsheet",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vStrInputTriggerFilePath$/$vStrInputTriggerFileName$"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isSpecificSheet",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrInputTriggerSheetName$"
+      }
+     },
+     {
+      "name": "fileAccessMode",
+      "value": {
+       "type": "STRING",
+       "string": "EDIT"
+      }
+     },
+     {
+      "name": "isSecure",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "vReadInputData"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel/2.10.0-20211011-142046/OpenSpreadsheet.20261105-154129-595.json"
+  },
+  "2.13.0-20220120-063927": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fileAccessMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EDIT"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isSecure": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSpecificSheet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ExtractionField"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "849869dc-860f-45f1-a993-bc6c7110dddf",
+    "commandName": "OpenSpreadsheet",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vStrStatusReportPath$"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isSpecificSheet",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrStatusReportSheetName$"
+      }
+     },
+     {
+      "name": "fileAccessMode",
+      "value": {
+       "type": "STRING",
+       "string": "EDIT"
+      }
+     },
+     {
+      "name": "isSecure",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "StatusReport"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Excel/2.13.0-20220120-063927/OpenSpreadsheet.20261105-150016-867.json"
+  },
+  "2.15.0-20220416-234320": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fileAccessMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EDIT"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isSecure": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSpecificSheet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Domestic"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "6ca838d7-91f7-4042-9745-13b550fa8c57",
+    "commandName": "OpenSpreadsheet",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vStrLocalFolder$/Temp/$FilesInFolder{name}$.$FilesInFolder{extension}$"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isSpecificSheet",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "string": "Domestic"
+      }
+     },
+     {
+      "name": "fileAccessMode",
+      "value": {
+       "type": "STRING",
+       "string": "EDIT"
+      }
+     },
+     {
+      "name": "isSecure",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "OutputExcel"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Excel/2.15.0-20220416-234320/OpenSpreadsheet.20261105-154218-394.json"
+  },
+  "6.10.3-20220630-102036": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fileAccessMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EDIT"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isSecure": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSpecificSheet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "403079e6-dba8-4fe1-95b9-eff9b0a86f16",
+    "commandName": "OpenSpreadsheet",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vInputFile_path$"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isSpecificSheet",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "fileAccessMode",
+      "value": {
+       "type": "STRING",
+       "string": "EDIT"
+      }
+     },
+     {
+      "name": "isSecure",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Excel/6.10.3-20220630-102036/OpenSpreadsheet.20261105-154138-934.json"
+  },
+  "6.11.0-20220919-135307": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fileAccessMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EDIT"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isSecure": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSpecificSheet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "a547dd2d-0c5c-4c5c-8612-b0e3819db26d",
+    "commandName": "OpenSpreadsheet",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$iAllActivePropertiesFile$"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isSpecificSheet",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "fileAccessMode",
+      "value": {
+       "type": "STRING",
+       "string": "EDIT"
+      }
+     },
+     {
+      "name": "isSecure",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Excel/6.11.0-20220919-135307/OpenSpreadsheet.20261105-150056-286.json"
+  },
+  "6.15.0": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fileAccessMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EDIT",
+      "READ_ONLY"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "isSecure": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSpecificSheet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Data"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 11,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "826a5deb-1361-4040-90ef-d98137084273",
+    "commandName": "OpenSpreadsheet",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$WOInputFolder$/$FilesInFolder{name}$.$FilesInFolder{extension}$"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isSpecificSheet",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "fileAccessMode",
+      "value": {
+       "type": "STRING",
+       "string": "EDIT"
+      }
+     },
+     {
+      "name": "isSecure",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Excel/6.15.0/OpenSpreadsheet.json"
+  },
+  "6.18.1": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fileAccessMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EDIT"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "isSecure": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSpecificSheet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Exclude",
+      "News",
+      "Sheet1",
+      "Sheet2"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 13,
+   "ocorrencias": 18,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "42884c23-2e55-41e0-bbad-9bc033738acb",
+    "commandName": "OpenSpreadsheet",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$CompleteFilePath$"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isSpecificSheet",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "fileAccessMode",
+      "value": {
+       "type": "STRING",
+       "string": "EDIT"
+      }
+     },
+     {
+      "name": "isSecure",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Input"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Excel/6.18.1/OpenSpreadsheet.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fileAccessMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EDIT"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isSecure": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSpecificSheet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "InternalMapID"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Sheet1"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 20,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "84284f6f-9dc4-42d7-9b59-54f67ca040bc",
+    "commandName": "OpenSpreadsheet",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$OutputFilePath$"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isSpecificSheet",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "fileAccessMode",
+      "value": {
+       "type": "STRING",
+       "string": "EDIT"
+      }
+     },
+     {
+      "name": "isSecure",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Excel/6.20.0/OpenSpreadsheet.json"
+  },
+  "6.23.0": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fileAccessMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EDIT",
+      "READ_ONLY"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isSecure": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSpecificSheet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "vReadInputData"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Sheet1"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 22,
+   "botsDistintos": 15,
+   "exemplo": {
+    "uid": "74466a07-3bf9-4e23-845f-74176a6ace2b",
+    "commandName": "OpenSpreadsheet",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$SampleString$"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isSpecificSheet",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "fileAccessMode",
+      "value": {
+       "type": "STRING",
+       "string": "EDIT"
+      }
+     },
+     {
+      "name": "isSecure",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "R0"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Excel/6.23.0/OpenSpreadsheet.20261105-154956-575.json"
+  },
+  "6.23.8": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fileAccessMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EDIT",
+      "READ_ONLY"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isSecure": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSpecificSheet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 8,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "0e2ecf08-683c-49f9-b157-d4a7db75958f",
+    "commandName": "OpenSpreadsheet",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$UMTFilePath$"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isSpecificSheet",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "string": "Remit Mapping"
+      }
+     },
+     {
+      "name": "fileAccessMode",
+      "value": {
+       "type": "STRING",
+       "string": "EDIT"
+      }
+     },
+     {
+      "name": "isSecure",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Excel/6.23.8/OpenSpreadsheet.20261105-154925-057.json"
+  },
+  "6.23.15": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fileAccessMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EDIT",
+      "READ_ONLY"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isSecure": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSpecificSheet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ReadExcel"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Prompt",
+      "Sheet1",
+      "Users"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 11,
+   "ocorrencias": 20,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "f06bb16c-794e-4ad4-bbb1-ca5831c820ff",
+    "commandName": "OpenSpreadsheet",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$strOutputFilePath$"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isSpecificSheet",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "fileAccessMode",
+      "value": {
+       "type": "STRING",
+       "string": "EDIT"
+      }
+     },
+     {
+      "name": "isSecure",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "S1"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Excel/6.23.15/OpenSpreadsheet.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.4.0-20201126-165604",
+   "para": "2.4.0-20210118-185451",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "sheetName"
+   ],
+   "valoresNovos": [
+    "session +['PDF_DETAILS']"
+   ]
+  },
+  {
+   "de": "2.4.0-20210118-185451",
+   "para": "2.8.0-20210504-153127",
+   "atributosNovos": [
+    "sheetName"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "fileAccessMode +['READ_ONLY']",
+    "session +['CompanyCountryMap', 'Default', 'EmailRegion', 'ExcelSession', 'ReadConfigExcel', 'ReadExcelConfig']"
+   ]
+  },
+  {
+   "de": "2.8.0-20210504-153127",
+   "para": "2.9.0-20210722-144618",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sheetName +['QueueData_PTP12']"
+   ]
+  },
+  {
+   "de": "2.9.0-20210722-144618",
+   "para": "2.10.0-20211011-142046",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "fileAccessMode +['EDIT']",
+    "session +['vReadInputData']"
+   ]
+  },
+  {
+   "de": "2.10.0-20211011-142046",
+   "para": "2.13.0-20220120-063927",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['ExtractionField']"
+   ]
+  },
+  {
+   "de": "2.13.0-20220120-063927",
+   "para": "2.15.0-20220416-234320",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "session"
+   ],
+   "valoresNovos": [
+    "sheetName +['Domestic']"
+   ]
+  },
+  {
+   "de": "2.15.0-20220416-234320",
+   "para": "6.10.3-20220630-102036",
+   "atributosNovos": [
+    "session"
+   ],
+   "atributosAusentes": [
+    "sheetName"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.11.0-20220919-135307",
+   "para": "6.15.0",
+   "atributosNovos": [
+    "sheetName"
+   ],
+   "atributosAusentes": [
+    "session"
+   ],
+   "valoresNovos": [
+    "fileAccessMode +['READ_ONLY']"
+   ]
+  },
+  {
+   "de": "6.15.0",
+   "para": "6.18.1",
+   "atributosNovos": [
+    "session"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sheetName +['Exclude', 'News', 'Sheet1', 'Sheet2']"
+   ]
+  },
+  {
+   "de": "6.18.1",
+   "para": "6.20.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['InternalMapID']"
+   ]
+  },
+  {
+   "de": "6.20.0",
+   "para": "6.23.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "fileAccessMode +['READ_ONLY']",
+    "session +['vReadInputData']"
+   ]
+  },
+  {
+   "de": "6.23.0",
+   "para": "6.23.8",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "session"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.23.8",
+   "para": "6.23.15",
+   "atributosNovos": [
+    "session"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sheetName +['Prompt', 'Sheet1', 'Users']"
+   ]
+  }
+ ]
+}

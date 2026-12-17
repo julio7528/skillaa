@@ -1,0 +1,1280 @@
+{
+ "package": "Database",
+ "command": "disconnect",
+ "versoes": [
+  "2.2.0-20201112-223343",
+  "2.4.0-20210124-164040",
+  "3.1.1-20210526-115136",
+  "4.1.1-20210821-042230",
+  "4.2.1-20211114-020840",
+  "4.5.1-20220206-024539",
+  "4.8.0-20220504-130202",
+  "4.9.3-20220804-174704",
+  "4.10.4-20221108-170042",
+  "4.10.5-20221119-112148",
+  "4.11.3-20230104-151847",
+  "4.12.2",
+  "5.1.0",
+  "5.2.1",
+  "5.3.0",
+  "5.4.0",
+  "5.5.2",
+  "5.5.3",
+  "5.6.1",
+  "5.6.3",
+  "5.6.5",
+  "5.6.6"
+ ],
+ "versaoMaisRecente": "5.6.6",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20201112-223343": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DB_Read",
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 10,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "8d855aa2-e951-4c68-8ec7-4e32f6e4262b",
+    "commandName": "disconnect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/2.2.0-20201112-223343/disconnect.20261105-155132-925.json"
+  },
+  "2.4.0-20210124-164040": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ExcelasDB"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "84f92661-90e3-468a-b554-7c74f2c9af06",
+    "commandName": "disconnect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "ExcelasDB"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/2.4.0-20210124-164040/disconnect.json"
+  },
+  "3.1.1-20210526-115136": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Database",
+      "Default",
+      "ExcelDB",
+      "ExcelasDB",
+      "FilecheckinQueue",
+      "MarketExcelConnection",
+      "SQLServerConnect",
+      "setstatus"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 14,
+   "ocorrencias": 36,
+   "botsDistintos": 26,
+   "exemplo": {
+    "uid": "7ccd0123-e489-40a2-83bc-7eedd91a889e",
+    "commandName": "disconnect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/3.1.1-20210526-115136/disconnect.json"
+  },
+  "4.1.1-20210821-042230": {
+   "atributos": {
+    "dosaveData": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "ExcelasDB"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 8,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "511593ed-3fce-4a9f-a36c-e6385a18bfe4",
+    "commandName": "disconnect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "dosaveData",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.1.1-20210821-042230/disconnect.json"
+  },
+  "4.2.1-20211114-020840": {
+   "atributos": {
+    "dosaveData": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "Excel_As_DB",
+      "QueueUpdate",
+      "Statement"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 28,
+   "botsDistintos": 23,
+   "exemplo": {
+    "uid": "c3467443-c00f-4147-a603-4dab51ed85eb",
+    "commandName": "disconnect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "dosaveData",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.2.1-20211114-020840/disconnect.json"
+  },
+  "4.5.1-20220206-024539": {
+   "atributos": {
+    "dosaveData": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CacheDatabase"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "78f046c1-0a09-4856-8475-95dde6b0ce25",
+    "commandName": "disconnect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "CacheDatabase"
+      }
+     },
+     {
+      "name": "dosaveData",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.5.1-20220206-024539/disconnect.20261105-150016-848.json"
+  },
+  "4.8.0-20220504-130202": {
+   "atributos": {
+    "dosaveData": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "S1",
+      "SQLServerConnect"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 15,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "bbc1660f-875e-41f4-902f-c5f90b754d2a",
+    "commandName": "disconnect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "dosaveData",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.8.0-20220504-130202/disconnect.json"
+  },
+  "4.9.3-20220804-174704": {
+   "atributos": {
+    "dosaveData": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "6bb5e725-e6c6-4fa2-816b-a347b2d7e0d6",
+    "commandName": "disconnect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "dosaveData",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.9.3-20220804-174704/disconnect.20261105-155106-573.json"
+  },
+  "4.10.4-20221108-170042": {
+   "atributos": {
+    "dosaveData": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 7,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "f0b389e0-5359-4d24-b7e3-0746763bb5e1",
+    "commandName": "disconnect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "dosaveData",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.10.4-20221108-170042/disconnect.20261105-154755-977.json"
+  },
+  "4.10.5-20221119-112148": {
+   "atributos": {
+    "dosaveData": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "Default-2",
+      "Excel_As_DB",
+      "ImportSession",
+      "PrevDataCompare",
+      "S1",
+      "TechManagerLookup",
+      "WorkQueueLoadCount"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 13,
+   "ocorrencias": 58,
+   "botsDistintos": 32,
+   "exemplo": {
+    "uid": "9bed752a-44ea-477f-b0f6-091685205367",
+    "commandName": "disconnect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "dosaveData",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.10.5-20221119-112148/disconnect.json"
+  },
+  "4.11.3-20230104-151847": {
+   "atributos": {
+    "dosaveData": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A360Data",
+      "Default",
+      "Default2",
+      "ImportSession",
+      "Precheck"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 17,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "cc5b57bd-6292-453f-b8c3-67337ca1d9fc",
+    "commandName": "disconnect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "dosaveData",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.11.3-20230104-151847/disconnect.20261105-154225-741.json"
+  },
+  "4.12.2": {
+   "atributos": {
+    "dosaveData": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "ExcelasDB"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 10,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "8adc7792-eaa8-4057-98ed-94ad0fe6c7fc",
+    "commandName": "disconnect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "ExcelasDB"
+      }
+     },
+     {
+      "name": "dosaveData",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/4.12.2/disconnect.json"
+  },
+  "5.1.0": {
+   "atributos": {
+    "dosaveData": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 16,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "06f03dbf-92f3-48d7-856a-67ef0653b3c4",
+    "commandName": "disconnect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "dosaveData",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.1.0/disconnect.json"
+  },
+  "5.2.1": {
+   "atributos": {
+    "dosaveData": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 18,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "eb4df847-9762-47d5-8d4d-f881d656aa19",
+    "commandName": "disconnect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "dosaveData",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.2.1/disconnect.json"
+  },
+  "5.3.0": {
+   "atributos": {
+    "dosaveData": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 11,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "55ff3dc8-631f-4c0d-89a1-8b0af2772806",
+    "commandName": "disconnect",
+    "packageName": "Database",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "dosaveData",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "SFSnowTransactionLog"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.3.0/disconnect.json"
+  },
+  "5.4.0": {
+   "atributos": {
+    "dosaveData": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 121,
+   "botsDistintos": 63,
+   "exemplo": {
+    "uid": "de5f2d4d-4d31-4389-ab27-3ada1f7adfbe",
+    "commandName": "disconnect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "dosaveData",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.4.0/disconnect.json"
+  },
+  "5.5.2": {
+   "atributos": {
+    "dosaveData": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 62,
+   "botsDistintos": 15,
+   "exemplo": {
+    "uid": "ea9c512d-9550-486a-b74d-e6e69566df4e",
+    "commandName": "disconnect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "dosaveData",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "JiraSnow"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.5.2/disconnect.20261105-154805-036.json"
+  },
+  "5.5.3": {
+   "atributos": {
+    "dosaveData": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 65,
+   "botsDistintos": 42,
+   "exemplo": {
+    "uid": "a6698e0c-d363-470e-9a8a-8cd94fb90554",
+    "commandName": "disconnect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "dosaveData",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.5.3/disconnect.json"
+  },
+  "5.6.1": {
+   "atributos": {
+    "dosaveData": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 35,
+   "botsDistintos": 20,
+   "exemplo": {
+    "uid": "bbfad7fd-bd8f-411b-a686-8f69ec00f180",
+    "commandName": "disconnect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "dosaveData",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$sPromptFileSession$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.6.1/disconnect.json"
+  },
+  "5.6.3": {
+   "atributos": {
+    "dosaveData": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 20,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "d1e1fa35-c15c-4329-9b06-3b63624c374e",
+    "commandName": "disconnect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "dosaveData",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$PaymentTermConfigSession$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.6.3/disconnect.20261105-154532-577.json"
+  },
+  "5.6.5": {
+   "atributos": {
+    "dosaveData": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "a2f68991-d912-466f-9709-0a6eb96936de",
+    "commandName": "disconnect",
+    "packageName": "Database",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "dosaveData",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.6.5/disconnect.20261105-154617-671.json"
+  },
+  "5.6.6": {
+   "atributos": {
+    "dosaveData": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "7e274d54-d55e-4f17-9353-ea2962dbcd3d",
+    "commandName": "disconnect",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "dosaveData",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.6.6/disconnect.20261105-154442-652.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.2.0-20201112-223343",
+   "para": "2.4.0-20210124-164040",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['ExcelasDB']"
+   ]
+  },
+  {
+   "de": "2.4.0-20210124-164040",
+   "para": "3.1.1-20210526-115136",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['Database', 'Default', 'ExcelDB', 'FilecheckinQueue', 'MarketExcelConnection', 'SQLServerConnect', 'setstatus']"
+   ]
+  },
+  {
+   "de": "3.1.1-20210526-115136",
+   "para": "4.1.1-20210821-042230",
+   "atributosNovos": [
+    "dosaveData"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "4.1.1-20210821-042230",
+   "para": "4.2.1-20211114-020840",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['Excel_As_DB', 'QueueUpdate', 'Statement']"
+   ]
+  },
+  {
+   "de": "4.2.1-20211114-020840",
+   "para": "4.5.1-20220206-024539",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['CacheDatabase']"
+   ]
+  },
+  {
+   "de": "4.5.1-20220206-024539",
+   "para": "4.8.0-20220504-130202",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['Default', 'S1', 'SQLServerConnect']"
+   ]
+  },
+  {
+   "de": "4.10.4-20221108-170042",
+   "para": "4.10.5-20221119-112148",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['Default-2', 'Excel_As_DB', 'ImportSession', 'PrevDataCompare', 'S1', 'TechManagerLookup', 'WorkQueueLoadCount']"
+   ]
+  },
+  {
+   "de": "4.10.5-20221119-112148",
+   "para": "4.11.3-20230104-151847",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['A360Data', 'Default2', 'Precheck']"
+   ]
+  },
+  {
+   "de": "4.11.3-20230104-151847",
+   "para": "4.12.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['ExcelasDB']"
+   ]
+  }
+ ]
+}

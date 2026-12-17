@@ -1,0 +1,51 @@
+{
+ "package": "GenAIRAGPackageMain",
+ "command": "AskQuestionsOnYourData",
+ "versoes": [
+  "1.0.0-20240613-132242"
+ ],
+ "versaoMaisRecente": "1.0.0-20240613-132242",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.0-20240613-132242": {
+   "atributos": {
+    "queryType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "simple"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "6f93a745-3693-4cf3-93df-04e79ad003d1",
+    "commandName": "AskQuestionsOnYourData",
+    "packageName": "GenAIRAGPackageMain",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "queryType",
+      "value": {
+       "string": "simple",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "GenAIRAGPackageMain/1.0.0-20240613-132242/AskQuestionsOnYourData.20261105-145731-823.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,317 @@
+{
+ "package": "GenerativeAI",
+ "command": "AzureOpenAICompletion",
+ "versoes": [
+  "1.0.1",
+  "1.10.3"
+ ],
+ "versaoMaisRecente": "1.10.3",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.1": {
+   "atributos": {
+    "apiKey": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "deploymentID": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "rpadavincitest",
+      "rpatestdeployment"
+     ]
+    },
+    "endpoint": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "prompt": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "showMoreOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "No"
+     ]
+    },
+    "temperature": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "userInputMaxTokens": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "7d826983-844c-46ea-9b04-8c905e5f2365",
+    "commandName": "AzureOpenAICompletion",
+    "packageName": "GenerativeAI",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "endpoint",
+      "value": {
+       "type": "STRING",
+       "string": "https://a360rpaparamount.openai.azure.com/"
+      }
+     },
+     {
+      "name": "deploymentID",
+      "value": {
+       "type": "STRING",
+       "string": "rpatestdeployment"
+      }
+     },
+     {
+      "name": "apiKey",
+      "value": {
+       "type": "STRING",
+       "string": "a50491a7f05c49cda8de72cce998b3ea"
+      }
+     },
+     {
+      "name": "prompt",
+      "value": {
+       "type": "STRING",
+       "expression": "$CustomQuestion$ on $ExtractText$"
+      }
+     },
+     {
+      "name": "userInputMaxTokens",
+      "value": {
+       "type": "NUMBER",
+       "number": "256"
+      }
+     },
+     {
+      "name": "temperature",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "showMoreOptions",
+      "value": {
+       "type": "STRING",
+       "string": "No"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "AIResponse"
+    }
+   },
+   "exemploArquivo": "GenerativeAI/1.0.1/AzureOpenAICompletion.20261105-154436-441.json"
+  },
+  "1.10.3": {
+   "atributos": {
+    "apiVersion": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "deprecatedOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "deprecated"
+     ]
+    },
+    "endpoint": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "prompt": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "showMoreOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "No"
+     ]
+    },
+    "temperature": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "userInputMaxTokens": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "5b2c861b-e34e-4bf1-8374-3c0a94c62eb0",
+    "commandName": "AzureOpenAICompletion",
+    "packageName": "GenerativeAI",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "deprecatedOptions",
+      "value": {
+       "type": "STRING",
+       "string": "deprecated"
+      }
+     },
+     {
+      "name": "endpoint",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "apiVersion",
+      "value": {
+       "type": "STRING",
+       "string": "2024-02-01"
+      }
+     },
+     {
+      "name": "prompt",
+      "value": {
+       "type": "STRING",
+       "expression": "Please generate a 600 word summary of the findings in this report. $inputText$"
+      }
+     },
+     {
+      "name": "userInputMaxTokens",
+      "value": {
+       "type": "NUMBER",
+       "number": "256"
+      }
+     },
+     {
+      "name": "temperature",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "showMoreOptions",
+      "value": {
+       "type": "STRING",
+       "string": "No"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "GenerativeAI/1.10.3/AzureOpenAICompletion.20261105-145750-194.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "1.0.1",
+   "para": "1.10.3",
+   "atributosNovos": [
+    "apiVersion",
+    "deprecatedOptions"
+   ],
+   "atributosAusentes": [
+    "apiKey",
+    "deploymentID",
+    "sessionName"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

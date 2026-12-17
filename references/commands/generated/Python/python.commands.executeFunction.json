@@ -1,0 +1,325 @@
+{
+ "package": "Python",
+ "command": "python.commands.executeFunction",
+ "versoes": [
+  "2.5.0-20210128-041208",
+  "2.19.0",
+  "2.20.0"
+ ],
+ "versaoMaisRecente": "2.20.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.5.0-20210128-041208": {
+   "atributos": {
+    "argument": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "test"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "c5f36e71-2f17-4da3-9154-318957f69efb",
+    "commandName": "python.commands.executeFunction",
+    "packageName": "Python",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "test"
+      }
+     },
+     {
+      "name": "argument",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "l_report_type"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "l_script_out"
+    }
+   },
+   "exemploArquivo": "Python/2.5.0-20210128-041208/python.commands.executeFunction.json"
+  },
+  "2.19.0": {
+   "atributos": {
+    "argument": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "exactMessage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "format_excel_dates",
+      "merge_excel_files",
+      "sync_oracle_report_card"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 5,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "30445213-37c9-41b2-9e69-e029d65094db",
+    "commandName": "python.commands.executeFunction",
+    "packageName": "Python",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "getsummary"
+       }
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "generate_raid_pivot_summary"
+      }
+     },
+     {
+      "name": "argument",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "PythonInputFilePath"
+      }
+     },
+     {
+      "name": "exactMessage",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "sPythonFunctionOutput"
+    }
+   },
+   "exemploArquivo": "Python/2.19.0/python.commands.executeFunction.20261105-154812-897.json"
+  },
+  "2.20.0": {
+   "atributos": {
+    "argument": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "exactMessage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "airtable_json_to_excel",
+      "build_snow_api_body",
+      "check_folder_sync",
+      "check_na_fields",
+      "clear_marketplace_filter",
+      "closeAlteryx",
+      "compare_output",
+      "convert",
+      "convert_text_to_number",
+      "convert_word_to_pdf",
+      "convert_word_to_txt",
+      "create_slack_body",
+      "create_status_file",
+      "delete_first_row",
+      "detect_stuck_bots",
+      "execute",
+      "execute_cleanup",
+      "extract_inline_images",
+      "extract_text_from_pdf",
+      "extract_with_markitdown",
+      "format_date",
+      "generate_email_body",
+      "getAlteryxPath",
+      "get_file_size"
+     ],
+     "valoresObservadosTruncados": 50
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 73,
+   "ocorrencias": 178,
+   "botsDistintos": 88,
+   "exemplo": {
+    "uid": "2684181a-abac-4f6f-96f7-9fedc8ce36ce",
+    "commandName": "python.commands.executeFunction",
+    "packageName": "Python",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "convert"
+      }
+     },
+     {
+      "name": "argument",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "Py_InputParameters"
+      }
+     },
+     {
+      "name": "exactMessage",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "PythonFunctionOutput"
+    }
+   },
+   "exemploArquivo": "Python/2.20.0/python.commands.executeFunction.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.5.0-20210128-041208",
+   "para": "2.19.0",
+   "atributosNovos": [
+    "exactMessage"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "functionName +['format_excel_dates', 'merge_excel_files', 'sync_oracle_report_card']"
+   ]
+  },
+  {
+   "de": "2.19.0",
+   "para": "2.20.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "functionName +['airtable_json_to_excel', 'build_snow_api_body', 'check_folder_sync', 'check_na_fields', 'clear_marketplace_filter', 'closeAlteryx', 'compare_output', 'convert', 'convert_text_to_number', 'convert_word_to_pdf', 'convert_word_to_txt', 'create_slack_body', 'create_status_file', 'delete_first_row', 'detect_stuck_bots', 'execute', 'execute_cleanup', 'extract_inline_images', 'extract_text_from_pdf', 'extract_with_markitdown', 'format_date', 'generate_email_body', 'getAlteryxPath', 'get_file_size']"
+   ]
+  }
+ ]
+}

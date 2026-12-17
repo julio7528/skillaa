@@ -1,0 +1,75 @@
+{
+ "package": "Google Sheets v1",
+ "command": "GetMultipleCells",
+ "versoes": [
+  "2.18.1"
+ ],
+ "versaoMaisRecente": "2.18.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.18.1": {
+   "atributos": {
+    "cellOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "40eba69e-7655-4ab1-b973-21180ad887a4",
+    "commandName": "GetMultipleCells",
+    "packageName": "Google Sheets v1",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "cellOption",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "tblSheetCellsData"
+    }
+   },
+   "exemploArquivo": "Google Sheets v1/2.18.1/GetMultipleCells.20261105-154215-255.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

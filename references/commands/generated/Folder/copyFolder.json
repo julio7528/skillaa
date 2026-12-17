@@ -1,0 +1,884 @@
+{
+ "package": "Folder",
+ "command": "copyFolder",
+ "versoes": [
+  "3.1.0-20210118-185034",
+  "3.2.0-20210227-025456",
+  "4.0.0-20210504-152839",
+  "5.1.0-20211011-141725",
+  "6.2.0-20220118-133654",
+  "6.4.0-20220615-171851",
+  "6.6.0-20221227-142432",
+  "6.12.1",
+  "6.13.0"
+ ],
+ "versaoMaisRecente": "6.13.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.1.0-20210118-185034": {
+   "atributos": {
+    "destinationFolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 15,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "5ed8b282-0bc4-4ec7-8511-82f5834f6661",
+    "commandName": "copyFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFolderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vAttachPath2$"
+      }
+     },
+     {
+      "name": "destinationFolderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$UnProcessedFiles$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/3.1.0-20210118-185034/copyFolder.20261105-155201-686.json"
+  },
+  "3.2.0-20210227-025456": {
+   "atributos": {
+    "destinationFolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "f50cd970-9578-4a10-8e95-29fd8eb76cbc",
+    "commandName": "copyFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFolderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vInputFile$"
+      }
+     },
+     {
+      "name": "destinationFolderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vArchiveFolder$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/3.2.0-20210227-025456/copyFolder.20261105-155158-091.json"
+  },
+  "4.0.0-20210504-152839": {
+   "atributos": {
+    "destinationFolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "25ab6729-8c6f-46d1-8071-a236a4d41e3c",
+    "commandName": "copyFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFolderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$QueueItemPath$"
+      }
+     },
+     {
+      "name": "destinationFolderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$DestinationStatusPath$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/4.0.0-20210504-152839/copyFolder.20261105-155137-741.json"
+  },
+  "5.1.0-20211011-141725": {
+   "atributos": {
+    "destinationFolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "a371eecb-0a56-435b-ba26-5e58c74bdda3",
+    "commandName": "copyFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFolderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vAttachPath2$"
+      }
+     },
+     {
+      "name": "destinationFolderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$UnProcessedFiles$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/5.1.0-20211011-141725/copyFolder.20261105-155155-774.json"
+  },
+  "6.2.0-20220118-133654": {
+   "atributos": {
+    "destinationFolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "df488f23-6736-4172-aed0-8b12f70c8bfe",
+    "commandName": "copyFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFolderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$V_File_Path$\\Output\\Output$V_Date$"
+      }
+     },
+     {
+      "name": "destinationFolderPath",
+      "value": {
+       "type": "STRING",
+       "string": "C:\\Users\\svc.ebsrpaprodbotuse\\Paramount\\ViacomCBS HR Benefits Robotic Process Automation - Optum Benefits"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.2.0-20220118-133654/copyFolder.json"
+  },
+  "6.4.0-20220615-171851": {
+   "atributos": {
+    "destinationFolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "90d9ae7a-e765-4eeb-a705-bb5f7b26b8f6",
+    "commandName": "copyFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFolderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrLocalFolder$/Output/$OutputFolderDate$"
+      }
+     },
+     {
+      "name": "destinationFolderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$LegalSharedDrivePath$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.4.0-20220615-171851/copyFolder.20261105-154225-573.json"
+  },
+  "6.6.0-20221227-142432": {
+   "atributos": {
+    "destinationFolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "35d7f23f-c29f-4508-89e6-077306d50827",
+    "commandName": "copyFolder",
+    "packageName": "Folder",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceFolderPath",
+      "value": {
+       "type": "STRING",
+       "string": "\\\\mslgldmsidxdv01\\PrinterOutput"
+      }
+     },
+     {
+      "name": "destinationFolderPath",
+      "value": {
+       "type": "STRING",
+       "string": "D:\\Copyright POC\\Input"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.6.0-20221227-142432/copyFolder.20261105-154229-763.json"
+  },
+  "6.12.1": {
+   "atributos": {
+    "destinationFolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "53f4ed76-d0cd-44ae-ae8f-d21d486120b3",
+    "commandName": "copyFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFolderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$LocalFolder$\\Temp"
+      }
+     },
+     {
+      "name": "destinationFolderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$LocalFolder$\\Archived\\Previous_Week_Temp_Folder_$RunID$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.12.1/copyFolder.20261105-154108-731.json"
+  },
+  "6.13.0": {
+   "atributos": {
+    "destinationFolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "ab15e543-2a45-47bf-b8f1-3e38d028f8f5",
+    "commandName": "copyFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFolderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$Configuration{\"Output Folder Path\"}$\\$FolderName$"
+      }
+     },
+     {
+      "name": "destinationFolderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$Archive-OutputFoldePath$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.13.0/copyFolder.20261105-154612-941.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

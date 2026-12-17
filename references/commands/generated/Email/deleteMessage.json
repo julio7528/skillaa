@@ -1,0 +1,51 @@
+{
+ "package": "Email",
+ "command": "deleteMessage",
+ "versoes": [
+  "3.22.1"
+ ],
+ "versaoMaisRecente": "3.22.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.22.1": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "23dd94f2-59f2-4476-9c7c-e0b8f72b4c0d",
+    "commandName": "deleteMessage",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "string": "EmailSession",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.22.1/deleteMessage.20261105-145758-112.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,249 @@
+{
+ "package": "Json",
+ "command": "EndSession",
+ "versoes": [
+  "1.4.1",
+  "1.6.0",
+  "1.8.0",
+  "1.9.1",
+  "1.10.2",
+  "1.11.0"
+ ],
+ "versaoMaisRecente": "1.11.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.4.1": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "16fe4864-955f-4c9f-a12f-a8463819fb6d",
+    "commandName": "EndSession",
+    "packageName": "Json",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Json/1.4.1/EndSession.20261105-150054-524.json"
+  },
+  "1.6.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 155,
+   "botsDistintos": 41,
+   "exemplo": {
+    "uid": "c2e36687-0bed-4924-8b16-ea08fa677314",
+    "commandName": "EndSession",
+    "packageName": "Json",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "getDocusignToken"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Json/1.6.0/EndSession.json"
+  },
+  "1.8.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 101,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "dc904672-4f08-4ad8-a8fb-a6d04f5c6c71",
+    "commandName": "EndSession",
+    "packageName": "Json",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "AccessRefreshToken"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Json/1.8.0/EndSession.json"
+  },
+  "1.9.1": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 95,
+   "botsDistintos": 26,
+   "exemplo": {
+    "uid": "c9803d27-c6d7-4d60-a1f0-da160f9bd83a",
+    "commandName": "EndSession",
+    "packageName": "Json",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Json/1.9.1/EndSession.json"
+  },
+  "1.10.2": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 31,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "3c2211b0-e220-4ea8-b503-e1ec0ae6065d",
+    "commandName": "EndSession",
+    "packageName": "Json",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$JsonBodySession1$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Json/1.10.2/EndSession.json"
+  },
+  "1.11.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 68,
+   "botsDistintos": 23,
+   "exemplo": {
+    "uid": "1a3183ea-640f-46ab-ade9-cfba7a40b5d6",
+    "commandName": "EndSession",
+    "packageName": "Json",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Json/1.11.0/EndSession.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

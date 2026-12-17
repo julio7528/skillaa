@@ -1,0 +1,125 @@
+{
+ "package": "TextFile",
+ "command": "ReadVariables",
+ "versoes": [
+  "1.7.0"
+ ],
+ "versaoMaisRecente": "1.7.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.7.0": {
+   "atributos": {
+    "convertDictKeyToLowercase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FILE-ENCODING"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "trimLeadingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimTrailingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "2a2dc44b-b420-46c3-bdea-cc8ff0e138a4",
+    "commandName": "ReadVariables",
+    "packageName": "TextFile",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///R:/RPA/WideOrbitReports/FootballTentpoles/TEST%20Report.txt"
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "FILE-ENCODING"
+      }
+     },
+     {
+      "name": "trimLeadingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "trimTrailingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "convertDictKeyToLowercase",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "DICTIONARY",
+     "dictionary": [
+      {
+       "key": "Property",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "WOProperty"
+       }
+      }
+     ]
+    }
+   },
+   "exemploArquivo": "TextFile/1.7.0/ReadVariables.20261105-145745-960.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

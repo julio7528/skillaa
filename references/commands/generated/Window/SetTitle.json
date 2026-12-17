@@ -1,0 +1,563 @@
+{
+ "package": "Window",
+ "command": "SetTitle",
+ "versoes": [
+  "2.2.0-20201022-121649",
+  "2.4.0-20210118-123115",
+  "2.5.1-20210331-185817",
+  "3.0.0-20210504-085135",
+  "5.4.0-20220118-134952",
+  "5.7.1-20220804-040754",
+  "5.11.0",
+  "5.14.1"
+ ],
+ "versaoMaisRecente": "5.14.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20201022-121649": {
+   "atributos": {
+    "newTitle": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sourceWindow": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 130,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "90c2c074-f5f8-4cd9-acb7-b60a45bfed2d",
+    "commandName": "SetTitle",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceWindow",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-1-1-1-1-1$"
+      }
+     },
+     {
+      "name": "newTitle",
+      "value": {
+       "type": "STRING",
+       "expression": "$vBNAWindowTitle$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/2.2.0-20201022-121649/SetTitle.json"
+  },
+  "2.4.0-20210118-123115": {
+   "atributos": {
+    "filterType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "StringValue"
+     ]
+    },
+    "newTitle": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sourceWindow": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 190,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "6fab9003-ded1-4772-a084-f1addb6415d4",
+    "commandName": "SetTitle",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceWindow",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-14$"
+      }
+     },
+     {
+      "name": "filterType",
+      "value": {
+       "type": "STRING",
+       "string": "StringValue"
+      }
+     },
+     {
+      "name": "newTitle",
+      "value": {
+       "type": "STRING",
+       "expression": "*$vCompanyNameCopy$_$vYearOrYearEnd$_$vStateCol$_$vPaymentPeriod$*"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/2.4.0-20210118-123115/SetTitle.json"
+  },
+  "2.5.1-20210331-185817": {
+   "atributos": {
+    "filterType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "StringValue"
+     ]
+    },
+    "newTitle": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sourceWindow": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 8,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "e4b35ec3-7c83-421c-9e9d-9bba5866a189",
+    "commandName": "SetTitle",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceWindow",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-1-1-1-1-1$"
+      }
+     },
+     {
+      "name": "newTitle",
+      "value": {
+       "type": "STRING",
+       "expression": "$vBNAWindowTitle$"
+      }
+     },
+     {
+      "name": "filterType",
+      "value": {
+       "string": "StringValue",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/2.5.1-20210331-185817/SetTitle.json"
+  },
+  "3.0.0-20210504-085135": {
+   "atributos": {
+    "filterType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "StringValue"
+     ]
+    },
+    "newTitle": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sourceWindow": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "fa09b11c-4861-41d7-9835-5781ad3552aa",
+    "commandName": "SetTitle",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceWindow",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$vEditingOptionsWindow$"
+      }
+     },
+     {
+      "name": "filterType",
+      "value": {
+       "type": "STRING",
+       "string": "StringValue"
+      }
+     },
+     {
+      "name": "newTitle",
+      "value": {
+       "type": "STRING",
+       "expression": "$IEditingOptionsWindowTitle$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/3.0.0-20210504-085135/SetTitle.20261105-153932-257.json"
+  },
+  "5.4.0-20220118-134952": {
+   "atributos": {
+    "filterType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "StringValue"
+     ]
+    },
+    "newTitle": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sourceWindow": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 8,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "a884e4e0-5fb3-4661-958d-4acadd4f0b2d",
+    "commandName": "SetTitle",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceWindow",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-2$"
+      }
+     },
+     {
+      "name": "filterType",
+      "value": {
+       "type": "STRING",
+       "string": "StringValue"
+      }
+     },
+     {
+      "name": "newTitle",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrLoginFreeWheelWindowTitle$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/5.4.0-20220118-134952/SetTitle.json"
+  },
+  "5.7.1-20220804-040754": {
+   "atributos": {
+    "filterType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "StringValue"
+     ]
+    },
+    "newTitle": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sourceWindow": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "cb29a161-deb9-411a-86e8-9898f3e75c83",
+    "commandName": "SetTitle",
+    "packageName": "Window",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceWindow",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-3$"
+      }
+     },
+     {
+      "name": "filterType",
+      "value": {
+       "type": "STRING",
+       "string": "StringValue"
+      }
+     },
+     {
+      "name": "newTitle",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrFreeWheelWindowTitle$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/5.7.1-20220804-040754/SetTitle.20261105-154756-151.json"
+  },
+  "5.11.0": {
+   "atributos": {
+    "filterType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "StringValue"
+     ]
+    },
+    "newTitle": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sourceWindow": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 8,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "ba7d5d05-37c1-4abd-b5f7-4c682783ce3d",
+    "commandName": "SetTitle",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceWindow",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-6-1-1-1-1$"
+      }
+     },
+     {
+      "name": "newTitle",
+      "value": {
+       "type": "STRING",
+       "expression": "*$vTemplateFile$*"
+      }
+     },
+     {
+      "name": "filterType",
+      "value": {
+       "string": "StringValue",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/5.11.0/SetTitle.20261105-154545-861.json"
+  },
+  "5.14.1": {
+   "atributos": {
+    "filterType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "StringValue"
+     ]
+    },
+    "newTitle": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sourceWindow": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 40,
+   "botsDistintos": 16,
+   "exemplo": {
+    "uid": "ebbcd684-9202-42c2-a0a4-d952a54f5e49",
+    "commandName": "SetTitle",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceWindow",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$vData-window$"
+      }
+     },
+     {
+      "name": "filterType",
+      "value": {
+       "type": "STRING",
+       "string": "StringValue"
+      }
+     },
+     {
+      "name": "newTitle",
+      "value": {
+       "type": "STRING",
+       "expression": "$IStrData-windowTitle$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/5.14.1/SetTitle.20261105-154127-735.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.2.0-20201022-121649",
+   "para": "2.4.0-20210118-123115",
+   "atributosNovos": [
+    "filterType"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  }
+ ]
+}

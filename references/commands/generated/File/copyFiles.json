@@ -1,0 +1,2290 @@
+{
+ "package": "File",
+ "command": "copyFiles",
+ "versoes": [
+  "2.2.0-20200831-031057",
+  "3.1.0-20201016-065515",
+  "3.2.0-20201126-165151",
+  "3.2.0-20210118-185031",
+  "3.3.0-20210227-025452",
+  "4.0.0-20210504-152837",
+  "5.0.0-20210727-180900",
+  "5.2.0-20211011-141723",
+  "6.2.0-20220118-133652",
+  "6.3.6-20220425-102827",
+  "6.4.0-20220615-171851",
+  "6.5.0-20221003-160340",
+  "6.6.1-20230105-072958",
+  "6.7.0",
+  "6.10.1",
+  "6.11.0",
+  "6.13.0",
+  "6.14.2",
+  "6.15.0",
+  "6.16.1"
+ ],
+ "versaoMaisRecente": "6.16.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20200831-031057": {
+   "atributos": {
+    "destinationPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "f94f7a6c-7e99-4d95-a609-b0bbe7ebab86",
+    "commandName": "copyFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$l_download_loc$$l_input_file$"
+      }
+     },
+     {
+      "name": "destinationPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$l_input_local_path$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/2.2.0-20200831-031057/copyFiles.json"
+  },
+  "3.1.0-20201016-065515": {
+   "atributos": {
+    "dateValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Created"
+     ]
+    },
+    "destinationPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sizeValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Atleast"
+     ]
+    },
+    "sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 19,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "8fc98002-fafe-463d-b174-19942be95440",
+    "commandName": "copyFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$v_Default_Download$/AETNA_Input.xlsx"
+      }
+     },
+     {
+      "name": "destinationPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$v_inputFilePath$\\Input\\AETNA_Input.xlsx"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/3.1.0-20201016-065515/copyFiles.json"
+  },
+  "3.2.0-20201126-165151": {
+   "atributos": {
+    "destinationPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 32,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "73e9e4ca-03cb-4a19-b73d-2b9ea2043558",
+    "commandName": "copyFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vAttachmentPath$"
+      }
+     },
+     {
+      "name": "destinationPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vArchiveFolder$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/3.2.0-20201126-165151/copyFiles.20261105-155153-516.json"
+  },
+  "3.2.0-20210118-185031": {
+   "atributos": {
+    "dateValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Created"
+     ]
+    },
+    "destinationPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sizeValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Atleast"
+     ]
+    },
+    "sourceFilePath": {
+     "tipos": [
+      "FILE",
+      "FILEREGEX"
+     ],
+     "payload": [
+      "expression",
+      "fileRegex",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 68,
+   "botsDistintos": 21,
+   "exemplo": {
+    "uid": "09f3537e-f638-407e-a474-820b2db68a39",
+    "commandName": "copyFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "destinationPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vOutputSharePath$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "sizeValue",
+      "value": {
+       "type": "STRING",
+       "string": "Atleast"
+      }
+     },
+     {
+      "name": "dateValue",
+      "value": {
+       "type": "STRING",
+       "string": "Created"
+      }
+     },
+     {
+      "name": "sourceFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vInputFileName$"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/3.2.0-20210118-185031/copyFiles.json"
+  },
+  "3.3.0-20210227-025452": {
+   "atributos": {
+    "destinationPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 14,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "1ab20353-3b6f-4cbc-8938-3523750b05af",
+    "commandName": "copyFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$l_template_path$"
+      }
+     },
+     {
+      "name": "destinationPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$l_out_file$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/3.3.0-20210227-025452/copyFiles.json"
+  },
+  "4.0.0-20210504-152837": {
+   "atributos": {
+    "dateRangeValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Days"
+     ]
+    },
+    "dateValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Modified"
+     ]
+    },
+    "days": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "destinationPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 19,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "0609855c-9b33-4c90-8908-2ea8a72a2cd0",
+    "commandName": "copyFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$ifilepath$"
+      }
+     },
+     {
+      "name": "destinationPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$newfilelocation$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/4.0.0-20210504-152837/copyFiles.json"
+  },
+  "5.0.0-20210727-180900": {
+   "atributos": {
+    "destinationPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "de40a465-273f-4fa3-becf-b68e788e1a4f",
+    "commandName": "copyFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vTempAbsolutePath$"
+      }
+     },
+     {
+      "name": "destinationPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vEmailAttachmentFolderPath$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/5.0.0-20210727-180900/copyFiles.20261105-154002-762.json"
+  },
+  "5.2.0-20211011-141723": {
+   "atributos": {
+    "destinationPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 11,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "9df75ae6-2acf-492f-918c-d837ef971ef3",
+    "commandName": "copyFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vStrDataSourceFilePath$/$vStrDataSourceFileName$"
+      }
+     },
+     {
+      "name": "destinationPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrDataSourceFilePath$/$vStrArchiveFolderName$/2022 Studio Services Capital Tracking_$vStrArchiveFileDateTime$.xlsx"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/5.2.0-20211011-141723/copyFiles.20261105-154129-605.json"
+  },
+  "6.2.0-20220118-133652": {
+   "atributos": {
+    "destinationPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 7,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "33816a20-af3b-4f19-80d1-b6ecbb1094cc",
+    "commandName": "copyFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$strAPIOutputFIlePath$"
+      }
+     },
+     {
+      "name": "destinationPath",
+      "value": {
+       "type": "STRING",
+       "string": "C:\\Users\\svc.aabotprd19\\Paramount\\ViacomCBS RPA HR Data - EAC-03\\Terminated Employee Details\\Input"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.2.0-20220118-133652/copyFiles.20261105-150017-438.json"
+  },
+  "6.3.6-20220425-102827": {
+   "atributos": {
+    "destinationPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 10,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "dba50d24-300d-47dd-98d9-506357a42b0b",
+    "commandName": "copyFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vStrInputFilePath$"
+      }
+     },
+     {
+      "name": "destinationPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$iStrWorkingFolderPath$$vStrInputFileName$.xlsx"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.3.6-20220425-102827/copyFiles.20261105-155104-964.json"
+  },
+  "6.4.0-20220615-171851": {
+   "atributos": {
+    "destinationPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 26,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "1b15c686-1fe1-40c5-94f6-827ca46e7ce4",
+    "commandName": "copyFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vSource_Folder_Path$/$FilesInFolder{name}$.$FilesInFolder{extension}$"
+      }
+     },
+     {
+      "name": "destinationPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vDestination_Folder_Path$\\$FilesInFolder{name}$.$FilesInFolder{extension}$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.4.0-20220615-171851/copyFiles.20261105-154136-783.json"
+  },
+  "6.5.0-20221003-160340": {
+   "atributos": {
+    "destinationPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 19,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "e2fb8942-7f7c-4b39-bfb0-0681016d8bf9",
+    "commandName": "copyFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$TempAttachmentFolder$/$FilesInFolder{name}$.$FilesInFolder{extension}$"
+      }
+     },
+     {
+      "name": "destinationPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$InputFolder$\\$FilesInFolder{name}$_$vStrCurrentDateTime$.$FilesInFolder{extension}$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.5.0-20221003-160340/copyFiles.20261105-154223-388.json"
+  },
+  "6.6.1-20230105-072958": {
+   "atributos": {
+    "destinationPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 31,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "17a4ce7d-0950-4c8c-80b9-270d96330c17",
+    "commandName": "copyFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$ProcessingFolderPath$/HTML/$Html_Filename$.html"
+      }
+     },
+     {
+      "name": "destinationPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$ProcessingFolderPath$\\MHTML\\$Html_Filename$.mhtml"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.6.1-20230105-072958/copyFiles.20261105-154249-815.json"
+  },
+  "6.7.0": {
+   "atributos": {
+    "destinationPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isParallel": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 17,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "2b96e8e9-0f31-4770-b56e-abf7c3198921",
+    "commandName": "copyFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$QueueFilePath$"
+      }
+     },
+     {
+      "name": "destinationPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$SharePointFolder$/Queue/Archive/$Configuration{\"Global - QueueFileName\"}$_$RunID$.xlsx"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isParallel",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.7.0/copyFiles.20261105-154453-673.json"
+  },
+  "6.10.1": {
+   "atributos": {
+    "destinationPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isParallel": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 76,
+   "botsDistintos": 37,
+   "exemplo": {
+    "uid": "3a30564b-191e-40ee-994a-60334770eba8",
+    "commandName": "copyFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file:///C:/RPA/AD-01/FCC%20Orders%20and%20Invoices/InvoiceExport/$DateinString$/Temp/$FilesInFolder1{name}$-$DateinString$.$FilesInFolder1{extension}$"
+      }
+     },
+     {
+      "name": "destinationPath",
+      "value": {
+       "type": "STRING",
+       "expression": "C:\\RPA\\AD-01\\FCC Orders and Invoices\\InvoiceExport\\$DateinString$\\$FilesInFolder1{name}$-$DateinString$.$FilesInFolder1{extension}$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isParallel",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.10.1/copyFiles.json"
+  },
+  "6.11.0": {
+   "atributos": {
+    "dateValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Created"
+     ]
+    },
+    "destinationPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isParallel": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sizeValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Atleast"
+     ]
+    },
+    "sourceFilePath": {
+     "tipos": [
+      "FILE",
+      "FILEREGEX"
+     ],
+     "payload": [
+      "expression",
+      "fileRegex"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 141,
+   "botsDistintos": 62,
+   "exemplo": {
+    "uid": "5c12fc3f-5bb6-42f7-a74d-43968b23ec60",
+    "commandName": "copyFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$ControlSheetFolderPath$/$System:Year.Number:toString$%20Control%20Sheet.xlsx"
+      }
+     },
+     {
+      "name": "destinationPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$ControlSheetFolderPath$/$System:Year.Number:toString$\\$System:Year.Number:toString$ Control Sheet.xlsx"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isParallel",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.11.0/copyFiles.json"
+  },
+  "6.13.0": {
+   "atributos": {
+    "destinationPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isParallel": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFilePath": {
+     "tipos": [
+      "FILE",
+      "FILEREGEX"
+     ],
+     "payload": [
+      "expression",
+      "fileRegex"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 103,
+   "botsDistintos": 45,
+   "exemplo": {
+    "uid": "70acfd40-3bff-44e9-aa06-20a0dd1afec9",
+    "commandName": "copyFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFilePath",
+      "value": {
+       "type": "FILEREGEX",
+       "fileRegex": {
+        "folder": {
+         "type": "FILE",
+         "expression": "file://$WOCNotificationFolder$"
+        },
+        "name": {
+         "type": "REGEX",
+         "list": [
+          {
+           "type": "...",
+           "expression": "..."
+          }
+         ],
+         "regexFlags": {
+          "caseInsensitive": true,
+          "dotAll": false,
+          "multiLine": false
+         }
+        }
+       }
+      }
+     },
+     {
+      "name": "destinationPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$WOCNotificationFolder$\\NotPolitical\\"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isParallel",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.13.0/copyFiles.json"
+  },
+  "6.14.2": {
+   "atributos": {
+    "destinationPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isParallel": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 9,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "abc1e8f0-644c-481f-ae55-99f91b093107",
+    "commandName": "copyFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$LocalFolder$/Output/$sFileName$.$sFileExtension$"
+      }
+     },
+     {
+      "name": "destinationPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$SharePointFolder$\\Metrics"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isParallel",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.14.2/copyFiles.20261105-154531-085.json"
+  },
+  "6.15.0": {
+   "atributos": {
+    "destinationPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isParallel": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 23,
+   "botsDistintos": 15,
+   "exemplo": {
+    "uid": "69d26af0-7bf7-4c14-ac09-d20c1816ff4b",
+    "commandName": "copyFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFilePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///D:/Kavitha%20K/K_PROJECT1/Template/evoucher-header-template.csv"
+      }
+     },
+     {
+      "name": "destinationPath",
+      "value": {
+       "type": "STRING",
+       "string": "D:\\Kavitha K\\K_PROJECT1\\Output\\"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isParallel",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.15.0/copyFiles.json"
+  },
+  "6.16.1": {
+   "atributos": {
+    "destinationPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isParallel": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "cbfedf21-4939-44e5-94d6-ba66b2b66744",
+    "commandName": "copyFiles",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$strTemplate_FullPath$"
+      }
+     },
+     {
+      "name": "destinationPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$strOutput_Folderpath$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isParallel",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.16.1/copyFiles.20261105-154315-229.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.2.0-20200831-031057",
+   "para": "3.1.0-20201016-065515",
+   "atributosNovos": [
+    "dateValue",
+    "sizeValue"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.1.0-20201016-065515",
+   "para": "3.2.0-20201126-165151",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "dateValue",
+    "sizeValue"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.2.0-20201126-165151",
+   "para": "3.2.0-20210118-185031",
+   "atributosNovos": [
+    "dateValue",
+    "sizeValue"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.2.0-20210118-185031",
+   "para": "3.3.0-20210227-025452",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "dateValue",
+    "sizeValue"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.3.0-20210227-025452",
+   "para": "4.0.0-20210504-152837",
+   "atributosNovos": [
+    "dateRangeValue",
+    "dateValue",
+    "days"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "4.0.0-20210504-152837",
+   "para": "5.0.0-20210727-180900",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "dateRangeValue",
+    "dateValue",
+    "days"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.6.1-20230105-072958",
+   "para": "6.7.0",
+   "atributosNovos": [
+    "isParallel"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.10.1",
+   "para": "6.11.0",
+   "atributosNovos": [
+    "dateValue",
+    "sizeValue"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.11.0",
+   "para": "6.13.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "dateValue",
+    "sizeValue"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

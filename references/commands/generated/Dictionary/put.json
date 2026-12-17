@@ -1,0 +1,1660 @@
+{
+ "package": "Dictionary",
+ "command": "put",
+ "versoes": [
+  "3.2.0-20201014-042532",
+  "3.2.0-20201126-165138",
+  "3.2.0-20210118-185020",
+  "3.3.0-20210227-025441",
+  "3.3.0-20210504-152817",
+  "3.3.0-20210722-143810",
+  "3.4.0-20211011-141701",
+  "3.7.0-20220118-153717",
+  "3.8.0-20220505-214608",
+  "3.10.0-20220929-153817",
+  "3.11.1-20230104-114813",
+  "3.12.0",
+  "3.14.0",
+  "3.15.0",
+  "3.16.2"
+ ],
+ "versaoMaisRecente": "3.16.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.2.0-20201014-042532": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "newValue": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "37b9eeb2-2416-4906-9cb3-b97b2047105e",
+    "commandName": "put",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "expression": "Read"
+      }
+     },
+     {
+      "name": "newValue",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "m-excel-session-1"
+      }
+     },
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "m-excel-sessions-dict"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "dictionary_put_out_temp_any"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.2.0-20201014-042532/put.json"
+  },
+  "3.2.0-20201126-165138": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "newValue": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 15,
+   "botsDistintos": 15,
+   "exemplo": {
+    "uid": "b7480a44-9289-4f1f-aa02-8176de13dae0",
+    "commandName": "put",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "VConfigDict"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "expression": "$vReadExcel[0]$"
+      }
+     },
+     {
+      "name": "newValue",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vValue"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vPrevious"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.2.0-20201126-165138/put.20261105-154121-104.json"
+  },
+  "3.2.0-20210118-185020": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Configuration",
+      "Environment",
+      "Filepattern",
+      "ImportSpecifications",
+      "LogPath",
+      "Published",
+      "QueryDefinitions",
+      "SharedMailBoxOAuth",
+      "Success",
+      "emailMessage"
+     ]
+    },
+    "newValue": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 12,
+   "ocorrencias": 37,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "c1eb97a7-3b2d-4ce3-b3b7-60cc1ce2f3c5",
+    "commandName": "put",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "expression": "Read"
+      }
+     },
+     {
+      "name": "newValue",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "m-excel-session-1"
+      }
+     },
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "m-excel-sessions-dict"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "dictionary_put_out_temp_any"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.2.0-20210118-185020/put.json"
+  },
+  "3.3.0-20210227-025441": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Attachments",
+      "Body",
+      "Cc",
+      "FileName",
+      "Holding",
+      "Subject",
+      "To"
+     ]
+    },
+    "newValue": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 16,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "3aca88d7-3b1a-4f2a-bb29-ce914edb306d",
+    "commandName": "put",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "O_EmailToSend"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "string": "Body"
+      }
+     },
+     {
+      "name": "newValue",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "mail_Body"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "temp_PreviousDictionaryValue"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.3.0-20210227-025441/put.20261105-155142-578.json"
+  },
+  "3.3.0-20210504-152817": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "AncillaryInvoicing",
+      "CashApplicationsOver250k",
+      "FieldNames",
+      "Folder-Approved",
+      "Folder-IncomingRequest",
+      "Folder-ProcessingStage",
+      "Folder-Rejected",
+      "Input",
+      "LogPath",
+      "Name",
+      "Output",
+      "Profile",
+      "Queue",
+      "SAPmodule",
+      "Success",
+      "Temporary",
+      "root"
+     ]
+    },
+    "newValue": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 19,
+   "ocorrencias": 98,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "b7480a44-9289-4f1f-aa02-8176de13dae0",
+    "commandName": "put",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "OConfigDict"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "expression": "$vReadExcel[0]$"
+      }
+     },
+     {
+      "name": "newValue",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vValue"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vPrevious"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.3.0-20210504-152817/put.20261105-154116-253.json"
+  },
+  "3.3.0-20210722-143810": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "newValue": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "varOrManual": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Variable"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 36,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "5a476fe1-7494-45d8-a91d-5ec1b3b90939",
+    "commandName": "put",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vDictConfigData"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "string": "Global - RtR - OktaLoadDelay"
+      }
+     },
+     {
+      "name": "varOrManual",
+      "value": {
+       "type": "STRING",
+       "string": "Variable"
+      }
+     },
+     {
+      "name": "newValue",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "iOktaLoadDelay"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vTempOldData"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.3.0-20210722-143810/put.20261105-155336-788.json"
+  },
+  "3.4.0-20211011-141701": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "str1",
+      "str2"
+     ]
+    },
+    "newValue": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "varOrManual": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Variable"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "00399f83-7900-41b0-8424-2b076a05e510",
+    "commandName": "put",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vDateDifference"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "string": "str1"
+      }
+     },
+     {
+      "name": "newValue",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vStrMetricsFormattedDateTime"
+      }
+     },
+     {
+      "name": "varOrManual",
+      "value": {
+       "string": "Variable",
+       "type": "STRING"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "prompt-assignment"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.4.0-20211011-141701/put.20261105-154129-589-1.json"
+  },
+  "3.7.0-20220118-153717": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "str1",
+      "str2"
+     ]
+    },
+    "newValue": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "varOrManual": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Variable"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 7,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "4605cc42-6d1f-414c-9a7a-f78f864da176",
+    "commandName": "put",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vDateDifference"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "string": "str2"
+      }
+     },
+     {
+      "name": "newValue",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vStrMetricsFormattedDateTime"
+      }
+     },
+     {
+      "name": "varOrManual",
+      "value": {
+       "string": "Variable",
+       "type": "STRING"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "prompt-assignment"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.7.0-20220118-153717/put.20261105-150017-417.json"
+  },
+  "3.8.0-20220505-214608": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Env",
+      "str1",
+      "str2"
+     ]
+    },
+    "newValue": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "stringVal": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "subtype": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "String"
+     ]
+    },
+    "varOrManual": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Manual",
+      "Variable"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 33,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "cf7c9ccc-f994-494a-8e50-34a7380ea449",
+    "commandName": "put",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "LogDic"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "string": "Env"
+      }
+     },
+     {
+      "name": "varOrManual",
+      "value": {
+       "type": "STRING",
+       "string": "Variable"
+      }
+     },
+     {
+      "name": "newValue",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vEnvironment"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Dictionary/3.8.0-20220505-214608/put.20261105-155213-528.json"
+  },
+  "3.10.0-20220929-153817": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Environment",
+      "LogsPath",
+      "ProcessName",
+      "RunID",
+      "UserName",
+      "str1",
+      "str2"
+     ]
+    },
+    "newValue": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "varOrManual": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Variable"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 9,
+   "ocorrencias": 14,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "dcbb5b56-f438-4b27-8d63-9701c7a6d11d",
+    "commandName": "put",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "LogDict"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "string": "ProcessName"
+      }
+     },
+     {
+      "name": "varOrManual",
+      "value": {
+       "type": "STRING",
+       "string": "Variable"
+      }
+     },
+     {
+      "name": "newValue",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ProcessName"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Dictionary/3.10.0-20220929-153817/put.20261105-154623-159.json"
+  },
+  "3.11.1-20230104-114813": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Environment",
+      "LogsPath",
+      "ProcessName",
+      "RunID",
+      "UserName"
+     ]
+    },
+    "newValue": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "varOrManual": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Variable"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 5,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "6d0fd3a4-0512-4f57-80f1-a19dffdfa4ee",
+    "commandName": "put",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "LogDict"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "string": "Environment"
+      }
+     },
+     {
+      "name": "varOrManual",
+      "value": {
+       "type": "STRING",
+       "string": "Variable"
+      }
+     },
+     {
+      "name": "newValue",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "Environment"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Dictionary/3.11.1-20230104-114813/put.20261105-154249-660-1.json"
+  },
+  "3.12.0": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CurrentMonthReportPath",
+      "Environment",
+      "ExcelDBConnectionString",
+      "LogFolderFileName",
+      "LogsPath",
+      "MachineName",
+      "PreviousMonthReportPath",
+      "ProcessName",
+      "RunID",
+      "UserName",
+      "Username",
+      "WebPageBaseURL",
+      "str1",
+      "str2"
+     ]
+    },
+    "newValue": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "varOrManual": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Variable"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 22,
+   "ocorrencias": 46,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "d28340e8-3494-4fef-b4d7-b8957872c5fa",
+    "commandName": "put",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "Configuration"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "string": "RunID"
+      }
+     },
+     {
+      "name": "varOrManual",
+      "value": {
+       "type": "STRING",
+       "string": "Variable"
+      }
+     },
+     {
+      "name": "newValue",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "RunID"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Dictionary/3.12.0/put.json"
+  },
+  "3.14.0": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "AWS",
+      "C08GJR17Z6J",
+      "C091X3N0MTP",
+      "C0956UE1KK7",
+      "Cost",
+      "CreationEndDate",
+      "CreationStartDate",
+      "Databricks",
+      "Date",
+      "Description",
+      "Email_BonusTargetHigh",
+      "Email_BonusTargetLow",
+      "Email_Bonus_Plan",
+      "Email_Bonus_Target_Type",
+      "Email_Brand",
+      "Email_Business_Unit",
+      "Email_CaseNumber",
+      "Email_Company",
+      "Email_CostCenter",
+      "Email_CriticalHiringId",
+      "Email_CurrencyCode",
+      "Email_Department",
+      "Email_Division",
+      "Email_DottedLineManager"
+     ],
+     "valoresObservadosTruncados": 89
+    },
+    "newValue": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "stringVal": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "C08GJR17Z6J",
+      "C091X3N0MTP",
+      "C0956UE1KK7",
+      "vector-testingalchemy",
+      "vector-testingaws",
+      "vector-testingdatabricks",
+      "vector-testinggoogle",
+      "vector-testinglinkedin",
+      "vector-testingmicrosoft",
+      "vector-testingquickture",
+      "vector-testingzoom"
+     ]
+    },
+    "subtype": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "String"
+     ]
+    },
+    "varOrManual": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Manual",
+      "Variable"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 104,
+   "ocorrencias": 255,
+   "botsDistintos": 40,
+   "exemplo": {
+    "uid": "8a9db89a-5875-41af-89de-c1b099030243",
+    "commandName": "put",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "Configuration"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "expression": "$RunID$"
+      }
+     },
+     {
+      "name": "varOrManual",
+      "value": {
+       "type": "STRING",
+       "string": "Variable"
+      }
+     },
+     {
+      "name": "newValue",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "RunID"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Dictionary/3.14.0/put.json"
+  },
+  "3.15.0": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "ActualFolderPath",
+      "Archive",
+      "ConfigFolderPath",
+      "Date",
+      "DomesticFolderPath",
+      "EndDate_ReportDownload",
+      "Environment",
+      "FailedPatchQueueFilePath",
+      "FinalInputFolderPath",
+      "InputFolderPath",
+      "LocalDomesticFolderPath",
+      "LocalFolder",
+      "LocalFolderPath",
+      "LocalMLBudgetFolderPath",
+      "LogFolderFileName",
+      "LogsFilePath",
+      "LogsFolderPath",
+      "LogsPath",
+      "MachineName",
+      "MonthReportingDate",
+      "Name_Rate",
+      "NewOutputFolderPath",
+      "OutputArchiveFolderPath",
+      "OutputFolderPath"
+     ],
+     "valoresObservadosTruncados": 53
+    },
+    "newValue": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "stringVal": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Registered",
+      "markdown"
+     ]
+    },
+    "subtype": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "String"
+     ]
+    },
+    "varOrManual": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Manual",
+      "Variable"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 65,
+   "ocorrencias": 179,
+   "botsDistintos": 33,
+   "exemplo": {
+    "uid": "a00b6698-a52b-4fc8-83b7-53f832e4801f",
+    "commandName": "put",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ConfigCountryNameDict"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "expression": "$InputFilename$"
+      }
+     },
+     {
+      "name": "varOrManual",
+      "value": {
+       "type": "STRING",
+       "string": "Variable"
+      }
+     },
+     {
+      "name": "newValue",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "CountryName"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Dictionary/3.15.0/put.json"
+  },
+  "3.16.2": {
+   "atributos": {
+    "key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Environment",
+      "FailedPatchQueueFilePath",
+      "InputFolderPath",
+      "LogsFilePath",
+      "LogsPath",
+      "MachineName",
+      "ProcessName",
+      "RunID",
+      "SendSuccessEmail",
+      "SummaryReportFilePath",
+      "TempFolderPath",
+      "UserName",
+      "Username",
+      "access_key",
+      "avails_base_url",
+      "avails_password",
+      "avails_path",
+      "avails_username",
+      "bucket",
+      "database",
+      "dest_dir",
+      "email_path",
+      "engine_dir",
+      "host"
+     ],
+     "valoresObservadosTruncados": 40
+    },
+    "newValue": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "stringVal": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "False",
+      "Input",
+      "RightsAI-dev",
+      "RightsAI-prod",
+      "RightsAI-qas",
+      "RightsAI-stg",
+      "esdraideveussqladmin",
+      "esdraiprdeussqladmin",
+      "esdraistgeussqladmin",
+      "esdraqaseussqladmin"
+     ]
+    },
+    "subtype": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "String"
+     ]
+    },
+    "varOrManual": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Manual",
+      "Variable"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 50,
+   "ocorrencias": 211,
+   "botsDistintos": 37,
+   "exemplo": {
+    "uid": "eddaef78-df69-41ff-840a-78d3dc29c725",
+    "commandName": "put",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "dctParams"
+      }
+     },
+     {
+      "name": "key",
+      "value": {
+       "type": "STRING",
+       "string": "key"
+      }
+     },
+     {
+      "name": "varOrManual",
+      "value": {
+       "type": "STRING",
+       "string": "Manual"
+      }
+     },
+     {
+      "name": "subtype",
+      "value": {
+       "type": "STRING",
+       "string": "String"
+      }
+     },
+     {
+      "name": "stringVal",
+      "value": {
+       "type": "STRING",
+       "expression": "$RMSFileInS3$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Dictionary/3.16.2/put.20261105-154903-783.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.2.0-20201126-165138",
+   "para": "3.2.0-20210118-185020",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "key +['Configuration', 'Environment', 'Filepattern', 'ImportSpecifications', 'LogPath', 'Published', 'QueryDefinitions', 'SharedMailBoxOAuth', 'Success', 'emailMessage']"
+   ]
+  },
+  {
+   "de": "3.2.0-20210118-185020",
+   "para": "3.3.0-20210227-025441",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "key +['Attachments', 'Body', 'Cc', 'FileName', 'Holding', 'Subject', 'To']"
+   ]
+  },
+  {
+   "de": "3.3.0-20210227-025441",
+   "para": "3.3.0-20210504-152817",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "key +['AncillaryInvoicing', 'CashApplicationsOver250k', 'FieldNames', 'Folder-Approved', 'Folder-IncomingRequest', 'Folder-ProcessingStage', 'Folder-Rejected', 'Input', 'LogPath', 'Name', 'Output', 'Profile', 'Queue', 'SAPmodule', 'Success', 'Temporary', 'root']"
+   ]
+  },
+  {
+   "de": "3.3.0-20210504-152817",
+   "para": "3.3.0-20210722-143810",
+   "atributosNovos": [
+    "varOrManual"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.3.0-20210722-143810",
+   "para": "3.4.0-20211011-141701",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "key +['str1', 'str2']"
+   ]
+  },
+  {
+   "de": "3.7.0-20220118-153717",
+   "para": "3.8.0-20220505-214608",
+   "atributosNovos": [
+    "stringVal",
+    "subtype"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "key +['Env']",
+    "varOrManual +['Manual']"
+   ]
+  },
+  {
+   "de": "3.8.0-20220505-214608",
+   "para": "3.10.0-20220929-153817",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "stringVal",
+    "subtype"
+   ],
+   "valoresNovos": [
+    "key +['Environment', 'LogsPath', 'ProcessName', 'RunID', 'UserName']"
+   ]
+  },
+  {
+   "de": "3.11.1-20230104-114813",
+   "para": "3.12.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "key +['CurrentMonthReportPath', 'ExcelDBConnectionString', 'LogFolderFileName', 'MachineName', 'PreviousMonthReportPath', 'Username', 'WebPageBaseURL', 'str1', 'str2']"
+   ]
+  },
+  {
+   "de": "3.12.0",
+   "para": "3.14.0",
+   "atributosNovos": [
+    "stringVal",
+    "subtype"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "key +['AWS', 'C08GJR17Z6J', 'C091X3N0MTP', 'C0956UE1KK7', 'Cost', 'CreationEndDate', 'CreationStartDate', 'Databricks', 'Date', 'Description', 'Email_BonusTargetHigh', 'Email_BonusTargetLow', 'Email_Bonus_Plan', 'Email_Bonus_Target_Type', 'Email_Brand', 'Email_Business_Unit', 'Email_CaseNumber', 'Email_Company', 'Email_CostCenter', 'Email_CriticalHiringId', 'Email_CurrencyCode', 'Email_Department', 'Email_Division', 'Email_DottedLineManager']",
+    "varOrManual +['Manual']"
+   ]
+  },
+  {
+   "de": "3.14.0",
+   "para": "3.15.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "key +['ActualFolderPath', 'Archive', 'ConfigFolderPath', 'DomesticFolderPath', 'EndDate_ReportDownload', 'Environment', 'FailedPatchQueueFilePath', 'FinalInputFolderPath', 'InputFolderPath', 'LocalDomesticFolderPath', 'LocalFolder', 'LocalFolderPath', 'LocalMLBudgetFolderPath', 'LogFolderFileName', 'LogsFilePath', 'LogsFolderPath', 'LogsPath', 'MachineName', 'MonthReportingDate', 'Name_Rate', 'NewOutputFolderPath', 'OutputArchiveFolderPath', 'OutputFolderPath']",
+    "stringVal +['Registered', 'markdown']"
+   ]
+  },
+  {
+   "de": "3.15.0",
+   "para": "3.16.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "key +['ProcessName', 'RunID', 'SendSuccessEmail', 'SummaryReportFilePath', 'TempFolderPath', 'UserName', 'Username', 'access_key', 'avails_base_url', 'avails_password', 'avails_path', 'avails_username', 'bucket', 'database', 'dest_dir', 'email_path', 'engine_dir', 'host']",
+    "stringVal +['False', 'Input', 'RightsAI-dev', 'RightsAI-prod', 'RightsAI-qas', 'RightsAI-stg', 'esdraideveussqladmin', 'esdraiprdeussqladmin', 'esdraistgeussqladmin', 'esdraqaseussqladmin']"
+   ]
+  }
+ ]
+}

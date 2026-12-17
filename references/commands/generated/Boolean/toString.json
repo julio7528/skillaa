@@ -1,0 +1,97 @@
+{
+ "package": "Boolean",
+ "command": "toString",
+ "versoes": [
+  "2.1.0-20210118-184958",
+  "2.11.0"
+ ],
+ "versaoMaisRecente": "2.11.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0-20210118-184958": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "6ca62a46-c7ee-45f3-926c-acdfe7168159",
+    "commandName": "toString",
+    "packageName": "Boolean",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vFlagMaxLimitReached"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "prompt-assignment"
+    }
+   },
+   "exemploArquivo": "Boolean/2.1.0-20210118-184958/toString.20261105-155203-805.json"
+  },
+  "2.11.0": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "d57f0e77-fb87-41f7-ae4e-e0fc6d72abdb",
+    "commandName": "toString",
+    "packageName": "Boolean",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ArchiveMetricsFile"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "S_ArchiveMetricsFile"
+    }
+   },
+   "exemploArquivo": "Boolean/2.11.0/toString.20261105-154441-626.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

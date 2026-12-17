@@ -1,0 +1,1937 @@
+{
+ "package": "Excel_MS",
+ "command": "SelectRowColumnCellRange",
+ "versoes": [
+  "5.0.0-20200909-124042",
+  "5.3.0-20201208-090251",
+  "5.7.0-20210419-191213",
+  "6.3.0-20211028-055115",
+  "6.8.0-20220409-020138",
+  "6.10.4-20220714-144826",
+  "6.11.0-20220919-135308",
+  "6.14.0-20221221-171419",
+  "6.16.4",
+  "6.19.1",
+  "6.20.0",
+  "6.21.7",
+  "6.23.0",
+  "6.23.1",
+  "6.23.7",
+  "6.23.16"
+ ],
+ "versaoMaisRecente": "6.23.16",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.0.0-20200909-124042": {
+   "atributos": {
+    "rowRange": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "rowSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "rowrange",
+      "specificrow"
+     ]
+    },
+    "selection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Row"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PR"
+     ]
+    },
+    "specificRowNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "3825a3cc-5496-4bf7-9606-211698c918d6",
+    "commandName": "SelectRowColumnCellRange",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "PR"
+      }
+     },
+     {
+      "name": "selection",
+      "value": {
+       "type": "STRING",
+       "string": "Row"
+      }
+     },
+     {
+      "name": "rowSelection",
+      "value": {
+       "type": "STRING",
+       "string": "specificrow"
+      }
+     },
+     {
+      "name": "specificRowNumber",
+      "value": {
+       "type": "NUMBER",
+       "number": "9"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.0.0-20200909-124042/SelectRowColumnCellRange.2.json"
+  },
+  "5.3.0-20201208-090251": {
+   "atributos": {
+    "cellRange": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "cellSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "cellrange",
+      "specificcell"
+     ]
+    },
+    "selection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Cell"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "specificCellName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A1",
+      "A2",
+      "A3"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 33,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "f1670f8d-f29f-41c7-a7e9-9cca9f33e7f6",
+    "commandName": "SelectRowColumnCellRange",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "selection",
+      "value": {
+       "type": "STRING",
+       "string": "Cell"
+      }
+     },
+     {
+      "name": "cellSelection",
+      "value": {
+       "type": "STRING",
+       "string": "specificcell"
+      }
+     },
+     {
+      "name": "specificCellName",
+      "value": {
+       "type": "STRING",
+       "expression": "$TPCodeRow$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ICRevReportSession$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.3.0-20201208-090251/SelectRowColumnCellRange.20261105-155258-804.json"
+  },
+  "5.7.0-20210419-191213": {
+   "atributos": {
+    "cellRange": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "cellSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "allcells",
+      "cellrange",
+      "specificcell"
+     ]
+    },
+    "selection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Cell"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "specificCellName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A2",
+      "A3",
+      "A8",
+      "A9",
+      "G7"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 66,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "dd9289a2-145d-453b-b83c-085c10c80ce2",
+    "commandName": "SelectRowColumnCellRange",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "selection",
+      "value": {
+       "type": "STRING",
+       "string": "Cell"
+      }
+     },
+     {
+      "name": "cellSelection",
+      "value": {
+       "type": "STRING",
+       "string": "specificcell"
+      }
+     },
+     {
+      "name": "specificCellName",
+      "value": {
+       "type": "STRING",
+       "string": "A9"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$inExcelSession$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.7.0-20210419-191213/SelectRowColumnCellRange.20261105-155317-628.json"
+  },
+  "6.3.0-20211028-055115": {
+   "atributos": {
+    "rowSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "specificrow"
+     ]
+    },
+    "selection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Row"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "specificRowNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "8fca0ec1-5df7-4735-9059-804665bc4829",
+    "commandName": "SelectRowColumnCellRange",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "selection",
+      "value": {
+       "type": "STRING",
+       "string": "Row"
+      }
+     },
+     {
+      "name": "rowSelection",
+      "value": {
+       "type": "STRING",
+       "string": "specificrow"
+      }
+     },
+     {
+      "name": "specificRowNumber",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "S1"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.3.0-20211028-055115/SelectRowColumnCellRange.20261105-145741-564.json"
+  },
+  "6.8.0-20220409-020138": {
+   "atributos": {
+    "rowSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "specificrow"
+     ]
+    },
+    "selection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Row"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "specificRowNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "8fca0ec1-5df7-4735-9059-804665bc4829",
+    "commandName": "SelectRowColumnCellRange",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "selection",
+      "value": {
+       "type": "STRING",
+       "string": "Row"
+      }
+     },
+     {
+      "name": "rowSelection",
+      "value": {
+       "type": "STRING",
+       "string": "specificrow"
+      }
+     },
+     {
+      "name": "specificRowNumber",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "S1"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.8.0-20220409-020138/SelectRowColumnCellRange.20261105-155104-947.json"
+  },
+  "6.10.4-20220714-144826": {
+   "atributos": {
+    "cellSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "allcells"
+     ]
+    },
+    "columnSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "specificcolumn"
+     ]
+    },
+    "rowSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "specificrow"
+     ]
+    },
+    "selection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Cell",
+      "Column",
+      "Row"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "specificColumnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A"
+     ]
+    },
+    "specificRowNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 6,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "15bf9e98-7d53-4115-9cb2-32b16c4b18af",
+    "commandName": "SelectRowColumnCellRange",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "selection",
+      "value": {
+       "type": "STRING",
+       "string": "Cell"
+      }
+     },
+     {
+      "name": "cellSelection",
+      "value": {
+       "type": "STRING",
+       "string": "allcells"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "S1"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.10.4-20220714-144826/SelectRowColumnCellRange.20261105-155107-689.json"
+  },
+  "6.11.0-20220919-135308": {
+   "atributos": {
+    "rowSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "specificrow"
+     ]
+    },
+    "selection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Row"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "specificRowNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "8fca0ec1-5df7-4735-9059-804665bc4829",
+    "commandName": "SelectRowColumnCellRange",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "selection",
+      "value": {
+       "type": "STRING",
+       "string": "Row"
+      }
+     },
+     {
+      "name": "rowSelection",
+      "value": {
+       "type": "STRING",
+       "string": "specificrow"
+      }
+     },
+     {
+      "name": "specificRowNumber",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "S1"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.11.0-20220919-135308/SelectRowColumnCellRange.20261105-155109-794.json"
+  },
+  "6.14.0-20221221-171419": {
+   "atributos": {
+    "cellSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "allcells",
+      "specificcell"
+     ]
+    },
+    "selection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Cell"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "specificCellName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A1"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "8e120947-b5a4-4279-bfda-9ff609d1b29a",
+    "commandName": "SelectRowColumnCellRange",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "selection",
+      "value": {
+       "type": "STRING",
+       "string": "Cell"
+      }
+     },
+     {
+      "name": "cellSelection",
+      "value": {
+       "type": "STRING",
+       "string": "allcells"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.14.0-20221221-171419/SelectRowColumnCellRange.20261105-154736-802.json"
+  },
+  "6.16.4": {
+   "atributos": {
+    "cellRange": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "cellSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "cellrange",
+      "specificcell"
+     ]
+    },
+    "selection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Cell"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "specificCellName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A1"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 6,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "ee25c07b-206a-41a6-b755-40fd720aaa37",
+    "commandName": "SelectRowColumnCellRange",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "selection",
+      "value": {
+       "type": "STRING",
+       "string": "Cell"
+      }
+     },
+     {
+      "name": "cellSelection",
+      "value": {
+       "type": "STRING",
+       "string": "specificcell"
+      }
+     },
+     {
+      "name": "specificCellName",
+      "value": {
+       "type": "STRING",
+       "string": "A1"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "KeyFilmSummary"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.16.4/SelectRowColumnCellRange.20261105-154158-425.json"
+  },
+  "6.19.1": {
+   "atributos": {
+    "cellRange": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "cellSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "cellrange",
+      "specificcell"
+     ]
+    },
+    "columnRange": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "columnSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "columnrange",
+      "specificcolumn"
+     ]
+    },
+    "rowRange": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "rowSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "rowrange",
+      "specificrow"
+     ]
+    },
+    "selection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Cell",
+      "Column",
+      "Row"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "specificCellName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "specificColumnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "E",
+      "G",
+      "V"
+     ]
+    },
+    "specificRowNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 15,
+   "ocorrencias": 74,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "205e3660-8674-4cd7-acb5-e76543bed21e",
+    "commandName": "SelectRowColumnCellRange",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "selection",
+      "value": {
+       "type": "STRING",
+       "string": "Cell"
+      }
+     },
+     {
+      "name": "cellSelection",
+      "value": {
+       "type": "STRING",
+       "string": "cellrange"
+      }
+     },
+     {
+      "name": "cellRange",
+      "value": {
+       "type": "STRING",
+       "expression": "H2:H$MDGErrorRows.Number:toString$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.19.1/SelectRowColumnCellRange.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "cellRange": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "cellSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "cellrange",
+      "specificcell"
+     ]
+    },
+    "columnRange": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "columnSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ativecellcolumn",
+      "columnrange",
+      "specificcolumn"
+     ]
+    },
+    "selection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Cell",
+      "Column"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "specificCellName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A2",
+      "H2",
+      "N2"
+     ]
+    },
+    "specificColumnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 9,
+   "ocorrencias": 40,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "8280c99a-37f4-40e4-825f-ae47325804ed",
+    "commandName": "SelectRowColumnCellRange",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "selection",
+      "value": {
+       "type": "STRING",
+       "string": "Cell"
+      }
+     },
+     {
+      "name": "cellSelection",
+      "value": {
+       "type": "STRING",
+       "string": "cellrange"
+      }
+     },
+     {
+      "name": "cellRange",
+      "value": {
+       "type": "STRING",
+       "string": "A2:B31"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "CurrentPromo"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.20.0/SelectRowColumnCellRange.json"
+  },
+  "6.21.7": {
+   "atributos": {
+    "cellRange": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "cellSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "cellrange"
+     ]
+    },
+    "columnSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "specificcolumn"
+     ]
+    },
+    "rowSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "specificrow"
+     ]
+    },
+    "selection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Cell",
+      "Column",
+      "Row"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "specificColumnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "specificRowNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 183,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "be557bff-a71b-4f1d-9357-2dc474dd9f94",
+    "commandName": "SelectRowColumnCellRange",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "selection",
+      "value": {
+       "type": "STRING",
+       "string": "Row"
+      }
+     },
+     {
+      "name": "rowSelection",
+      "value": {
+       "type": "STRING",
+       "string": "specificrow"
+      }
+     },
+     {
+      "name": "specificRowNumber",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "S1"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.21.7/SelectRowColumnCellRange.20261105-155115-733.json"
+  },
+  "6.23.0": {
+   "atributos": {
+    "cellRange": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "cellSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "cellrange"
+     ]
+    },
+    "rowSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "specificrow"
+     ]
+    },
+    "selection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Cell",
+      "Row"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "specificRowNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 7,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "2d2fa0f3-08e7-4b2e-9858-703cbdf4239d",
+    "commandName": "SelectRowColumnCellRange",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "selection",
+      "value": {
+       "type": "STRING",
+       "string": "Cell"
+      }
+     },
+     {
+      "name": "cellSelection",
+      "value": {
+       "type": "STRING",
+       "string": "cellrange"
+      }
+     },
+     {
+      "name": "cellRange",
+      "value": {
+       "type": "STRING",
+       "expression": "B6:$ExcelCellAddress$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "S1"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.0/SelectRowColumnCellRange.20261105-150149-291.json"
+  },
+  "6.23.1": {
+   "atributos": {
+    "rowSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "specificrow"
+     ]
+    },
+    "selection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Row"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "specificRowNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "b5f0ac1e-f6e9-4142-b817-b2039f835a74",
+    "commandName": "SelectRowColumnCellRange",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "selection",
+      "value": {
+       "type": "STRING",
+       "string": "Row"
+      }
+     },
+     {
+      "name": "rowSelection",
+      "value": {
+       "type": "STRING",
+       "string": "specificrow"
+      }
+     },
+     {
+      "name": "specificRowNumber",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "S1"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.1/SelectRowColumnCellRange.20261105-155112-782.json"
+  },
+  "6.23.7": {
+   "atributos": {
+    "cellSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "specificcell"
+     ]
+    },
+    "rowRange": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "rowSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "rowrange"
+     ]
+    },
+    "selection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Cell",
+      "Row"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "specificCellName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A2",
+      "H2",
+      "N2"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "81f66093-4ddd-4abc-be6b-1fc2a45e96fe",
+    "commandName": "SelectRowColumnCellRange",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "selection",
+      "value": {
+       "type": "STRING",
+       "string": "Cell"
+      }
+     },
+     {
+      "name": "cellSelection",
+      "value": {
+       "type": "STRING",
+       "string": "specificcell"
+      }
+     },
+     {
+      "name": "specificCellName",
+      "value": {
+       "type": "STRING",
+       "string": "A2"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ExcelAdvancedSession$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.7/SelectRowColumnCellRange.20261105-154110-148.json"
+  },
+  "6.23.16": {
+   "atributos": {
+    "rowSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "specificrow"
+     ]
+    },
+    "selection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Row"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "specificRowNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "820f0d25-9e16-4afa-ba78-344be6cb440d",
+    "commandName": "SelectRowColumnCellRange",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "selection",
+      "value": {
+       "type": "STRING",
+       "string": "Row"
+      }
+     },
+     {
+      "name": "rowSelection",
+      "value": {
+       "type": "STRING",
+       "string": "specificrow"
+      }
+     },
+     {
+      "name": "specificRowNumber",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "S1"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.16/SelectRowColumnCellRange.20261105-155114-168.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "5.0.0-20200909-124042",
+   "para": "5.3.0-20201208-090251",
+   "atributosNovos": [
+    "cellRange",
+    "cellSelection",
+    "specificCellName"
+   ],
+   "atributosAusentes": [
+    "rowRange",
+    "rowSelection",
+    "specificRowNumber"
+   ],
+   "valoresNovos": [
+    "selection +['Cell']"
+   ]
+  },
+  {
+   "de": "5.3.0-20201208-090251",
+   "para": "5.7.0-20210419-191213",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "cellSelection +['allcells']",
+    "specificCellName +['A8', 'A9', 'G7']"
+   ]
+  },
+  {
+   "de": "5.7.0-20210419-191213",
+   "para": "6.3.0-20211028-055115",
+   "atributosNovos": [
+    "rowSelection",
+    "specificRowNumber"
+   ],
+   "atributosAusentes": [
+    "cellRange",
+    "cellSelection",
+    "specificCellName"
+   ],
+   "valoresNovos": [
+    "selection +['Row']"
+   ]
+  },
+  {
+   "de": "6.8.0-20220409-020138",
+   "para": "6.10.4-20220714-144826",
+   "atributosNovos": [
+    "cellSelection",
+    "columnSelection",
+    "specificColumnName"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "selection +['Cell', 'Column']"
+   ]
+  },
+  {
+   "de": "6.10.4-20220714-144826",
+   "para": "6.11.0-20220919-135308",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "cellSelection",
+    "columnSelection",
+    "specificColumnName"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.11.0-20220919-135308",
+   "para": "6.14.0-20221221-171419",
+   "atributosNovos": [
+    "cellSelection",
+    "specificCellName"
+   ],
+   "atributosAusentes": [
+    "rowSelection",
+    "specificRowNumber"
+   ],
+   "valoresNovos": [
+    "selection +['Cell']"
+   ]
+  },
+  {
+   "de": "6.14.0-20221221-171419",
+   "para": "6.16.4",
+   "atributosNovos": [
+    "cellRange"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "cellSelection +['cellrange']"
+   ]
+  },
+  {
+   "de": "6.16.4",
+   "para": "6.19.1",
+   "atributosNovos": [
+    "columnRange",
+    "columnSelection",
+    "rowRange",
+    "rowSelection",
+    "specificColumnName",
+    "specificRowNumber"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "selection +['Column', 'Row']"
+   ]
+  },
+  {
+   "de": "6.19.1",
+   "para": "6.20.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "rowRange",
+    "rowSelection",
+    "specificRowNumber"
+   ],
+   "valoresNovos": [
+    "columnSelection +['ativecellcolumn']",
+    "specificCellName +['A2', 'H2', 'N2']",
+    "specificColumnName +['A']"
+   ]
+  },
+  {
+   "de": "6.20.0",
+   "para": "6.21.7",
+   "atributosNovos": [
+    "rowSelection",
+    "specificRowNumber"
+   ],
+   "atributosAusentes": [
+    "columnRange",
+    "specificCellName"
+   ],
+   "valoresNovos": [
+    "selection +['Row']"
+   ]
+  },
+  {
+   "de": "6.21.7",
+   "para": "6.23.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "columnSelection",
+    "specificColumnName"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.23.0",
+   "para": "6.23.1",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "cellRange",
+    "cellSelection"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.23.1",
+   "para": "6.23.7",
+   "atributosNovos": [
+    "cellSelection",
+    "rowRange",
+    "specificCellName"
+   ],
+   "atributosAusentes": [
+    "specificRowNumber"
+   ],
+   "valoresNovos": [
+    "rowSelection +['rowrange']",
+    "selection +['Cell']"
+   ]
+  },
+  {
+   "de": "6.23.7",
+   "para": "6.23.16",
+   "atributosNovos": [
+    "specificRowNumber"
+   ],
+   "atributosAusentes": [
+    "cellSelection",
+    "rowRange",
+    "specificCellName"
+   ],
+   "valoresNovos": [
+    "rowSelection +['specificrow']"
+   ]
+  }
+ ]
+}

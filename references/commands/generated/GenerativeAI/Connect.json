@@ -1,0 +1,58 @@
+{
+ "package": "GenerativeAI",
+ "command": "Connect",
+ "versoes": [
+  "1.18.1"
+ ],
+ "versaoMaisRecente": "1.18.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.18.1": {
+   "atributos": {
+    "authenticationType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "959b56d8-8966-496c-84d8-cd1ba596fe91",
+    "commandName": "Connect",
+    "packageName": "GenerativeAI",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "authenticationType",
+      "value": {
+       "string": "AUTHENTICATION_TYPE_USER_ACCOUNT",
+       "type": "STRING"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionTarget": "LOCAL",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     }
+    }
+   },
+   "exemploArquivo": "GenerativeAI/1.18.1/Connect.20261105-145731-843.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

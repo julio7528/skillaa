@@ -1,0 +1,570 @@
+{
+ "package": "TextFile",
+ "command": "ReadFile",
+ "versoes": [
+  "1.0.0-20211011-142214",
+  "1.3.0-20220416-235037",
+  "1.5.0-20221222-053606",
+  "1.6.0",
+  "1.7.0",
+  "1.8.0"
+ ],
+ "versaoMaisRecente": "1.8.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.0-20211011-142214": {
+   "atributos": {
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FILE-ENCODING"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimLeadingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimTrailingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "f963f709-9566-4c8e-a4a3-9d8d2e2092fa",
+    "commandName": "ReadFile",
+    "packageName": "TextFile",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vStrTempDrive$$vStrTempOutputFolderFile$"
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "FILE-ENCODING"
+      }
+     },
+     {
+      "name": "trimLeadingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "trimTrailingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vStrLoadedSAPOutput"
+    }
+   },
+   "exemploArquivo": "TextFile/1.0.0-20211011-142214/ReadFile.20261105-155334-991.json"
+  },
+  "1.3.0-20220416-235037": {
+   "atributos": {
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FILE-ENCODING"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "trimLeadingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimTrailingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "079ac337-f9c7-4e37-a7e1-70cefebc867b",
+    "commandName": "ReadFile",
+    "packageName": "TextFile",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vInputFolder$/$FilesInFolder{name}$.$FilesInFolder{extension}$"
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "FILE-ENCODING"
+      }
+     },
+     {
+      "name": "trimLeadingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "trimTrailingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SampleString"
+    }
+   },
+   "exemploArquivo": "TextFile/1.3.0-20220416-235037/ReadFile.20261105-154756-037.json"
+  },
+  "1.5.0-20221222-053606": {
+   "atributos": {
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FILE-ENCODING"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "trimLeadingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimTrailingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "4f31e76a-104c-4151-a5ba-565aaeabcf5e",
+    "commandName": "ReadFile",
+    "packageName": "TextFile",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///D:/ViaParCBS/MediaPlatformOps/MPO-01%20Content%20Workflows%20Report%20Export%20-%20Ratings/Configuration/ReportLastDate.txt"
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "FILE-ENCODING"
+      }
+     },
+     {
+      "name": "trimLeadingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "trimTrailingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ReportLastRunDate"
+    }
+   },
+   "exemploArquivo": "TextFile/1.5.0-20221222-053606/ReadFile.20261105-154736-933.json"
+  },
+  "1.6.0": {
+   "atributos": {
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FILE-ENCODING"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "trimLeadingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimTrailingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 19,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "8539a9c4-bc62-46da-ab66-a162a961ea21",
+    "commandName": "ReadFile",
+    "packageName": "TextFile",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///C:/RPA/PTP-12/Temp.txt"
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "FILE-ENCODING"
+      }
+     },
+     {
+      "name": "trimLeadingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "trimTrailingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExtractText"
+    }
+   },
+   "exemploArquivo": "TextFile/1.6.0/ReadFile.20261105-154436-451.json"
+  },
+  "1.7.0": {
+   "atributos": {
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FILE-ENCODING"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "trimLeadingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimTrailingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 32,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "64409595-ad7e-4104-a3c7-325af46635e6",
+    "commandName": "ReadFile",
+    "packageName": "TextFile",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///C:/Users/bjone0402/OneDrive%20-%20Paramount/Documents/Reporting/RPA/Docusign/temp.txt"
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "FILE-ENCODING"
+      }
+     },
+     {
+      "name": "trimLeadingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "trimTrailingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "PDFExtractedText"
+    }
+   },
+   "exemploArquivo": "TextFile/1.7.0/ReadFile.json"
+  },
+  "1.8.0": {
+   "atributos": {
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FILE-ENCODING",
+      "UTF-8-WITHOUT-BOM"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "trimLeadingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimTrailingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 43,
+   "botsDistintos": 23,
+   "exemplo": {
+    "uid": "cb591651-29ab-44d6-9191-6bdd5d3d62b4",
+    "commandName": "ReadFile",
+    "packageName": "TextFile",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///D:/Sample/Material_clean.txt"
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "FILE-ENCODING"
+      }
+     },
+     {
+      "name": "trimLeadingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "trimTrailingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "sData"
+    }
+   },
+   "exemploArquivo": "TextFile/1.8.0/ReadFile.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "1.7.0",
+   "para": "1.8.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "encoding +['UTF-8-WITHOUT-BOM']"
+   ]
+  }
+ ]
+}

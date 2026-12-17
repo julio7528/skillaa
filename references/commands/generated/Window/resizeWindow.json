@@ -1,0 +1,108 @@
+{
+ "package": "Window",
+ "command": "resizeWindow",
+ "versoes": [
+  "2.4.0-20210118-123115"
+ ],
+ "versaoMaisRecente": "2.4.0-20210118-123115",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.4.0-20210118-123115": {
+   "atributos": {
+    "height": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "left": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "top": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "width": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "232c9639-12d4-4916-812c-d99faf1d68c1",
+    "commandName": "resizeWindow",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-1$"
+      }
+     },
+     {
+      "name": "left",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "top",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "width",
+      "value": {
+       "type": "NUMBER",
+       "number": "200"
+      }
+     },
+     {
+      "name": "height",
+      "value": {
+       "type": "NUMBER",
+       "number": "200"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/2.4.0-20210118-123115/resizeWindow.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,105 @@
+{
+ "package": "Record",
+ "command": "assign",
+ "versoes": [
+  "1.10.0",
+  "1.11.0"
+ ],
+ "versaoMaisRecente": "1.11.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.10.0": {
+   "atributos": {
+    "sourceRecord": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "18f85c3a-53f7-41d0-81d2-123eb7d04a82",
+    "commandName": "assign",
+    "packageName": "Record",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceRecord",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ExcelRow"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelHeaderRow"
+    }
+   },
+   "exemploArquivo": "Record/1.10.0/assign.20261105-154842-278.json"
+  },
+  "1.11.0": {
+   "atributos": {
+    "sourceRecord": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "ead6fadf-5c86-4c90-8519-762daa1b363e",
+    "commandName": "assign",
+    "packageName": "Record",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceRecord",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "rQuestions"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "DICTIONARY",
+     "dictionary": [
+      {
+       "key": "PROMPT",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "sCurrentPROMPT"
+       }
+      }
+     ]
+    }
+   },
+   "exemploArquivo": "Record/1.11.0/assign.20261105-145750-820.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

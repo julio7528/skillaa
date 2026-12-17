@@ -1,0 +1,501 @@
+{
+ "package": "Excel",
+ "command": "find",
+ "versoes": [
+  "6.18.1",
+  "6.20.0",
+  "6.23.0"
+ ],
+ "versaoMaisRecente": "6.23.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "6.18.1": {
+   "atributos": {
+    "findText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BEGINNING"
+     ]
+    },
+    "matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "matchEntireCell": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "searchOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "till": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "END"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "6d1b7525-ffa0-4ac6-84c7-a0809092e15f",
+    "commandName": "find",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "from",
+      "value": {
+       "type": "STRING",
+       "string": "BEGINNING"
+      }
+     },
+     {
+      "name": "till",
+      "value": {
+       "type": "STRING",
+       "string": "END"
+      }
+     },
+     {
+      "name": "findText",
+      "value": {
+       "type": "STRING",
+       "expression": "$DealMemo-ID$"
+      }
+     },
+     {
+      "name": "searchOptions",
+      "value": {
+       "type": "STRING",
+       "string": "BYROWS"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "matchEntireCell",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "CellList"
+    }
+   },
+   "exemploArquivo": "Excel/6.18.1/find.20261105-145930-488.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "findText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BEGINNING"
+     ]
+    },
+    "matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "matchEntireCell": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "searchOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYCOLUMNS",
+      "BYROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "till": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "END"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 6,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "f05e7681-b1ce-4d00-b38d-9334892d8591",
+    "commandName": "find",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "from",
+      "value": {
+       "type": "STRING",
+       "string": "BEGINNING"
+      }
+     },
+     {
+      "name": "till",
+      "value": {
+       "type": "STRING",
+       "string": "END"
+      }
+     },
+     {
+      "name": "findText",
+      "value": {
+       "type": "STRING",
+       "expression": "$FileNames{name}$.$FileNames{extension}$"
+      }
+     },
+     {
+      "name": "searchOptions",
+      "value": {
+       "type": "STRING",
+       "string": "BYCOLUMNS"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "matchEntireCell",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "CellList"
+    }
+   },
+   "exemploArquivo": "Excel/6.20.0/find.json"
+  },
+  "6.23.0": {
+   "atributos": {
+    "findText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Complete",
+      "Project"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SPECIFICCELL"
+     ]
+    },
+    "fromSpecificCellText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A1"
+     ]
+    },
+    "matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "matchEntireCell": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "searchOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYCOLUMNS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "till": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SPECIFICCELL"
+     ]
+    },
+    "tillSpecificCellText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A50000"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "233c545d-9720-4021-a350-755495babe70",
+    "commandName": "find",
+    "packageName": "Excel",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "from",
+      "value": {
+       "type": "STRING",
+       "string": "SPECIFICCELL"
+      }
+     },
+     {
+      "name": "fromSpecificCellText",
+      "value": {
+       "type": "STRING",
+       "string": "A1"
+      }
+     },
+     {
+      "name": "till",
+      "value": {
+       "type": "STRING",
+       "string": "SPECIFICCELL"
+      }
+     },
+     {
+      "name": "tillSpecificCellText",
+      "value": {
+       "type": "STRING",
+       "string": "A50000"
+      }
+     },
+     {
+      "name": "findText",
+      "value": {
+       "type": "STRING",
+       "string": "Complete"
+      }
+     },
+     {
+      "name": "searchOptions",
+      "value": {
+       "type": "STRING",
+       "string": "BYCOLUMNS"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "matchEntireCell",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vFoundCellAddress"
+    }
+   },
+   "exemploArquivo": "Excel/6.23.0/find.20261105-154127-973.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "6.18.1",
+   "para": "6.20.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "searchOptions +['BYCOLUMNS']"
+   ]
+  },
+  {
+   "de": "6.20.0",
+   "para": "6.23.0",
+   "atributosNovos": [
+    "fromSpecificCellText",
+    "tillSpecificCellText"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "findText +['Complete', 'Project']",
+    "from +['SPECIFICCELL']",
+    "till +['SPECIFICCELL']"
+   ]
+  }
+ ]
+}

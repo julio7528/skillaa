@@ -1,0 +1,302 @@
+{
+ "package": "List",
+ "command": "joinList",
+ "versoes": [
+  "2.2.0-20210118-185319",
+  "2.11.0",
+  "2.13.0",
+  "2.15.0",
+  "2.16.2"
+ ],
+ "versaoMaisRecente": "2.16.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20210118-185319": {
+   "atributos": {
+    "delimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b668171d-a71e-47d4-a947-4bce0103d1ca",
+    "commandName": "joinList",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "Error_MissingMandatoryParameters"
+      }
+     },
+     {
+      "name": "delimiter",
+      "value": {
+       "type": "STRING",
+       "expression": ", $String:Newline$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Error_ConfigurationErrorMessage"
+    }
+   },
+   "exemploArquivo": "List/2.2.0-20210118-185319/joinList.20261105-155138-989.json"
+  },
+  "2.11.0": {
+   "atributos": {
+    "delimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 29,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "247855b6-4adc-44ad-84ec-38e6cf518223",
+    "commandName": "joinList",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ActorCollection"
+      }
+     },
+     {
+      "name": "delimiter",
+      "value": {
+       "type": "STRING",
+       "string": ","
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Actors"
+    }
+   },
+   "exemploArquivo": "List/2.11.0/joinList.20261105-154700-368.json"
+  },
+  "2.13.0": {
+   "atributos": {
+    "delimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 8,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "e376bb6a-8f7a-48c0-a49a-88a9cc2d3581",
+    "commandName": "joinList",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "LBankaccount"
+      }
+     },
+     {
+      "name": "delimiter",
+      "value": {
+       "type": "STRING",
+       "string": ","
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SAPBankAccount"
+    }
+   },
+   "exemploArquivo": "List/2.13.0/joinList.json"
+  },
+  "2.15.0": {
+   "atributos": {
+    "delimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 5,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "239e2aaf-cc5c-4c02-be47-f939acdab50d",
+    "commandName": "joinList",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "NamingList"
+      }
+     },
+     {
+      "name": "delimiter",
+      "value": {
+       "type": "STRING",
+       "string": "_"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "InitialSplitFileName"
+    }
+   },
+   "exemploArquivo": "List/2.15.0/joinList.json"
+  },
+  "2.16.2": {
+   "atributos": {
+    "delimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "30a44844-1dac-490e-83bb-48be9f27e9e5",
+    "commandName": "joinList",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "listOfBusinessExceptions"
+      }
+     },
+     {
+      "name": "delimiter",
+      "value": {
+       "type": "STRING",
+       "string": "<br>"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "strListOfBusinessExceptions"
+    }
+   },
+   "exemploArquivo": "List/2.16.2/joinList.20261105-154232-825.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

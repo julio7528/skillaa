@@ -1,0 +1,123 @@
+{
+ "package": "Office 365 Calendar",
+ "command": "connect",
+ "versoes": [
+  "2.11.2-20230106-045143"
+ ],
+ "versaoMaisRecente": "2.11.2-20230106-045143",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.11.2-20230106-045143": {
+   "atributos": {
+    "clientId": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "clientSecret": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "password": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "tenantId": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "userEmailAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "2585cef8-78c6-42e2-a2b8-d6be81126845",
+    "commandName": "connect",
+    "packageName": "Office 365 Calendar",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Office365CalendarUserSession"
+      }
+     },
+     {
+      "name": "userEmailAddress",
+      "value": {
+       "type": "STRING",
+       "string": "svc.aabotprd15@paramount.com"
+      }
+     },
+     {
+      "name": "password",
+      "value": {
+       "type": "STRING",
+       "string": "P@r@m&untRPAPrd15042023"
+      }
+     },
+     {
+      "name": "tenantId",
+      "value": {
+       "type": "STRING",
+       "string": "60ae5b28-c69f-4658-85bf-98ac6db337fa"
+      }
+     },
+     {
+      "name": "clientId",
+      "value": {
+       "type": "STRING",
+       "string": "0a0b4e5f-2b10-4de8-a3b6-21ef9015a06d"
+      }
+     },
+     {
+      "name": "clientSecret",
+      "value": {
+       "type": "STRING",
+       "string": "547fefa6-9b70-4f84-a102-4d86dba83c71"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Office 365 Calendar/2.11.2-20230106-045143/connect.20261105-150012-064.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

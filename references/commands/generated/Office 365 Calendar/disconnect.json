@@ -1,0 +1,48 @@
+{
+ "package": "Office 365 Calendar",
+ "command": "disconnect",
+ "versoes": [
+  "2.11.2-20230106-045143"
+ ],
+ "versaoMaisRecente": "2.11.2-20230106-045143",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.11.2-20230106-045143": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "d5966a99-976b-42eb-919a-2e9145636770",
+    "commandName": "disconnect",
+    "packageName": "Office 365 Calendar",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "string": "Office365CalendarUserSession",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Office 365 Calendar/2.11.2-20230106-045143/disconnect.20261105-150012-066.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

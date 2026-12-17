@@ -1,0 +1,273 @@
+{
+ "package": "Excel",
+ "command": "ActivateSheet",
+ "versoes": [
+  "6.18.1",
+  "6.20.0",
+  "6.23.15"
+ ],
+ "versaoMaisRecente": "6.23.15",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "6.18.1": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Events",
+      "GA",
+      "MFE",
+      "Reconcile"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYINDEX",
+      "BYNAME"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 12,
+   "ocorrencias": 14,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "582b1571-3786-4d16-a944-c30f0eb97bf8",
+    "commandName": "ActivateSheet",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYNAME"
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "string": "MFE"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Output"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel/6.18.1/ActivateSheet.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "GA",
+      "MFE",
+      "Reconcile"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYNAME"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 22,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "f077fd4c-34ec-4a9c-a0f7-66da1a5574ec",
+    "commandName": "ActivateSheet",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYNAME"
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "string": "BOT Settings"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel/6.20.0/ActivateSheet.json"
+  },
+  "6.23.15": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Prompt"
+     ]
+    },
+    "sheetOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYNAME"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 9,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "96c1121f-7d27-4a6e-aa00-17fbc509e38f",
+    "commandName": "ActivateSheet",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sheetOption",
+      "value": {
+       "type": "STRING",
+       "string": "BYNAME"
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "string": "HRP - SFDC"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel/6.23.15/ActivateSheet.20261105-154905-339.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "6.18.1",
+   "para": "6.20.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "sheetIndex"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.20.0",
+   "para": "6.23.15",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sheetName +['Prompt']"
+   ]
+  }
+ ]
+}

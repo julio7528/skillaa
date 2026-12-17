@@ -1,0 +1,82 @@
+{
+ "package": "JSON Deserializer",
+ "command": "To Dictionary",
+ "versoes": [
+  "1.0.0-20201204-091535"
+ ],
+ "versaoMaisRecente": "1.0.0-20201204-091535",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.0-20201204-091535": {
+   "atributos": {
+    "inputJsonType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "jsonfile",
+      "jsonstring"
+     ]
+    },
+    "jsonFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "jsonString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 51,
+   "botsDistintos": 30,
+   "exemplo": {
+    "uid": "85e9a9c0-d171-4d65-8d6c-995b2270baed",
+    "commandName": "To Dictionary",
+    "packageName": "JSON Deserializer",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "inputJsonType",
+      "value": {
+       "type": "STRING",
+       "string": "jsonfile"
+      }
+     },
+     {
+      "name": "jsonFilePath",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Viacom/Finance/Order%20to%20Cash/OtC-04%20-%20Aging%20Statements%20Collection%20-%20EuropeAPAC/Configuration/OtC-04%20-%20Configuration%20-%20main.json.txt"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "temp_ParsedJsonConfigurationAll"
+    }
+   },
+   "exemploArquivo": "JSON Deserializer/1.0.0-20201204-091535/To Dictionary.20261105-155132-216.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

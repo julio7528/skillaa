@@ -1,0 +1,54 @@
+{
+ "package": "Base64Conversion",
+ "command": "Base64Encode",
+ "versoes": [
+  "2.0.5-20201127-164329"
+ ],
+ "versaoMaisRecente": "2.0.5-20201127-164329",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.0.5-20201127-164329": {
+   "atributos": {
+    "strFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 54,
+   "botsDistintos": 19,
+   "exemplo": {
+    "uid": "49bd39c9-17cb-4dc0-a236-5b7b50f23177",
+    "commandName": "Base64Encode",
+    "packageName": "Base64Conversion",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "strFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$strProcessFolder$/Output/$strAustPdfOutputFileName$.pdf"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "strPdfBase64"
+    }
+   },
+   "exemploArquivo": "Base64Conversion/2.0.5-20201127-164329/Base64Encode.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

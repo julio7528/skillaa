@@ -1,0 +1,244 @@
+{
+ "package": "OCR",
+ "command": "captureImagebyPath",
+ "versoes": [
+  "2.11.1-20221223-102046",
+  "2.16.3"
+ ],
+ "versaoMaisRecente": "2.16.3",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.11.1-20221223-102046": {
+   "atributos": {
+    "checkFilterText": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "checkTrimText": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "imagePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "loadProfile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "ocrLocale": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "0812c5ec-754e-4beb-b09a-bbe8bad6e851",
+    "commandName": "captureImagebyPath",
+    "packageName": "OCR",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "imagePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file:///D:/Copyright%20POC/Images/$FilesInFolder{name}$.$FilesInFolder{extension}$"
+      }
+     },
+     {
+      "name": "checkFilterText",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "checkTrimText",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "loadProfile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "ocrLocale",
+      "value": {
+       "type": "STRING",
+       "string": "Based on Locale"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExtractedText"
+    }
+   },
+   "exemploArquivo": "OCR/2.11.1-20221223-102046/captureImagebyPath.20261105-154229-773.json"
+  },
+  "2.16.3": {
+   "atributos": {
+    "afterSubStr": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "beforeSubStr": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "checkFilterText": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "checkTrimText": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "imagePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "loadProfile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "ocrLocale": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 6,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "d5b6fef8-755b-4461-ba5d-cbcb4272b97e",
+    "commandName": "captureImagebyPath",
+    "packageName": "OCR",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "imagePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$Configuration{InvoicesTempFolder}$/temp.jpeg"
+      }
+     },
+     {
+      "name": "checkFilterText",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "checkTrimText",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "loadProfile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "ocrLocale",
+      "value": {
+       "type": "STRING",
+       "string": "Based on Locale"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ValueFromInvoicetitle"
+    }
+   },
+   "exemploArquivo": "OCR/2.16.3/captureImagebyPath.20261105-150146-130.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.11.1-20221223-102046",
+   "para": "2.16.3",
+   "atributosNovos": [
+    "afterSubStr",
+    "beforeSubStr"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  }
+ ]
+}

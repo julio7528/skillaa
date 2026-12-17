@@ -1,0 +1,2150 @@
+{
+ "package": "Excel_MS",
+ "command": "InsertDeleteRowColumn",
+ "versoes": [
+  "5.0.0-20200909-124042",
+  "5.1.1-20201126-171913",
+  "5.3.0-20201208-090251",
+  "5.4.0-20210117-080101",
+  "5.5.1-20210421-144038",
+  "6.3.0-20211028-055115",
+  "6.7.0-20220120-073818",
+  "6.8.0-20220409-020138",
+  "6.10.4-20220714-144826",
+  "6.11.0-20220919-135308",
+  "6.16.4",
+  "6.19.1",
+  "6.20.0",
+  "6.21.7",
+  "6.23.0",
+  "6.23.1",
+  "6.23.7",
+  "6.23.16",
+  "6.23.20"
+ ],
+ "versaoMaisRecente": "6.23.20",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.0.0-20200909-124042": {
+   "atributos": {
+    "insertRowNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "insertRowSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "rowOperationsRequested": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PR"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "d9216fcf-470b-43e1-9db7-6c0f02f970d8",
+    "commandName": "InsertDeleteRowColumn",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "PR"
+      }
+     },
+     {
+      "name": "rowOperationsRequested",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "insertRowSelected",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "insertRowNumber",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$l_base4$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.0.0-20200909-124042/InsertDeleteRowColumn.json"
+  },
+  "5.1.1-20201126-171913": {
+   "atributos": {
+    "deleteRowNumbers": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "insertRowSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "rowOperationsRequested": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "d258a0a5-aff6-44ad-ab35-550e56080c33",
+    "commandName": "InsertDeleteRowColumn",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Open"
+       }
+      }
+     },
+     {
+      "name": "rowOperationsRequested",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "insertRowSelected",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "deleteRowNumbers",
+      "value": {
+       "type": "STRING",
+       "string": "1:7"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.1.1-20201126-171913/InsertDeleteRowColumn.json"
+  },
+  "5.3.0-20201208-090251": {
+   "atributos": {
+    "insertRowNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "insertRowSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "rowOperationsRequested": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "1672ed17-84ee-4e9a-ae9a-6b2256c2ddd4",
+    "commandName": "InsertDeleteRowColumn",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "rowOperationsRequested",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "insertRowSelected",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "insertRowNumber",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$TPCodeRow$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ICRevReportSession$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.3.0-20201208-090251/InsertDeleteRowColumn.20261105-155258-791.json"
+  },
+  "5.4.0-20210117-080101": {
+   "atributos": {
+    "deleteRowNumbers": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "insertRowSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "rowOperationsRequested": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "9ef71a78-b109-4654-8721-57d4988f6b10",
+    "commandName": "InsertDeleteRowColumn",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "rowOperationsRequested",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "insertRowSelected",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "deleteRowNumbers",
+      "value": {
+       "type": "STRING",
+       "string": "1"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.4.0-20210117-080101/InsertDeleteRowColumn.20261105-155139-340.json"
+  },
+  "5.5.1-20210421-144038": {
+   "atributos": {
+    "deleteRowNumbers": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "insertRowSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "rowOperationsRequested": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "d05abfbb-9238-4526-b5cb-b11e81b37b80",
+    "commandName": "InsertDeleteRowColumn",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "rowOperationsRequested",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "insertRowSelected",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "deleteRowNumbers",
+      "value": {
+       "type": "STRING",
+       "string": "6"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.5.1-20210421-144038/InsertDeleteRowColumn.20261105-155141-847.json"
+  },
+  "6.3.0-20211028-055115": {
+   "atributos": {
+    "insertRowNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "insertRowSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "rowOperationsRequested": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 12,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "cefcf9c6-247f-455f-afcf-9ff4d032b032",
+    "commandName": "InsertDeleteRowColumn",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "rowOperationsRequested",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "insertRowSelected",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "insertRowNumber",
+      "value": {
+       "type": "NUMBER",
+       "number": "7"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "S1"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.3.0-20211028-055115/InsertDeleteRowColumn.20261105-155100-419.json"
+  },
+  "6.7.0-20220120-073818": {
+   "atributos": {
+    "deleteRowNumbers": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "insertRowSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "rowOperationsRequested": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "fef31cf7-9c27-44a2-8c5c-8b0716f73e3e",
+    "commandName": "InsertDeleteRowColumn",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "rowOperationsRequested",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "insertRowSelected",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "deleteRowNumbers",
+      "value": {
+       "type": "STRING",
+       "expression": "$vExcelCellAddress$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Rerun"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.7.0-20220120-073818/InsertDeleteRowColumn.json"
+  },
+  "6.8.0-20220409-020138": {
+   "atributos": {
+    "insertRowNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "insertRowSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "rowOperationsRequested": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 16,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "cefcf9c6-247f-455f-afcf-9ff4d032b032",
+    "commandName": "InsertDeleteRowColumn",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "rowOperationsRequested",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "insertRowSelected",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "insertRowNumber",
+      "value": {
+       "type": "NUMBER",
+       "number": "7"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "S1"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.8.0-20220409-020138/InsertDeleteRowColumn.20261105-155105-076.json"
+  },
+  "6.10.4-20220714-144826": {
+   "atributos": {
+    "deleteRowNumbers": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "insertRowNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "insertRowSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "rowOperationsRequested": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 7,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "6c7c84cb-b21a-4e2b-a841-a2e3057ac91c",
+    "commandName": "InsertDeleteRowColumn",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "rowOperationsRequested",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "insertRowSelected",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "deleteRowNumbers",
+      "value": {
+       "type": "STRING",
+       "expression": "$vAuditItemExcelRow.Number:toString$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "expression": "$vAuditItemExcelSession$"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.10.4-20220714-144826/InsertDeleteRowColumn.20261105-155302-351.json"
+  },
+  "6.11.0-20220919-135308": {
+   "atributos": {
+    "deleteColumnNumbers": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Y"
+     ]
+    },
+    "deleteRowNumbers": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "insertColumnNumber": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A",
+      "B"
+     ]
+    },
+    "insertColumnSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "insertRowSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "rowOperationsRequested": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 12,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "2fa71345-5e09-464e-b61e-1f5a648a5ce0",
+    "commandName": "InsertDeleteRowColumn",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "rowOperationsRequested",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "insertRowSelected",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "deleteRowNumbers",
+      "value": {
+       "type": "STRING",
+       "string": "6"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Delete"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.11.0-20220919-135308/InsertDeleteRowColumn.json"
+  },
+  "6.16.4": {
+   "atributos": {
+    "deleteRowNumbers": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "insertColumnNumber": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A"
+     ]
+    },
+    "insertColumnSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "insertRowSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "rowOperationsRequested": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 10,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "90ecdeb5-8c2e-4253-aff5-42b016bcd31d",
+    "commandName": "InsertDeleteRowColumn",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "rowOperationsRequested",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "insertColumnSelected",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "insertColumnNumber",
+      "value": {
+       "type": "STRING",
+       "expression": "$ExcelNextEmptyColumn$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.16.4/InsertDeleteRowColumn.json"
+  },
+  "6.19.1": {
+   "atributos": {
+    "deleteColumnNumbers": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A",
+      "B"
+     ]
+    },
+    "deleteRowNumbers": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "insertColumnNumber": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "B",
+      "D",
+      "E",
+      "F",
+      "H",
+      "J",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "Y"
+     ]
+    },
+    "insertColumnSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "insertRowNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "insertRowSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "rowOperationsRequested": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 30,
+   "ocorrencias": 85,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "2317b3cf-7afd-4e12-bdcd-6a9f21a83d05",
+    "commandName": "InsertDeleteRowColumn",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "rowOperationsRequested",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "insertColumnSelected",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "deleteColumnNumbers",
+      "value": {
+       "type": "STRING",
+       "string": "A:B"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Input_Excel"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.19.1/InsertDeleteRowColumn.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "deleteColumnNumbers": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A"
+     ]
+    },
+    "deleteRowNumbers": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "insertColumnSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "insertRowSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "rowOperationsRequested": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 12,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "86786b5b-03a7-4848-986c-96b9ee3fefc4",
+    "commandName": "InsertDeleteRowColumn",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "rowOperationsRequested",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "insertRowSelected",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "deleteRowNumbers",
+      "value": {
+       "type": "STRING",
+       "string": "1:5"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.20.0/InsertDeleteRowColumn.json"
+  },
+  "6.21.7": {
+   "atributos": {
+    "deleteRowNumbers": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "insertRowNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "insertRowSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "rowOperationsRequested": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 17,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "36a27ea0-47ce-499b-8acc-e23e3a289a69",
+    "commandName": "InsertDeleteRowColumn",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "rowOperationsRequested",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "insertRowSelected",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "insertRowNumber",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$nStep15LogicActivePlusOneRowNumber$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "F1"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.21.7/InsertDeleteRowColumn.20261105-154656-052.json"
+  },
+  "6.23.0": {
+   "atributos": {
+    "deleteColumnNumbers": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A"
+     ]
+    },
+    "deleteRowNumbers": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "insertColumnSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "insertRowNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "insertRowSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "rowOperationsRequested": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 31,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "6c42a8d0-2a75-4700-8986-5f7013521992",
+    "commandName": "InsertDeleteRowColumn",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "rowOperationsRequested",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "insertRowSelected",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "insertRowNumber",
+      "value": {
+       "type": "NUMBER",
+       "number": "7"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "S1"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.0/InsertDeleteRowColumn.20261105-155112-606.json"
+  },
+  "6.23.1": {
+   "atributos": {
+    "deleteColumnNumbers": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A"
+     ]
+    },
+    "deleteRowNumbers": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "insertColumnSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "insertRowSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "rowOperationsRequested": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 16,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "f04a2c06-8142-4f18-b0e2-8d42d46ab627",
+    "commandName": "InsertDeleteRowColumn",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "rowOperationsRequested",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "insertColumnSelected",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "deleteColumnNumbers",
+      "value": {
+       "type": "STRING",
+       "string": "A"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ExcelAdvancedSession$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.1/InsertDeleteRowColumn.20261105-155023-008.json"
+  },
+  "6.23.7": {
+   "atributos": {
+    "deleteRowNumbers": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "insertRowSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "rowOperationsRequested": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "38b22ebc-9f0c-4708-a429-a0d66870f034",
+    "commandName": "InsertDeleteRowColumn",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "rowOperationsRequested",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "insertRowSelected",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "deleteRowNumbers",
+      "value": {
+       "type": "STRING",
+       "string": "1"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "CSV"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.7/InsertDeleteRowColumn.20261105-154215-369.json"
+  },
+  "6.23.16": {
+   "atributos": {
+    "deleteRowNumbers": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "insertRowSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "rowOperationsRequested": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b2a0c1c8-7af4-471a-b47a-acd74bc02a91",
+    "commandName": "InsertDeleteRowColumn",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "rowOperationsRequested",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "insertRowSelected",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "deleteRowNumbers",
+      "value": {
+       "type": "STRING",
+       "expression": "$NextDescCellAddress$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.16/InsertDeleteRowColumn.20261105-154920-502.json"
+  },
+  "6.23.20": {
+   "atributos": {
+    "deleteColumnNumbers": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "insertColumnSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "rowOperationsRequested": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "dc929b3f-152a-43a9-a598-78265cd9710b",
+    "commandName": "InsertDeleteRowColumn",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "rowOperationsRequested",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "insertColumnSelected",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "deleteColumnNumbers",
+      "value": {
+       "type": "STRING",
+       "string": "J:EE"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.20/InsertDeleteRowColumn.20261105-155042-700.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "5.0.0-20200909-124042",
+   "para": "5.1.1-20201126-171913",
+   "atributosNovos": [
+    "deleteRowNumbers"
+   ],
+   "atributosAusentes": [
+    "insertRowNumber"
+   ],
+   "valoresNovos": [
+    "insertRowSelected +['false']"
+   ]
+  },
+  {
+   "de": "5.1.1-20201126-171913",
+   "para": "5.3.0-20201208-090251",
+   "atributosNovos": [
+    "insertRowNumber"
+   ],
+   "atributosAusentes": [
+    "deleteRowNumbers"
+   ],
+   "valoresNovos": [
+    "insertRowSelected +['true']"
+   ]
+  },
+  {
+   "de": "5.3.0-20201208-090251",
+   "para": "5.4.0-20210117-080101",
+   "atributosNovos": [
+    "deleteRowNumbers"
+   ],
+   "atributosAusentes": [
+    "insertRowNumber"
+   ],
+   "valoresNovos": [
+    "insertRowSelected +['false']"
+   ]
+  },
+  {
+   "de": "5.5.1-20210421-144038",
+   "para": "6.3.0-20211028-055115",
+   "atributosNovos": [
+    "insertRowNumber"
+   ],
+   "atributosAusentes": [
+    "deleteRowNumbers"
+   ],
+   "valoresNovos": [
+    "insertRowSelected +['true']"
+   ]
+  },
+  {
+   "de": "6.3.0-20211028-055115",
+   "para": "6.7.0-20220120-073818",
+   "atributosNovos": [
+    "deleteRowNumbers"
+   ],
+   "atributosAusentes": [
+    "insertRowNumber"
+   ],
+   "valoresNovos": [
+    "insertRowSelected +['false']"
+   ]
+  },
+  {
+   "de": "6.7.0-20220120-073818",
+   "para": "6.8.0-20220409-020138",
+   "atributosNovos": [
+    "insertRowNumber"
+   ],
+   "atributosAusentes": [
+    "deleteRowNumbers"
+   ],
+   "valoresNovos": [
+    "insertRowSelected +['true']"
+   ]
+  },
+  {
+   "de": "6.8.0-20220409-020138",
+   "para": "6.10.4-20220714-144826",
+   "atributosNovos": [
+    "deleteRowNumbers"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "insertRowSelected +['false']"
+   ]
+  },
+  {
+   "de": "6.10.4-20220714-144826",
+   "para": "6.11.0-20220919-135308",
+   "atributosNovos": [
+    "deleteColumnNumbers",
+    "insertColumnNumber",
+    "insertColumnSelected"
+   ],
+   "atributosAusentes": [
+    "insertRowNumber"
+   ],
+   "valoresNovos": [
+    "rowOperationsRequested +['false']"
+   ]
+  },
+  {
+   "de": "6.11.0-20220919-135308",
+   "para": "6.16.4",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "deleteColumnNumbers"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.16.4",
+   "para": "6.19.1",
+   "atributosNovos": [
+    "deleteColumnNumbers",
+    "insertRowNumber"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "insertColumnNumber +['B', 'D', 'E', 'F', 'H', 'J', 'N', 'O', 'P', 'Q', 'Y']",
+    "insertColumnSelected +['false']",
+    "insertRowSelected +['true']"
+   ]
+  },
+  {
+   "de": "6.19.1",
+   "para": "6.20.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "insertColumnNumber",
+    "insertRowNumber"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.20.0",
+   "para": "6.21.7",
+   "atributosNovos": [
+    "insertRowNumber"
+   ],
+   "atributosAusentes": [
+    "deleteColumnNumbers",
+    "insertColumnSelected"
+   ],
+   "valoresNovos": [
+    "insertRowSelected +['true']"
+   ]
+  },
+  {
+   "de": "6.21.7",
+   "para": "6.23.0",
+   "atributosNovos": [
+    "deleteColumnNumbers",
+    "insertColumnSelected"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "rowOperationsRequested +['false']"
+   ]
+  },
+  {
+   "de": "6.23.0",
+   "para": "6.23.1",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "insertRowNumber"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.23.1",
+   "para": "6.23.7",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "deleteColumnNumbers",
+    "insertColumnSelected"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.23.16",
+   "para": "6.23.20",
+   "atributosNovos": [
+    "deleteColumnNumbers",
+    "insertColumnSelected"
+   ],
+   "atributosAusentes": [
+    "deleteRowNumbers",
+    "insertRowSelected"
+   ],
+   "valoresNovos": [
+    "rowOperationsRequested +['false']"
+   ]
+  }
+ ]
+}

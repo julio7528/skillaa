@@ -1,0 +1,5068 @@
+{
+ "package": "Email",
+ "command": "emailConnect",
+ "versoes": [
+  "3.1.0-20201104-062204",
+  "3.2.0-20201120-062604",
+  "3.3.0-20210109-150633",
+  "3.4.0-20210316-122358",
+  "3.6.0-20210504-084515",
+  "3.7.1-20210831-091101",
+  "3.8.0-20211122-062547",
+  "3.10.1-20220206-024553",
+  "3.10.2-20220406-191511",
+  "3.13.1-20220713-173156",
+  "3.14.3-20220923-220748",
+  "3.15.2-20221006-075826",
+  "3.16.2-20230106-082520",
+  "3.17.6",
+  "3.18.2",
+  "3.19.2",
+  "3.21.1",
+  "3.22.1",
+  "3.23.2",
+  "3.24.2",
+  "3.27.2",
+  "3.28.0",
+  "3.29.0",
+  "3.31.0",
+  "3.31.1",
+  "3.33.5",
+  "3.33.8"
+ ],
+ "versaoMaisRecente": "3.33.8",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.1.0-20201104-062204": {
+   "atributos": {
+    "port": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "protocol": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "IMAP"
+     ]
+    },
+    "securedPassword": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "serverHost": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "outlook.office365.com"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMAIL_SERVER"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    },
+    "useSecure": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "username": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "3344cac4-a4ef-4238-9803-950b8eee66a1",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "EMAIL_SERVER"
+      }
+     },
+     {
+      "name": "serverHost",
+      "value": {
+       "type": "STRING",
+       "string": "outlook.office365.com"
+      }
+     },
+     {
+      "name": "port",
+      "value": {
+       "type": "NUMBER",
+       "number": "993"
+      }
+     },
+     {
+      "name": "username",
+      "value": {
+       "type": "STRING",
+       "string": "mandavolu@cbs.com"
+      }
+     },
+     {
+      "name": "securedPassword",
+      "value": {
+       "type": "STRING",
+       "string": "Monday12!"
+      }
+     },
+     {
+      "name": "useSecure",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "protocol",
+      "value": {
+       "type": "STRING",
+       "string": "IMAP"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.1.0-20201104-062204/emailConnect.json"
+  },
+  "3.2.0-20201120-062604": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "ewsSecuredPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "ewsUsername": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS",
+      "OUTLOOK"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession",
+      "ReadEmail"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "67035ec6-27f3-41b4-95a8-46689d7e4ffb",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "ReadEmail"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "EWS"
+      }
+     },
+     {
+      "name": "ewsUsername",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "MDG - Vendor Login",
+        "lockerName": "MDG - Vendor Locker",
+        "attributeName": "UserName"
+       }
+      }
+     },
+     {
+      "name": "ewsSecuredPassword",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "MDG - Vendor Login",
+        "lockerName": "MDG - Vendor Locker",
+        "attributeName": "Password"
+       }
+      }
+     },
+     {
+      "name": "domain",
+      "value": {
+       "type": "STRING",
+       "expression": "$vDomainName$"
+      }
+     },
+     {
+      "name": "exchangeService",
+      "value": {
+       "type": "STRING",
+       "string": "Exchange2010"
+      }
+     },
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "Basic"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.2.0-20201120-062604/emailConnect.20261105-155359-721.json"
+  },
+  "3.3.0-20210109-150633": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "ewsSecuredPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "ewsUsername": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010"
+     ]
+    },
+    "port": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "protocol": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "IMAP"
+     ]
+    },
+    "securedPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "serverHost": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMAIL_SERVER",
+      "EWS",
+      "OUTLOOK"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession",
+      "EmailSession-1",
+      "EmailSession-2",
+      "EmailSession-Address",
+      "EmailSession-Block",
+      "EmailSession-Count",
+      "EmailSession-Extension",
+      "EmailSession-Method",
+      "EmailSession-Terms",
+      "ReadEmail"
+     ]
+    },
+    "useSecure": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "username": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 11,
+   "ocorrencias": 20,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "89729e39-22f6-47fb-98b1-75e06d43038a",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession-Terms"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "EWS"
+      }
+     },
+     {
+      "name": "ewsUsername",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Okta Login Primary",
+        "lockerName": "OktaLogin",
+        "attributeName": "Email Address"
+       }
+      }
+     },
+     {
+      "name": "ewsSecuredPassword",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Okta Login Primary",
+        "lockerName": "OktaLogin",
+        "attributeName": "Password"
+       }
+      }
+     },
+     {
+      "name": "domain",
+      "value": {
+       "type": "STRING",
+       "expression": "$vMailDomain$"
+      }
+     },
+     {
+      "name": "exchangeService",
+      "value": {
+       "type": "STRING",
+       "string": "Exchange2010"
+      }
+     },
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "Basic"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.3.0-20210109-150633/emailConnect.20261105-154148-453.json"
+  },
+  "3.4.0-20210316-122358": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "outlook.office365.com"
+     ]
+    },
+    "ewsSecuredPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "ewsUsername": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS",
+      "OUTLOOK"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "35561b13-3f23-49d3-98a7-2cd6f1c89ac1",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "OUTLOOK"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.4.0-20210316-122358/emailConnect.2.json"
+  },
+  "3.6.0-20210504-084515": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "ewsSecuredPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "ewsUsername": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010"
+     ]
+    },
+    "port": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "protocol": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "POP3"
+     ]
+    },
+    "securedPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "serverHost": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "outlook.office365.com"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMAIL_SERVER",
+      "EWS",
+      "OUTLOOK"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession",
+      "EmailSession-AribaReport",
+      "EmailSession-IT2",
+      "ReadEmail",
+      "S2"
+     ]
+    },
+    "useSecure": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "username": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 9,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "9bc2407d-f966-4f61-bedd-62adfd284fe6",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "EMAIL_SERVER"
+      }
+     },
+     {
+      "name": "serverHost",
+      "value": {
+       "type": "STRING",
+       "string": "outlook.office365.com"
+      }
+     },
+     {
+      "name": "port",
+      "value": {
+       "type": "NUMBER",
+       "number": "995"
+      }
+     },
+     {
+      "name": "username",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Okta Login Primary",
+        "lockerName": "OktaLogin",
+        "attributeName": "Username"
+       }
+      }
+     },
+     {
+      "name": "securedPassword",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Okta Login Primary",
+        "lockerName": "OktaLogin",
+        "attributeName": "Password"
+       }
+      }
+     },
+     {
+      "name": "useSecure",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "protocol",
+      "value": {
+       "type": "STRING",
+       "string": "POP3"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.6.0-20210504-084515/emailConnect.json"
+  },
+  "3.7.1-20210831-091101": {
+   "atributos": {
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "OUTLOOK"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "1d0b9cfc-b9dc-4415-9a4e-bdb4acc8f7c9",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "OUTLOOK"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.7.1-20210831-091101/emailConnect.20261105-154116-458.json"
+  },
+  "3.8.0-20211122-062547": {
+   "atributos": {
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "OUTLOOK"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "ReadEmail",
+      "ReadEmail-1",
+      "ReadEmail-2",
+      "ReadEmail-3",
+      "ReadEmail-4"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 8,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "ea79a9ae-4d4d-49b5-9673-c8d0a1c0dc42",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "ReadEmail-1"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "OUTLOOK"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.8.0-20211122-062547/emailConnect.20261105-155130-872.json"
+  },
+  "3.10.1-20220206-024553": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "ewsSecuredPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "ewsUsername": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MoveProcessFolder",
+      "ProgressFolder",
+      "ReadEmail",
+      "UnReadEmail"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "32c2c269-74c2-4f2e-b773-fad1d87de3f3",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "UnReadEmail"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "EWS"
+      }
+     },
+     {
+      "name": "exchangeService",
+      "value": {
+       "type": "STRING",
+       "string": "Exchange2010"
+      }
+     },
+     {
+      "name": "ewsCloud",
+      "value": {
+       "type": "STRING",
+       "string": "com"
+      }
+     },
+     {
+      "name": "domain",
+      "value": {
+       "type": "STRING",
+       "expression": "$vDomainName$"
+      }
+     },
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "Basic"
+      }
+     },
+     {
+      "name": "ewsUsername",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Okta Login Primary",
+        "lockerName": "OktaLogin",
+        "attributeName": "Email Address"
+       }
+      }
+     },
+     {
+      "name": "ewsSecuredPassword",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Okta Login Primary",
+        "lockerName": "OktaLogin",
+        "attributeName": "Password"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.10.1-20220206-024553/emailConnect.20261105-155201-646-1.json"
+  },
+  "3.10.2-20220406-191511": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "ewsSecuredPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "ewsUsername": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ReadEmail",
+      "ReadEmail1",
+      "ReadEmail2"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 5,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "176c3ce9-167b-476a-9bfa-d7f9ef56df16",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "ReadEmail"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "EWS"
+      }
+     },
+     {
+      "name": "exchangeService",
+      "value": {
+       "type": "STRING",
+       "string": "Exchange2010"
+      }
+     },
+     {
+      "name": "ewsCloud",
+      "value": {
+       "type": "STRING",
+       "string": "com"
+      }
+     },
+     {
+      "name": "domain",
+      "value": {
+       "type": "STRING",
+       "expression": "$vDomainName$"
+      }
+     },
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "Basic"
+      }
+     },
+     {
+      "name": "ewsUsername",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "MDG - Vendor Login",
+        "lockerName": "MDG - Vendor Locker",
+        "attributeName": "UserName"
+       }
+      }
+     },
+     {
+      "name": "ewsSecuredPassword",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "MDG - Vendor Login",
+        "lockerName": "MDG - Vendor Locker",
+        "attributeName": "Password"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.10.2-20220406-191511/emailConnect.20261105-155155-723.json"
+  },
+  "3.13.1-20220713-173156": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "ewsSecuredPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "ewsUsername": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2013"
+     ]
+    },
+    "mailbox": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "label",
+      "string"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS",
+      "OUTLOOK"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession",
+      "EmailSession-Folder"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 13,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "b22cd82a-0c8e-4eac-acf6-1cd9fad52601",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "OUTLOOK"
+      }
+     },
+     {
+      "name": "mailbox",
+      "value": {
+       "type": "STRING",
+       "string": "Default Mailbox",
+       "label": "Default Mailbox"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.13.1-20220713-173156/emailConnect.json"
+  },
+  "3.14.3-20220923-220748": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "clientCredentials"
+     ]
+    },
+    "clientCredClientId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredDesktopOperationButton": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "clientCredSecretEWS": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredTenantId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredUsername": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "outlook.office365.com"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2013"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "a174fa33-835a-454a-8fa4-c189b624b082",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "EWS"
+      }
+     },
+     {
+      "name": "exchangeService",
+      "value": {
+       "type": "STRING",
+       "string": "Exchange2013"
+      }
+     },
+     {
+      "name": "ewsCloud",
+      "value": {
+       "type": "STRING",
+       "string": "com"
+      }
+     },
+     {
+      "name": "domain",
+      "value": {
+       "type": "STRING",
+       "string": "outlook.office365.com"
+      }
+     },
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "clientCredentials"
+      }
+     },
+     {
+      "name": "clientCredClientId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Client ID"
+       }
+      }
+     },
+     {
+      "name": "clientCredTenantId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Tenant ID"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.14.3-20220923-220748/emailConnect.20261105-154550-910.json"
+  },
+  "3.15.2-20221006-075826": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic",
+      "clientCredentials"
+     ]
+    },
+    "clientCredClientId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredDesktopOperationButton": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "clientCredSecretEWS": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredTenantId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredUsername": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "expression"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "outlook.office365.com"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "ewsSecuredPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "ewsUsername": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010",
+      "Exchange2013"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS",
+      "OUTLOOK"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession",
+      "EmailSessionDeferred"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 11,
+   "ocorrencias": 35,
+   "botsDistintos": 24,
+   "exemplo": {
+    "uid": "0ddd2526-5627-458a-9d84-541fb9b2cf82",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "EWS"
+      }
+     },
+     {
+      "name": "exchangeService",
+      "value": {
+       "type": "STRING",
+       "string": "Exchange2013"
+      }
+     },
+     {
+      "name": "ewsCloud",
+      "value": {
+       "type": "STRING",
+       "string": "com"
+      }
+     },
+     {
+      "name": "domain",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "clientCredentials"
+      }
+     },
+     {
+      "name": "clientCredClientId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Client ID"
+       }
+      }
+     },
+     {
+      "name": "clientCredTenantId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Tenant ID"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.15.2-20221006-075826/emailConnect.json"
+  },
+  "3.16.2-20230106-082520": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "clientCredentials"
+     ]
+    },
+    "clientCredClientId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredDesktopOperationButton": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "clientCredSecretEWS": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredTenantId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredUsername": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010",
+      "Exchange2013"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "eaea2cdb-8afd-49f9-9e40-189c2a7eefe4",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "EWS"
+      }
+     },
+     {
+      "name": "exchangeService",
+      "value": {
+       "type": "STRING",
+       "string": "Exchange2010"
+      }
+     },
+     {
+      "name": "ewsCloud",
+      "value": {
+       "type": "STRING",
+       "string": "com"
+      }
+     },
+     {
+      "name": "domain",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "clientCredentials"
+      }
+     },
+     {
+      "name": "clientCredClientId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Client ID"
+       }
+      }
+     },
+     {
+      "name": "clientCredTenantId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Tenant ID"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.16.2-20230106-082520/emailConnect.20261105-150010-015.json"
+  },
+  "3.17.6": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "clientCredentials"
+     ]
+    },
+    "clientCredClientId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredSecretEWS": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredTenantId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredUsername": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2013"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS",
+      "OUTLOOK"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 9,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "edda93dd-2efd-4297-99bf-49ff878d5519",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "EWS"
+      }
+     },
+     {
+      "name": "exchangeService",
+      "value": {
+       "type": "STRING",
+       "string": "Exchange2013"
+      }
+     },
+     {
+      "name": "ewsCloud",
+      "value": {
+       "type": "STRING",
+       "string": "com"
+      }
+     },
+     {
+      "name": "domain",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "clientCredentials"
+      }
+     },
+     {
+      "name": "clientCredClientId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Client ID"
+       }
+      }
+     },
+     {
+      "name": "clientCredTenantId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Tenant ID"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.17.6/emailConnect.json"
+  },
+  "3.18.2": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic",
+      "clientCredentials"
+     ]
+    },
+    "clientCredClientId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredDesktopOperationButton": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "clientCredSecretEWS": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredTenantId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredUsername": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "expression",
+      "string"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "outlook.office365.com"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "ewsSecuredPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "ewsUsername": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010",
+      "Exchange2013"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 7,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "1c2e2dc6-01e9-4d86-a4e6-f0f8d78697bc",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "EWS"
+      }
+     },
+     {
+      "name": "exchangeService",
+      "value": {
+       "type": "STRING",
+       "string": "Exchange2013"
+      }
+     },
+     {
+      "name": "ewsCloud",
+      "value": {
+       "type": "STRING",
+       "string": "com"
+      }
+     },
+     {
+      "name": "domain",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "clientCredentials"
+      }
+     },
+     {
+      "name": "clientCredClientId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Client ID"
+       }
+      }
+     },
+     {
+      "name": "clientCredTenantId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Tenant ID"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.18.2/emailConnect.20261105-154600-246.json"
+  },
+  "3.19.2": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "clientCredentials"
+     ]
+    },
+    "clientCredClientId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredDesktopOperationButton": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "clientCredSecretEWS": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredTenantId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredUsername": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2013"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "e8fe265b-1224-47f6-856f-2026489acbe2",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "EWS"
+      }
+     },
+     {
+      "name": "exchangeService",
+      "value": {
+       "type": "STRING",
+       "string": "Exchange2013"
+      }
+     },
+     {
+      "name": "ewsCloud",
+      "value": {
+       "type": "STRING",
+       "string": "com"
+      }
+     },
+     {
+      "name": "domain",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "clientCredentials"
+      }
+     },
+     {
+      "name": "clientCredClientId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Client ID"
+       }
+      }
+     },
+     {
+      "name": "clientCredTenantId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Tenant ID"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.19.2/emailConnect.20261105-145932-071.json"
+  },
+  "3.21.1": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "clientCredentials"
+     ]
+    },
+    "clientCredClientId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredDesktopOperationButton": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "clientCredSecretEWS": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredTenantId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredUsername": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "expression",
+      "string"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010",
+      "Exchange2013"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 21,
+   "botsDistintos": 15,
+   "exemplo": {
+    "uid": "4a7f0c37-a16c-4db7-8ce1-586761d21045",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "EWS"
+      }
+     },
+     {
+      "name": "exchangeService",
+      "value": {
+       "type": "STRING",
+       "string": "Exchange2013"
+      }
+     },
+     {
+      "name": "ewsCloud",
+      "value": {
+       "type": "STRING",
+       "string": "com"
+      }
+     },
+     {
+      "name": "domain",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "clientCredentials"
+      }
+     },
+     {
+      "name": "clientCredClientId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Client ID"
+       }
+      }
+     },
+     {
+      "name": "clientCredTenantId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Tenant ID"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.21.1/emailConnect.json"
+  },
+  "3.22.1": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "clientCredentials"
+     ]
+    },
+    "clientCredClientId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredSecretEWS": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredTenantId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredUsername": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010",
+      "Exchange2013"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 7,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "b61542e7-8f59-42b1-a475-a6e43f6f1ee5",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "EWS"
+      }
+     },
+     {
+      "name": "exchangeService",
+      "value": {
+       "type": "STRING",
+       "string": "Exchange2013"
+      }
+     },
+     {
+      "name": "ewsCloud",
+      "value": {
+       "type": "STRING",
+       "string": "com"
+      }
+     },
+     {
+      "name": "domain",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "clientCredentials"
+      }
+     },
+     {
+      "name": "clientCredClientId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Client ID"
+       }
+      }
+     },
+     {
+      "name": "clientCredTenantId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Tenant ID"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.22.1/emailConnect.json"
+  },
+  "3.23.2": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "clientCredentials"
+     ]
+    },
+    "clientCredClientId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredSecretEWS": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredTenantId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredUsername": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2013"
+     ]
+    },
+    "select": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "LIST"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS",
+      "OUTLOOK"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 6,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "2e4b5b76-5646-4ca0-9eac-f4a663e7fe6e",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "OUTLOOK"
+      }
+     },
+     {
+      "name": "select",
+      "value": {
+       "string": "LIST",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.23.2/emailConnect.20261105-155212-156.json"
+  },
+  "3.24.2": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "clientCredentials"
+     ]
+    },
+    "clientCredClientId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredSecretEWS": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredTenantId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredUsername": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "connectionTimeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010",
+      "Exchange2013"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 7,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "4e1b4294-ef93-497d-ba8d-a456f45d626d",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "EWS"
+      }
+     },
+     {
+      "name": "exchangeService",
+      "value": {
+       "type": "STRING",
+       "string": "Exchange2013"
+      }
+     },
+     {
+      "name": "ewsCloud",
+      "value": {
+       "type": "STRING",
+       "string": "com"
+      }
+     },
+     {
+      "name": "domain",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "clientCredentials"
+      }
+     },
+     {
+      "name": "clientCredClientId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Client ID"
+       }
+      }
+     },
+     {
+      "name": "clientCredTenantId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Tenant ID"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.24.2/emailConnect.20261105-145747-739.json"
+  },
+  "3.27.2": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "clientCredentials"
+     ]
+    },
+    "clientCredClientId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredSecretEWS": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredTenantId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredUsername": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "connectionTimeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "50842e9e-c5cf-4edb-a595-2c77506eedb5",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "EWS"
+      }
+     },
+     {
+      "name": "exchangeService",
+      "value": {
+       "type": "STRING",
+       "string": "Exchange2010"
+      }
+     },
+     {
+      "name": "ewsCloud",
+      "value": {
+       "type": "STRING",
+       "string": "com"
+      }
+     },
+     {
+      "name": "domain",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "clientCredentials"
+      }
+     },
+     {
+      "name": "clientCredClientId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Client ID"
+       }
+      }
+     },
+     {
+      "name": "clientCredTenantId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Tenant ID"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.27.2/emailConnect.20261105-154441-685.json"
+  },
+  "3.28.0": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "clientCredentials"
+     ]
+    },
+    "clientCredClientId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredDesktopOperationButton": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "clientCredSecretEWS": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredTenantId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredUsername": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "connectionTimeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010",
+      "Exchange2013"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 12,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "f5e8f2dc-b417-457c-9707-8e4b6f4df73b",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "EWS"
+      }
+     },
+     {
+      "name": "exchangeService",
+      "value": {
+       "type": "STRING",
+       "string": "Exchange2013"
+      }
+     },
+     {
+      "name": "ewsCloud",
+      "value": {
+       "type": "STRING",
+       "string": "com"
+      }
+     },
+     {
+      "name": "domain",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "clientCredentials"
+      }
+     },
+     {
+      "name": "clientCredClientId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Client ID"
+       }
+      }
+     },
+     {
+      "name": "clientCredTenantId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Tenant ID"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.28.0/emailConnect.json"
+  },
+  "3.29.0": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "clientCredentials"
+     ]
+    },
+    "clientCredClientId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredSecretEWS": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredTenantId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredUsername": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "connectionTimeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "c3952591-3688-442c-8978-56e8c91ae054",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "EWS"
+      }
+     },
+     {
+      "name": "exchangeService",
+      "value": {
+       "type": "STRING",
+       "string": "Exchange2010"
+      }
+     },
+     {
+      "name": "ewsCloud",
+      "value": {
+       "type": "STRING",
+       "string": "com"
+      }
+     },
+     {
+      "name": "domain",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "clientCredentials"
+      }
+     },
+     {
+      "name": "clientCredClientId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Client ID"
+       }
+      }
+     },
+     {
+      "name": "clientCredTenantId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Tenant ID"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.29.0/emailConnect.20261105-155039-502.json"
+  },
+  "3.31.0": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "clientCredentials"
+     ]
+    },
+    "clientCredClientId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredSecretEWS": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredTenantId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredUsername": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "connectionTimeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010",
+      "Exchange2013"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 8,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "01d18acc-3ed4-4ca6-b3a4-7af365e69a5d",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "EWS"
+      }
+     },
+     {
+      "name": "exchangeService",
+      "value": {
+       "type": "STRING",
+       "string": "Exchange2010"
+      }
+     },
+     {
+      "name": "ewsCloud",
+      "value": {
+       "type": "STRING",
+       "string": "com"
+      }
+     },
+     {
+      "name": "domain",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "clientCredentials"
+      }
+     },
+     {
+      "name": "clientCredClientId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Client ID"
+       }
+      }
+     },
+     {
+      "name": "clientCredTenantId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Tenant ID"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.31.0/emailConnect.json"
+  },
+  "3.31.1": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "clientCredentials"
+     ]
+    },
+    "clientCredClientId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredSecretEWS": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredTenantId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredUsername": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "connectionTimeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010",
+      "Exchange2013"
+     ]
+    },
+    "mailbox": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "label",
+      "string"
+     ]
+    },
+    "select": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "LIST"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS",
+      "OUTLOOK"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 5,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "1ebb2ba6-1555-437b-b371-3c4432cbfd15",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "EWS"
+      }
+     },
+     {
+      "name": "exchangeService",
+      "value": {
+       "type": "STRING",
+       "string": "Exchange2013"
+      }
+     },
+     {
+      "name": "ewsCloud",
+      "value": {
+       "type": "STRING",
+       "string": "com"
+      }
+     },
+     {
+      "name": "domain",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "clientCredentials"
+      }
+     },
+     {
+      "name": "clientCredClientId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Client ID"
+       }
+      }
+     },
+     {
+      "name": "clientCredTenantId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Tenant ID"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.31.1/emailConnect.20261105-154925-050.json"
+  },
+  "3.33.5": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "clientCredentials"
+     ]
+    },
+    "clientCredClientId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredSecretEWS": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredTenantId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredUsername": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "connectionTimeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2013"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "e43fa9e2-bb37-42e1-a9d7-6e99863cbbbe",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "EWS"
+      }
+     },
+     {
+      "name": "exchangeService",
+      "value": {
+       "type": "STRING",
+       "string": "Exchange2013"
+      }
+     },
+     {
+      "name": "ewsCloud",
+      "value": {
+       "type": "STRING",
+       "string": "com"
+      }
+     },
+     {
+      "name": "domain",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "clientCredentials"
+      }
+     },
+     {
+      "name": "clientCredClientId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Client ID"
+       }
+      }
+     },
+     {
+      "name": "clientCredTenantId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Tenant ID"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.33.5/emailConnect.20261105-154617-693.json"
+  },
+  "3.33.8": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "clientCredentials"
+     ]
+    },
+    "clientCredClientId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredSecretEWS": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredTenantId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientCredUsername": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "connectionTimeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "emailProviderGrantFlow": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "microsoft"
+     ]
+    },
+    "emailServerAuthType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "authCodeGrant"
+     ]
+    },
+    "emailServerConnectionTimeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2013"
+     ]
+    },
+    "protocol": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "IMAP"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMAIL_SERVER",
+      "EWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession",
+      "EmailSession_Exception"
+     ]
+    },
+    "useSecure": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 9,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "4a777481-cb49-4b29-97ff-fcad6be23da7",
+    "commandName": "emailConnect",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession_Exception"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "EWS"
+      }
+     },
+     {
+      "name": "exchangeService",
+      "value": {
+       "type": "STRING",
+       "string": "Exchange2013"
+      }
+     },
+     {
+      "name": "ewsCloud",
+      "value": {
+       "type": "STRING",
+       "string": "com"
+      }
+     },
+     {
+      "name": "domain",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "clientCredentials"
+      }
+     },
+     {
+      "name": "clientCredClientId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Client ID"
+       }
+      }
+     },
+     {
+      "name": "clientCredTenantId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "Microsoft OAuth EWS",
+        "lockerName": "MicrosoftOAuth",
+        "attributeName": "Tenant ID"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.33.8/emailConnect.20261105-154905-065.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.1.0-20201104-062204",
+   "para": "3.2.0-20201120-062604",
+   "atributosNovos": [
+    "authType",
+    "domain",
+    "ewsSecuredPassword",
+    "ewsUsername",
+    "exchangeService"
+   ],
+   "atributosAusentes": [
+    "port",
+    "protocol",
+    "securedPassword",
+    "serverHost",
+    "useSecure",
+    "username"
+   ],
+   "valoresNovos": [
+    "serverType +['EWS', 'OUTLOOK']",
+    "session +['ReadEmail']"
+   ]
+  },
+  {
+   "de": "3.2.0-20201120-062604",
+   "para": "3.3.0-20210109-150633",
+   "atributosNovos": [
+    "port",
+    "protocol",
+    "securedPassword",
+    "serverHost",
+    "useSecure",
+    "username"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "serverType +['EMAIL_SERVER']",
+    "session +['EmailSession-1', 'EmailSession-2', 'EmailSession-Address', 'EmailSession-Block', 'EmailSession-Count', 'EmailSession-Extension', 'EmailSession-Method', 'EmailSession-Terms']"
+   ]
+  },
+  {
+   "de": "3.3.0-20210109-150633",
+   "para": "3.4.0-20210316-122358",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "port",
+    "protocol",
+    "securedPassword",
+    "serverHost",
+    "useSecure",
+    "username"
+   ],
+   "valoresNovos": [
+    "domain +['outlook.office365.com']"
+   ]
+  },
+  {
+   "de": "3.4.0-20210316-122358",
+   "para": "3.6.0-20210504-084515",
+   "atributosNovos": [
+    "port",
+    "protocol",
+    "securedPassword",
+    "serverHost",
+    "useSecure",
+    "username"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "serverType +['EMAIL_SERVER']",
+    "session +['EmailSession-AribaReport', 'EmailSession-IT2', 'ReadEmail', 'S2']"
+   ]
+  },
+  {
+   "de": "3.6.0-20210504-084515",
+   "para": "3.7.1-20210831-091101",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "authType",
+    "domain",
+    "ewsSecuredPassword",
+    "ewsUsername",
+    "exchangeService",
+    "port",
+    "protocol",
+    "securedPassword",
+    "serverHost",
+    "useSecure",
+    "username"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.7.1-20210831-091101",
+   "para": "3.8.0-20211122-062547",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['ReadEmail', 'ReadEmail-1', 'ReadEmail-2', 'ReadEmail-3', 'ReadEmail-4']"
+   ]
+  },
+  {
+   "de": "3.8.0-20211122-062547",
+   "para": "3.10.1-20220206-024553",
+   "atributosNovos": [
+    "authType",
+    "domain",
+    "ewsCloud",
+    "ewsSecuredPassword",
+    "ewsUsername",
+    "exchangeService"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "serverType +['EWS']",
+    "session +['MoveProcessFolder', 'ProgressFolder', 'UnReadEmail']"
+   ]
+  },
+  {
+   "de": "3.10.1-20220206-024553",
+   "para": "3.10.2-20220406-191511",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['ReadEmail1', 'ReadEmail2']"
+   ]
+  },
+  {
+   "de": "3.10.2-20220406-191511",
+   "para": "3.13.1-20220713-173156",
+   "atributosNovos": [
+    "mailbox"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "exchangeService +['Exchange2013']",
+    "serverType +['OUTLOOK']",
+    "session +['EmailSession', 'EmailSession-Folder']"
+   ]
+  },
+  {
+   "de": "3.13.1-20220713-173156",
+   "para": "3.14.3-20220923-220748",
+   "atributosNovos": [
+    "clientCredClientId",
+    "clientCredDesktopOperationButton",
+    "clientCredSecretEWS",
+    "clientCredTenantId",
+    "clientCredUsername"
+   ],
+   "atributosAusentes": [
+    "ewsSecuredPassword",
+    "ewsUsername",
+    "mailbox"
+   ],
+   "valoresNovos": [
+    "authType +['clientCredentials']",
+    "domain +['outlook.office365.com']"
+   ]
+  },
+  {
+   "de": "3.14.3-20220923-220748",
+   "para": "3.15.2-20221006-075826",
+   "atributosNovos": [
+    "ewsSecuredPassword",
+    "ewsUsername"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "authType +['Basic']",
+    "exchangeService +['Exchange2010']",
+    "serverType +['OUTLOOK']",
+    "session +['EmailSessionDeferred']"
+   ]
+  },
+  {
+   "de": "3.15.2-20221006-075826",
+   "para": "3.16.2-20230106-082520",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "ewsSecuredPassword",
+    "ewsUsername"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.16.2-20230106-082520",
+   "para": "3.17.6",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "clientCredDesktopOperationButton"
+   ],
+   "valoresNovos": [
+    "serverType +['OUTLOOK']"
+   ]
+  },
+  {
+   "de": "3.17.6",
+   "para": "3.18.2",
+   "atributosNovos": [
+    "clientCredDesktopOperationButton",
+    "ewsSecuredPassword",
+    "ewsUsername"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "authType +['Basic']",
+    "domain +['outlook.office365.com']",
+    "exchangeService +['Exchange2010']"
+   ]
+  },
+  {
+   "de": "3.18.2",
+   "para": "3.19.2",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "ewsSecuredPassword",
+    "ewsUsername"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.19.2",
+   "para": "3.21.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "exchangeService +['Exchange2010']"
+   ]
+  },
+  {
+   "de": "3.21.1",
+   "para": "3.22.1",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "clientCredDesktopOperationButton"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.22.1",
+   "para": "3.23.2",
+   "atributosNovos": [
+    "select"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "serverType +['OUTLOOK']"
+   ]
+  },
+  {
+   "de": "3.23.2",
+   "para": "3.24.2",
+   "atributosNovos": [
+    "connectionTimeOut"
+   ],
+   "atributosAusentes": [
+    "select"
+   ],
+   "valoresNovos": [
+    "exchangeService +['Exchange2010']"
+   ]
+  },
+  {
+   "de": "3.27.2",
+   "para": "3.28.0",
+   "atributosNovos": [
+    "clientCredDesktopOperationButton"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "exchangeService +['Exchange2013']"
+   ]
+  },
+  {
+   "de": "3.28.0",
+   "para": "3.29.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "clientCredDesktopOperationButton"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.29.0",
+   "para": "3.31.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "exchangeService +['Exchange2013']"
+   ]
+  },
+  {
+   "de": "3.31.0",
+   "para": "3.31.1",
+   "atributosNovos": [
+    "mailbox",
+    "select"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "serverType +['OUTLOOK']"
+   ]
+  },
+  {
+   "de": "3.31.1",
+   "para": "3.33.5",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "mailbox",
+    "select"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.33.5",
+   "para": "3.33.8",
+   "atributosNovos": [
+    "emailProviderGrantFlow",
+    "emailServerAuthType",
+    "emailServerConnectionTimeOut",
+    "protocol",
+    "useSecure"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "serverType +['EMAIL_SERVER']",
+    "session +['EmailSession_Exception']"
+   ]
+  }
+ ]
+}

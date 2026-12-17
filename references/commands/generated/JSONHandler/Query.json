@@ -1,0 +1,72 @@
+{
+ "package": "JSONHandler",
+ "command": "Query",
+ "versoes": [
+  "1.2-20200521-104916"
+ ],
+ "versaoMaisRecente": "1.2-20200521-104916",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.2-20200521-104916": {
+   "atributos": {
+    "jsonQuery": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "d515dc97-5763-4e7c-b6a3-902d99470a6a",
+    "commandName": "Query",
+    "packageName": "JSONHandler",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "jsonQuery",
+      "value": {
+       "type": "STRING",
+       "string": "[0]"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "message"
+    }
+   },
+   "exemploArquivo": "JSONHandler/1.2-20200521-104916/Query.20261105-155139-097.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

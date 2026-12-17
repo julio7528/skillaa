@@ -1,0 +1,569 @@
+{
+ "package": "Window",
+ "command": "maximizeWindow",
+ "versoes": [
+  "2.2.0-20201022-121649",
+  "2.3.0-20201123-093430",
+  "2.4.0-20210118-123115",
+  "2.5.1-20210331-185817",
+  "3.0.0-20210504-085135",
+  "5.0.0-20210727-182016",
+  "5.1.0-20211011-143053",
+  "5.4.0-20220118-134952",
+  "5.5.0-20220416-235042",
+  "5.7.1-20220804-040754",
+  "5.8.0-20220923-081314",
+  "5.9.0-20221221-162100",
+  "5.10.0",
+  "5.11.0",
+  "5.14.1"
+ ],
+ "versaoMaisRecente": "5.14.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20201022-121649": {
+   "atributos": {
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 23,
+   "botsDistintos": 19,
+   "exemplo": {
+    "uid": "1627ed5e-df90-41de-bbc9-3e10baf95cdd",
+    "commandName": "maximizeWindow",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-3$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/2.2.0-20201022-121649/maximizeWindow.json"
+  },
+  "2.3.0-20201123-093430": {
+   "atributos": {
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 40,
+   "botsDistintos": 37,
+   "exemplo": {
+    "uid": "c3b9405e-ad74-4223-89f6-a5559a6dc9e7",
+    "commandName": "maximizeWindow",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-5$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/2.3.0-20201123-093430/maximizeWindow.json"
+  },
+  "2.4.0-20210118-123115": {
+   "atributos": {
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 30,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "442949a0-82cd-4c6b-a897-3e297602b0a8",
+    "commandName": "maximizeWindow",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-14$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/2.4.0-20210118-123115/maximizeWindow.json"
+  },
+  "2.5.1-20210331-185817": {
+   "atributos": {
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 7,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "45e21fd3-860e-4672-9dea-1227d4732195",
+    "commandName": "maximizeWindow",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-2$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/2.5.1-20210331-185817/maximizeWindow.json"
+  },
+  "3.0.0-20210504-085135": {
+   "atributos": {
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 5,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "4859c0e6-7d71-4fc4-b856-0db4dc263802",
+    "commandName": "maximizeWindow",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-3$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/3.0.0-20210504-085135/maximizeWindow.json"
+  },
+  "5.0.0-20210727-182016": {
+   "atributos": {
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 15,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "661753b6-1ade-4f22-9b33-c8c7f7510ebb",
+    "commandName": "maximizeWindow",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-1$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/5.0.0-20210727-182016/maximizeWindow.20261105-155124-578.json"
+  },
+  "5.1.0-20211011-143053": {
+   "atributos": {
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "6277cdff-2b40-4820-9cac-9c5678c93703",
+    "commandName": "maximizeWindow",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-1$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/5.1.0-20211011-143053/maximizeWindow.20261105-155100-478.json"
+  },
+  "5.4.0-20220118-134952": {
+   "atributos": {
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "04539449-5618-4184-b2c7-3fa32dfec5bb",
+    "commandName": "maximizeWindow",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-2$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/5.4.0-20220118-134952/maximizeWindow.20261105-153927-029.json"
+  },
+  "5.5.0-20220416-235042": {
+   "atributos": {
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 15,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "f80c207d-a868-4132-ad72-a4a526d1a6f0",
+    "commandName": "maximizeWindow",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$ParamountSignIn$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/5.5.0-20220416-235042/maximizeWindow.json"
+  },
+  "5.7.1-20220804-040754": {
+   "atributos": {
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "window"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "c1884e95-55c7-4501-8774-55dcdf0b5069",
+    "commandName": "maximizeWindow",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "window": {
+        "type": "WINDOW",
+        "presetType": "CURRENTLY_ACTIVE"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/5.7.1-20220804-040754/maximizeWindow.20261105-154225-835.json"
+  },
+  "5.8.0-20220923-081314": {
+   "atributos": {
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "cf9fd423-f304-4208-a50e-ed9b514ac02c",
+    "commandName": "maximizeWindow",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$AribaSpendManagement$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/5.8.0-20220923-081314/maximizeWindow.20261105-153928-168.json"
+  },
+  "5.9.0-20221221-162100": {
+   "atributos": {
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "a8ed9314-5501-43ef-8eb2-50e7700c6d51",
+    "commandName": "maximizeWindow",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window1$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/5.9.0-20221221-162100/maximizeWindow.json"
+  },
+  "5.10.0": {
+   "atributos": {
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 25,
+   "botsDistintos": 24,
+   "exemplo": {
+    "uid": "8b34a5db-cfaa-46f5-806c-b99dc319e95f",
+    "commandName": "maximizeWindow",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window1$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/5.10.0/maximizeWindow.json"
+  },
+  "5.11.0": {
+   "atributos": {
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 247,
+   "botsDistintos": 128,
+   "exemplo": {
+    "uid": "a835316d-a68c-444f-bd25-eb5d6f43197d",
+    "commandName": "maximizeWindow",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$WOAdvertisersMainScreen$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/5.11.0/maximizeWindow.json"
+  },
+  "5.14.1": {
+   "atributos": {
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 59,
+   "botsDistintos": 39,
+   "exemplo": {
+    "uid": "64d0cbf5-decf-4e8f-9510-d36478890246",
+    "commandName": "maximizeWindow",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$WOMaterialsMainScreen$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/5.14.1/maximizeWindow.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,268 @@
+{
+ "package": "Record",
+ "command": "updateColumn",
+ "versoes": [
+  "1.10.0",
+  "1.11.0"
+ ],
+ "versaoMaisRecente": "1.11.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.10.0": {
+   "atributos": {
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "inFileDateTime",
+      "inFileExtension",
+      "inFileRootName"
+     ]
+    },
+    "columnType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "String"
+     ]
+    },
+    "sourceRecord": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "typeStringVal": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "updateColumnBy": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Name"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "71e27206-3977-4dbf-87c8-07c1c40ad1ee",
+    "commandName": "updateColumn",
+    "packageName": "Record",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceRecord",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "recInputFiles"
+      }
+     },
+     {
+      "name": "updateColumnBy",
+      "value": {
+       "type": "STRING",
+       "string": "Name"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "string": "inFileRootName"
+      }
+     },
+     {
+      "name": "columnType",
+      "value": {
+       "type": "STRING",
+       "string": "String"
+      }
+     },
+     {
+      "name": "typeStringVal",
+      "value": {
+       "type": "STRING",
+       "expression": "$strInFileRootName$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "recInputFiles"
+    }
+   },
+   "exemploArquivo": "Record/1.10.0/updateColumn.20261105-155005-877.json"
+  },
+  "1.11.0": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Division",
+      "Type",
+      "task_ingest_source",
+      "task_name"
+     ]
+    },
+    "columnType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "String"
+     ]
+    },
+    "sourceRecord": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "typeStringVal": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "TBD",
+      "tbd"
+     ]
+    },
+    "updateColumnBy": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Index",
+      "Name"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 28,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "4e460e10-b9e0-4d80-98d9-9c0009489f85",
+    "commandName": "updateColumn",
+    "packageName": "Record",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceRecord",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ProductAvailableRow"
+      }
+     },
+     {
+      "name": "updateColumnBy",
+      "value": {
+       "type": "STRING",
+       "string": "Name"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "string": "Product Name"
+      }
+     },
+     {
+      "name": "columnType",
+      "value": {
+       "type": "STRING",
+       "string": "String"
+      }
+     },
+     {
+      "name": "typeStringVal",
+      "value": {
+       "type": "STRING",
+       "expression": "$ProductID$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ProductAvailableRow"
+    }
+   },
+   "exemploArquivo": "Record/1.11.0/updateColumn.20261105-154855-542.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "1.10.0",
+   "para": "1.11.0",
+   "atributosNovos": [
+    "columnIndex"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "columnName +['Division', 'Type', 'task_ingest_source', 'task_name']",
+    "typeStringVal +['TBD', 'tbd']",
+    "updateColumnBy +['Index']"
+   ]
+  }
+ ]
+}

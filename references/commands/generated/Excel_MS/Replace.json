@@ -1,0 +1,1429 @@
+{
+ "package": "Excel_MS",
+ "command": "Replace",
+ "versoes": [
+  "5.7.0-20210419-191213",
+  "6.8.0-20220409-020138",
+  "6.10.4-20220714-144826",
+  "6.11.0-20220919-135308",
+  "6.16.4",
+  "6.19.1",
+  "6.21.7",
+  "6.23.20"
+ ],
+ "versaoMaisRecente": "6.23.20",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.7.0-20210419-191213": {
+   "atributos": {
+    "findText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "attempt",
+      "completed_datetime",
+      "deferred_datetime",
+      "exception",
+      "exceptionreason",
+      "itemdata",
+      "keyvalue",
+      "last_updated_date_time",
+      "loaded_datetime",
+      "priority",
+      "resource",
+      "run_ID",
+      "state",
+      "status",
+      "tags"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SPECIFICCELL"
+     ]
+    },
+    "fromSpecificCellText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A1"
+     ]
+    },
+    "matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "matchEntireCell": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "replaceText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Attempt",
+      "Exception",
+      "Priority",
+      "Resource",
+      "State",
+      "Status",
+      "Tags"
+     ]
+    },
+    "searchOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "till": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SPECIFICCELL"
+     ]
+    },
+    "tillSpecificCellText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Z1"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 30,
+   "ocorrencias": 60,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "02807480-edfc-4b7e-bd33-79f62265e4c8",
+    "commandName": "Replace",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "from",
+      "value": {
+       "type": "STRING",
+       "string": "SPECIFICCELL"
+      }
+     },
+     {
+      "name": "fromSpecificCellText",
+      "value": {
+       "type": "STRING",
+       "string": "A1"
+      }
+     },
+     {
+      "name": "till",
+      "value": {
+       "type": "STRING",
+       "string": "SPECIFICCELL"
+      }
+     },
+     {
+      "name": "tillSpecificCellText",
+      "value": {
+       "type": "STRING",
+       "string": "Z1"
+      }
+     },
+     {
+      "name": "findText",
+      "value": {
+       "type": "STRING",
+       "string": "run_ID"
+      }
+     },
+     {
+      "name": "searchOptions",
+      "value": {
+       "type": "STRING",
+       "string": "BYROWS"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "matchEntireCell",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.7.0-20210419-191213/Replace.json"
+  },
+  "6.8.0-20220409-020138": {
+   "atributos": {
+    "findText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BEGINNING"
+     ]
+    },
+    "matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "matchEntireCell": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "replaceText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Region"
+     ]
+    },
+    "searchOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "till": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SPECIFICCELL"
+     ]
+    },
+    "tillSpecificCellText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "G1"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "d6e6fe47-a61f-4b74-a6e0-ff986c4ad096",
+    "commandName": "Replace",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "from",
+      "value": {
+       "type": "STRING",
+       "string": "BEGINNING"
+      }
+     },
+     {
+      "name": "till",
+      "value": {
+       "type": "STRING",
+       "string": "SPECIFICCELL"
+      }
+     },
+     {
+      "name": "tillSpecificCellText",
+      "value": {
+       "type": "STRING",
+       "string": "G1"
+      }
+     },
+     {
+      "name": "findText",
+      "value": {
+       "type": "STRING",
+       "string": "U.S./Foreign"
+      }
+     },
+     {
+      "name": "searchOptions",
+      "value": {
+       "type": "STRING",
+       "string": "BYROWS"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "matchEntireCell",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "replaceText",
+      "value": {
+       "type": "STRING",
+       "string": "Region"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.8.0-20220409-020138/Replace.json"
+  },
+  "6.10.4-20220714-144826": {
+   "atributos": {
+    "findText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ID",
+      "Name"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BEGINNING"
+     ]
+    },
+    "matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "matchEntireCell": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "replaceText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMPLOYEE_NUMBER",
+      "FULL_NAME",
+      "TERMINATION_DATE"
+     ]
+    },
+    "searchOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "till": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "END"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 14,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "c3d7bd96-44ca-45d1-adca-a8806d59e4c7",
+    "commandName": "Replace",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "from",
+      "value": {
+       "type": "STRING",
+       "string": "BEGINNING"
+      }
+     },
+     {
+      "name": "till",
+      "value": {
+       "type": "STRING",
+       "string": "END"
+      }
+     },
+     {
+      "name": "findText",
+      "value": {
+       "type": "STRING",
+       "string": "Ref. Key 1"
+      }
+     },
+     {
+      "name": "searchOptions",
+      "value": {
+       "type": "STRING",
+       "string": "BYROWS"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "matchEntireCell",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "replaceText",
+      "value": {
+       "type": "STRING",
+       "string": "Ref Key 1"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "S1"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.10.4-20220714-144826/Replace.20261105-155106-612.json"
+  },
+  "6.11.0-20220919-135308": {
+   "atributos": {
+    "findText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Division",
+      "Region12345"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BEGINNING"
+     ]
+    },
+    "matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "matchEntireCell": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "replaceText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Division",
+      "Region12345"
+     ]
+    },
+    "searchOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "till": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "END",
+      "SPECIFICCELL"
+     ]
+    },
+    "tillSpecificCellText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "G1",
+      "J1"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 9,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "2f8a58f9-b508-4a74-ad8e-e0422b2a5871",
+    "commandName": "Replace",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "from",
+      "value": {
+       "type": "STRING",
+       "string": "BEGINNING"
+      }
+     },
+     {
+      "name": "till",
+      "value": {
+       "type": "STRING",
+       "string": "SPECIFICCELL"
+      }
+     },
+     {
+      "name": "tillSpecificCellText",
+      "value": {
+       "type": "STRING",
+       "string": "G1"
+      }
+     },
+     {
+      "name": "findText",
+      "value": {
+       "type": "STRING",
+       "string": "U.S./Foreign"
+      }
+     },
+     {
+      "name": "searchOptions",
+      "value": {
+       "type": "STRING",
+       "string": "BYROWS"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "matchEntireCell",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "replaceText",
+      "value": {
+       "type": "STRING",
+       "string": "Region12345"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.11.0-20220919-135308/Replace.json"
+  },
+  "6.16.4": {
+   "atributos": {
+    "findText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BEGINNING",
+      "SPECIFICCELL"
+     ]
+    },
+    "fromSpecificCellText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "E1",
+      "E2"
+     ]
+    },
+    "matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "matchEntireCell": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "replaceText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Billable"
+     ]
+    },
+    "searchOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYCOLUMNS",
+      "BYROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "till": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "END"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "ae178718-95f5-42c0-9487-e671e18a8d33",
+    "commandName": "Replace",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "from",
+      "value": {
+       "type": "STRING",
+       "string": "BEGINNING"
+      }
+     },
+     {
+      "name": "till",
+      "value": {
+       "type": "STRING",
+       "string": "END"
+      }
+     },
+     {
+      "name": "findText",
+      "value": {
+       "type": "STRING",
+       "string": "Billable?"
+      }
+     },
+     {
+      "name": "searchOptions",
+      "value": {
+       "type": "STRING",
+       "string": "BYROWS"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "matchEntireCell",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "replaceText",
+      "value": {
+       "type": "STRING",
+       "string": "Billable"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.16.4/Replace.20261105-154930-777.json"
+  },
+  "6.19.1": {
+   "atributos": {
+    "findText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CMSB"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BEGINNING",
+      "SPECIFICCELL"
+     ]
+    },
+    "fromSpecificCellText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "C1",
+      "N2",
+      "O2"
+     ]
+    },
+    "matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "matchEntireCell": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "replaceText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SATMO"
+     ]
+    },
+    "searchOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "till": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "END",
+      "SPECIFICCELL"
+     ]
+    },
+    "tillSpecificCellText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 8,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "959f76a6-398a-43f5-9fa6-2638999628a7",
+    "commandName": "Replace",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "from",
+      "value": {
+       "type": "STRING",
+       "string": "SPECIFICCELL"
+      }
+     },
+     {
+      "name": "fromSpecificCellText",
+      "value": {
+       "type": "STRING",
+       "string": "C1"
+      }
+     },
+     {
+      "name": "till",
+      "value": {
+       "type": "STRING",
+       "string": "END"
+      }
+     },
+     {
+      "name": "findText",
+      "value": {
+       "type": "STRING",
+       "string": "Home Ent."
+      }
+     },
+     {
+      "name": "searchOptions",
+      "value": {
+       "type": "STRING",
+       "string": "BYROWS"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "matchEntireCell",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "replaceText",
+      "value": {
+       "type": "STRING",
+       "string": "Home Ent"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.19.1/Replace.json"
+  },
+  "6.21.7": {
+   "atributos": {
+    "findText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BEGINNING"
+     ]
+    },
+    "matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "matchEntireCell": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "replaceText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "searchOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "till": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "END"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "a031138e-ef54-4192-8d5d-b1df7db22bfe",
+    "commandName": "Replace",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "from",
+      "value": {
+       "type": "STRING",
+       "string": "BEGINNING"
+      }
+     },
+     {
+      "name": "till",
+      "value": {
+       "type": "STRING",
+       "string": "END"
+      }
+     },
+     {
+      "name": "findText",
+      "value": {
+       "type": "STRING",
+       "expression": "$TableRow[0]$"
+      }
+     },
+     {
+      "name": "searchOptions",
+      "value": {
+       "type": "STRING",
+       "string": "BYROWS"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "matchEntireCell",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "replaceText",
+      "value": {
+       "type": "STRING",
+       "expression": "$TableRow[1]$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.21.7/Replace.20261105-154851-775.json"
+  },
+  "6.23.20": {
+   "atributos": {
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BEGINNING"
+     ]
+    },
+    "matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "matchEntireCell": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "searchOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BYROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "till": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "END"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "41c88881-05f0-41d8-ba45-51b5526e777e",
+    "commandName": "Replace",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "from",
+      "value": {
+       "string": "BEGINNING",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "till",
+      "value": {
+       "string": "END",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "searchOptions",
+      "value": {
+       "string": "BYROWS",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     },
+     {
+      "name": "matchEntireCell",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.20/Replace.20261105-154127-995.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "5.7.0-20210419-191213",
+   "para": "6.8.0-20220409-020138",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "fromSpecificCellText"
+   ],
+   "valoresNovos": [
+    "from +['BEGINNING']",
+    "replaceText +['Region']",
+    "tillSpecificCellText +['G1']"
+   ]
+  },
+  {
+   "de": "6.8.0-20220409-020138",
+   "para": "6.10.4-20220714-144826",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "tillSpecificCellText"
+   ],
+   "valoresNovos": [
+    "findText +['ID', 'Name']",
+    "replaceText +['EMPLOYEE_NUMBER', 'FULL_NAME', 'TERMINATION_DATE']",
+    "till +['END']"
+   ]
+  },
+  {
+   "de": "6.10.4-20220714-144826",
+   "para": "6.11.0-20220919-135308",
+   "atributosNovos": [
+    "tillSpecificCellText"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "findText +['Division', 'Region12345']",
+    "replaceText +['Division', 'Region12345']",
+    "till +['SPECIFICCELL']"
+   ]
+  },
+  {
+   "de": "6.11.0-20220919-135308",
+   "para": "6.16.4",
+   "atributosNovos": [
+    "fromSpecificCellText"
+   ],
+   "atributosAusentes": [
+    "tillSpecificCellText"
+   ],
+   "valoresNovos": [
+    "from +['SPECIFICCELL']",
+    "replaceText +['Billable']",
+    "searchOptions +['BYCOLUMNS']"
+   ]
+  },
+  {
+   "de": "6.16.4",
+   "para": "6.19.1",
+   "atributosNovos": [
+    "tillSpecificCellText"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "findText +['CMSB']",
+    "fromSpecificCellText +['C1', 'N2', 'O2']",
+    "replaceText +['SATMO']",
+    "till +['SPECIFICCELL']"
+   ]
+  },
+  {
+   "de": "6.19.1",
+   "para": "6.21.7",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "fromSpecificCellText",
+    "tillSpecificCellText"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.21.7",
+   "para": "6.23.20",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "findText",
+    "replaceText"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

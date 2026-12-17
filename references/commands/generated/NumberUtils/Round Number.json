@@ -1,0 +1,69 @@
+{
+ "package": "NumberUtils",
+ "command": "Round Number",
+ "versoes": [
+  "1.0.0-20200414-115740"
+ ],
+ "versaoMaisRecente": "1.0.0-20200414-115740",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.0-20200414-115740": {
+   "atributos": {
+    "Decimals": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "Number": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "15743ce4-fbf5-4883-bce5-ddcf0fb5c261",
+    "commandName": "Round Number",
+    "packageName": "NumberUtils",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "Number",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$SizeofText$"
+      }
+     },
+     {
+      "name": "Decimals",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SizeofText"
+    }
+   },
+   "exemploArquivo": "NumberUtils/1.0.0-20200414-115740/Round Number.20261105-154819-964.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

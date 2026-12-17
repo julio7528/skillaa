@@ -1,0 +1,1421 @@
+{
+ "package": "Browser",
+ "command": "close",
+ "versoes": [
+  "2.3.0-20201211-222811",
+  "2.4.0-20210501-010310",
+  "3.0.0-20210505-201256",
+  "3.2.0-20211116-194358",
+  "3.5.1-20220527-172031",
+  "3.7.5-20221104-153650",
+  "3.8.4-20230118-065250",
+  "3.10.1",
+  "3.10.2",
+  "3.11.0",
+  "3.13.1",
+  "4.2.0",
+  "4.3.0",
+  "4.4.1",
+  "4.4.2",
+  "4.4.4"
+ ],
+ "versaoMaisRecente": "4.4.4",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.3.0-20201211-222811": {
+   "atributos": {
+    "tabValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "tabWindowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "whatToClose": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Tab",
+      "Window"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 15,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "c635fd0b-3a70-4600-8831-45094a3da5db",
+    "commandName": "close",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "whatToClose",
+      "value": {
+       "type": "STRING",
+       "string": "Tab"
+      }
+     },
+     {
+      "name": "tabValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$browser-2$"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/2.3.0-20201211-222811/close.json"
+  },
+  "2.4.0-20210501-010310": {
+   "atributos": {
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "whatToClose": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AllBrowsers"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "9d12306b-e472-46d5-a3d9-0d52ad9c661c",
+    "commandName": "close",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "whatToClose",
+      "value": {
+       "type": "STRING",
+       "string": "AllBrowsers"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/2.4.0-20210501-010310/close.json"
+  },
+  "3.0.0-20210505-201256": {
+   "atributos": {
+    "tabValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "tabWindowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "whatToClose": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AllBrowsers",
+      "Tab",
+      "Window"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 13,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "d68aa8fc-8d4d-40d1-b0cf-09b920eb3176",
+    "commandName": "close",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "whatToClose",
+      "value": {
+       "type": "STRING",
+       "string": "Tab"
+      }
+     },
+     {
+      "name": "tabValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$browser-1$"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$IURLTimeOut$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.0.0-20210505-201256/close.json"
+  },
+  "3.2.0-20211116-194358": {
+   "atributos": {
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "whatToClose": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AllBrowsers"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "20baf65f-8ff5-4a93-a74e-89d05ee9d8df",
+    "commandName": "close",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "whatToClose",
+      "value": {
+       "type": "STRING",
+       "string": "AllBrowsers"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.2.0-20211116-194358/close.20261105-155335-032.json"
+  },
+  "3.5.1-20220527-172031": {
+   "atributos": {
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "whatToClose": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AllBrowsers"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "97bddab8-7734-4581-8c9d-9fc4f2b345a9",
+    "commandName": "close",
+    "packageName": "Browser",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "whatToClose",
+      "value": {
+       "type": "STRING",
+       "string": "AllBrowsers"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.5.1-20220527-172031/close.20261105-154801-236.json"
+  },
+  "3.7.5-20221104-153650": {
+   "atributos": {
+    "tabValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "whatToClose": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AllBrowsers",
+      "Tab"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 10,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "32f07acd-6ee2-44f3-9e72-529e5ccb4310",
+    "commandName": "close",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "whatToClose",
+      "value": {
+       "type": "STRING",
+       "string": "Tab"
+      }
+     },
+     {
+      "name": "tabValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Browser_eSignatureAdmin$"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.7.5-20221104-153650/close.20261105-154222-815.json"
+  },
+  "3.8.4-20230118-065250": {
+   "atributos": {
+    "tabValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "tabWindowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "whatToClose": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AllBrowsers",
+      "Tab",
+      "Window"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 7,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "13e2f6af-1dd6-497c-8b9a-ceddc4d246e3",
+    "commandName": "close",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "whatToClose",
+      "value": {
+       "type": "STRING",
+       "string": "Window"
+      }
+     },
+     {
+      "name": "tabWindowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Browser1$"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.8.4-20230118-065250/close.20261105-154357-273.json"
+  },
+  "3.10.1": {
+   "atributos": {
+    "tabValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "tabWindowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "whatToClose": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AllBrowsers",
+      "Tab",
+      "Window"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 38,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "552e06c9-9a98-4c5e-9441-16cb2f4652dc",
+    "commandName": "close",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "whatToClose",
+      "value": {
+       "type": "STRING",
+       "string": "Window"
+      }
+     },
+     {
+      "name": "tabWindowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Browser-LowerDecks$"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.10.1/close.20261105-154701-052.json"
+  },
+  "3.10.2": {
+   "atributos": {
+    "tabValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "tabWindowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "whatToClose": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AllBrowsers",
+      "Tab",
+      "Window"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 21,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "27f00ad5-df41-461d-827c-cb46a43f3d0d",
+    "commandName": "close",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "whatToClose",
+      "value": {
+       "type": "STRING",
+       "string": "Tab"
+      }
+     },
+     {
+      "name": "tabValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Browser2$"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.10.2/close.json"
+  },
+  "3.11.0": {
+   "atributos": {
+    "tabValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "tabWindowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "whatToClose": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AllBrowsers",
+      "Tab",
+      "Window"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 13,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "7b6bb3a4-2e27-41e7-987e-eef38e4b6133",
+    "commandName": "close",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "whatToClose",
+      "value": {
+       "type": "STRING",
+       "string": "Tab"
+      }
+     },
+     {
+      "name": "tabValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$wLocalhost_Code$"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "20"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.11.0/close.json"
+  },
+  "3.13.1": {
+   "atributos": {
+    "tabValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "tabWindowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "whatToClose": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AllBrowsers",
+      "Tab",
+      "Window"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 27,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "9f394217-63cf-4a06-addf-842d54678ce4",
+    "commandName": "close",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "whatToClose",
+      "value": {
+       "type": "STRING",
+       "string": "Tab"
+      }
+     },
+     {
+      "name": "tabValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$exportRetrivePdf$"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.13.1/close.json"
+  },
+  "4.2.0": {
+   "atributos": {
+    "tabValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "tabWindowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "whatToClose": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Tab",
+      "Window"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 7,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "65d6e591-9b38-428a-979b-632e1b86df81",
+    "commandName": "close",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "whatToClose",
+      "value": {
+       "type": "STRING",
+       "string": "Tab"
+      }
+     },
+     {
+      "name": "tabValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Browser3$"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/4.2.0/close.20261105-145744-070.json"
+  },
+  "4.3.0": {
+   "atributos": {
+    "tabValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "tabWindowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "whatToClose": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AllBrowsers",
+      "Tab",
+      "Window"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 23,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "0a966bcf-5c31-4c84-aaeb-d439fdaf284a",
+    "commandName": "close",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "whatToClose",
+      "value": {
+       "type": "STRING",
+       "string": "Tab"
+      }
+     },
+     {
+      "name": "tabValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Browser1$"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "60"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/4.3.0/close.json"
+  },
+  "4.4.1": {
+   "atributos": {
+    "tabValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "tabWindowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "whatToClose": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AllBrowsers",
+      "Tab",
+      "Window"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 17,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "65d6e591-9b38-428a-979b-632e1b86df81",
+    "commandName": "close",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "whatToClose",
+      "value": {
+       "type": "STRING",
+       "string": "Tab"
+      }
+     },
+     {
+      "name": "tabValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$wDashboardWindow$"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/4.4.1/close.20261105-154925-196.json"
+  },
+  "4.4.2": {
+   "atributos": {
+    "tabValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "tabWindowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "whatToClose": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Tab",
+      "Window"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 6,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "53b929a5-862b-4906-87bd-b9a84936dcc7",
+    "commandName": "close",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "whatToClose",
+      "value": {
+       "type": "STRING",
+       "string": "Tab"
+      }
+     },
+     {
+      "name": "tabValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Browser2$"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/4.4.2/close.json"
+  },
+  "4.4.4": {
+   "atributos": {
+    "tabValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "tabWindowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "whatToClose": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Tab",
+      "Window"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "3ce75985-08a6-416b-933d-9054fa3bd18c",
+    "commandName": "close",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "whatToClose",
+      "value": {
+       "type": "STRING",
+       "string": "Window"
+      }
+     },
+     {
+      "name": "tabWindowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Browser8$"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/4.4.4/close.20261105-154132-495.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.3.0-20201211-222811",
+   "para": "2.4.0-20210501-010310",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "tabValue",
+    "tabWindowValue"
+   ],
+   "valoresNovos": [
+    "whatToClose +['AllBrowsers']"
+   ]
+  },
+  {
+   "de": "2.4.0-20210501-010310",
+   "para": "3.0.0-20210505-201256",
+   "atributosNovos": [
+    "tabValue",
+    "tabWindowValue"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "whatToClose +['Tab', 'Window']"
+   ]
+  },
+  {
+   "de": "3.0.0-20210505-201256",
+   "para": "3.2.0-20211116-194358",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "tabValue",
+    "tabWindowValue"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.5.1-20220527-172031",
+   "para": "3.7.5-20221104-153650",
+   "atributosNovos": [
+    "tabValue"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "whatToClose +['Tab']"
+   ]
+  },
+  {
+   "de": "3.7.5-20221104-153650",
+   "para": "3.8.4-20230118-065250",
+   "atributosNovos": [
+    "tabWindowValue",
+    "version"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "whatToClose +['Window']"
+   ]
+  },
+  {
+   "de": "4.2.0",
+   "para": "4.3.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "whatToClose +['AllBrowsers']"
+   ]
+  }
+ ]
+}

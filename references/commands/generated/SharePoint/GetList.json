@@ -1,0 +1,93 @@
+{
+ "package": "SharePoint",
+ "command": "GetList",
+ "versoes": [
+  "2.13.2"
+ ],
+ "versaoMaisRecente": "2.13.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.13.2": {
+   "atributos": {
+    "options": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "allLists"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "site": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "defaultSite"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "f9c2f3f3-9f51-450b-9828-f66bcd9091a7",
+    "commandName": "GetList",
+    "packageName": "SharePoint",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "site",
+      "value": {
+       "type": "STRING",
+       "string": "defaultSite"
+      }
+     },
+     {
+      "name": "options",
+      "value": {
+       "type": "STRING",
+       "string": "allLists"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Titles"
+    }
+   },
+   "exemploArquivo": "SharePoint/2.13.2/GetList.20261105-145838-947.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

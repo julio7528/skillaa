@@ -1,0 +1,251 @@
+{
+ "package": "ServiceNow",
+ "command": "Delete_Record",
+ "versoes": [
+  "1.1.1",
+  "2.6.2",
+  "2.9.1"
+ ],
+ "versaoMaisRecente": "2.9.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.1.1": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "sys_id": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "tableName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "samp_sw_subscription"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "3196b940-d52e-4a4a-ae2f-7ae9953054f9",
+    "commandName": "Delete_Record",
+    "packageName": "ServiceNow",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableName",
+      "value": {
+       "type": "STRING",
+       "string": "samp_sw_subscription"
+      }
+     },
+     {
+      "name": "sys_id",
+      "value": {
+       "type": "STRING",
+       "expression": "$Recordr_id$"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ServiceNow/1.1.1/Delete_Record.20261105-154930-820.json"
+  },
+  "2.6.2": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "getAllSnowData"
+     ]
+    },
+    "sys_id": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "tableName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "cmdb_ci_business_app"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b7649b55-b54a-4010-9942-110e51cd2f46",
+    "commandName": "Delete_Record",
+    "packageName": "ServiceNow",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableName",
+      "value": {
+       "type": "STRING",
+       "string": "cmdb_ci_business_app"
+      }
+     },
+     {
+      "name": "sys_id",
+      "value": {
+       "type": "STRING",
+       "expression": "$sSnowSysID$"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "getAllSnowData"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ServiceNow/2.6.2/Delete_Record.20261105-154805-431.json"
+  },
+  "2.9.1": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "sys_id": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "tableName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "incident"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "cd97efec-0d98-45b0-a2e5-3e318656cbea",
+    "commandName": "Delete_Record",
+    "packageName": "ServiceNow",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "tableName",
+      "value": {
+       "type": "STRING",
+       "string": "incident"
+      }
+     },
+     {
+      "name": "sys_id",
+      "value": {
+       "type": "STRING",
+       "expression": "$SampleString$"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ServiceNow/2.9.1/Delete_Record.20261105-145759-292.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "1.1.1",
+   "para": "2.6.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['getAllSnowData']",
+    "tableName +['cmdb_ci_business_app']"
+   ]
+  },
+  {
+   "de": "2.6.2",
+   "para": "2.9.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['Default']",
+    "tableName +['incident']"
+   ]
+  }
+ ]
+}

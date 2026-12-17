@@ -1,0 +1,132 @@
+{
+ "package": "Forms",
+ "command": "uiformAddElement",
+ "versoes": [
+  "2.29.1-20230403-101855"
+ ],
+ "versaoMaisRecente": "2.29.1-20230403-101855",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.29.1-20230403-101855": {
+   "atributos": {
+    "appendMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Overwrite"
+     ]
+    },
+    "dynamicElementList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "formElementId": {
+     "tipos": [
+      "FORMELEMENT"
+     ],
+     "payload": [
+      "formElementId",
+      "formElementType"
+     ]
+    },
+    "formVar": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "6edfd45a-d5aa-46c8-a551-a8cef6e174a0",
+    "commandName": "uiformAddElement",
+    "packageName": "Forms",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "formVar",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "IRForm"
+      }
+     },
+     {
+      "name": "formElementId",
+      "value": {
+       "type": "FORMELEMENT",
+       "formElementId": "Dynamic0",
+       "formElementType": "Dynamic"
+      }
+     },
+     {
+      "name": "appendMode",
+      "value": {
+       "type": "STRING",
+       "string": "Overwrite"
+      }
+     },
+     {
+      "name": "dynamicElementList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Forms/2.29.1-20230403-101855/uiformAddElement.20261105-154803-261.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

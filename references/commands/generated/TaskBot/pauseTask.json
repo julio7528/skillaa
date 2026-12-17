@@ -1,0 +1,87 @@
+{
+ "package": "TaskBot",
+ "command": "pauseTask",
+ "versoes": [
+  "2.0.1-20210503-140009",
+  "2.7.2-20230316-160508",
+  "2.8.0-20230530-152744",
+  "2.10.0-20241119-100739"
+ ],
+ "versaoMaisRecente": "2.10.0-20241119-100739",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.0.1-20210503-140009": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "6f46c1ed-5703-4ac7-9451-a46735d66af0",
+    "commandName": "pauseTask",
+    "packageName": "TaskBot",
+    "disabled": true
+   },
+   "exemploArquivo": "TaskBot/2.0.1-20210503-140009/pauseTask.20261105-154009-584.json"
+  },
+  "2.7.2-20230316-160508": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "ebe39ef1-1b42-4071-93b7-9d1c613edc89",
+    "commandName": "pauseTask",
+    "packageName": "TaskBot",
+    "disabled": false
+   },
+   "exemploArquivo": "TaskBot/2.7.2-20230316-160508/pauseTask.20261105-154703-364.json"
+  },
+  "2.8.0-20230530-152744": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "66c37da1-677e-46cf-bbb0-afc60ddc920b",
+    "commandName": "pauseTask",
+    "packageName": "TaskBot",
+    "disabled": true
+   },
+   "exemploArquivo": "TaskBot/2.8.0-20230530-152744/pauseTask.20261105-145845-287.json"
+  },
+  "2.10.0-20241119-100739": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "42149338-bc51-4d3c-bebd-05d46825acb0",
+    "commandName": "pauseTask",
+    "packageName": "TaskBot",
+    "disabled": true
+   },
+   "exemploArquivo": "TaskBot/2.10.0-20241119-100739/pauseTask.20261105-150020-756.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

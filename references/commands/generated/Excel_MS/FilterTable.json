@@ -1,0 +1,242 @@
+{
+ "package": "Excel_MS",
+ "command": "FilterTable",
+ "versoes": [
+  "5.1.1-20201126-171913",
+  "6.11.0-20220919-135308"
+ ],
+ "versaoMaisRecente": "6.11.0-20220919-135308",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.1.1-20201126-171913": {
+   "atributos": {
+    "columnPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "filterBasedOnNumberSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "filterBasedOnText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "equalsText"
+     ]
+    },
+    "filterBasedOnTextValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "filterOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "tableName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Table1"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "2e63bb70-5bfe-43e0-9d03-c5d6411d0308",
+    "commandName": "FilterTable",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$PFSession$"
+      }
+     },
+     {
+      "name": "tableName",
+      "value": {
+       "type": "STRING",
+       "string": "Table1"
+      }
+     },
+     {
+      "name": "filterOption",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "columnPosition",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "filterBasedOnNumberSelected",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "filterBasedOnText",
+      "value": {
+       "type": "STRING",
+       "string": "equalsText"
+      }
+     },
+     {
+      "name": "filterBasedOnTextValue",
+      "value": {
+       "type": "STRING",
+       "expression": "$l_emp_id$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.1.1-20201126-171913/FilterTable.json"
+  },
+  "6.11.0-20220919-135308": {
+   "atributos": {
+    "filterBasedOnNumberSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "filterBasedOnNumber"
+     ]
+    },
+    "filterOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "columnName"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "34fe74bb-0b6b-4bdc-96e9-043f273a618d",
+    "commandName": "FilterTable",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "filterOption",
+      "value": {
+       "string": "columnName",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "filterBasedOnNumberSelected",
+      "value": {
+       "string": "filterBasedOnNumber",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.11.0-20220919-135308/FilterTable.20261105-150055-841.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "5.1.1-20201126-171913",
+   "para": "6.11.0-20220919-135308",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "columnPosition",
+    "filterBasedOnText",
+    "filterBasedOnTextValue",
+    "tableName"
+   ],
+   "valoresNovos": [
+    "filterBasedOnNumberSelected +['filterBasedOnNumber']",
+    "filterOption +['columnName']"
+   ]
+  }
+ ]
+}

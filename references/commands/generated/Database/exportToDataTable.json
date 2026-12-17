@@ -1,0 +1,1654 @@
+{
+ "package": "Database",
+ "command": "exportToDataTable",
+ "versoes": [
+  "2.2.0-20201112-223343",
+  "2.4.0-20210124-164040",
+  "3.1.1-20210526-115136",
+  "4.1.1-20210821-042230",
+  "4.2.1-20211114-020840",
+  "4.5.1-20220206-024539",
+  "4.8.0-20220504-130202",
+  "4.9.3-20220804-174704",
+  "4.10.4-20221108-170042",
+  "4.10.5-20221119-112148",
+  "4.11.3-20230104-151847",
+  "4.12.2",
+  "5.1.0",
+  "5.2.1",
+  "5.3.0",
+  "5.4.0",
+  "5.5.2",
+  "5.5.3",
+  "5.6.1",
+  "5.6.3",
+  "5.6.5",
+  "5.6.6"
+ ],
+ "versaoMaisRecente": "5.6.6",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20201112-223343": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 16,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "61bdb382-08fc-4eb8-9521-00249237e59a",
+    "commandName": "exportToDataTable",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "$nextSqlQuery_Summary$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "statement_SummarySheet"
+    }
+   },
+   "exemploArquivo": "Database/2.2.0-20201112-223343/exportToDataTable.20261105-155132-930.json"
+  },
+  "2.4.0-20210124-164040": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "ExcelasDB"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "c0e65b00-8e70-4438-bdcc-41a41e1bcd28",
+    "commandName": "exportToDataTable",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "ExcelasDB"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "SELECT * FROM [$inSheetName$$$] WHERE KeyValue = \"$inKeyValue$\""
+      }
+     },
+     {
+      "name": "timeOut",
+      "value": {
+       "type": "NUMBER",
+       "number": "100"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vRecords_DataTable"
+    }
+   },
+   "exemploArquivo": "Database/2.4.0-20210124-164040/exportToDataTable.json"
+  },
+  "3.1.1-20210526-115136": {
+   "atributos": {
+    "fetchSize": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Database",
+      "Default",
+      "ExcelasDB",
+      "FilecheckinQueue",
+      "MarketExcelConnection",
+      "SQLServerConnect"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 12,
+   "ocorrencias": 30,
+   "botsDistintos": 20,
+   "exemplo": {
+    "uid": "5a3e6e51-3159-4516-93b3-076d2f5e8fee",
+    "commandName": "exportToDataTable",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "SQLServerConnect"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrQueryBuild$ order by [Loaded_DateTime] desc"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vTableQueryDataOutput"
+    }
+   },
+   "exemploArquivo": "Database/3.1.1-20210526-115136/exportToDataTable.json"
+  },
+  "4.1.1-20210821-042230": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "347a1a3a-929a-47c0-947e-28b9fdf0570b",
+    "commandName": "exportToDataTable",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "string": "SELECT * FROM QueueData_PTP04 WHERE State = 'Pending' ORDER BY Loaded_DateTime ASC"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "QueueData"
+    }
+   },
+   "exemploArquivo": "Database/4.1.1-20210821-042230/exportToDataTable.json"
+  },
+  "4.2.1-20211114-020840": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "Excel_As_DB",
+      "Statement"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 30,
+   "botsDistintos": 22,
+   "exemplo": {
+    "uid": "35bfe1d4-1977-4355-a47d-6f018f94bb39",
+    "commandName": "exportToDataTable",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "string": "select * from [Sheet1$];"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "DataTableLoaded"
+    }
+   },
+   "exemploArquivo": "Database/4.2.1-20211114-020840/exportToDataTable.json"
+  },
+  "4.5.1-20220206-024539": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CacheDatabase"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "1d5117cc-29c6-450b-8c71-d5deefcfd544",
+    "commandName": "exportToDataTable",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "CacheDatabase"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "select * from [$vStrFreewheelMasterFileName$] where [EmployeeID]=$CsvTxtRow{\"HR Employee Number\"}$;"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "DataTableLoaded"
+    }
+   },
+   "exemploArquivo": "Database/4.5.1-20220206-024539/exportToDataTable.20261105-150016-856.json"
+  },
+  "4.8.0-20220504-130202": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "InputFile",
+      "S1",
+      "SQLServerConnect"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 9,
+   "ocorrencias": 37,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "54d3675b-c4f7-4d47-bcdc-866b7c9789f9",
+    "commandName": "exportToDataTable",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "S1"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "string": "SELECT DISTINCT [Region] FROM [NewLease$] "
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "VRegional_Values"
+    }
+   },
+   "exemploArquivo": "Database/4.8.0-20220504-130202/exportToDataTable.json"
+  },
+  "4.9.3-20220804-174704": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 13,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "19c8c4f1-8a6c-4164-93a3-9239077d8090",
+    "commandName": "exportToDataTable",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "string": "SELECT DISTINCT [CoCd],[Company Name] FROM [Aging$] WHERE [PK] NOT IN (09,19) AND [Ref Key 1] NOT IN ('61','64','68')"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vDatatableCompanyCode"
+    }
+   },
+   "exemploArquivo": "Database/4.9.3-20220804-174704/exportToDataTable.20261105-155106-579.json"
+  },
+  "4.10.4-20221108-170042": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 9,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "39dd82f9-ce2a-45f0-aa9a-6b241a187d92",
+    "commandName": "exportToDataTable",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "select * from [FreeWheelCacheMasterFile.csv] where [FreeWheelID] = $vStrFreeWheelID$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vDTFreeWheelMasterData"
+    }
+   },
+   "exemploArquivo": "Database/4.10.4-20221108-170042/exportToDataTable.20261105-154755-983.json"
+  },
+  "4.10.5-20221119-112148": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "Default-2",
+      "Excel_As_DB",
+      "ImportSession",
+      "PrevDataCompare",
+      "S1",
+      "TechManagerLookup",
+      "WorkQueueLoadCount"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 13,
+   "ocorrencias": 122,
+   "botsDistintos": 33,
+   "exemplo": {
+    "uid": "a904c966-62ce-4b8a-96d8-50bff038659d",
+    "commandName": "exportToDataTable",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "string": "SELECT [Showname] FROM [Sheet1$]"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Show_DataTable"
+    }
+   },
+   "exemploArquivo": "Database/4.10.5-20221119-112148/exportToDataTable.json"
+  },
+  "4.11.3-20230104-151847": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A360Data",
+      "Default",
+      "Default2",
+      "ImportSession",
+      "Precheck"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 29,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "2f17a8dc-03a3-4bcc-95a3-f1558f7ced58",
+    "commandName": "exportToDataTable",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default2"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "string": "select \n--won.id wonid, st.Id stid,\nOn_demand_channel__c [On Demand Channel], \nChanged__c [Changed],\nReason_for_Change__c [Reason for Change],\nStatus__c [Status], Form__c [Form], \nProduction_year__c [Production Year],\nwon.title__c [Title], \n\n\nwon.Episode_title__c [Episode Title], \n\nwon.Season__c [Se...(1788 bytes)"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "results"
+    }
+   },
+   "exemploArquivo": "Database/4.11.3-20230104-151847/exportToDataTable.20261105-154736-777.json"
+  },
+  "4.12.2": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "ExcelasDB"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 10,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "27d5f71c-6728-43c7-ab3b-e170d5f943ee",
+    "commandName": "exportToDataTable",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "ExcelasDB"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "SELECT * FROM [$inSheetName$$$] WHERE State = \"$inItemState$\""
+      }
+     },
+     {
+      "name": "timeOut",
+      "value": {
+       "type": "NUMBER",
+       "number": "30"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vRecords_DataTable"
+    }
+   },
+   "exemploArquivo": "Database/4.12.2/exportToDataTable.json"
+  },
+  "5.1.0": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 15,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "312fb4dd-2c23-41fe-8139-f5408be042b1",
+    "commandName": "exportToDataTable",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "SELECT Q$SampleNumber.Number:toString$,Q$SampleNumber.Number:toString$Response,Topics of Future Townhall,Reason FROM[Sheet1$$]\n"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Agree"
+    }
+   },
+   "exemploArquivo": "Database/5.1.0/exportToDataTable.json"
+  },
+  "5.2.1": {
+   "atributos": {
+    "fetchSize": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 32,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "ef92d8e8-1db0-4052-9e79-d1fff4878904",
+    "commandName": "exportToDataTable",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "$SQLQuery$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "OrdersDetails"
+    }
+   },
+   "exemploArquivo": "Database/5.2.1/exportToDataTable.json"
+  },
+  "5.3.0": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 29,
+   "botsDistintos": 15,
+   "exemplo": {
+    "uid": "d05588cd-d672-4855-b5d5-81cdebbcc0ce",
+    "commandName": "exportToDataTable",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "$Query$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "DataTable"
+    }
+   },
+   "exemploArquivo": "Database/5.3.0/exportToDataTable.json"
+  },
+  "5.4.0": {
+   "atributos": {
+    "fetchSize": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 66,
+   "botsDistintos": 36,
+   "exemplo": {
+    "uid": "ec5ed544-f10c-4327-81ec-9a123596a7f5",
+    "commandName": "exportToDataTable",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "SELECT DISTINCT * FROM [$ControlSheetName$$$]"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "InputDataTable"
+    }
+   },
+   "exemploArquivo": "Database/5.4.0/exportToDataTable.json"
+  },
+  "5.5.2": {
+   "atributos": {
+    "fetchSize": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 35,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "b0f2c06c-95f2-4c31-9ccb-ed7d6bccb2de",
+    "commandName": "exportToDataTable",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "string": "SELECT DISTINCT[Agency Group] FROM [AR Data$] WHERE [Agency Group]<>''"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ArHoldingCompanyNames"
+    }
+   },
+   "exemploArquivo": "Database/5.5.2/exportToDataTable.json"
+  },
+  "5.5.3": {
+   "atributos": {
+    "fetchSize": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 139,
+   "botsDistintos": 37,
+   "exemplo": {
+    "uid": "07477865-d8fc-40db-bc56-f83fd03ef2e0",
+    "commandName": "exportToDataTable",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "SELECT * from [$Stories_FileSheetName$$$] WHERE StoryDescription IS NOT NULL"
+      }
+     },
+     {
+      "name": "fetchSize",
+      "value": {
+       "type": "NUMBER",
+       "number": "100000"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Stories"
+    }
+   },
+   "exemploArquivo": "Database/5.5.3/exportToDataTable.json"
+  },
+  "5.6.1": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 23,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "25077438-0bcb-45a0-b14b-80cbd4c4784f",
+    "commandName": "exportToDataTable",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "string": "SELECT [Prompt Type],[PROMPT] FROM [Sheet1$]"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$sPromptFileSession$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "tPromptQuestion"
+    }
+   },
+   "exemploArquivo": "Database/5.6.1/exportToDataTable.json"
+  },
+  "5.6.3": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 23,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "ddacfbe4-e8b1-43c4-8276-478d25297181",
+    "commandName": "exportToDataTable",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "string": "SELECT * FROM [ColumnNames$]"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ExcelSession$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ReportColumn"
+    }
+   },
+   "exemploArquivo": "Database/5.6.3/exportToDataTable.20261105-155042-689.json"
+  },
+  "5.6.5": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "3630dbb8-ac76-4ffd-bbde-9cb835218000",
+    "commandName": "exportToDataTable",
+    "packageName": "Database",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Database/5.6.5/exportToDataTable.20261105-154617-675.json"
+  },
+  "5.6.6": {
+   "atributos": {
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "db7e4e31-f616-4fbe-b5bc-4173c716f081",
+    "commandName": "exportToDataTable",
+    "packageName": "Database",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "expression": "SELECT * from [Sheet1$$] WHERE BotExecutedDate between #$StartDate$ 00:00:01# and #$EndDate$  23:59:59#"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "QueueFileReport"
+    }
+   },
+   "exemploArquivo": "Database/5.6.6/exportToDataTable.20261105-154442-662.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.2.0-20201112-223343",
+   "para": "2.4.0-20210124-164040",
+   "atributosNovos": [
+    "timeOut"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['ExcelasDB']"
+   ]
+  },
+  {
+   "de": "2.4.0-20210124-164040",
+   "para": "3.1.1-20210526-115136",
+   "atributosNovos": [
+    "fetchSize"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['Database', 'Default', 'FilecheckinQueue', 'MarketExcelConnection', 'SQLServerConnect']"
+   ]
+  },
+  {
+   "de": "3.1.1-20210526-115136",
+   "para": "4.1.1-20210821-042230",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "fetchSize",
+    "timeOut"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "4.1.1-20210821-042230",
+   "para": "4.2.1-20211114-020840",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['Excel_As_DB', 'Statement']"
+   ]
+  },
+  {
+   "de": "4.2.1-20211114-020840",
+   "para": "4.5.1-20220206-024539",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['CacheDatabase']"
+   ]
+  },
+  {
+   "de": "4.5.1-20220206-024539",
+   "para": "4.8.0-20220504-130202",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['Default', 'InputFile', 'S1', 'SQLServerConnect']"
+   ]
+  },
+  {
+   "de": "4.10.4-20221108-170042",
+   "para": "4.10.5-20221119-112148",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['Default-2', 'Excel_As_DB', 'ImportSession', 'PrevDataCompare', 'S1', 'TechManagerLookup', 'WorkQueueLoadCount']"
+   ]
+  },
+  {
+   "de": "4.10.5-20221119-112148",
+   "para": "4.11.3-20230104-151847",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['A360Data', 'Default2', 'Precheck']"
+   ]
+  },
+  {
+   "de": "4.11.3-20230104-151847",
+   "para": "4.12.2",
+   "atributosNovos": [
+    "timeOut"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['ExcelasDB']"
+   ]
+  },
+  {
+   "de": "4.12.2",
+   "para": "5.1.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "timeOut"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "5.1.0",
+   "para": "5.2.1",
+   "atributosNovos": [
+    "fetchSize",
+    "timeOut"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "5.2.1",
+   "para": "5.3.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "fetchSize"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "5.3.0",
+   "para": "5.4.0",
+   "atributosNovos": [
+    "fetchSize"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "5.4.0",
+   "para": "5.5.2",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "timeOut"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "5.5.2",
+   "para": "5.5.3",
+   "atributosNovos": [
+    "timeOut"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "5.5.3",
+   "para": "5.6.1",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "fetchSize",
+    "timeOut"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "5.6.3",
+   "para": "5.6.5",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "query"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "5.6.5",
+   "para": "5.6.6",
+   "atributosNovos": [
+    "query"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  }
+ ]
+}

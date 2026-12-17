@@ -1,0 +1,294 @@
+{
+ "package": "Record",
+ "command": "addColumn",
+ "versoes": [
+  "1.11.0",
+  "1.12.2"
+ ],
+ "versaoMaisRecente": "1.12.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.11.0": {
+   "atributos": {
+    "columnInsertPosition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Last"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ID",
+      "record_id",
+      "task_ingest_source",
+      "task_name"
+     ]
+    },
+    "columnType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "String"
+     ]
+    },
+    "sourceRecord": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "typeStringVal": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "recKJkzRMpTuRYanc"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 4,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "31d761c9-dc0e-49a4-9e8e-29a0d93eec4d",
+    "commandName": "addColumn",
+    "packageName": "Record",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceRecord",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "recCopyrightData"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "string": "ID"
+      }
+     },
+     {
+      "name": "columnType",
+      "value": {
+       "type": "STRING",
+       "string": "String"
+      }
+     },
+     {
+      "name": "typeStringVal",
+      "value": {
+       "type": "STRING",
+       "string": "61547"
+      }
+     },
+     {
+      "name": "columnInsertPosition",
+      "value": {
+       "type": "STRING",
+       "string": "Last"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "recCopyrightData"
+    }
+   },
+   "exemploArquivo": "Record/1.11.0/addColumn.20261105-154229-557.json"
+  },
+  "1.12.2": {
+   "atributos": {
+    "columnInsertPosition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Last"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Auth1_Cinematography",
+      "Auth1_Direction",
+      "Auth1_Editing",
+      "Auth1_EntireMotionPic",
+      "Auth1_FirstName",
+      "Auth1_LastName",
+      "Auth1_MiddleName",
+      "Auth1_OrgName",
+      "Auth1_Other",
+      "Auth1_Production",
+      "Auth1_ScriptScreenplay",
+      "Auth1_WorkForHire",
+      "Cert1_CertStatement",
+      "Cert1_NoteToOffice",
+      "Clmt1_Addr1",
+      "Clmt1_Addr2",
+      "Clmt1_City",
+      "Clmt1_FirstName",
+      "Clmt1_LastName",
+      "Clmt1_MiddleName",
+      "Clmt1_OrgName",
+      "Clmt1_PostalCode",
+      "Clmt1_State",
+      "Corr1_Addr1"
+     ],
+     "valoresObservadosTruncados": 53
+    },
+    "columnType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "String"
+     ]
+    },
+    "sourceRecord": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "typeStringVal": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Albania",
+      "Algeria",
+      "Awesomenessfilms1",
+      "Dhillon",
+      "Heller",
+      "ISWC",
+      "Lauren",
+      "Levitt",
+      "MTVNETWORKS",
+      "Mallory",
+      "NY",
+      "Test543",
+      "Yes",
+      "checked",
+      "test"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 68,
+   "ocorrencias": 130,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "49138cdc-96db-4c32-82c4-78779e341468",
+    "commandName": "addColumn",
+    "packageName": "Record",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceRecord",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "recCopyrightData"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "string": "ID"
+      }
+     },
+     {
+      "name": "columnType",
+      "value": {
+       "type": "STRING",
+       "string": "String"
+      }
+     },
+     {
+      "name": "typeStringVal",
+      "value": {
+       "type": "STRING",
+       "string": "12345"
+      }
+     },
+     {
+      "name": "columnInsertPosition",
+      "value": {
+       "type": "STRING",
+       "string": "Last"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "recCopyrightData"
+    }
+   },
+   "exemploArquivo": "Record/1.12.2/addColumn.20261105-154231-361-1.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "1.11.0",
+   "para": "1.12.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "columnName +['Auth1_Cinematography', 'Auth1_Direction', 'Auth1_Editing', 'Auth1_EntireMotionPic', 'Auth1_FirstName', 'Auth1_LastName', 'Auth1_MiddleName', 'Auth1_OrgName', 'Auth1_Other', 'Auth1_Production', 'Auth1_ScriptScreenplay', 'Auth1_WorkForHire', 'Cert1_CertStatement', 'Cert1_NoteToOffice', 'Clmt1_Addr1', 'Clmt1_Addr2', 'Clmt1_City', 'Clmt1_FirstName', 'Clmt1_LastName', 'Clmt1_MiddleName', 'Clmt1_OrgName', 'Clmt1_PostalCode', 'Clmt1_State', 'Corr1_Addr1']",
+    "typeStringVal +['Albania', 'Algeria', 'Awesomenessfilms1', 'Dhillon', 'Heller', 'ISWC', 'Lauren', 'Levitt', 'MTVNETWORKS', 'Mallory', 'NY', 'Test543', 'Yes', 'checked', 'test']"
+   ]
+  }
+ ]
+}

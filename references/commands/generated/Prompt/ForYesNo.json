@@ -1,0 +1,127 @@
+{
+ "package": "Prompt",
+ "command": "ForYesNo",
+ "versoes": [
+  "2.3.0-20211013-175724",
+  "2.9.0"
+ ],
+ "versaoMaisRecente": "2.9.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.3.0-20211013-175724": {
+   "atributos": {
+    "promptMessage": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "promptWindowCaption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "017acb59-b253-496f-8736-0caed8f56a46",
+    "commandName": "ForYesNo",
+    "packageName": "Prompt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "promptWindowCaption",
+      "value": {
+       "type": "STRING",
+       "string": "PTP-12 Vendor Training"
+      }
+     },
+     {
+      "name": "promptMessage",
+      "value": {
+       "type": "STRING",
+       "string": "Thank you for submitting. Would you like to Continue Vendor Training?"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ContinueResponse"
+    }
+   },
+   "exemploArquivo": "Prompt/2.3.0-20211013-175724/ForYesNo.20261105-154436-517.json"
+  },
+  "2.9.0": {
+   "atributos": {
+    "promptMessage": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "promptWindowCaption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "a330c2dc-f487-4089-a1d9-39d16910c64f",
+    "commandName": "ForYesNo",
+    "packageName": "Prompt",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "promptWindowCaption",
+      "value": {
+       "type": "STRING",
+       "string": "Do you want to say success or failed?"
+      }
+     },
+     {
+      "name": "promptMessage",
+      "value": {
+       "type": "STRING",
+       "string": "Do you want to say success or failed?"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "prompt-assignment"
+    }
+   },
+   "exemploArquivo": "Prompt/2.9.0/ForYesNo.20261105-155335-289.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

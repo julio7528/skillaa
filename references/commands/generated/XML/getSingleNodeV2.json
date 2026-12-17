@@ -1,0 +1,346 @@
+{
+ "package": "XML",
+ "command": "getSingleNodeV2",
+ "versoes": [
+  "3.2.0-20211011-142223",
+  "3.4.0-20220118-154804",
+  "3.12.0",
+  "3.15.0"
+ ],
+ "versaoMaisRecente": "3.15.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.2.0-20211011-142223": {
+   "atributos": {
+    "attributeName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "xPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "5d704208-a849-46f9-9395-723517cff400",
+    "commandName": "getSingleNodeV2",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "xPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$TempXMLNode$/id"
+      }
+     },
+     {
+      "name": "attributeName",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Tempid"
+    }
+   },
+   "exemploArquivo": "XML/3.2.0-20211011-142223/getSingleNodeV2.json"
+  },
+  "3.4.0-20220118-154804": {
+   "atributos": {
+    "attributeName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "XML"
+     ]
+    },
+    "xPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "85f95331-2e84-4b67-98ab-e5c1dc5bf87b",
+    "commandName": "getSingleNodeV2",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "XML"
+      }
+     },
+     {
+      "name": "xPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$TempXMLNode$/id"
+      }
+     },
+     {
+      "name": "attributeName",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Tempid"
+    }
+   },
+   "exemploArquivo": "XML/3.4.0-20220118-154804/getSingleNodeV2.20261105-154756-115.json"
+  },
+  "3.12.0": {
+   "atributos": {
+    "attributeName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "xPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "8b64b60f-69a2-4cc0-a89c-b22d3840550a",
+    "commandName": "getSingleNodeV2",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "xPath",
+      "value": {
+       "type": "STRING",
+       "string": "//_Name"
+      }
+     },
+     {
+      "name": "attributeName",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vStrVendorName"
+    }
+   },
+   "exemploArquivo": "XML/3.12.0/getSingleNodeV2.20261105-154440-343.json"
+  },
+  "3.15.0": {
+   "atributos": {
+    "attributeName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "value"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "xPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b205c39c-835b-47f5-812a-4a33c0c5cb2e",
+    "commandName": "getSingleNodeV2",
+    "packageName": "XML",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "xPath",
+      "value": {
+       "type": "STRING",
+       "string": "//collection/row/field[@name=\"ritm_number\"]"
+      }
+     },
+     {
+      "name": "attributeName",
+      "value": {
+       "type": "STRING",
+       "string": "value"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "sRitmNumber"
+    }
+   },
+   "exemploArquivo": "XML/3.15.0/getSingleNodeV2.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.2.0-20211011-142223",
+   "para": "3.4.0-20220118-154804",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['XML']"
+   ]
+  },
+  {
+   "de": "3.4.0-20220118-154804",
+   "para": "3.12.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['Default']"
+   ]
+  },
+  {
+   "de": "3.12.0",
+   "para": "3.15.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "attributeName +['value']"
+   ]
+  }
+ ]
+}

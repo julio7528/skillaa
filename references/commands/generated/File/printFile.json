@@ -1,0 +1,145 @@
+{
+ "package": "File",
+ "command": "printFile",
+ "versoes": [
+  "6.10.1",
+  "6.11.0"
+ ],
+ "versaoMaisRecente": "6.11.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "6.10.1": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "bd9dfaab-42ab-4f20-848d-0c97ddeb575a",
+    "commandName": "printFile",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///C:/Users/KumarR0523/Downloads/Re%20CRM%20Approval-%20Access%20Digital%20-%20Addition%20of%20UV%20Rights%20to%20EzyFlix.tv%20(Australia).msg"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.10.1/printFile.json"
+  },
+  "6.11.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "bb8e0bf0-2e8a-4592-ac0a-97106c561058",
+    "commandName": "printFile",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$LicenseeFolderPath$/$LicenseeFolderName$/$FileNames{name}$.$FileNames{extension}$"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.11.0/printFile.20261105-145930-091.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,419 @@
+{
+ "package": "Excel_MS",
+ "command": "UnhideRowsColumnsInSelection",
+ "versoes": [
+  "5.7.0-20210419-191213",
+  "6.3.0-20211028-055115",
+  "6.19.1",
+  "6.20.0",
+  "6.21.7"
+ ],
+ "versaoMaisRecente": "6.21.7",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.7.0-20210419-191213": {
+   "atributos": {
+    "colsRange": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "unhideRowsSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "6a3bd81c-c04c-4743-a5ce-55b27de59880",
+    "commandName": "UnhideRowsColumnsInSelection",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "unhideRowsSelected",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "colsRange",
+      "value": {
+       "type": "STRING",
+       "string": "C:N"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "PAD"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.7.0-20210419-191213/UnhideRowsColumnsInSelection.20261105-155334-740.json"
+  },
+  "6.3.0-20211028-055115": {
+   "atributos": {
+    "colsRange": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "unhideRowsSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 25,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "af0e1b94-8b14-4f01-ac2b-31e15d6165f7",
+    "commandName": "UnhideRowsColumnsInSelection",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "unhideRowsSelected",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "colsRange",
+      "value": {
+       "type": "STRING",
+       "string": "C:N"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "PAD"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.3.0-20211028-055115/UnhideRowsColumnsInSelection.20261105-155334-520.json"
+  },
+  "6.19.1": {
+   "atributos": {
+    "rowsRange": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "unhideRowsSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "59a78049-68bd-4ced-b5c6-e7e868316ef0",
+    "commandName": "UnhideRowsColumnsInSelection",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "unhideRowsSelected",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "rowsRange",
+      "value": {
+       "type": "STRING",
+       "string": "1:500"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.19.1/UnhideRowsColumnsInSelection.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "colsRange": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "rowsRange": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "unhideRowsSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 7,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "c98aef1a-5a18-41e6-8a5f-75847e4c1e2b",
+    "commandName": "UnhideRowsColumnsInSelection",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "unhideRowsSelected",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "rowsRange",
+      "value": {
+       "type": "STRING",
+       "expression": "1:$WkFile_Start_RowNumber$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "WorkingFile"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.20.0/UnhideRowsColumnsInSelection.json"
+  },
+  "6.21.7": {
+   "atributos": {
+    "rowsRange": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "unhideRowsSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "d7d4ecfd-7c29-4765-98f8-635963a49eed",
+    "commandName": "UnhideRowsColumnsInSelection",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "unhideRowsSelected",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "rowsRange",
+      "value": {
+       "type": "STRING",
+       "expression": "1:$WkFile_Start_RowNumber$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "WorkingFile"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.21.7/UnhideRowsColumnsInSelection.20261105-154655-876.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "6.3.0-20211028-055115",
+   "para": "6.19.1",
+   "atributosNovos": [
+    "rowsRange"
+   ],
+   "atributosAusentes": [
+    "colsRange"
+   ],
+   "valoresNovos": [
+    "unhideRowsSelected +['true']"
+   ]
+  },
+  {
+   "de": "6.19.1",
+   "para": "6.20.0",
+   "atributosNovos": [
+    "colsRange"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "unhideRowsSelected +['false']"
+   ]
+  },
+  {
+   "de": "6.20.0",
+   "para": "6.21.7",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "colsRange"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

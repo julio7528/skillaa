@@ -1,0 +1,1527 @@
+{
+ "package": "String",
+ "command": "find",
+ "versoes": [
+  "3.1.0-20201014-043052",
+  "3.1.0-20201126-165909",
+  "3.2.0-20210118-185827",
+  "3.3.0-20210227-030040",
+  "4.1.0-20210427-194725",
+  "4.3.0-20210722-144812",
+  "5.3.0-20220118-134628",
+  "5.4.2-20220412-134724",
+  "5.5.2-20221006-094641",
+  "5.7.1",
+  "5.9.0",
+  "5.11.3",
+  "5.12.2"
+ ],
+ "versaoMaisRecente": "5.12.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.1.0-20201014-043052": {
+   "atributos": {
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "d08ba661-4569-4cfc-b2b0-e39626510aad",
+    "commandName": "find",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$workItem{\"Input Data\"}$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "Ref:"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "WatermarkStartIndex"
+    }
+   },
+   "exemploArquivo": "String/3.1.0-20201014-043052/find.20261105-154156-293.json"
+  },
+  "3.1.0-20201126-165909": {
+   "atributos": {
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 4,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "1cdfee77-f73f-454d-8d6e-b572fad9c552",
+    "commandName": "find",
+    "packageName": "String",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vExtractedTableText$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "expression": "$vVendorID$"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vExtractTextPosition"
+    }
+   },
+   "exemploArquivo": "String/3.1.0-20201126-165909/find.20261105-155343-628.json"
+  },
+  "3.2.0-20210118-185827": {
+   "atributos": {
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "f224e119-0b41-4700-8fdd-80dbb20511a8",
+    "commandName": "find",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$nextKey$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "."
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "nextKeyFirstPoint"
+    }
+   },
+   "exemploArquivo": "String/3.2.0-20210118-185827/find.20261105-155138-347.json"
+  },
+  "3.3.0-20210227-030040": {
+   "atributos": {
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exception",
+      "Individual-1"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 18,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "05933b1b-b6bd-40ad-9686-c6b13807fc90",
+    "commandName": "find",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$Current_Reporting$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "-"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "l_minus_pos5"
+    }
+   },
+   "exemploArquivo": "String/3.3.0-20210227-030040/find.json"
+  },
+  "4.1.0-20210427-194725": {
+   "atributos": {
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "6cf3dadd-e9a5-4d8b-8f6b-3bcc6b3fef20",
+    "commandName": "find",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vItemTableCurrentRow{KeyValue}$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "[^-[0-9]*$]"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vCheckDocNum"
+    }
+   },
+   "exemploArquivo": "String/4.1.0-20210427-194725/find.20261105-154553-152.json"
+  },
+  "4.3.0-20210722-144812": {
+   "atributos": {
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 5,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "3a7ec9bc-3a62-40e8-802d-1b4054998a57",
+    "commandName": "find",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$responseEmail_Body$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "expression": "$const_RegexDocNumber$"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "positionOfDocumentNumberInfo"
+    }
+   },
+   "exemploArquivo": "String/4.3.0-20210722-144812/find.20261105-155134-328.json"
+  },
+  "5.3.0-20220118-134628": {
+   "atributos": {
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "337275ad-7b0d-4021-8a61-0ab3479a9b7c",
+    "commandName": "find",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$EmailDict{emailMessage}$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "Ref:"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vEmailMarkStartIndex"
+    }
+   },
+   "exemploArquivo": "String/5.3.0-20220118-134628/find.20261105-155155-807.json"
+  },
+  "5.4.2-20220412-134724": {
+   "atributos": {
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Active",
+      "entry"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "272e61ab-bc38-44db-9785-4691725b0377",
+    "commandName": "find",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vResults$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "Active"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vFindResult"
+    }
+   },
+   "exemploArquivo": "String/5.4.2-20220412-134724/find.20261105-154218-230.json"
+  },
+  "5.5.2-20221006-094641": {
+   "atributos": {
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "e2422ebb-8695-4680-8d41-db339734807a",
+    "commandName": "find",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$VAnnual$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "."
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vDecimalPosition"
+    }
+   },
+   "exemploArquivo": "String/5.5.2-20221006-094641/find.20261105-154541-264.json"
+  },
+  "5.7.1": {
+   "atributos": {
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "L-R",
+      "airing",
+      "as"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 92,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "e741f14f-1acc-4770-a3bb-7cbe20336b22",
+    "commandName": "find",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$PhotoDescription$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "L-R"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "textEval_LR"
+    }
+   },
+   "exemploArquivo": "String/5.7.1/find.20261105-154701-143.json"
+  },
+  "5.9.0": {
+   "atributos": {
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Records"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 6,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "eb11e544-6e5f-42a7-a1e7-982b5f39dc16",
+    "commandName": "find",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$TempValuefromInvoiceForm$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "^[A-Za-z]"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "matchIndex"
+    }
+   },
+   "exemploArquivo": "String/5.9.0/find.20261105-154432-701.json"
+  },
+  "5.11.3": {
+   "atributos": {
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "entry"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 12,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "d4a28363-eb1e-4f23-a789-5c24d8ed0e69",
+    "commandName": "find",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$ImageText$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "\""
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "quotePos"
+    }
+   },
+   "exemploArquivo": "String/5.11.3/find.20261105-154700-234.json"
+  },
+  "5.12.2": {
+   "atributos": {
+    "find": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "isRegularExpression": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "startIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "c6c7101f-9644-447e-9d0d-af340ed86bc4",
+    "commandName": "find",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$sTableContent$"
+      }
+     },
+     {
+      "name": "find",
+      "value": {
+       "type": "STRING",
+       "string": "Order of Deck"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "isRegularExpression",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "startIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "nDeckPosition"
+    }
+   },
+   "exemploArquivo": "String/5.12.2/find.20261105-154718-935.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.1.0-20201126-165909",
+   "para": "3.2.0-20210118-185827",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "isRegularExpression +['true']"
+   ]
+  },
+  {
+   "de": "3.2.0-20210118-185827",
+   "para": "3.3.0-20210227-030040",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "find +['Exception', 'Individual-1']"
+   ]
+  },
+  {
+   "de": "3.3.0-20210227-030040",
+   "para": "4.1.0-20210427-194725",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "isRegularExpression +['true']"
+   ]
+  },
+  {
+   "de": "5.3.0-20220118-134628",
+   "para": "5.4.2-20220412-134724",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "find +['Active', 'entry']",
+    "isCaseSensitive +['true']"
+   ]
+  },
+  {
+   "de": "5.5.2-20221006-094641",
+   "para": "5.7.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "find +['L-R', 'airing', 'as']",
+    "isRegularExpression +['true']"
+   ]
+  },
+  {
+   "de": "5.7.1",
+   "para": "5.9.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "find +['Records']"
+   ]
+  },
+  {
+   "de": "5.9.0",
+   "para": "5.11.3",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "find +['entry']",
+    "isCaseSensitive +['true']"
+   ]
+  }
+ ]
+}

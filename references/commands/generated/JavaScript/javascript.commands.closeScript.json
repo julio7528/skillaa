@@ -1,0 +1,371 @@
+{
+ "package": "JavaScript",
+ "command": "javascript.commands.closeScript",
+ "versoes": [
+  "2.5.0-20210118-185244",
+  "2.6.0-20210227-025705",
+  "2.7.0-20210504-152923",
+  "2.8.0-20210722-144315",
+  "2.11.0-20220120-073751",
+  "2.14.1-20221229-051614",
+  "2.15.0",
+  "2.16.0",
+  "2.18.2"
+ ],
+ "versaoMaisRecente": "2.18.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.5.0-20210118-185244": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "ffb64f4a-4ee2-4192-aa99-2cba12865b88",
+    "commandName": "javascript.commands.closeScript",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "JavaScript/2.5.0-20210118-185244/javascript.commands.closeScript.20261105-155138-328.json"
+  },
+  "2.6.0-20210227-025705": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "f0efb991-180f-44a2-b585-699cfc81d63b",
+    "commandName": "javascript.commands.closeScript",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "JavaScript/2.6.0-20210227-025705/javascript.commands.closeScript.20261105-155142-585.json"
+  },
+  "2.7.0-20210504-152923": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "c0d7eee2-6612-4ce3-98bb-756a0ab28c75",
+    "commandName": "javascript.commands.closeScript",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "JavaScript/2.7.0-20210504-152923/javascript.commands.closeScript.json"
+  },
+  "2.8.0-20210722-144315": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "a3d52975-401a-44ff-95e7-72c75b38b13d",
+    "commandName": "javascript.commands.closeScript",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "JavaScript/2.8.0-20210722-144315/javascript.commands.closeScript.20261105-155136-512.json"
+  },
+  "2.11.0-20220120-073751": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "4998ae4a-001f-4e45-a085-18e3f7284773",
+    "commandName": "javascript.commands.closeScript",
+    "packageName": "JavaScript",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "JavaScript/2.11.0-20220120-073751/javascript.commands.closeScript.20261105-150055-259.json"
+  },
+  "2.14.1-20221229-051614": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "2a605e44-2f73-4fbb-be0d-40f95311800c",
+    "commandName": "javascript.commands.closeScript",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "JavaScript/2.14.1-20221229-051614/javascript.commands.closeScript.20261105-145841-980.json"
+  },
+  "2.15.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "77e8e66f-4d5a-4bdf-a366-056ed9ad5d4a",
+    "commandName": "javascript.commands.closeScript",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "JavaScript/2.15.0/javascript.commands.closeScript.20261105-155335-081.json"
+  },
+  "2.16.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "9b525109-8869-4834-b26d-98decdbd6000",
+    "commandName": "javascript.commands.closeScript",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "JavaScript/2.16.0/javascript.commands.closeScript.20261105-154700-479.json"
+  },
+  "2.18.2": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "65fd5831-eff1-48ca-b2f0-9b656d6aab88",
+    "commandName": "javascript.commands.closeScript",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "JavaScript/2.18.2/javascript.commands.closeScript.20261105-154533-820.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

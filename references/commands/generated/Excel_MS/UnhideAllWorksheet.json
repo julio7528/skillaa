@@ -1,0 +1,88 @@
+{
+ "package": "Excel_MS",
+ "command": "UnhideAllWorksheet",
+ "versoes": [
+  "6.20.0",
+  "6.23.7"
+ ],
+ "versaoMaisRecente": "6.23.7",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "6.20.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "d3f0771e-a338-4d6b-8ba1-2f9b7090c33d",
+    "commandName": "UnhideAllWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ExcelAdvancedSession$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.20.0/UnhideAllWorksheet.20261105-154110-378.json"
+  },
+  "6.23.7": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "acc77913-235c-49ec-9b3f-540fdce6568c",
+    "commandName": "UnhideAllWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.7/UnhideAllWorksheet.20261105-154110-087.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,474 @@
+{
+ "package": "Salesforce",
+ "command": "Update_Record",
+ "versoes": [
+  "2.1.0",
+  "2.7.0",
+  "2.8.0"
+ ],
+ "versaoMaisRecente": "2.8.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0": {
+   "atributos": {
+    "fieldType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "objectFieldsDictionary": {
+     "tipos": [
+      "DICTIONARY"
+     ],
+     "payload": [
+      "dictionary"
+     ]
+    },
+    "objectFieldsEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "objectType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Opportunity",
+      "Show__c",
+      "contact",
+      "dfsle__EnvelopeStatus__c"
+     ]
+    },
+    "recordID": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 8,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "0144b90c-9b92-4a10-a4e8-68eedea0fb16",
+    "commandName": "Update_Record",
+    "packageName": "Salesforce",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "objectType",
+      "value": {
+       "type": "STRING",
+       "string": "Show__c"
+      }
+     },
+     {
+      "name": "recordID",
+      "value": {
+       "type": "STRING",
+       "expression": "$TableRow[5]$"
+      }
+     },
+     {
+      "name": "fieldType",
+      "value": {
+       "type": "STRING",
+       "string": "SELECT_ATTRIBUTE_TYPE_ENTRYLIST"
+      }
+     },
+     {
+      "name": "objectFieldsEntryList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Salesforce/2.1.0/Update_Record.20261105-154623-584.json"
+  },
+  "2.7.0": {
+   "atributos": {
+    "fieldType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "objectFieldsEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "objectType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Case"
+     ]
+    },
+    "recordID": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 19,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "570f127f-bd1d-4aaa-b6e0-9bc4cd6b2183",
+    "commandName": "Update_Record",
+    "packageName": "Salesforce",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "objectType",
+      "value": {
+       "type": "STRING",
+       "string": "Case"
+      }
+     },
+     {
+      "name": "recordID",
+      "value": {
+       "type": "STRING",
+       "expression": "$NewCase{Id}$"
+      }
+     },
+     {
+      "name": "fieldType",
+      "value": {
+       "type": "STRING",
+       "string": "SELECT_ATTRIBUTE_TYPE_ENTRYLIST"
+      }
+     },
+     {
+      "name": "objectFieldsEntryList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Salesforce/2.7.0/Update_Record.20261105-154921-838.json"
+  },
+  "2.8.0": {
+   "atributos": {
+    "fieldType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "objectFieldsEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "objectType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "recordID": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "c0c8253d-08fa-49d7-9cd5-7122051e44cb",
+    "commandName": "Update_Record",
+    "packageName": "Salesforce",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "objectType",
+      "value": {
+       "type": "STRING",
+       "expression": "$SF_RPALogObject$"
+      }
+     },
+     {
+      "name": "recordID",
+      "value": {
+       "type": "STRING",
+       "expression": "$SF_RPALogID$"
+      }
+     },
+     {
+      "name": "fieldType",
+      "value": {
+       "type": "STRING",
+       "string": "SELECT_ATTRIBUTE_TYPE_ENTRYLIST"
+      }
+     },
+     {
+      "name": "objectFieldsEntryList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Salesforce/2.8.0/Update_Record.20261105-154905-105.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.1.0",
+   "para": "2.7.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "objectFieldsDictionary"
+   ],
+   "valoresNovos": [
+    "objectType +['Case']"
+   ]
+  }
+ ]
+}

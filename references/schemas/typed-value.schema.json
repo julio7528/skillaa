@@ -1,0 +1,222 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "A360 typed value envelope (observed starter schema)",
+  "description": "Known value discriminators from one supplied export. Additional discriminators may exist; keep this schema extensible.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/stringValue"
+    },
+    {
+      "$ref": "#/$defs/numberValue"
+    },
+    {
+      "$ref": "#/$defs/booleanValue"
+    },
+    {
+      "$ref": "#/$defs/variableValue"
+    },
+    {
+      "$ref": "#/$defs/expressionValue"
+    },
+    {
+      "$ref": "#/$defs/fileValue"
+    },
+    {
+      "$ref": "#/$defs/windowValue"
+    },
+    {
+      "$ref": "#/$defs/uiObjectValue"
+    },
+    {
+      "$ref": "#/$defs/taskbotValue"
+    },
+    {
+      "$ref": "#/$defs/conditionalValue"
+    },
+    {
+      "$ref": "#/$defs/unknownValue"
+    }
+  ],
+  "$defs": {
+    "stringValue": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "const": "STRING"
+        },
+        "string": {
+          "type": "string"
+        },
+        "expression": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "type"
+      ],
+      "additionalProperties": true
+    },
+    "numberValue": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "const": "NUMBER"
+        },
+        "number": {
+          "type": [
+            "string",
+            "number"
+          ]
+        }
+      },
+      "required": [
+        "type"
+      ],
+      "additionalProperties": true
+    },
+    "booleanValue": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "const": "BOOLEAN"
+        },
+        "boolean": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "type"
+      ],
+      "additionalProperties": true
+    },
+    "variableValue": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "const": "VARIABLE"
+        },
+        "variableName": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "type"
+      ],
+      "additionalProperties": true
+    },
+    "expressionValue": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "const": "STRING"
+        },
+        "expression": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "type",
+        "expression"
+      ],
+      "additionalProperties": true
+    },
+    "fileValue": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "const": "FILE"
+        },
+        "string": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "type"
+      ],
+      "additionalProperties": true
+    },
+    "windowValue": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "const": "WINDOW"
+        },
+        "expression": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "type"
+      ],
+      "additionalProperties": true
+    },
+    "uiObjectValue": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "const": "UIOBJECT"
+        },
+        "uiObject": {
+          "type": "object"
+        },
+        "uiObjectWindow": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "type"
+      ],
+      "additionalProperties": true
+    },
+    "taskbotValue": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "const": "TASKBOT"
+        },
+        "taskbotInput": {
+          "type": "object"
+        },
+        "taskbotFile": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "type"
+      ],
+      "additionalProperties": true
+    },
+    "conditionalValue": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "const": "CONDITIONAL"
+        },
+        "conditionalName": {
+          "type": "string"
+        },
+        "packageName": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "type",
+        "conditionalName",
+        "packageName"
+      ],
+      "additionalProperties": true
+    },
+    "unknownValue": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "type"
+      ],
+      "additionalProperties": true
+    }
+  }
+}

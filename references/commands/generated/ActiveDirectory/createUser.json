@@ -1,0 +1,215 @@
+{
+ "package": "ActiveDirectory",
+ "command": "createUser",
+ "versoes": [
+  "3.9.0"
+ ],
+ "versaoMaisRecente": "3.9.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.9.0": {
+   "atributos": {
+    "department": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "description": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "displayName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AutomationAnywhere"
+     ]
+    },
+    "email": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "firstName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AA",
+      "Automation"
+     ]
+    },
+    "initials": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isActive": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "lastName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Anywhere",
+      "RPA"
+     ]
+    },
+    "logonName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "aa.rpa",
+      "automation.anywhere"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AA",
+      "mtvn"
+     ]
+    },
+    "setAccountOptions": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "title": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "userName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AutomationAnywhere"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 6,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "1aaab6b0-a3bb-442f-9602-5c2dfef4bf7e",
+    "commandName": "createUser",
+    "packageName": "ActiveDirectory",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "userName",
+      "value": {
+       "type": "STRING",
+       "string": "AA RPA"
+      }
+     },
+     {
+      "name": "logonName",
+      "value": {
+       "type": "STRING",
+       "string": "aa.rpa"
+      }
+     },
+     {
+      "name": "firstName",
+      "value": {
+       "type": "STRING",
+       "string": "AA"
+      }
+     },
+     {
+      "name": "lastName",
+      "value": {
+       "type": "STRING",
+       "string": "RPA"
+      }
+     },
+     {
+      "name": "displayName",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "initials",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "email",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "description",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ActiveDirectory/3.9.0/createUser.2.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

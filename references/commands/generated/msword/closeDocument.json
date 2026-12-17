@@ -1,0 +1,121 @@
+{
+ "package": "msword",
+ "command": "closeDocument",
+ "versoes": [
+  "1.0.3",
+  "1.3.0"
+ ],
+ "versaoMaisRecente": "1.3.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.3": {
+   "atributos": {
+    "saveChanges": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "6ac77a21-383a-453a-b2f1-c781bcd1c397",
+    "commandName": "closeDocument",
+    "packageName": "msword",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     },
+     {
+      "name": "saveChanges",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "msword/1.0.3/closeDocument.json"
+  },
+  "1.3.0": {
+   "atributos": {
+    "saveChanges": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "8730b329-c94f-402e-bbda-b80c0a8ab0e1",
+    "commandName": "closeDocument",
+    "packageName": "msword",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "CreateWordDocSession"
+       }
+      }
+     },
+     {
+      "name": "saveChanges",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "msword/1.3.0/closeDocument.20261105-154229-621.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

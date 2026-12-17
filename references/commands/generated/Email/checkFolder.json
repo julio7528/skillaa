@@ -1,0 +1,477 @@
+{
+ "package": "Email",
+ "command": "checkFolder",
+ "versoes": [
+  "3.3.0-20210109-150633",
+  "3.7.1-20210831-091101",
+  "3.8.0-20211122-062547",
+  "3.10.2-20220406-191511",
+  "3.13.1-20220713-173156",
+  "3.17.6",
+  "3.23.2"
+ ],
+ "versaoMaisRecente": "3.23.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.3.0-20210109-150633": {
+   "atributos": {
+    "folderName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "60c6827d-f084-468a-9338-d9590c8f3487",
+    "commandName": "checkFolder",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderName",
+      "value": {
+       "type": "STRING",
+       "string": "\\\\Rakesh.Kumar@viacomcontractor.com/RPA - Invoice Change - Payment Terms"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vIsFolder_Found"
+    }
+   },
+   "exemploArquivo": "Email/3.3.0-20210109-150633/checkFolder.20261105-155213-836.json"
+  },
+  "3.7.1-20210831-091101": {
+   "atributos": {
+    "folderName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "8724628b-a217-4d33-aaf6-a334cf2d7d50",
+    "commandName": "checkFolder",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderName",
+      "value": {
+       "type": "STRING",
+       "expression": "$IFolderName$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "DoesFolderExist"
+    }
+   },
+   "exemploArquivo": "Email/3.7.1-20210831-091101/checkFolder.20261105-155211-650.json"
+  },
+  "3.8.0-20211122-062547": {
+   "atributos": {
+    "folderName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ReadEmail-1",
+      "ReadEmail-2"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "ea09ae69-9670-471e-9235-f69b8c421261",
+    "commandName": "checkFolder",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "ReadEmail-1"
+      }
+     },
+     {
+      "name": "folderName",
+      "value": {
+       "type": "STRING",
+       "expression": "$ISubFolder$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vDoesFolderExist"
+    }
+   },
+   "exemploArquivo": "Email/3.8.0-20211122-062547/checkFolder.20261105-155130-858.json"
+  },
+  "3.10.2-20220406-191511": {
+   "atributos": {
+    "folderName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ReadEmail",
+      "ReadEmail1"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "e3a2f396-bbb5-44c6-854b-1350f959b481",
+    "commandName": "checkFolder",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "ReadEmail"
+      }
+     },
+     {
+      "name": "folderName",
+      "value": {
+       "type": "STRING",
+       "expression": "$vProcessedEmailFolder$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vDoesFolderExist"
+    }
+   },
+   "exemploArquivo": "Email/3.10.2-20220406-191511/checkFolder.20261105-155155-712.json"
+  },
+  "3.13.1-20220713-173156": {
+   "atributos": {
+    "folderName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession-Folder"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "788a969d-5d47-4d40-a97d-9e41ec127028",
+    "commandName": "checkFolder",
+    "packageName": "Email",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession-Folder"
+      }
+     },
+     {
+      "name": "folderName",
+      "value": {
+       "type": "STRING",
+       "expression": "$IEmailSubFolder$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vDoesFolderExist"
+    }
+   },
+   "exemploArquivo": "Email/3.13.1-20220713-173156/checkFolder.20261105-154116-656.json"
+  },
+  "3.17.6": {
+   "atributos": {
+    "folderName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "3ae9b284-7145-48fb-b282-24564f0f58be",
+    "commandName": "checkFolder",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderName",
+      "value": {
+       "type": "STRING",
+       "string": "Inbox/Test"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "DoesFolderExist"
+    }
+   },
+   "exemploArquivo": "Email/3.17.6/checkFolder.20261105-150011-230.json"
+  },
+  "3.23.2": {
+   "atributos": {
+    "folderName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "b016f9b5-5bd6-49be-baf4-eff463f80411",
+    "commandName": "checkFolder",
+    "packageName": "Email",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderName",
+      "value": {
+       "type": "STRING",
+       "string": "Inbox/TAX-02/Input"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "DoesFolderExist"
+    }
+   },
+   "exemploArquivo": "Email/3.23.2/checkFolder.20261105-154552-516.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.7.1-20210831-091101",
+   "para": "3.8.0-20211122-062547",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['ReadEmail-1', 'ReadEmail-2']"
+   ]
+  },
+  {
+   "de": "3.8.0-20211122-062547",
+   "para": "3.10.2-20220406-191511",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['ReadEmail', 'ReadEmail1']"
+   ]
+  },
+  {
+   "de": "3.10.2-20220406-191511",
+   "para": "3.13.1-20220713-173156",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['EmailSession-Folder']"
+   ]
+  },
+  {
+   "de": "3.13.1-20220713-173156",
+   "para": "3.17.6",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['EmailSession']"
+   ]
+  }
+ ]
+}

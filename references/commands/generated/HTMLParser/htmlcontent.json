@@ -1,0 +1,74 @@
+{
+ "package": "HTMLParser",
+ "command": "htmlcontent",
+ "versoes": [
+  "1.0.3-20200730-170850"
+ ],
+ "versaoMaisRecente": "1.0.3-20200730-170850",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.3-20200730-170850": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "sourcetype": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FILE",
+      "WEB"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 25,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "bc2d5250-3a92-4ecd-b70c-b5cbe286043d",
+    "commandName": "htmlcontent",
+    "packageName": "HTMLParser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "string": "https://ifconfig.me/ip"
+      }
+     },
+     {
+      "name": "sourcetype",
+      "value": {
+       "type": "STRING",
+       "string": "WEB"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExternalIPAddress"
+    }
+   },
+   "exemploArquivo": "HTMLParser/1.0.3-20200730-170850/htmlcontent.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

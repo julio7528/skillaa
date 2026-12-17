@@ -1,0 +1,101 @@
+{
+ "package": "PPT Package",
+ "command": "ReplaceText",
+ "versoes": [
+  "2.4.1-20220307-123145"
+ ],
+ "versaoMaisRecente": "2.4.1-20220307-123145",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.4.1-20220307-123145": {
+   "atributos": {
+    "inputFilepath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "keyValuePair": {
+     "tipos": [
+      "DICTIONARY"
+     ],
+     "payload": [
+      "dictionary"
+     ]
+    },
+    "outputFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "slidePos": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 85,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "3bde3319-4074-4d79-b124-aec1a173d32f",
+    "commandName": "ReplaceText",
+    "packageName": "PPT Package",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "inputFilepath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///D:/PPC%20Earnings%20Deck/Phase-2/Output/PPCDeck.pptx"
+      }
+     },
+     {
+      "name": "outputFilePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///D:/PPC%20Earnings%20Deck/Phase-2/Output/PPCDeck.pptx"
+      }
+     },
+     {
+      "name": "slidePos",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "keyValuePair",
+      "value": {
+       "type": "DICTIONARY",
+       "dictionary": [
+        {
+         "key": "{Title_Slide1}",
+         "value": {
+          "type": "STRING",
+          "expression": "$CY_FY$ OIBDA Drivers"
+         }
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "PPT Package/2.4.1-20220307-123145/ReplaceText.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

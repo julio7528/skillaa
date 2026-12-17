@@ -1,0 +1,336 @@
+{
+ "package": "TriggerLoop",
+ "command": "TriggerLoop.commands.loop",
+ "versoes": [
+  "0.5.0-20210707-200035",
+  "0.6.0-20211103-165914",
+  "0.7.0-20220715-220725"
+ ],
+ "versaoMaisRecente": "0.7.0-20220715-220725",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "0.5.0-20210707-200035": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [
+    "TriggerLoop.TriggerLoop.commands.handle"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "3e2d62a3-c723-4560-8fdc-e6a0c0aba343",
+    "commandName": "TriggerLoop.commands.loop",
+    "packageName": "TriggerLoop",
+    "disabled": false,
+    "branches": [
+     {
+      "uid": "1b2ae9ab-cae8-4055-a31c-90718732c924",
+      "commandName": "TriggerLoop.commands.handle",
+      "packageName": "TriggerLoop",
+      "disabled": false,
+      "children": [
+       {
+        "uid": "0046d13b-3c6e-4087-b9d4-c58b1fad6591",
+        "commandName": "loop.commands.start",
+        "packageName": "Loop",
+        "disabled": false,
+        "children": [
+         {
+          "uid": "958fe769-8896-4a43-8fcb-66a4d99dbae5",
+          "commandName": "uiFormDisplay",
+          "packageName": "Forms",
+          "disabled": false,
+          "attributes": [
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           }
+          ]
+         },
+         {
+          "uid": "d8eb498b-9001-4aaf-b5ad-fc3813f98f6b",
+          "commandName": "formSetValue",
+          "packageName": "Forms",
+          "disabled": false,
+          "attributes": [
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           }
+          ]
+         },
+         {
+          "uid": "7c0fbf58-0472-4a96-a0d2-025ddca8ec76",
+          "commandName": "formSetValue",
+          "packageName": "Forms",
+          "disabled": false,
+          "attributes": [
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           }
+          ]
+         },
+         {
+          "uid": "d1475a48-6fbe-4c0b-9806-46988e0c0219",
+          "commandName": "messageBox",
+          "packageName": "MessageBox",
+          "disabled": false,
+          "attributes": [
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           }
+          ]
+         }
+        ],
+        "attributes": [
+         {
+          "name": "loopType",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "iterator",
+          "returnTo": {
+           "type": "...",
+           "variableName": "..."
+          },
+          "attributes": [
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           }
+          ],
+          "value": {
+           "type": "...",
+           "iteratorName": "...",
+           "packageName": "..."
+          }
+         }
+        ]
+       }
+      ],
+      "attributes": [
+       {
+        "name": "trigger",
+        "attributes": [
+         {
+          "name": "hotkey",
+          "value": {
+           "type": "...",
+           "hotKey": "..."
+          }
+         }
+        ],
+        "value": {
+         "type": "TRIGGER",
+         "triggerName": "HotKeyTrigger",
+         "packageName": "HotKeyTrigger"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "exemploArquivo": "TriggerLoop/0.5.0-20210707-200035/TriggerLoop.commands.loop.20261105-154436-251.json"
+  },
+  "0.6.0-20211103-165914": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [
+    "TriggerLoop.TriggerLoop.commands.handle"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": null,
+   "exemploArquivo": null
+  },
+  "0.7.0-20220715-220725": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [
+    "TriggerLoop.TriggerLoop.commands.handle"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "690a7c55-1d6e-40f2-8319-ea0fed593aad",
+    "commandName": "TriggerLoop.commands.loop",
+    "packageName": "TriggerLoop",
+    "disabled": true,
+    "branches": [
+     {
+      "uid": "98236c26-9772-4de9-b48b-b11bedf655b0",
+      "commandName": "TriggerLoop.commands.handle",
+      "packageName": "TriggerLoop",
+      "disabled": false,
+      "children": [
+       {
+        "uid": "fe4d7969-5696-4147-840f-d7910aec9d5a",
+        "commandName": "runApp",
+        "packageName": "Application",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "filePath",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "startInPath",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "parameters",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         }
+        ]
+       },
+       {
+        "uid": "51fda507-da5e-4234-ac8f-e4eab3cc8099",
+        "commandName": "messageBox",
+        "packageName": "MessageBox",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "title",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "content",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "scrollLines",
+          "value": {
+           "type": "...",
+           "number": "..."
+          }
+         },
+         {
+          "name": "closeMsgBox",
+          "value": {
+           "type": "...",
+           "boolean": "..."
+          }
+         }
+        ]
+       },
+       {
+        "uid": "13d1eb5c-d749-4b79-b76e-7b9cd57b1073",
+        "commandName": "TriggerLoop.commands.break",
+        "packageName": "TriggerLoop",
+        "disabled": false
+       }
+      ],
+      "attributes": [
+       {
+        "name": "trigger",
+        "attributes": [
+         {
+          "name": "formId",
+          "value": {
+           "type": "...",
+           "variableName": "..."
+          }
+         },
+         {
+          "name": "formElementId",
+          "value": {
+           "type": "...",
+           "formElementId": "...",
+           "formElementType": "..."
+          }
+         },
+         {
+          "name": "valueChangedAction",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         }
+        ],
+        "value": {
+         "type": "TRIGGER",
+         "triggerName": "formEvents",
+         "packageName": "Forms"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "exemploArquivo": "TriggerLoop/0.7.0-20220715-220725/TriggerLoop.commands.loop.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,229 @@
+{
+ "package": "Window",
+ "command": "assign",
+ "versoes": [
+  "5.0.0-20210727-182016",
+  "5.8.0-20220923-081314",
+  "5.9.0-20221221-162100",
+  "5.11.0",
+  "5.14.1"
+ ],
+ "versaoMaisRecente": "5.14.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.0.0-20210727-182016": {
+   "atributos": {
+    "sourceWindow": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "90b9a2ac-82f1-4d85-b4ab-7a2d5b483c93",
+    "commandName": "assign",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceWindow",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$browser-4$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "wnd_ReconDue"
+    }
+   },
+   "exemploArquivo": "Window/5.0.0-20210727-182016/assign.20261105-155336-177.json"
+  },
+  "5.8.0-20220923-081314": {
+   "atributos": {
+    "sourceWindow": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "3849ecdc-3bc3-4142-9db6-ab85b18a9e32",
+    "commandName": "assign",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceWindow",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window1$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Charmwindow"
+    }
+   },
+   "exemploArquivo": "Window/5.8.0-20220923-081314/assign.20261105-154625-148.json"
+  },
+  "5.9.0-20221221-162100": {
+   "atributos": {
+    "sourceWindow": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "window"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "f3faa4ff-e936-44c6-9264-7751a041bde5",
+    "commandName": "assign",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceWindow",
+      "value": {
+       "type": "WINDOW",
+       "window": {
+        "type": "WINDOW",
+        "presetType": "CURRENTLY_ACTIVE"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SitepagesWindow"
+    }
+   },
+   "exemploArquivo": "Window/5.9.0-20221221-162100/assign.20261105-154249-380.json"
+  },
+  "5.11.0": {
+   "atributos": {
+    "sourceWindow": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 32,
+   "botsDistintos": 16,
+   "exemplo": {
+    "uid": "4fe4d16d-0065-4968-8dc0-850faf84b3cb",
+    "commandName": "assign",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceWindow",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window1$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "CurrentWindow"
+    }
+   },
+   "exemploArquivo": "Window/5.11.0/assign.json"
+  },
+  "5.14.1": {
+   "atributos": {
+    "sourceWindow": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 13,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "83aa4339-d290-4861-b9d1-21cc6bd23e8f",
+    "commandName": "assign",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceWindow",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$ChangeParkedInvoiceDocument$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ActiveWindow"
+    }
+   },
+   "exemploArquivo": "Window/5.14.1/assign.20261105-153947-927.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,1351 @@
+{
+ "package": "GenerativeAI",
+ "command": "AzureOpenAIChat",
+ "versoes": [
+  "1.0.1",
+  "1.10.3",
+  "1.12.0",
+  "1.15.1",
+  "1.16.1",
+  "1.18.1",
+  "1.18.4"
+ ],
+ "versaoMaisRecente": "1.18.4",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.1": {
+   "atributos": {
+    "apiKey": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "apiVersion": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "deploymentID": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "rpagpt4",
+      "rpagpt4_1",
+      "rpagpt4o",
+      "rpaqadeployment",
+      "rpatestdeployment"
+     ]
+    },
+    "endpoint": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "maxTokens": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "CompareParamount",
+      "Default",
+      "DisneyAI",
+      "ParamountAI"
+     ]
+    },
+    "showMoreOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "No",
+      "Yes"
+     ]
+    },
+    "temperature": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "userInputFrequencyPenalty": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "userInputPresencePenalty": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "userInputUser": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "userMessage": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 14,
+   "ocorrencias": 178,
+   "botsDistintos": 19,
+   "exemplo": {
+    "uid": "1efe8012-fa4d-46e6-b197-6282979a4198",
+    "commandName": "AzureOpenAIChat",
+    "packageName": "GenerativeAI",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "endpoint",
+      "value": {
+       "type": "STRING",
+       "string": "https://a360rpaparamount.openai.azure.com/"
+      }
+     },
+     {
+      "name": "deploymentID",
+      "value": {
+       "type": "STRING",
+       "string": "rpaqadeployment"
+      }
+     },
+     {
+      "name": "apiKey",
+      "value": {
+       "type": "STRING",
+       "string": "a50491a7f05c49cda8de72cce998b3ea"
+      }
+     },
+     {
+      "name": "userMessage",
+      "value": {
+       "type": "STRING",
+       "expression": "$AIQuestion$? Answer me from company's earnings transcript report - $SampleString$"
+      }
+     },
+     {
+      "name": "maxTokens",
+      "value": {
+       "type": "NUMBER",
+       "number": "256"
+      }
+     },
+     {
+      "name": "temperature",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "ParamountAI"
+      }
+     },
+     {
+      "name": "showMoreOptions",
+      "value": {
+       "type": "STRING",
+       "string": "No"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "AIAnswer"
+    }
+   },
+   "exemploArquivo": "GenerativeAI/1.0.1/AzureOpenAIChat.json"
+  },
+  "1.10.3": {
+   "atributos": {
+    "apiKey": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "apiVersion": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "deploymentID": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "rpagpt4o"
+     ]
+    },
+    "deprecatedOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "deprecated",
+      "latestVersion"
+     ]
+    },
+    "endpoint": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "maxTokens": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "showMoreOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "No"
+     ]
+    },
+    "temperature": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "userMessage": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 28,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "510309b0-c15f-4dbf-8958-25bd8b3330f6",
+    "commandName": "AzureOpenAIChat",
+    "packageName": "GenerativeAI",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "deprecatedOptions",
+      "value": {
+       "type": "STRING",
+       "string": "latestVersion"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "expression": "ParamountAI$SampleNumber.Number:toString$"
+       }
+      }
+     },
+     {
+      "name": "deploymentID",
+      "value": {
+       "type": "STRING",
+       "string": "rpagpt4o"
+      }
+     },
+     {
+      "name": "userMessage",
+      "value": {
+       "type": "STRING",
+       "string": "when I ask you a question, can you search information on internet and let me know?"
+      }
+     },
+     {
+      "name": "maxTokens",
+      "value": {
+       "type": "NUMBER",
+       "number": "256"
+      }
+     },
+     {
+      "name": "temperature",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "showMoreOptions",
+      "value": {
+       "type": "STRING",
+       "string": "No"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "AIResponse"
+    }
+   },
+   "exemploArquivo": "GenerativeAI/1.10.3/AzureOpenAIChat.json"
+  },
+  "1.12.0": {
+   "atributos": {
+    "deploymentID": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "deprecatedOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "latestVersion"
+     ]
+    },
+    "maxTokens": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "showMoreOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "No"
+     ]
+    },
+    "temperature": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "userMessage": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "a16d50d3-c466-42f1-9b5f-73e45f069385",
+    "commandName": "AzureOpenAIChat",
+    "packageName": "GenerativeAI",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "deprecatedOptions",
+      "value": {
+       "type": "STRING",
+       "string": "latestVersion"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "ParamountAI"
+       }
+      }
+     },
+     {
+      "name": "deploymentID",
+      "value": {
+       "type": "STRING",
+       "expression": "$DeploymentID$"
+      }
+     },
+     {
+      "name": "userMessage",
+      "value": {
+       "type": "STRING",
+       "expression": "Here is the data extracted from an invoice and I need to retrieve specific information from the data: $TextSourceData$"
+      }
+     },
+     {
+      "name": "maxTokens",
+      "value": {
+       "type": "NUMBER",
+       "number": "4096"
+      }
+     },
+     {
+      "name": "temperature",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "showMoreOptions",
+      "value": {
+       "type": "STRING",
+       "string": "No"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "AIResponse"
+    }
+   },
+   "exemploArquivo": "GenerativeAI/1.12.0/AzureOpenAIChat.json"
+  },
+  "1.15.1": {
+   "atributos": {
+    "apiKey": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "apiVersion": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "deploymentID": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "rpagpt4_1"
+     ]
+    },
+    "deprecatedOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "deprecated"
+     ]
+    },
+    "endpoint": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "maxTokens": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "responseFormatOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "showMoreOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Yes"
+     ]
+    },
+    "temperature": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "userInputFrequencyPenalty": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "userInputPresencePenalty": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "userInputUser": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "userMessage": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "df7e50f4-da6f-4372-bfaa-4f86ad6a34fe",
+    "commandName": "AzureOpenAIChat",
+    "packageName": "GenerativeAI",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "endpoint",
+      "value": {
+       "type": "STRING",
+       "string": "https://a360rpaparamount.openai.azure.com/"
+      }
+     },
+     {
+      "name": "deploymentID",
+      "value": {
+       "type": "STRING",
+       "string": "rpagpt4_1"
+      }
+     },
+     {
+      "name": "apiKey",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "AzureAPILogin",
+        "lockerName": "AIApplications",
+        "attributeName": "APIKey"
+       }
+      }
+     },
+     {
+      "name": "userMessage",
+      "value": {
+       "type": "STRING",
+       "expression": "What is the period start date from this text extracted from a document? Give me only the precise response and don't add any statements to your response. - $ExtractText$"
+      }
+     },
+     {
+      "name": "maxTokens",
+      "value": {
+       "type": "NUMBER",
+       "number": "256"
+      }
+     },
+     {
+      "name": "temperature",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "expression": "ParamountAI$CountRowNumber.Number:toString$Releasedate"
+      }
+     },
+     {
+      "name": "showMoreOptions",
+      "value": {
+       "type": "STRING",
+       "string": "Yes"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "AIResponse"
+    }
+   },
+   "exemploArquivo": "GenerativeAI/1.15.1/AzureOpenAIChat.20261105-154856-685.json"
+  },
+  "1.16.1": {
+   "atributos": {
+    "deploymentID": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "rpagpt4o"
+     ]
+    },
+    "deprecatedOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "latestVersion"
+     ]
+    },
+    "maxTokens": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "showMoreOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "No"
+     ]
+    },
+    "temperature": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "userMessage": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 25,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "d3dd8d61-c0c4-420f-93b3-02e2c722e940",
+    "commandName": "AzureOpenAIChat",
+    "packageName": "GenerativeAI",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "deprecatedOptions",
+      "value": {
+       "type": "STRING",
+       "string": "latestVersion"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "expression": "$ExcelRow{Company}$"
+       }
+      }
+     },
+     {
+      "name": "deploymentID",
+      "value": {
+       "type": "STRING",
+       "string": "rpagpt4o"
+      }
+     },
+     {
+      "name": "userMessage",
+      "value": {
+       "type": "STRING",
+       "expression": "Here is $ExcelRow{Company}$'s earnings statement. I will be asking you questions, please reply in a precise way and use only the text as data source and nothing else. $AISourceData$"
+      }
+     },
+     {
+      "name": "maxTokens",
+      "value": {
+       "type": "NUMBER",
+       "number": "256"
+      }
+     },
+     {
+      "name": "temperature",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "showMoreOptions",
+      "value": {
+       "type": "STRING",
+       "string": "No"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "AIResponse"
+    }
+   },
+   "exemploArquivo": "GenerativeAI/1.16.1/AzureOpenAIChat.json"
+  },
+  "1.18.1": {
+   "atributos": {
+    "apiKey": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "apiVersion": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "deploymentID": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "rpagpt4_1",
+      "rpagpt4o"
+     ]
+    },
+    "deprecatedOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "deprecated",
+      "latestVersion"
+     ]
+    },
+    "endpoint": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "maxTokens": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "showMoreOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "No"
+     ]
+    },
+    "temperature": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "userMessage": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 41,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "7fff6c79-5d9f-4129-af23-fb4d33840537",
+    "commandName": "AzureOpenAIChat",
+    "packageName": "GenerativeAI",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "deprecatedOptions",
+      "value": {
+       "type": "STRING",
+       "string": "deprecated"
+      }
+     },
+     {
+      "name": "endpoint",
+      "value": {
+       "type": "STRING",
+       "string": "https://a360rpaparamount.openai.azure.com/"
+      }
+     },
+     {
+      "name": "apiKey",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "AzureAPILogin",
+        "lockerName": "AIApplications",
+        "attributeName": "APIKey"
+       }
+      }
+     },
+     {
+      "name": "apiVersion",
+      "value": {
+       "type": "STRING",
+       "string": "2026-03-05"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "deploymentID",
+      "value": {
+       "type": "STRING",
+       "string": "rpagpt4o"
+      }
+     },
+     {
+      "name": "userMessage",
+      "value": {
+       "type": "STRING",
+       "expression": "$strAI_Summary_Prompt$\n\nPlease consider the below feedbacks for summarization\n$SampleString$\n\n"
+      }
+     },
+     {
+      "name": "maxTokens",
+      "value": {
+       "type": "NUMBER",
+       "number": "256"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "strAzureOpenAiResponse"
+    }
+   },
+   "exemploArquivo": "GenerativeAI/1.18.1/AzureOpenAIChat.json"
+  },
+  "1.18.4": {
+   "atributos": {
+    "apiKey": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "apiVersion": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "deploymentID": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "deprecatedOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "deprecated"
+     ]
+    },
+    "endpoint": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "maxTokens": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "showMoreOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "No"
+     ]
+    },
+    "temperature": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "userMessage": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "a9c37f28-13ae-4088-a6e4-222814ec1217",
+    "commandName": "AzureOpenAIChat",
+    "packageName": "GenerativeAI",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "deprecatedOptions",
+      "value": {
+       "type": "STRING",
+       "string": "deprecated"
+      }
+     },
+     {
+      "name": "endpoint",
+      "value": {
+       "type": "STRING",
+       "string": "https://srika-mmn5cv1c-eastus2.cognitiveservices.azure.com/"
+      }
+     },
+     {
+      "name": "apiKey",
+      "value": {
+       "type": "STRING",
+       "string": "YOUR_AZURE_AI_SERVICES_KEY"
+      }
+     },
+     {
+      "name": "apiVersion",
+      "value": {
+       "type": "STRING",
+       "string": "2024-12-01-preview"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "deploymentID",
+      "value": {
+       "type": "STRING",
+       "string": "hyperautomation-dotmmacro"
+      }
+     },
+     {
+      "name": "userMessage",
+      "value": {
+       "type": "STRING",
+       "expression": "{\n  \"messages\": [\n    {\n      \"role\": \"system\",\n      \"content\": \"You are an expert in analyzing Microsoft Word template macros. Extract every user-facing question from the provided template content. Return ONLY valid JSON. No markdown, no explanation.\"\n    },\n    {\n      \"role\": \"user\",\n      \"cont...(4244 bytes)"
+      }
+     },
+     {
+      "name": "maxTokens",
+      "value": {
+       "type": "NUMBER",
+       "number": "256"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "sResponse"
+    }
+   },
+   "exemploArquivo": "GenerativeAI/1.18.4/AzureOpenAIChat.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "1.0.1",
+   "para": "1.10.3",
+   "atributosNovos": [
+    "deprecatedOptions",
+    "session"
+   ],
+   "atributosAusentes": [
+    "userInputFrequencyPenalty",
+    "userInputPresencePenalty",
+    "userInputUser"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "1.10.3",
+   "para": "1.12.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "apiKey",
+    "apiVersion",
+    "endpoint",
+    "sessionName"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "1.12.0",
+   "para": "1.15.1",
+   "atributosNovos": [
+    "apiKey",
+    "apiVersion",
+    "endpoint",
+    "responseFormatOptions",
+    "sessionName",
+    "userInputFrequencyPenalty",
+    "userInputPresencePenalty",
+    "userInputUser"
+   ],
+   "atributosAusentes": [
+    "session"
+   ],
+   "valoresNovos": [
+    "deploymentID +['rpagpt4_1']",
+    "deprecatedOptions +['deprecated']",
+    "showMoreOptions +['Yes']"
+   ]
+  },
+  {
+   "de": "1.15.1",
+   "para": "1.16.1",
+   "atributosNovos": [
+    "session"
+   ],
+   "atributosAusentes": [
+    "apiKey",
+    "apiVersion",
+    "endpoint",
+    "responseFormatOptions",
+    "sessionName",
+    "userInputFrequencyPenalty",
+    "userInputPresencePenalty",
+    "userInputUser"
+   ],
+   "valoresNovos": [
+    "deploymentID +['rpagpt4o']",
+    "deprecatedOptions +['latestVersion']",
+    "showMoreOptions +['No']"
+   ]
+  },
+  {
+   "de": "1.16.1",
+   "para": "1.18.1",
+   "atributosNovos": [
+    "apiKey",
+    "apiVersion",
+    "endpoint",
+    "sessionName"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "deploymentID +['rpagpt4_1']",
+    "deprecatedOptions +['deprecated']"
+   ]
+  },
+  {
+   "de": "1.18.1",
+   "para": "1.18.4",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "session"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "package": "Office 365 OneDrive",
+ "command": "uploadFileOnDrive",
+ "versoes": [
+  "2.11.2-20230106-045143"
+ ],
+ "versaoMaisRecente": "2.11.2-20230106-045143",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.11.2-20230106-045143": {
+   "atributos": {
+    "fileNameWithPath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "folderNameWithPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverride": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "37dc757f-9787-40f0-9f43-84e6bcd9a1d8",
+    "commandName": "uploadFileOnDrive",
+    "packageName": "Office 365 OneDrive",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Office365OneDriveUserSession"
+      }
+     },
+     {
+      "name": "fileNameWithPath",
+      "value": {
+       "type": "FILE",
+       "expression": "file:///C:/Users/gronerma/Documents/test_1234.csv$filename$"
+      }
+     },
+     {
+      "name": "folderNameWithPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$SharePoint_Site$"
+      }
+     },
+     {
+      "name": "isOverride",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Office 365 OneDrive/2.11.2-20230106-045143/uploadFileOnDrive.20261105-145856-212.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

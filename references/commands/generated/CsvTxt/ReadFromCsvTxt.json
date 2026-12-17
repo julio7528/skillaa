@@ -1,0 +1,517 @@
+{
+ "package": "CsvTxt",
+ "command": "ReadFromCsvTxt",
+ "versoes": [
+  "2.3.0-20210118-185008",
+  "2.4.0-20210504-152806",
+  "2.5.0-20210722-143746",
+  "2.6.0-20211011-141644",
+  "2.8.0-20220118-153627",
+  "2.10.2-20221025-092104",
+  "2.11.1-20221229-045349",
+  "2.12.0",
+  "2.13.0",
+  "2.15.1"
+ ],
+ "versaoMaisRecente": "2.15.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.3.0-20210118-185008": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "ExpenseTypeRead",
+      "TXT",
+      "Table"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 5,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "2fa29463-fb94-4f58-9b47-7d37b761770d",
+    "commandName": "ReadFromCsvTxt",
+    "packageName": "CsvTxt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "CSV-TXT-Default-DATA"
+    }
+   },
+   "exemploArquivo": "CsvTxt/2.3.0-20210118-185008/ReadFromCsvTxt.json"
+  },
+  "2.4.0-20210504-152806": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "c72b6792-ad74-474a-8c6e-ba169b19e1e0",
+    "commandName": "ReadFromCsvTxt",
+    "packageName": "CsvTxt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vLines"
+    }
+   },
+   "exemploArquivo": "CsvTxt/2.4.0-20210504-152806/ReadFromCsvTxt.20261105-154000-111.json"
+  },
+  "2.5.0-20210722-143746": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "eeae05cc-8b23-4adf-9031-769c646d9f46",
+    "commandName": "ReadFromCsvTxt",
+    "packageName": "CsvTxt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Lines"
+    }
+   },
+   "exemploArquivo": "CsvTxt/2.5.0-20210722-143746/ReadFromCsvTxt.20261105-155136-478.json"
+  },
+  "2.6.0-20211011-141644": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "795aefa8-994a-4c2e-bdcf-9a3b5978b83c",
+    "commandName": "ReadFromCsvTxt",
+    "packageName": "CsvTxt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ContentionResult"
+    }
+   },
+   "exemploArquivo": "CsvTxt/2.6.0-20211011-141644/ReadFromCsvTxt.json"
+  },
+  "2.8.0-20220118-153627": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "08570797-5656-4146-bbea-d4b0d5406a79",
+    "commandName": "ReadFromCsvTxt",
+    "packageName": "CsvTxt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Freewheel Unique"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vCacheFile"
+    }
+   },
+   "exemploArquivo": "CsvTxt/2.8.0-20220118-153627/ReadFromCsvTxt.20261105-154757-698.json"
+  },
+  "2.10.2-20221025-092104": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "590b2f8f-a37f-4c31-9004-e45d6e7d1f37",
+    "commandName": "ReadFromCsvTxt",
+    "packageName": "CsvTxt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "DocuSignCSV"
+    }
+   },
+   "exemploArquivo": "CsvTxt/2.10.2-20221025-092104/ReadFromCsvTxt.20261105-154222-817.json"
+  },
+  "2.11.1-20221229-045349": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BrokenLinkReport",
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 6,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "c718e35e-0c19-4e78-9cd5-bd4883e9a936",
+    "commandName": "ReadFromCsvTxt",
+    "packageName": "CsvTxt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExtractedUrl"
+    }
+   },
+   "exemploArquivo": "CsvTxt/2.11.1-20221229-045349/ReadFromCsvTxt.json"
+  },
+  "2.12.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 7,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "caa06bd7-730b-401e-99a7-8ae9e4725ed2",
+    "commandName": "ReadFromCsvTxt",
+    "packageName": "CsvTxt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "TableReportCSV"
+    }
+   },
+   "exemploArquivo": "CsvTxt/2.12.0/ReadFromCsvTxt.json"
+  },
+  "2.13.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CopyCsv",
+      "Default",
+      "csvread"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 22,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "b9b3e09a-cc9d-4d7f-83ee-dcd6f57ba235",
+    "commandName": "ReadFromCsvTxt",
+    "packageName": "CsvTxt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "datafromCSV"
+    }
+   },
+   "exemploArquivo": "CsvTxt/2.13.0/ReadFromCsvTxt.json"
+  },
+  "2.15.1": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CSV_Input",
+      "Default",
+      "GetFailedPatchQueueData",
+      "LLMPromptSession",
+      "MappingCSV",
+      "WOCOrderInfoExtract",
+      "csv"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 10,
+   "ocorrencias": 32,
+   "botsDistintos": 25,
+   "exemplo": {
+    "uid": "c4d7087b-91f1-4e03-9722-c7f61b51b1f1",
+    "commandName": "ReadFromCsvTxt",
+    "packageName": "CsvTxt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "TableFromCSV"
+    }
+   },
+   "exemploArquivo": "CsvTxt/2.15.1/ReadFromCsvTxt.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.8.0-20220118-153627",
+   "para": "2.10.2-20221025-092104",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['Default']"
+   ]
+  },
+  {
+   "de": "2.10.2-20221025-092104",
+   "para": "2.11.1-20221229-045349",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['BrokenLinkReport']"
+   ]
+  },
+  {
+   "de": "2.12.0",
+   "para": "2.13.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['CopyCsv', 'csvread']"
+   ]
+  },
+  {
+   "de": "2.13.0",
+   "para": "2.15.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['CSV_Input', 'GetFailedPatchQueueData', 'LLMPromptSession', 'MappingCSV', 'WOCOrderInfoExtract', 'csv']"
+   ]
+  }
+ ]
+}

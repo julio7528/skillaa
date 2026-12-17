@@ -1,0 +1,48 @@
+{
+ "package": "Forms",
+ "command": "uiFormClose",
+ "versoes": [
+  "2.23.6-20211115-062705"
+ ],
+ "versaoMaisRecente": "2.23.6-20211115-062705",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.23.6-20211115-062705": {
+   "atributos": {
+    "formVar": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "5cc6a72b-dec7-4b95-b128-8e31f271d574",
+    "commandName": "uiFormClose",
+    "packageName": "Forms",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "formVar",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "TrainingForm"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Forms/2.23.6-20211115-062705/uiFormClose.20261105-154436-481.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

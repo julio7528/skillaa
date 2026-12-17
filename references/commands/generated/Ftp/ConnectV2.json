@@ -1,0 +1,605 @@
+{
+ "package": "Ftp",
+ "command": "ConnectV2",
+ "versoes": [
+  "2.13.0",
+  "2.14.0",
+  "2.15.1"
+ ],
+ "versaoMaisRecente": "2.15.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.13.0": {
+   "atributos": {
+    "authenticationType1": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "username-password"
+     ]
+    },
+    "authenticationType3": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "user-pass"
+     ]
+    },
+    "defaultDirectory": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isReconnectEnabled": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "password5": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "wfpsIiz"
+     ]
+    },
+    "serverName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "FtpSession-IT2",
+      "melkor.us.randstad.com"
+     ]
+    },
+    "serverPort": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ftp",
+      "sftp"
+     ]
+    },
+    "transferMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "passive"
+     ]
+    },
+    "transferType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "binary"
+     ]
+    },
+    "username5": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "eai_cfieldglass_sfdc",
+      "viasftp"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 4,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "7b53f084-6101-4805-a927-618fa6958903",
+    "commandName": "ConnectV2",
+    "packageName": "Ftp",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "serverName",
+      "value": {
+       "type": "STRING",
+       "string": "melkor.us.randstad.com"
+      }
+     },
+     {
+      "name": "serverPort",
+      "value": {
+       "type": "NUMBER",
+       "number": "22"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "sftp"
+      }
+     },
+     {
+      "name": "authenticationType3",
+      "value": {
+       "type": "STRING",
+       "string": "user-pass"
+      }
+     },
+     {
+      "name": "username5",
+      "value": {
+       "type": "STRING",
+       "string": "viasftp"
+      }
+     },
+     {
+      "name": "password5",
+      "value": {
+       "type": "STRING",
+       "string": "Veye@C0m2R00sa2024*"
+      }
+     },
+     {
+      "name": "isReconnectEnabled",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "FtpSession"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Ftp/2.13.0/ConnectV2.20261105-150054-564.json"
+  },
+  "2.14.0": {
+   "atributos": {
+    "authenticationType3": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "user-pass"
+     ]
+    },
+    "isReconnectEnabled": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "password5": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "reconnectAttempts": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "reconnectIntervalInSecond": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "serverName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "eai-dev.viacomcbs.com",
+      "eai-qa.viacomcbs.com",
+      "mftd01.paramount.com",
+      "mftq01.paramount.com"
+     ]
+    },
+    "serverPort": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "sftp"
+     ]
+    },
+    "username5": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "kudumuk1216"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 10,
+   "ocorrencias": 14,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "2ea8b1a5-cef8-4ad1-9bec-cb42051d9d6c",
+    "commandName": "ConnectV2",
+    "packageName": "Ftp",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "serverName",
+      "value": {
+       "type": "STRING",
+       "string": "alignmftdev.paramount.com"
+      }
+     },
+     {
+      "name": "serverPort",
+      "value": {
+       "type": "NUMBER",
+       "number": "7022"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "sftp"
+      }
+     },
+     {
+      "name": "authenticationType3",
+      "value": {
+       "type": "STRING",
+       "string": "user-pass"
+      }
+     },
+     {
+      "name": "username5",
+      "value": {
+       "type": "STRING",
+       "string": "kudumuk1216"
+      }
+     },
+     {
+      "name": "password5",
+      "value": {
+       "type": "STRING",
+       "string": "Mount@aug20267"
+      }
+     },
+     {
+      "name": "isReconnectEnabled",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "reconnectAttempts",
+      "value": {
+       "type": "STRING",
+       "string": "2"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "FtpSession"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Ftp/2.14.0/ConnectV2.json"
+  },
+  "2.15.1": {
+   "atributos": {
+    "authenticationType3": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "user-pass",
+      "username"
+     ]
+    },
+    "isReconnectEnabled": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "keyfile1": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "password5": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "reconnectAttempts": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "reconnectIntervalInSecond": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "serverName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "serverPort": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "sftp"
+     ]
+    },
+    "username3": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "username5": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ],
+     "valoresObservados": [
+      "kudumuk1216"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 14,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "558cd4c7-3256-4906-86c9-9dd6a3b52f2b",
+    "commandName": "ConnectV2",
+    "packageName": "Ftp",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "serverName",
+      "value": {
+       "type": "STRING",
+       "expression": "$Configuration{\"Servername\"}$"
+      }
+     },
+     {
+      "name": "serverPort",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$Configuration{\"Port\"}.String:toNumber$"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "sftp"
+      }
+     },
+     {
+      "name": "authenticationType3",
+      "value": {
+       "type": "STRING",
+       "string": "username"
+      }
+     },
+     {
+      "name": "keyfile1",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/CBS/AdSales/AD-06%20Nielson%20Export%20Bot/Resource%20Folder/logauto.viacom_mft%40viacom.ppk"
+      }
+     },
+     {
+      "name": "username3",
+      "value": {
+       "type": "STRING",
+       "expression": "$Configuration{\"Viacom_Username\"}$"
+      }
+     },
+     {
+      "name": "isReconnectEnabled",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "reconnectAttempts",
+      "value": {
+       "type": "STRING",
+       "string": "2"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "ViacomFtpSession"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Ftp/2.15.1/ConnectV2.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.13.0",
+   "para": "2.14.0",
+   "atributosNovos": [
+    "reconnectAttempts",
+    "reconnectIntervalInSecond"
+   ],
+   "atributosAusentes": [
+    "authenticationType1",
+    "defaultDirectory",
+    "transferMode",
+    "transferType"
+   ],
+   "valoresNovos": [
+    "serverName +['eai-dev.viacomcbs.com', 'eai-qa.viacomcbs.com', 'mftd01.paramount.com', 'mftq01.paramount.com']",
+    "username5 +['kudumuk1216']"
+   ]
+  },
+  {
+   "de": "2.14.0",
+   "para": "2.15.1",
+   "atributosNovos": [
+    "keyfile1",
+    "username3"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "authenticationType3 +['username']"
+   ]
+  }
+ ]
+}

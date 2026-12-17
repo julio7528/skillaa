@@ -1,0 +1,117 @@
+{
+ "package": "LegacyAutomation",
+ "command": "RunScript",
+ "versoes": [
+  "3.3.0-20210121-015801",
+  "4.0.0-20210512-093900"
+ ],
+ "versaoMaisRecente": "4.0.0-20210512-093900",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.3.0-20210121-015801": {
+   "atributos": {
+    "argument": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "scriptPath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "0c54342f-b0ca-463a-84d3-35b2a5ba10f4",
+    "commandName": "RunScript",
+    "packageName": "LegacyAutomation",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "scriptPath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vAAAplicationPath$$vScriptFolder$/deletesheet.vbs"
+      }
+     },
+     {
+      "name": "argument",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "m-temp-runscript-list"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "LegacyAutomation/3.3.0-20210121-015801/RunScript.json"
+  },
+  "4.0.0-20210512-093900": {
+   "atributos": {
+    "argument": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "scriptPath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "7042d259-0185-4cde-9cb0-e8cfb9b876f7",
+    "commandName": "RunScript",
+    "packageName": "LegacyAutomation",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "scriptPath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vAAAplicationPath$$vScriptFolder$/deletesheet.vbs"
+      }
+     },
+     {
+      "name": "argument",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "m-temp-runscript-list"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "LegacyAutomation/4.0.0-20210512-093900/RunScript.20261105-154545-757.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

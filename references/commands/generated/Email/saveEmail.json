@@ -1,0 +1,544 @@
+{
+ "package": "Email",
+ "command": "saveEmail",
+ "versoes": [
+  "3.2.0-20201120-062604",
+  "3.3.0-20210109-150633",
+  "3.8.0-20211122-062547",
+  "3.10.1-20220206-024553",
+  "3.10.2-20220406-191511",
+  "3.13.1-20220713-173156",
+  "3.15.2-20221006-075826"
+ ],
+ "versaoMaisRecente": "3.15.2-20221006-075826",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.2.0-20201120-062604": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ReadEmail"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "4f7212e9-fb7a-457b-a901-88c438cf2c39",
+    "commandName": "saveEmail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "ReadEmail"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vDownloadEmail$"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.2.0-20201120-062604/saveEmail.20261105-155359-727.json"
+  },
+  "3.3.0-20210109-150633": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession-Address",
+      "EmailSession-Block",
+      "EmailSession-Extension",
+      "EmailSession-Method",
+      "EmailSession-Terms",
+      "ReadEmail"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 15,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "5f40e174-ae00-4d60-884f-abc1eae317cc",
+    "commandName": "saveEmail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession-Block"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vEmailSaveFolder$"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.3.0-20210109-150633/saveEmail.20261105-154148-461.json"
+  },
+  "3.8.0-20211122-062547": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "8438e0e2-acf4-4f38-b060-fca9922f990b",
+    "commandName": "saveEmail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrEmailSession$"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "D:\\Save Email\\"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.8.0-20211122-062547/saveEmail.20261105-145909-735.json"
+  },
+  "3.10.1-20220206-024553": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ReadEmail"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "2912e011-9b34-41f2-b711-750cc7028849",
+    "commandName": "saveEmail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "ReadEmail"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vDownloadEmail$"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.10.1-20220206-024553/saveEmail.20261105-155201-669.json"
+  },
+  "3.10.2-20220406-191511": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ReadEmail",
+      "ReadEmail2"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "b94d3d9d-c2ba-44dc-8b23-28bd5f5b1f02",
+    "commandName": "saveEmail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "ReadEmail"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vDownloadEmail$"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.10.2-20220406-191511/saveEmail.20261105-155155-740.json"
+  },
+  "3.13.1-20220713-173156": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "16385701-cd4f-4543-af8a-3f40a06b03f6",
+    "commandName": "saveEmail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$temp_LocalFolderPath_To_SaveEmail$"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.13.1-20220713-173156/saveEmail.json"
+  },
+  "3.15.2-20221006-075826": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 8,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "46e00876-b89c-45d0-ac5a-9c5293387e6d",
+    "commandName": "saveEmail",
+    "packageName": "Email",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrEmailSession$"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$iStrStatementsFolderPath$"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.15.2-20221006-075826/saveEmail.20261105-155100-193.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.2.0-20201120-062604",
+   "para": "3.3.0-20210109-150633",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['EmailSession-Address', 'EmailSession-Block', 'EmailSession-Extension', 'EmailSession-Method', 'EmailSession-Terms']"
+   ]
+  },
+  {
+   "de": "3.8.0-20211122-062547",
+   "para": "3.10.1-20220206-024553",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['ReadEmail']"
+   ]
+  },
+  {
+   "de": "3.10.1-20220206-024553",
+   "para": "3.10.2-20220406-191511",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['ReadEmail2']"
+   ]
+  },
+  {
+   "de": "3.10.2-20220406-191511",
+   "para": "3.13.1-20220713-173156",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['EmailSession']"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "filterRequest": {
+    "fields": [],
+    "filter": null,
+    "sort": [
+      {
+        "field": "label",
+        "direction": "asc"
+      }
+    ],
+    "page": {
+      "offset": 0,
+      "length": 100
+    }
+  },
+  "includeDownloadUrls": false
+}

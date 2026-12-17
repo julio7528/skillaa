@@ -1,0 +1,1489 @@
+{
+ "package": "File",
+ "command": "downloadTo",
+ "versoes": [
+  "2.2.0-20200831-031057",
+  "3.1.0-20201016-065515",
+  "3.2.0-20201126-165151",
+  "3.2.0-20210118-185031",
+  "3.3.0-20210227-025452",
+  "4.0.0-20210504-152837",
+  "5.0.0-20210727-180900",
+  "5.2.0-20211011-141723",
+  "6.2.0-20220118-133652",
+  "6.3.6-20220425-102827",
+  "6.4.0-20220615-171851",
+  "6.5.0-20221003-160340",
+  "6.6.1-20230105-072958",
+  "6.7.0",
+  "6.9.1",
+  "6.10.1",
+  "6.11.0",
+  "6.13.0",
+  "6.14.2",
+  "6.15.0",
+  "6.16.1",
+  "6.16.2"
+ ],
+ "versaoMaisRecente": "6.16.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20200831-031057": {
+   "atributos": {
+    "destination": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "0457c7d7-a04b-4f6d-bea0-9be5c133333e",
+    "commandName": "downloadTo",
+    "packageName": "File",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/CBS/Human%20Resources/Compensation/Configuration/pf_filter.xlsx"
+      }
+     },
+     {
+      "name": "destination",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$l_comp_Payfactor$"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/2.2.0-20200831-031057/downloadTo.json"
+  },
+  "3.1.0-20201016-065515": {
+   "atributos": {
+    "destination": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 7,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "7f0c52f7-0a3c-43c0-9413-abf3c1e71c38",
+    "commandName": "downloadTo",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/CBS/TaxReports/CSCEntity/MyDocs/configCSCEntity.xml"
+      }
+     },
+     {
+      "name": "destination",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vAAApplicationPath$Automation%20Anywhere/My%20Docs/ViacomCBS/TaxReports/CSCEntity/MyDocs/Common/ConfigCSCEntity.xml"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/3.1.0-20201016-065515/downloadTo.json"
+  },
+  "3.2.0-20201126-165151": {
+   "atributos": {
+    "destination": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 29,
+   "botsDistintos": 16,
+   "exemplo": {
+    "uid": "9396edc1-d80d-4287-aee1-ccd8dece6626",
+    "commandName": "downloadTo",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Paramount/MDG_VendorChanges/MDG%20Vendor%20Changes%20-%20Paramount%20-%20Configuration%20Parameters.xlsx"
+      }
+     },
+     {
+      "name": "destination",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vConfigFilePath$"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/3.2.0-20201126-165151/downloadTo.20261105-154156-186.json"
+  },
+  "3.2.0-20210118-185031": {
+   "atributos": {
+    "destination": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 24,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "411ec23a-d28c-43da-9285-dcb289a84ea9",
+    "commandName": "downloadTo",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/CBS/TaxPaymentProcess/ExceltoImanage/My%20Docs/ConfigExceltoImanage.xml"
+      }
+     },
+     {
+      "name": "destination",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vAAAplicationPath$Automation%20Anywhere/My%20Docs/ViacomCBS/TaxPaymentProcess/Common/ConfigExceltoImanage.xml"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/3.2.0-20210118-185031/downloadTo.json"
+  },
+  "3.3.0-20210227-025452": {
+   "atributos": {
+    "destination": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 10,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "d3b3b6c5-3cea-4d8d-9e27-81a0d6866ff9",
+    "commandName": "downloadTo",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/CBS/Guild%20Reports/500_Template.xlsx"
+      }
+     },
+     {
+      "name": "destination",
+      "value": {
+       "type": "FILE",
+       "string": "file:///C:/Residuals/500/Template/500_Template.xlsx"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/3.3.0-20210227-025452/downloadTo.json"
+  },
+  "4.0.0-20210504-152837": {
+   "atributos": {
+    "destination": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 59,
+   "botsDistintos": 37,
+   "exemplo": {
+    "uid": "17fd103d-eb5c-44f8-a95b-f5d849c9da76",
+    "commandName": "downloadTo",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/ViaParCBS/Tech/TECH-01%20-%20CoE%20Utilities/Configurations/Config%20-%20QueueGenerateReport.csv"
+      }
+     },
+     {
+      "name": "destination",
+      "value": {
+       "type": "FILE",
+       "string": "file:///D:/ViaParCBS/Tech/Tech-01%20CoE%20Utilities/QueueGenerateReport/Config%20-%20QueueGenerateReport.csv"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/4.0.0-20210504-152837/downloadTo.json"
+  },
+  "5.0.0-20210727-180900": {
+   "atributos": {
+    "destination": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 15,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "a0653ef6-62c1-4862-bde4-eb8261470ec0",
+    "commandName": "downloadTo",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Paramount/Finance/Procure%20To%20Pay/PTP-10%20-%20Ariba%20Review%20Queue%20-%20Paramount/My%20Docs/PTP-10%20-%20Ariba%20Review%20Queue%20Paramount%20-%20Configuration%20Parameters.xlsx"
+      }
+     },
+     {
+      "name": "destination",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vConfigFilePath$"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/5.0.0-20210727-180900/downloadTo.20261105-154121-440.json"
+  },
+  "5.2.0-20211011-141723": {
+   "atributos": {
+    "destination": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 18,
+   "botsDistintos": 15,
+   "exemplo": {
+    "uid": "586ddb76-2d2e-4f2a-bb8e-f77e84edf4d3",
+    "commandName": "downloadTo",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Viacom/Finance/Order%20to%20Cash/OTC-10%20ANC%20and%20IPS%20Content%20Sales%20Statements/Resource/OTC-10%20IPS%20Content%20Sales%20Configuration.xlsx"
+      }
+     },
+     {
+      "name": "destination",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vStrLocalFolder$/Configuration/$vStrTaskBotName$%20-%20Configuration.xlsx"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/5.2.0-20211011-141723/downloadTo.json"
+  },
+  "6.2.0-20220118-133652": {
+   "atributos": {
+    "destination": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 16,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "88df9353-6e5d-463d-861f-69ea597c9ec5",
+    "commandName": "downloadTo",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/ViaParCBS/Tech/EAC-02%20Offboard%20Users%20OperativeOne%20and%20Freewheel/Resource%20Folder/EAC02%20-Free%20Wheel%20Cache%20File%20Template%20Without%20Fax.csv"
+      }
+     },
+     {
+      "name": "destination",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vStrFreeWheelCacheFilePathwithoutFax$"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.2.0-20220118-133652/downloadTo.json"
+  },
+  "6.3.6-20220425-102827": {
+   "atributos": {
+    "destination": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 11,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "79da9c24-7369-44ae-bd12-33199630dee4",
+    "commandName": "downloadTo",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/ViaParCBS/Compliance/LEG-01%20Attorney%20Validation/Resource%20Folder/LEG-01%20Attorney%20Validation%20Configuration.xlsx"
+      }
+     },
+     {
+      "name": "destination",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vStrLocalFolder$/Configuration/$vStrTaskBotName$%20-%20Configuration.xlsx"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.3.6-20220425-102827/downloadTo.20261105-154218-414.json"
+  },
+  "6.4.0-20220615-171851": {
+   "atributos": {
+    "destination": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 31,
+   "botsDistintos": 20,
+   "exemplo": {
+    "uid": "914f9df4-67f2-4afe-b674-b0b93e87cca8",
+    "commandName": "downloadTo",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Paramount/Human%20Resources/HRIS/HR-01-Residual%20Payee%20Information/Config%20File/HR%C2%A0-%C2%A0Residual%C2%A0Payee%C2%A0Information%C2%A0-%C2%A0Configuration%C2%A0Parameters.xlsx"
+      }
+     },
+     {
+      "name": "destination",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vconfig_File$"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.4.0-20220615-171851/downloadTo.20261105-145856-965.json"
+  },
+  "6.5.0-20221003-160340": {
+   "atributos": {
+    "destination": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 24,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "36d6a556-41dc-46ee-acb9-5252c77bb5b4",
+    "commandName": "downloadTo",
+    "packageName": "File",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/ViaParCBS/Finance/Procure%20To%20Pay/PTP-15%20Advance%20Payment%20Process/Resource%20Folder/PTP-15%20Advance%20Payment%20Process%20Configuration.xlsx"
+      }
+     },
+     {
+      "name": "destination",
+      "value": {
+       "type": "FILE",
+       "string": "file:///D:/ViaParCBS/Finance/Procure%20To%20Pay/PTP-15%20Advance%20Payment%20Process/Configuration/PTP-15%20Advance%20Payment%20Process%20Configuration.xlsx"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.5.0-20221003-160340/downloadTo.20261105-150006-992.json"
+  },
+  "6.6.1-20230105-072958": {
+   "atributos": {
+    "destination": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 21,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "7ca1d3b7-7ddf-44cb-80de-7b7777604055",
+    "commandName": "downloadTo",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/ViaParCBS/Compliance/LEG-08%20-%20Law%20Department%20Broken%20Links%20Sweep/Resource%20Folder/LEG-BrokenLink-ResourceList-Report-Template.xlsx"
+      }
+     },
+     {
+      "name": "destination",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$ProcessingFolderPath$/Report/LEG-BrokenLink-ResourceList-Report.xlsx"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.6.1-20230105-072958/downloadTo.20261105-145753-609.json"
+  },
+  "6.7.0": {
+   "atributos": {
+    "destination": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 38,
+   "botsDistintos": 31,
+   "exemplo": {
+    "uid": "0f3e7c36-6966-404e-b3df-32f821659089",
+    "commandName": "downloadTo",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/ViaParCBS/Finance/Procure%20To%20Pay/PTP-13%20Ariba%20Core%20Admin%20Updates/Resource%20Folder/PTP-13%20Ariba%20Core%20Admin%20Updates%20Configuration.xlsx"
+      }
+     },
+     {
+      "name": "destination",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$LocalFolder$/Configuration/PTP-13%C2%A0Ariba%C2%A0Core%C2%A0Admin%C2%A0Updates%C2%A0Configuration.xlsx"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.7.0/downloadTo.json"
+  },
+  "6.9.1": {
+   "atributos": {
+    "destination": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "36d6a556-41dc-46ee-acb9-5252c77bb5b4",
+    "commandName": "downloadTo",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/ViaParCBS/Finance/Procure%20To%20Pay/PTP-17%20Recurring%20Payment%20Request/Resource%20Folder/PTP-17%20Recurring%20Payment%20Request%20Configuration.xlsx"
+      }
+     },
+     {
+      "name": "destination",
+      "value": {
+       "type": "FILE",
+       "string": "file:///D:/ViaParCBS/Finance/Procure%20To%20Pay/PTP-17%20Recurring%20Payment%20Request/Configuration/PTP-17%C2%A0Recurring%C2%A0Payment%C2%A0Request%C2%A0Configuration.xlsx"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.9.1/downloadTo.20261105-154448-721.json"
+  },
+  "6.10.1": {
+   "atributos": {
+    "destination": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 89,
+   "botsDistintos": 50,
+   "exemplo": {
+    "uid": "41863284-9c62-4596-9706-9b84d29b6677",
+    "commandName": "downloadTo",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/Sandbox/Christy%20Hume/Resource%20Folder/GraphiteDailyMetrics-Config.xlsx"
+      }
+     },
+     {
+      "name": "destination",
+      "value": {
+       "type": "FILE",
+       "string": "file:///C:/Graphite-DailyOpenTasks/Configuration/GraphiteDailyMetrics-Config.xlsx"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.10.1/downloadTo.json"
+  },
+  "6.11.0": {
+   "atributos": {
+    "destination": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 234,
+   "botsDistintos": 120,
+   "exemplo": {
+    "uid": "3d819848-2621-4ef0-8418-bc9b59b3b46e",
+    "commandName": "downloadTo",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/Agent%20Framework/MP3/TECH-11.1%20SNOW%20Knowledge%20Sync/Resource%20Folder/EKB%20Configuration.xlsx"
+      }
+     },
+     {
+      "name": "destination",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$ProcessFolder$/Resource%20Folder/EKB%20Configuration.xlsx"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.11.0/downloadTo.json"
+  },
+  "6.13.0": {
+   "atributos": {
+    "destination": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 125,
+   "botsDistintos": 70,
+   "exemplo": {
+    "uid": "196a339c-2118-464d-ba4b-c6972096cc1e",
+    "commandName": "downloadTo",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/ViaParCBS/Tech/TECH-02%20Enterprise%20Solutions%20Utilities/TECH-02.8%20SAC%20Report%20Export/Resource%20Folder/TECH-02.8%20SAC%20Report%20Export%20Configuration.xlsx"
+      }
+     },
+     {
+      "name": "destination",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$LocalFolder$/Configuration/Config.xlsx"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.13.0/downloadTo.json"
+  },
+  "6.14.2": {
+   "atributos": {
+    "destination": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 11,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "894d975b-ebce-44a2-b3eb-52459a4e31bd",
+    "commandName": "downloadTo",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/ViaParCBS/Finance/Procure%20To%20Pay/PTP-24%20-%20IPS%20to%20SNOW%20Data%20Sync%20-%20Scale%20AI/Resource%20Folder/PTP%20-%2024%20-%20IPS%20Configuration.xlsx"
+      }
+     },
+     {
+      "name": "destination",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$LocalFolder$/Resource%20Folder/Config.xlsx"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.14.2/downloadTo.20261105-150125-347.json"
+  },
+  "6.15.0": {
+   "atributos": {
+    "destination": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 60,
+   "botsDistintos": 20,
+   "exemplo": {
+    "uid": "241dfe10-a8c2-4689-9f0f-b89ec3e3b6d2",
+    "commandName": "downloadTo",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/ViaParCBS/Compliance/LEG-03%20DocuSign%20Account%20Compliance/Resource%20Folder/LEG-03%20-%20Work%20Queue.xlsx"
+      }
+     },
+     {
+      "name": "destination",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vStrSharePointFolder$/Queue/LEG-14%20-%20Work%20Queue.xlsx"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.15.0/downloadTo.json"
+  },
+  "6.16.1": {
+   "atributos": {
+    "destination": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "36dfd8cc-a5ea-4384-919c-17b316f55511",
+    "commandName": "downloadTo",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/ViaParCBS/Compliance/LEG-14%20-%20Smart%20EVouchers%20AI/Fridley/fridley_theater_master.txt"
+      }
+     },
+     {
+      "name": "destination",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$sFridley_MappingFilePath$"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.16.1/downloadTo.20261105-154315-231.json"
+  },
+  "6.16.2": {
+   "atributos": {
+    "destination": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "a6c0d104-93a9-4456-869b-80c3f67fe693",
+    "commandName": "downloadTo",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/ViaParCBS/Finance/Procure%20To%20Pay/PTP-14%20Statement%20Review%20-%20IPS%20Credit%20Memo/PTP-14.2%20-%20IPS%20Pending%20Queue%20Review/Resource%20Folder/PTP-14.2-%20IPS%20Pending%20Queue%20Review%20Configuration.xlsx"
+      }
+     },
+     {
+      "name": "destination",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$LocalFolder$/Configuration/PTP-14.2-%20IPS%20Pending%20Queue%20Review%20Configuration.xlsx"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "File/6.16.2/downloadTo.20261105-154442-736.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

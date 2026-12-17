@@ -1,0 +1,1056 @@
+{
+ "package": "Folder",
+ "command": "createFolder",
+ "versoes": [
+  "2.2.0-20200831-031100",
+  "3.0.0-20201016-065517",
+  "3.1.0-20201126-165154",
+  "3.1.0-20210118-185034",
+  "3.2.0-20210227-025456",
+  "4.0.0-20210504-152839",
+  "5.0.0-20210722-143841",
+  "5.1.0-20211011-141725",
+  "6.2.0-20220118-133654",
+  "6.3.6-20220425-102827",
+  "6.4.0-20220615-171851",
+  "6.5.0-20221003-160340",
+  "6.6.0-20221227-142432",
+  "6.7.0",
+  "6.8.0",
+  "6.9.1",
+  "6.10.1",
+  "6.11.0",
+  "6.12.1",
+  "6.13.0"
+ ],
+ "versaoMaisRecente": "6.13.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20200831-031100": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "62c65699-110d-4a8e-9500-e933663da961",
+    "commandName": "createFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$l_comp_folder$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/2.2.0-20200831-031100/createFolder.json"
+  },
+  "3.0.0-20201016-065517": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 21,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "f941e47f-1ec4-4e9e-8430-3aa183a4a642",
+    "commandName": "createFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$v_inputFilePath$\\Output\\Output_$v_Month_Year$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/3.0.0-20201016-065517/createFolder.json"
+  },
+  "3.1.0-20201126-165154": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "32ae86db-99a8-45f8-96f4-41cc08e82d0b",
+    "commandName": "createFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$V_File_Path_In$\\Output\\Output$V_Date_In$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/3.1.0-20201126-165154/createFolder.json"
+  },
+  "3.1.0-20210118-185034": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 99,
+   "botsDistintos": 30,
+   "exemplo": {
+    "uid": "2a1ffe07-7a93-46ff-9c5a-914292e7a73f",
+    "commandName": "createFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$sRootLogDirectory$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/3.1.0-20210118-185034/createFolder.json"
+  },
+  "3.2.0-20210227-025456": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 50,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "cfe7a5e8-ad0c-431c-8b0a-4186e713b4ab",
+    "commandName": "createFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "C:\\Residuals"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/3.2.0-20210227-025456/createFolder.json"
+  },
+  "4.0.0-20210504-152839": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 76,
+   "botsDistintos": 34,
+   "exemplo": {
+    "uid": "c53a05fe-c925-457a-be90-cd91b70c1732",
+    "commandName": "createFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "D:\\ViaParCBS\\Tech\\Tech-01 CoE Utilities\\QueueGenerateReport"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/4.0.0-20210504-152839/createFolder.json"
+  },
+  "5.0.0-20210722-143841": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 31,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "bc23a79a-f0b2-4fa1-a873-94bb7b3bef81",
+    "commandName": "createFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vPtP-PaymentProposal-TemporaryFilePath$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/5.0.0-20210722-143841/createFolder.20261105-154002-763.json"
+  },
+  "5.1.0-20211011-141725": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 55,
+   "botsDistintos": 19,
+   "exemplo": {
+    "uid": "6720a339-c08d-46e4-992e-4b5954f13da0",
+    "commandName": "createFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrLocalFolder$\\Configuration"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/5.1.0-20211011-141725/createFolder.json"
+  },
+  "6.2.0-20220118-133654": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 56,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "21cf32df-4a34-4c20-9ba0-d17a79b1beee",
+    "commandName": "createFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrLocalFolder$\\Configuration"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.2.0-20220118-133654/createFolder.json"
+  },
+  "6.3.6-20220425-102827": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 28,
+   "botsDistintos": 19,
+   "exemplo": {
+    "uid": "49425a46-3a7d-46fe-bcb7-5899647e3eeb",
+    "commandName": "createFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$ScreenshotFolder$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.3.6-20220425-102827/createFolder.20261105-154217-981.json"
+  },
+  "6.4.0-20220615-171851": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 169,
+   "botsDistintos": 33,
+   "exemplo": {
+    "uid": "982b7b28-b359-4ac2-96f8-0a84456a212b",
+    "commandName": "createFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "D:\\PTP-14\\Abby Input1\\Europe Statement Do Not Process_08112022_053414.pdf"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.4.0-20220615-171851/createFolder.json"
+  },
+  "6.5.0-20221003-160340": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 79,
+   "botsDistintos": 23,
+   "exemplo": {
+    "uid": "4ce11863-6f12-442d-a26d-6301ae2a254c",
+    "commandName": "createFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$SharePointFolder$\\Temp"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.5.0-20221003-160340/createFolder.20261105-154221-083.json"
+  },
+  "6.6.0-20221227-142432": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 161,
+   "botsDistintos": 27,
+   "exemplo": {
+    "uid": "58d8b41a-8a72-4766-ab3e-07d3d6b01cd0",
+    "commandName": "createFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$LocalFolder$\\Configuration"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.6.0-20221227-142432/createFolder.json"
+  },
+  "6.7.0": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 29,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "1ad8f67e-85c5-47c0-a2ee-295d7671c3b0",
+    "commandName": "createFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$filePath$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.7.0/createFolder.json"
+  },
+  "6.8.0": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 90,
+   "botsDistintos": 20,
+   "exemplo": {
+    "uid": "58ee0fb3-9ef8-4118-a1b7-42aa202e0062",
+    "commandName": "createFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "D:\\Google Ad manager"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.8.0/createFolder.json"
+  },
+  "6.9.1": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "2d53a630-3c51-4cc6-bb5f-37163543e70c",
+    "commandName": "createFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$DownloadAribaAttachmentFolderPath$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.9.1/createFolder.20261105-154448-722.json"
+  },
+  "6.10.1": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 574,
+   "botsDistintos": 105,
+   "exemplo": {
+    "uid": "c5479350-371c-4a3a-a456-042912b73a14",
+    "commandName": "createFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$ProcessFolder$"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.10.1/createFolder.json"
+  },
+  "6.11.0": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 338,
+   "botsDistintos": 62,
+   "exemplo": {
+    "uid": "5574e2e6-5245-4e96-8869-97189af14dff",
+    "commandName": "createFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$LocalFolder$\\Configuration"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.11.0/createFolder.json"
+  },
+  "6.12.1": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 373,
+   "botsDistintos": 50,
+   "exemplo": {
+    "uid": "b9e1d550-5287-4278-8803-3f74d89debdf",
+    "commandName": "createFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "D:\\Sentiment Analysis"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.12.1/createFolder.json"
+  },
+  "6.13.0": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 765,
+   "botsDistintos": 138,
+   "exemplo": {
+    "uid": "56e5eb40-0344-4064-9b7b-9980317ea3ea",
+    "commandName": "createFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$strFeedbackBasePath$\\News Bias"
+      }
+     },
+     {
+      "name": "isOverwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.13.0/createFolder.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

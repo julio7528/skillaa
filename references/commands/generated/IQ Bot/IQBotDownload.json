@@ -1,0 +1,122 @@
+{
+ "package": "IQ Bot",
+ "command": "IQBotDownload",
+ "versoes": [
+  "2.0.2-20210113-124647"
+ ],
+ "versaoMaisRecente": "2.0.2-20210113-124647",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.0.2-20210113-124647": {
+   "atributos": {
+    "SelectLearningInstance": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FromServer"
+     ]
+    },
+    "deleteAfterDownload": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "docType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SUCCESS"
+     ]
+    },
+    "learningInstanceFromGateWay": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "label",
+      "string"
+     ]
+    },
+    "outDir": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "0159843a-7bb7-42d0-bd6c-1ade49ce0fc4",
+    "commandName": "IQBotDownload",
+    "packageName": "IQ Bot",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "SelectLearningInstance",
+      "value": {
+       "type": "STRING",
+       "string": "FromServer"
+      }
+     },
+     {
+      "name": "learningInstanceFromGateWay",
+      "value": {
+       "type": "STRING",
+       "string": "1183d661-c560-495e-954e-859508753004",
+       "label": "CBS Residuals Training Instance 6"
+      }
+     },
+     {
+      "name": "docType",
+      "value": {
+       "type": "STRING",
+       "string": "SUCCESS"
+      }
+     },
+     {
+      "name": "outDir",
+      "value": {
+       "type": "STRING",
+       "string": "C:\\Email"
+      }
+     },
+     {
+      "name": "deleteAfterDownload",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "l_response"
+    }
+   },
+   "exemploArquivo": "IQ Bot/2.0.2-20210113-124647/IQBotDownload.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

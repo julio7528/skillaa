@@ -1,0 +1,492 @@
+{
+ "package": "DataTable",
+ "command": "removeDuplicateRows",
+ "versoes": [
+  "2.3.0-20201030-143334",
+  "2.8.0-20210504-153459",
+  "4.0.0-20211011-142205",
+  "4.5.1-20220509-073253",
+  "4.6.0-20220920-155212",
+  "4.7.2-20230106-071425",
+  "4.8.0",
+  "4.10.0",
+  "4.11.0",
+  "4.12.1",
+  "4.14.0",
+  "4.15.2",
+  "4.18.0"
+ ],
+ "versaoMaisRecente": "4.18.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.3.0-20201030-143334": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "fef0e3a2-e27f-4c0b-b232-ab0441b4db71",
+    "commandName": "removeDuplicateRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "FailedPaymentTable"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/2.3.0-20201030-143334/removeDuplicateRows.20261105-154124-142.json"
+  },
+  "2.8.0-20210504-153459": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 5,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "875b236a-bfa3-4ef9-8ae0-fd2f1c4491b6",
+    "commandName": "removeDuplicateRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vInputExcelData"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/2.8.0-20210504-153459/removeDuplicateRows.20261105-155102-326.json"
+  },
+  "4.0.0-20211011-142205": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 16,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "ea78b8d3-9c44-43a5-abdf-632bc7e4aa62",
+    "commandName": "removeDuplicateRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTableDetailedQueueReport"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.0.0-20211011-142205/removeDuplicateRows.json"
+  },
+  "4.5.1-20220509-073253": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "c065b873-64f8-4138-8ae7-1404bc33f848",
+    "commandName": "removeDuplicateRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTbl_Excel"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.5.1-20220509-073253/removeDuplicateRows.20261105-154138-803.json"
+  },
+  "4.6.0-20220920-155212": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 28,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "7d65670d-b1e7-430e-8f9d-19076d79049c",
+    "commandName": "removeDuplicateRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "VIN_Datatable"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.6.0-20220920-155212/removeDuplicateRows.json"
+  },
+  "4.7.2-20230106-071425": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 8,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "2e2a4543-88a1-4d2c-b69c-8cd667ef509b",
+    "commandName": "removeDuplicateRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "SitePageNameTable"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.7.2-20230106-071425/removeDuplicateRows.20261105-145753-558.json"
+  },
+  "4.8.0": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "1e3c53c7-44eb-44f5-93b2-baf3823fbf7c",
+    "commandName": "removeDuplicateRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "EmailIdTempTable"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.8.0/removeDuplicateRows.20261105-154249-448.json"
+  },
+  "4.10.0": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "adb2e07f-3b48-4366-b5c8-c8f3a0c5321b",
+    "commandName": "removeDuplicateRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "Final-All-Tasks-Data"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.10.0/removeDuplicateRows.json"
+  },
+  "4.11.0": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 14,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "ec217811-2787-4db9-8854-07a73f8c26ff",
+    "commandName": "removeDuplicateRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "PreviousYear_ExcelWorksheetData"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.11.0/removeDuplicateRows.json"
+  },
+  "4.12.1": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "fef0e3a2-e27f-4c0b-b232-ab0441b4db71",
+    "commandName": "removeDuplicateRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "FailedPaymentTable"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.12.1/removeDuplicateRows.20261105-145757-218.json"
+  },
+  "4.14.0": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "f5237a18-f69e-4564-934d-9e961520e4df",
+    "commandName": "removeDuplicateRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "CompanyCodeTable"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.14.0/removeDuplicateRows.20261105-155004-183.json"
+  },
+  "4.15.2": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "3d1e09f6-e6ca-40f3-89fd-4579029590bb",
+    "commandName": "removeDuplicateRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "tChatDataTable"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.15.2/removeDuplicateRows.20261105-154851-328.json"
+  },
+  "4.18.0": {
+   "atributos": {
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "cea2f7f1-efb6-47a7-893e-d88e28436e0c",
+    "commandName": "removeDuplicateRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "dtCollectorEmailAddresses"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.18.0/removeDuplicateRows.20261105-155114-031.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

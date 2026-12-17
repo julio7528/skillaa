@@ -1,0 +1,1177 @@
+{
+ "package": "ServiceNow",
+ "command": "Authentication",
+ "versoes": [
+  "1.0.4-20230104-180202",
+  "1.1.1",
+  "2.3.0",
+  "2.5.1",
+  "2.6.2",
+  "2.7.0",
+  "2.9.1"
+ ],
+ "versaoMaisRecente": "2.9.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.4-20230104-180202": {
+   "atributos": {
+    "apiVersion": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "clientId": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "clientSecret": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "instanceURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "password": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "getAllSnowData"
+     ]
+    },
+    "username": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ],
+     "valoresObservados": [
+      "aa_snow_access"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 12,
+   "ocorrencias": 24,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "c98750b8-2870-4615-bcb5-2f5227a21539",
+    "commandName": "Authentication",
+    "packageName": "ServiceNow",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "instanceURL",
+      "value": {
+       "type": "STRING",
+       "string": "https://viacomcbsdev.service-now.com"
+      }
+     },
+     {
+      "name": "apiVersion",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "clientId",
+      "value": {
+       "type": "STRING",
+       "string": "17f6893aacce2550a2eba9c249d689b1"
+      }
+     },
+     {
+      "name": "clientSecret",
+      "value": {
+       "type": "STRING",
+       "string": "`tm@eW#l<V"
+      }
+     },
+     {
+      "name": "username",
+      "value": {
+       "type": "STRING",
+       "string": "Automation Anywhere"
+      }
+     },
+     {
+      "name": "password",
+      "value": {
+       "type": "STRING",
+       "string": "epNq+oS?GqyQ(m0p)BqT:-DmUJh,Q1uLb1Zo4$L"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ServiceNow/1.0.4-20230104-180202/Authentication.json"
+  },
+  "1.1.1": {
+   "atributos": {
+    "apiVersion": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "clientId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientSecret": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "instanceURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "password": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "username": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "fb6f93a4-dd95-429e-87bf-2ba4e59dab5f",
+    "commandName": "Authentication",
+    "packageName": "ServiceNow",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "instanceURL",
+      "value": {
+       "type": "STRING",
+       "expression": "$Configuration{\"ServiceNow URL\"}$"
+      }
+     },
+     {
+      "name": "apiVersion",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "clientId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "ServiceNowAPIOAuth",
+        "lockerName": "ServiceNowLogin",
+        "attributeName": "ClientID"
+       }
+      }
+     },
+     {
+      "name": "clientSecret",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "ServiceNowAPIOAuth",
+        "lockerName": "ServiceNowLogin",
+        "attributeName": "ClientSecret"
+       }
+      }
+     },
+     {
+      "name": "username",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "ServiceNowAPIOAuth",
+        "lockerName": "ServiceNowLogin",
+        "attributeName": "UserName"
+       }
+      }
+     },
+     {
+      "name": "password",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "ServiceNowAPIOAuth",
+        "lockerName": "ServiceNowLogin",
+        "attributeName": "Password"
+       }
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ServiceNow/1.1.1/Authentication.20261105-154930-813.json"
+  },
+  "2.3.0": {
+   "atributos": {
+    "apiVersion": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AuthenticateViaPackage"
+     ]
+    },
+    "clientId": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "clientSecret": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "instanceURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "password": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "getAllSnowData",
+      "updateSnowRecord"
+     ]
+    },
+    "username": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 14,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "086bc930-5a72-4725-b934-2bebc44eacae",
+    "commandName": "Authentication",
+    "packageName": "ServiceNow",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "instanceURL",
+      "value": {
+       "type": "STRING",
+       "expression": "$sSnowAPIUrl$"
+      }
+     },
+     {
+      "name": "apiVersion",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "clientId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "ServiceNowAPIOAuth",
+        "lockerName": "ServiceNowLogin",
+        "attributeName": "ClientID"
+       }
+      }
+     },
+     {
+      "name": "clientSecret",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "ServiceNowAPIOAuth",
+        "lockerName": "ServiceNowLogin",
+        "attributeName": "ClientSecret"
+       }
+      }
+     },
+     {
+      "name": "username",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "ServiceNowAPIOAuth",
+        "lockerName": "ServiceNowLogin",
+        "attributeName": "UserName"
+       }
+      }
+     },
+     {
+      "name": "password",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "ServiceNowAPIOAuth",
+        "lockerName": "ServiceNowLogin",
+        "attributeName": "Password"
+       }
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "getAllSnowData"
+      }
+     },
+     {
+      "name": "authType",
+      "value": {
+       "string": "AuthenticateViaPackage",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ServiceNow/2.3.0/Authentication.20261105-154634-222.json"
+  },
+  "2.5.1": {
+   "atributos": {
+    "apiVersion": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AuthenticateViaPackage"
+     ]
+    },
+    "clientId": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "expression"
+     ]
+    },
+    "clientSecret": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "expression"
+     ]
+    },
+    "instanceURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "password": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "username": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ],
+     "valoresObservados": [
+      "aa_snow_access"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 5,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "c73ee3fa-41c2-4ed9-a90d-2679a33d8e11",
+    "commandName": "Authentication",
+    "packageName": "ServiceNow",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "instanceURL",
+      "value": {
+       "type": "STRING",
+       "expression": "$ServiceNowURL$"
+      }
+     },
+     {
+      "name": "apiVersion",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "clientId",
+      "value": {
+       "type": "STRING",
+       "expression": "$SNow_ClientID$"
+      }
+     },
+     {
+      "name": "clientSecret",
+      "value": {
+       "type": "STRING",
+       "expression": "$SNow_ClientSecret$"
+      }
+     },
+     {
+      "name": "username",
+      "value": {
+       "type": "STRING",
+       "string": "automation_anywhere_hr_advisor"
+      }
+     },
+     {
+      "name": "password",
+      "value": {
+       "type": "STRING",
+       "string": "Xk9#mQv2Lp!"
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "authType",
+      "value": {
+       "string": "AuthenticateViaPackage",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ServiceNow/2.5.1/Authentication.20261105-154905-942.json"
+  },
+  "2.6.2": {
+   "atributos": {
+    "apiVersion": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AuthenticateViaPackage"
+     ]
+    },
+    "clientId": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "clientSecret": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "instanceURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "password": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "getAllSnowData"
+     ]
+    },
+    "username": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 17,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "4c877a00-2cf5-46f8-bc4e-70e743409746",
+    "commandName": "Authentication",
+    "packageName": "ServiceNow",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "AuthenticateViaPackage"
+      }
+     },
+     {
+      "name": "instanceURL",
+      "value": {
+       "type": "STRING",
+       "string": "https://viacomcbstest.service-now.com"
+      }
+     },
+     {
+      "name": "clientId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "ServiceNowAPIOAuth",
+        "lockerName": "ServiceNowLogin",
+        "attributeName": "ClientID"
+       }
+      }
+     },
+     {
+      "name": "clientSecret",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "ServiceNowAPIOAuth",
+        "lockerName": "ServiceNowLogin",
+        "attributeName": "ClientSecret"
+       }
+      }
+     },
+     {
+      "name": "username",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "ServiceNowAPIOAuth",
+        "lockerName": "ServiceNowLogin",
+        "attributeName": "UserName"
+       }
+      }
+     },
+     {
+      "name": "password",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "ServiceNowAPIOAuth",
+        "lockerName": "ServiceNowLogin",
+        "attributeName": "Password"
+       }
+      }
+     },
+     {
+      "name": "apiVersion",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "getAllSnowData"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ServiceNow/2.6.2/Authentication.json"
+  },
+  "2.7.0": {
+   "atributos": {
+    "apiVersion": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AuthenticateViaPackage"
+     ]
+    },
+    "clientId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientSecret": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "instanceURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "password": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "username": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "95779113-fcc1-491b-bb1a-6778cac8f605",
+    "commandName": "Authentication",
+    "packageName": "ServiceNow",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "AuthenticateViaPackage"
+      }
+     },
+     {
+      "name": "instanceURL",
+      "value": {
+       "type": "STRING",
+       "string": "https://viacomcbstest.service-now.com"
+      }
+     },
+     {
+      "name": "clientId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "ServiceNowAPIOAuth",
+        "lockerName": "ServiceNowLogin",
+        "attributeName": "ClientID"
+       }
+      }
+     },
+     {
+      "name": "clientSecret",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "ServiceNowAPIOAuth",
+        "lockerName": "ServiceNowLogin",
+        "attributeName": "ClientSecret"
+       }
+      }
+     },
+     {
+      "name": "username",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "ServiceNowAPIOAuth",
+        "lockerName": "ServiceNowLogin",
+        "attributeName": "UserName"
+       }
+      }
+     },
+     {
+      "name": "password",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "ServiceNowAPIOAuth",
+        "lockerName": "ServiceNowLogin",
+        "attributeName": "Password"
+       }
+      }
+     },
+     {
+      "name": "apiVersion",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ServiceNow/2.7.0/Authentication.20261105-145848-180.json"
+  },
+  "2.9.1": {
+   "atributos": {
+    "apiVersion": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AuthenticateViaPackage"
+     ]
+    },
+    "clientId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientSecret": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "instanceURL": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "password": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "username": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "62e54038-215f-4516-a7bc-64c28091d17d",
+    "commandName": "Authentication",
+    "packageName": "ServiceNow",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "AuthenticateViaPackage"
+      }
+     },
+     {
+      "name": "instanceURL",
+      "value": {
+       "type": "STRING",
+       "string": "https://viacomcbstest.service-now.com/"
+      }
+     },
+     {
+      "name": "clientId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "ServiceNowAPIOAuth",
+        "lockerName": "ServiceNowLogin",
+        "attributeName": "ClientID"
+       }
+      }
+     },
+     {
+      "name": "clientSecret",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "ServiceNowAPIOAuth",
+        "lockerName": "ServiceNowLogin",
+        "attributeName": "ClientSecret"
+       }
+      }
+     },
+     {
+      "name": "username",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "ServiceNowAPIOAuth",
+        "lockerName": "ServiceNowLogin",
+        "attributeName": "UserName"
+       }
+      }
+     },
+     {
+      "name": "password",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "ServiceNowAPIOAuth",
+        "lockerName": "ServiceNowLogin",
+        "attributeName": "Password"
+       }
+      }
+     },
+     {
+      "name": "apiVersion",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ServiceNow/2.9.1/Authentication.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "1.1.1",
+   "para": "2.3.0",
+   "atributosNovos": [
+    "authType"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['getAllSnowData', 'updateSnowRecord']"
+   ]
+  },
+  {
+   "de": "2.3.0",
+   "para": "2.5.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['Default']",
+    "username +['aa_snow_access']"
+   ]
+  },
+  {
+   "de": "2.5.1",
+   "para": "2.6.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['getAllSnowData']"
+   ]
+  },
+  {
+   "de": "2.6.2",
+   "para": "2.7.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['Default']"
+   ]
+  }
+ ]
+}

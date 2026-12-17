@@ -1,0 +1,182 @@
+{
+ "package": "GenerativeAI",
+ "command": "VertexAIMultiModalPrompt",
+ "versoes": [
+  "1.18.1"
+ ],
+ "versaoMaisRecente": "1.18.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.18.1": {
+   "atributos": {
+    "locationOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "us-central1"
+     ]
+    },
+    "maxTokens": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "mediaType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "image"
+     ]
+    },
+    "modelOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "gemini-2.0-flash-001"
+     ]
+    },
+    "moreImages": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "No"
+     ]
+    },
+    "publisherOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "google"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "showMoreOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "No"
+     ]
+    },
+    "temperature": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "030b9eec-5610-476d-ab73-49305d1d4949",
+    "commandName": "VertexAIMultiModalPrompt",
+    "packageName": "GenerativeAI",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "locationOptions",
+      "value": {
+       "string": "us-central1",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "publisherOptions",
+      "value": {
+       "string": "google",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "modelOptions",
+      "value": {
+       "string": "gemini-2.0-flash-001",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "mediaType",
+      "value": {
+       "string": "image",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "moreImages",
+      "value": {
+       "string": "No",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "maxTokens",
+      "value": {
+       "number": "256",
+       "type": "NUMBER"
+      }
+     },
+     {
+      "name": "temperature",
+      "value": {
+       "number": "0.8",
+       "type": "NUMBER"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "GenerativeAI/1.18.1/VertexAIMultiModalPrompt.20261105-145731-853.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

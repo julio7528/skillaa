@@ -1,0 +1,122 @@
+{
+ "package": "Browser",
+ "command": "launchWebsite",
+ "versoes": [
+  "2.1.0-20200825-071008",
+  "2.2.0-20201002-123733"
+ ],
+ "versaoMaisRecente": "2.2.0-20201002-123733",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0-20200825-071008": {
+   "atributos": {
+    "browser": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CHROME",
+      "INTERNET_EXPLORER"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "1d95ba42-e911-4a02-bd98-9ce8b54952b7",
+    "commandName": "launchWebsite",
+    "packageName": "Browser",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "expression": "$l_sp_url$"
+      }
+     },
+     {
+      "name": "browser",
+      "value": {
+       "type": "STRING",
+       "string": "INTERNET_EXPLORER"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/2.1.0-20200825-071008/launchWebsite.2.json"
+  },
+  "2.2.0-20201002-123733": {
+   "atributos": {
+    "browser": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CHROME"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 15,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "b600271b-26b6-4e5f-9986-73549babe675",
+    "commandName": "launchWebsite",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "expression": "$v_input_URL$"
+      }
+     },
+     {
+      "name": "browser",
+      "value": {
+       "type": "STRING",
+       "string": "CHROME"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/2.2.0-20201002-123733/launchWebsite.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

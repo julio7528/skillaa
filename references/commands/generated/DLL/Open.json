@@ -1,0 +1,878 @@
+{
+ "package": "DLL",
+ "command": "Open",
+ "versoes": [
+  "3.4.0-20210118-185806",
+  "4.0.0-20210227-030019",
+  "5.0.0-20210426-170653",
+  "6.0.0-20210722-144734",
+  "6.1.0-20211011-142122",
+  "6.3.2-20220225-032329",
+  "6.5.0-20220502-073458",
+  "6.6.1-20220617-052638",
+  "6.7.1-20221027-124401",
+  "6.8.2-20230103-110720",
+  "6.9.0",
+  "6.10.2",
+  "6.11.0",
+  "6.12.1"
+ ],
+ "versaoMaisRecente": "6.12.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.4.0-20210118-185806": {
+   "atributos": {
+    "file": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 19,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "b515f2de-c6c2-4836-b02b-712543a31bcb",
+    "commandName": "Open",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "file",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/Sandbox/Steven%20Winn/S3%20Testing/AWSS3Buckets.dll"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DLL/3.4.0-20210118-185806/Open.json"
+  },
+  "4.0.0-20210227-030019": {
+   "atributos": {
+    "file": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AdvancedStringOperations",
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "718f80f9-3eb0-4c24-9a06-5a49a78b6b70",
+    "commandName": "Open",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "AdvancedStringOperations"
+      }
+     },
+     {
+      "name": "file",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/Executables/AdvancedStringOperations.dll"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DLL/4.0.0-20210227-030019/Open.20261105-155343-155.json"
+  },
+  "5.0.0-20210426-170653": {
+   "atributos": {
+    "file": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AdvancedStringOperations",
+      "Default",
+      "DefaultSaveEmail",
+      "FuzzyLogicSession",
+      "ReOrganizeText"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 21,
+   "botsDistintos": 19,
+   "exemplo": {
+    "uid": "111e10ff-4acb-4674-a274-35bb41fa0c21",
+    "commandName": "Open",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "file",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/Executables/ExcelFileSplitter.dll"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DLL/5.0.0-20210426-170653/Open.json"
+  },
+  "6.0.0-20210722-144734": {
+   "atributos": {
+    "file": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "5f4397a6-aa6a-4927-89e2-b273b9fa745d",
+    "commandName": "Open",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "file",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/Executables/AdvancedFileFolderOperations.dll"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "FileFolderList"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "DLL/6.0.0-20210722-144734/Open.20261105-154436-788.json"
+  },
+  "6.1.0-20211011-142122": {
+   "atributos": {
+    "file": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MetricsCalculation"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 7,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "f8d74a3d-abb6-4bd6-8634-e19293ee0b4f",
+    "commandName": "Open",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "file",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/Executables/AdvancedFileFolderOperations.dll"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vSessionDll"
+    }
+   },
+   "exemploArquivo": "DLL/6.1.0-20211011-142122/Open.20261105-145755-007.json"
+  },
+  "6.3.2-20220225-032329": {
+   "atributos": {
+    "file": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "MetricsCalculation"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 12,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "f8d74a3d-abb6-4bd6-8634-e19293ee0b4f",
+    "commandName": "Open",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "file",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/Executables/AdvancedFileFolderOperations.dll"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vSessionDll"
+    }
+   },
+   "exemploArquivo": "DLL/6.3.2-20220225-032329/Open.20261105-155105-003.json"
+  },
+  "6.5.0-20220502-073458": {
+   "atributos": {
+    "file": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MetricsCalculation"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 7,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "2269daf7-74d3-4fa4-a9bd-d08550074d4b",
+    "commandName": "Open",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "file",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/Executables/AdvancedFileFolderOperations.dll"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "fileMove"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "DLL/6.5.0-20220502-073458/Open.20261105-154137-091.json"
+  },
+  "6.6.1-20220617-052638": {
+   "atributos": {
+    "file": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "DefaultSaveEmail",
+      "MetricsCalculation"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 54,
+   "botsDistintos": 29,
+   "exemplo": {
+    "uid": "703520db-a36f-4586-9356-95d12d36ea11",
+    "commandName": "Open",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "file",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/Executables/DateFunctions.dll"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "BotMetrics"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "DLL/6.6.1-20220617-052638/Open.json"
+  },
+  "6.7.1-20221027-124401": {
+   "atributos": {
+    "file": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MetricsCalculation"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 16,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "821b0b15-bed6-4443-a215-2022bb225987",
+    "commandName": "Open",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "file",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/Executables/AdvancedFileFolderOperations.dll"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vSessionDll"
+    }
+   },
+   "exemploArquivo": "DLL/6.7.1-20221027-124401/Open.20261105-155100-512.json"
+  },
+  "6.8.2-20230103-110720": {
+   "atributos": {
+    "file": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 10,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "84b60699-4590-4fa8-8215-4720f7a37d42",
+    "commandName": "Open",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "file",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/Executables/ExtractionRegularExpression.dll"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "DLL/6.8.2-20230103-110720/Open.20261105-145753-536.json"
+  },
+  "6.9.0": {
+   "atributos": {
+    "file": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 20,
+   "botsDistintos": 17,
+   "exemplo": {
+    "uid": "2d6ef3ad-bef5-421e-8f5f-115e4ffef41c",
+    "commandName": "Open",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "file",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/Executables/DateFunctions.dll"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "BotMetrics"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "DLL/6.9.0/Open.20261105-154430-332.json"
+  },
+  "6.10.2": {
+   "atributos": {
+    "file": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "MetricsCalculation"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 102,
+   "botsDistintos": 75,
+   "exemplo": {
+    "uid": "340ad1c1-b7f8-468f-baa2-b1d2724051af",
+    "commandName": "Open",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "file",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/Executables/AdvancedExcelOperations.dll"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "DLL/6.10.2/Open.json"
+  },
+  "6.11.0": {
+   "atributos": {
+    "file": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FileMove",
+      "MetricsCalculation"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 119,
+   "botsDistintos": 82,
+   "exemplo": {
+    "uid": "37d32454-609e-499d-8a7b-2365a9c4e752",
+    "commandName": "Open",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "file",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/Executables/AdvancedExcelOperations.dll"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "DLL/6.11.0/Open.json"
+  },
+  "6.12.1": {
+   "atributos": {
+    "file": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "MetricsCalculation"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 75,
+   "botsDistintos": 63,
+   "exemplo": {
+    "uid": "4edbedca-47d4-428a-b8fb-68601ff5cab8",
+    "commandName": "Open",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "file",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/Executables/DateFunctions.dll"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "BotMetrics"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "DLL/6.12.1/Open.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.4.0-20210118-185806",
+   "para": "4.0.0-20210227-030019",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['AdvancedStringOperations']"
+   ]
+  },
+  {
+   "de": "4.0.0-20210227-030019",
+   "para": "5.0.0-20210426-170653",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['DefaultSaveEmail', 'FuzzyLogicSession', 'ReOrganizeText']"
+   ]
+  },
+  {
+   "de": "5.0.0-20210426-170653",
+   "para": "6.0.0-20210722-144734",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "session"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.0.0-20210722-144734",
+   "para": "6.1.0-20211011-142122",
+   "atributosNovos": [
+    "session"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.1.0-20211011-142122",
+   "para": "6.3.2-20220225-032329",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['Default']"
+   ]
+  },
+  {
+   "de": "6.5.0-20220502-073458",
+   "para": "6.6.1-20220617-052638",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['Default', 'DefaultSaveEmail']"
+   ]
+  },
+  {
+   "de": "6.7.1-20221027-124401",
+   "para": "6.8.2-20230103-110720",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "session"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.9.0",
+   "para": "6.10.2",
+   "atributosNovos": [
+    "session"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.10.2",
+   "para": "6.11.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['FileMove']"
+   ]
+  },
+  {
+   "de": "6.11.0",
+   "para": "6.12.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['Default']"
+   ]
+  }
+ ]
+}

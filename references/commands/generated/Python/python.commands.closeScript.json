@@ -1,0 +1,128 @@
+{
+ "package": "Python",
+ "command": "python.commands.closeScript",
+ "versoes": [
+  "2.16.0",
+  "2.19.0",
+  "2.20.0"
+ ],
+ "versaoMaisRecente": "2.20.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.16.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "527f2c5b-bced-47d5-ab70-13b3aabd8bfe",
+    "commandName": "python.commands.closeScript",
+    "packageName": "Python",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Script Xlsx Processing"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Python/2.16.0/python.commands.closeScript.20261105-145750-200.json"
+  },
+  "2.19.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "1458ad13-1dfa-4bd8-9a98-7bac0792926b",
+    "commandName": "python.commands.closeScript",
+    "packageName": "Python",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Python/2.19.0/python.commands.closeScript.20261105-154227-307.json"
+  },
+  "2.20.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 161,
+   "botsDistintos": 90,
+   "exemplo": {
+    "uid": "260eb0a3-0aab-46a9-bf84-317f95228fc2",
+    "commandName": "python.commands.closeScript",
+    "packageName": "Python",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default3"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Python/2.20.0/python.commands.closeScript.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

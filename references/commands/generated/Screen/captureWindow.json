@@ -1,0 +1,776 @@
+{
+ "package": "Screen",
+ "command": "captureWindow",
+ "versoes": [
+  "2.1.0-20201014-043037",
+  "2.2.0-20201126-165855",
+  "2.2.0-20210504-153440",
+  "2.4.0-20211011-142133",
+  "2.7.0-20220118-154552",
+  "2.8.0-20220426-033753",
+  "2.9.2",
+  "2.10.0",
+  "2.11.0",
+  "2.12.0",
+  "2.13.1"
+ ],
+ "versaoMaisRecente": "2.13.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0-20201014-043037": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "2522052b-96a5-4cc5-9e3f-5c7ca7f0e571",
+    "commandName": "captureWindow",
+    "packageName": "Screen",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vScreenshotPath$/Error-$vBotRunID$.png"
+      }
+     },
+     {
+      "name": "isOverwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-10-1-1-1-1$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Screen/2.1.0-20201014-043037/captureWindow.json"
+  },
+  "2.2.0-20201126-165855": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "window"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "5dd4425b-5f62-475a-8757-e468537678e6",
+    "commandName": "captureWindow",
+    "packageName": "Screen",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "window": {
+        "type": "WINDOW",
+        "presetType": "CURRENTLY_ACTIVE"
+       }
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$inScreenshotPath$/$inProcessName$_$vCurrentDateName$.png"
+      }
+     },
+     {
+      "name": "isOverwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Screen/2.2.0-20201126-165855/captureWindow.20261105-154200-649.json"
+  },
+  "2.2.0-20210504-153440": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "window"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "5dd4425b-5f62-475a-8757-e468537678e6",
+    "commandName": "captureWindow",
+    "packageName": "Screen",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "window": {
+        "type": "WINDOW",
+        "presetType": "CURRENTLY_ACTIVE"
+       }
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$inScreenshotPath$/$inProcessName$_$vCurrentDateName$.png"
+      }
+     },
+     {
+      "name": "isOverwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Screen/2.2.0-20210504-153440/captureWindow.json"
+  },
+  "2.4.0-20211011-142133": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "window"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 38,
+   "botsDistintos": 37,
+   "exemplo": {
+    "uid": "de58c9c9-d200-4d0a-8aad-c624cc329961",
+    "commandName": "captureWindow",
+    "packageName": "Screen",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "window": {
+        "type": "WINDOW",
+        "presetType": "CURRENTLY_ACTIVE"
+       }
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vStrScreenshotFilePath$"
+      }
+     },
+     {
+      "name": "isOverwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Screen/2.4.0-20211011-142133/captureWindow.20261105-154129-636.json"
+  },
+  "2.7.0-20220118-154552": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "window"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 23,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "7387859f-1be1-423b-90c4-26c8fd236792",
+    "commandName": "captureWindow",
+    "packageName": "Screen",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "window": {
+        "type": "WINDOW",
+        "presetType": "CURRENTLY_ACTIVE"
+       }
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vStrScreenshotFilePath$"
+      }
+     },
+     {
+      "name": "isOverwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Screen/2.7.0-20220118-154552/captureWindow.json"
+  },
+  "2.8.0-20220426-033753": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "isOverwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression",
+      "window"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 26,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "4497902a-f53c-4dad-8cce-2390bdb925f8",
+    "commandName": "captureWindow",
+    "packageName": "Screen",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window3$"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///D:/Google%20Ad%20manager/after%20completion.jpg"
+      }
+     },
+     {
+      "name": "isOverwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Screen/2.8.0-20220426-033753/captureWindow.json"
+  },
+  "2.9.2": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "7f6c840f-1d23-473a-ac94-85cceabfd595",
+    "commandName": "captureWindow",
+    "packageName": "Screen",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$AllPageSiteWindow$"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$ProcessingFolderPath$/MHTML/ScreenCapture/AllPAge.jpeg"
+      }
+     },
+     {
+      "name": "isOverwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Screen/2.9.2/captureWindow.20261105-154249-355.json"
+  },
+  "2.10.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression",
+      "window",
+      "windowResize"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 5,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "efa606b0-4984-4f59-89a8-260505ac2770",
+    "commandName": "captureWindow",
+    "packageName": "Screen",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window32$",
+       "windowResize": {
+        "width": {
+         "type": "NUMBER",
+         "number": "972"
+        },
+        "height": {
+         "type": "NUMBER",
+         "number": "1035"
+        }
+       }
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file:///C:/Graphite-DailyOpenTasks/Screenshots/OpenTasksPTPTeam$Rundate$.jpg"
+      }
+     },
+     {
+      "name": "isOverwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Screen/2.10.0/captureWindow.json"
+  },
+  "2.11.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isOverwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "e3243ec8-c234-48df-b6c8-f7446c96d40f",
+    "commandName": "captureWindow",
+    "packageName": "Screen",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window3$"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///D:/Google%20Ad%20manager/BeforeStarting.png"
+      }
+     },
+     {
+      "name": "isOverwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Screen/2.11.0/captureWindow.20261105-154758-970.json"
+  },
+  "2.12.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression",
+      "window"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 29,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "7518211d-8d82-442f-b270-b544c1fc23ba",
+    "commandName": "captureWindow",
+    "packageName": "Screen",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$WOSecurityGroupIndividualGroup$"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file:///C:/Users/morenoa0304/OneDrive%20-%20Paramount/WO%20Security%20Groups/$WOSecurityGroupValue$GeneralTab.png"
+      }
+     },
+     {
+      "name": "isOverwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Screen/2.12.0/captureWindow.json"
+  },
+  "2.13.1": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression",
+      "window"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 29,
+   "botsDistintos": 22,
+   "exemplo": {
+    "uid": "ccae4bd9-5b5c-4a9e-942d-380b93788705",
+    "commandName": "captureWindow",
+    "packageName": "Screen",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window8$"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$LocalFolder$/Screenshot/ReconciledError.jpg"
+      }
+     },
+     {
+      "name": "isOverwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Screen/2.13.1/captureWindow.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

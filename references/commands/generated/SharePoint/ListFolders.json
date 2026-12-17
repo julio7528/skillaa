@@ -1,0 +1,324 @@
+{
+ "package": "SharePoint",
+ "command": "ListFolders",
+ "versoes": [
+  "2.6.0",
+  "2.13.2",
+  "2.14.0"
+ ],
+ "versaoMaisRecente": "2.14.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.6.0": {
+   "atributos": {
+    "filterBy": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "allFolders"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "siteType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "a8043cf2-4540-444e-8645-305a0e7cb68e",
+    "commandName": "ListFolders",
+    "packageName": "SharePoint",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "siteType",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "Shared Documents"
+      }
+     },
+     {
+      "name": "filterBy",
+      "value": {
+       "type": "STRING",
+       "string": "allFolders"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ListofFolders"
+    }
+   },
+   "exemploArquivo": "SharePoint/2.6.0/ListFolders.20261105-154632-668.json"
+  },
+  "2.13.2": {
+   "atributos": {
+    "filterBy": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "allFolders"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "siteType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 15,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "fbaf9a30-2883-4bb3-ad5d-5666e3d69270",
+    "commandName": "ListFolders",
+    "packageName": "SharePoint",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "siteType",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$Configuration{SharePointBundleFolderPath}$"
+      }
+     },
+     {
+      "name": "filterBy",
+      "value": {
+       "type": "STRING",
+       "string": "allFolders"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "CreateFoldersList"
+    }
+   },
+   "exemploArquivo": "SharePoint/2.13.2/ListFolders.json"
+  },
+  "2.14.0": {
+   "atributos": {
+    "filterBy": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "allFolders",
+      "folderName"
+     ]
+    },
+    "folderName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "siteType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "95ae89fc-552f-4864-a142-698b60b2880d",
+    "commandName": "ListFolders",
+    "packageName": "SharePoint",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "siteType",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "Shared Documents/Infosec - AI/VRM - Security Assessment"
+      }
+     },
+     {
+      "name": "filterBy",
+      "value": {
+       "type": "STRING",
+       "string": "allFolders"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ListofFolders"
+    }
+   },
+   "exemploArquivo": "SharePoint/2.14.0/ListFolders.20261105-154838-351.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.13.2",
+   "para": "2.14.0",
+   "atributosNovos": [
+    "folderName"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "filterBy +['folderName']"
+   ]
+  }
+ ]
+}

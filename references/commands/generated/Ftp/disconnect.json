@@ -1,0 +1,131 @@
+{
+ "package": "Ftp",
+ "command": "disconnect",
+ "versoes": [
+  "2.3.0-20210504-152842",
+  "2.13.0",
+  "2.15.1"
+ ],
+ "versaoMaisRecente": "2.15.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.3.0-20210504-152842": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FtpSession-IT2"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "8ee255be-03d8-4920-bd15-3dec33a9c5b9",
+    "commandName": "disconnect",
+    "packageName": "Ftp",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "FtpSession-IT2"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Ftp/2.3.0-20210504-152842/disconnect.20261105-154604-181.json"
+  },
+  "2.13.0": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "41ded04b-8396-41b1-86fd-18941f4cf717",
+    "commandName": "disconnect",
+    "packageName": "Ftp",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "FtpSession-IT2"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Ftp/2.13.0/disconnect.20261105-150054-572.json"
+  },
+  "2.15.1": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 5,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "9e7be43d-e2aa-4f17-97de-55a5f66d30ee",
+    "commandName": "disconnect",
+    "packageName": "Ftp",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "BherFtpSession"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Ftp/2.15.1/disconnect.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

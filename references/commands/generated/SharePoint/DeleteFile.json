@@ -1,0 +1,230 @@
+{
+ "package": "SharePoint",
+ "command": "DeleteFile",
+ "versoes": [
+  "2.6.0",
+  "2.13.2",
+  "2.14.0"
+ ],
+ "versaoMaisRecente": "2.14.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.6.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "siteType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "6e8280e8-1059-4a7d-aad2-3a2d5f698799",
+    "commandName": "DeleteFile",
+    "packageName": "SharePoint",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "siteType",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "STRING",
+       "expression": "$Configuration{MainSharepoExceptionsFolderPath}$$ExceptionFilesDic{Name}$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SharePoint/2.6.0/DeleteFile.20261105-154110-172.json"
+  },
+  "2.13.2": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "siteType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 19,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "7ca5632a-6d2e-4f6a-98b1-84ac41523228",
+    "commandName": "DeleteFile",
+    "packageName": "SharePoint",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "siteType",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "STRING",
+       "expression": "Shared Documents/HR Advisor Phase 2/$ListItem-SharepointFile{name}$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SharePoint/2.13.2/DeleteFile.json"
+  },
+  "2.14.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "siteType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "a885adf0-60af-497e-8d2d-719cd1e006b1",
+    "commandName": "DeleteFile",
+    "packageName": "SharePoint",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "siteType",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "STRING",
+       "expression": "$CurrentFolderName$/$ListItem{Name}$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SharePoint/2.14.0/DeleteFile.20261105-154838-337.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

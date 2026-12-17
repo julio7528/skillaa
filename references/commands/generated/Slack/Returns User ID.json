@@ -1,0 +1,75 @@
+{
+ "package": "Slack",
+ "command": "Returns User ID",
+ "versoes": [
+  "1.0.0-20210824-093750"
+ ],
+ "versaoMaisRecente": "1.0.0-20210824-093750",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.0-20210824-093750": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "user": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "laksh"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "4e5b60e5-e965-4682-a24e-026f4807d932",
+    "commandName": "Returns User ID",
+    "packageName": "Slack",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "user",
+      "value": {
+       "type": "STRING",
+       "string": "laksh"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "UserID"
+    }
+   },
+   "exemploArquivo": "Slack/1.0.0-20210824-093750/Returns User ID.20261105-154851-667.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

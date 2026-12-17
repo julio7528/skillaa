@@ -1,0 +1,661 @@
+{
+ "package": "Email",
+ "command": "ForwardEmailV2",
+ "versoes": [
+  "3.13.1-20220713-173156",
+  "3.17.6",
+  "3.31.0",
+  "3.33.8"
+ ],
+ "versaoMaisRecente": "3.33.8",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.13.1-20220713-173156": {
+   "atributos": {
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "OUTLOOK"
+     ]
+    },
+    "toAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "15bf269d-f0c6-4a25-b41d-4493f5cc85f4",
+    "commandName": "ForwardEmailV2",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "toAddress",
+      "value": {
+       "type": "STRING",
+       "string": "srikanth.haridoss@paramount.com"
+      }
+     },
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "HTML"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "string": "Please review - Requisition ID is missing"
+      }
+     },
+     {
+      "name": "goGreen",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "OUTLOOK"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.13.1-20220713-173156/ForwardEmailV2.20261105-154621-530.json"
+  },
+  "3.17.6": {
+   "atributos": {
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PLAINTEXT"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "OUTLOOK"
+     ]
+    },
+    "toAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "31d4e507-460b-4313-8064-9d0a318e1a2c",
+    "commandName": "ForwardEmailV2",
+    "packageName": "Email",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "toAddress",
+      "value": {
+       "type": "STRING",
+       "string": "srikanth.haridoss@paramount.com"
+      }
+     },
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "PLAINTEXT"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "string": "Please review - Requisition ID is missing"
+      }
+     },
+     {
+      "name": "goGreen",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "OUTLOOK"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.17.6/ForwardEmailV2.20261105-154621-660.json"
+  },
+  "3.31.0": {
+   "atributos": {
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS"
+     ]
+    },
+    "toAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 5,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "3365a848-f4b3-45e9-955d-3aefeca18dd3",
+    "commandName": "ForwardEmailV2",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "toAddress",
+      "value": {
+       "type": "STRING",
+       "string": "do-not-reply@automationanywhere.com"
+      }
+     },
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "string": "kavithakumari.kudumu@paramount.com"
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "HTML"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "string": "Test EmailERROR"
+      }
+     },
+     {
+      "name": "goGreen",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "EWS"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.31.0/ForwardEmailV2.json"
+  },
+  "3.33.8": {
+   "atributos": {
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "ewsConnectionTimeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "importance": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Normal"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "replyTO": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS"
+     ]
+    },
+    "toAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "e05185f7-a428-4936-865a-1de0fade387a",
+    "commandName": "ForwardEmailV2",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "toAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "$SF_SVC_EmailId$"
+      }
+     },
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "replyTO",
+      "value": {
+       "type": "STRING",
+       "expression": "$EmailDetails{emailFrom}$"
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "importance",
+      "value": {
+       "type": "STRING",
+       "string": "Normal"
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "HTML"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "string": " "
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.33.8/ForwardEmailV2.20261105-154905-038.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.13.1-20220713-173156",
+   "para": "3.17.6",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "bodyFormat +['PLAINTEXT']"
+   ]
+  },
+  {
+   "de": "3.17.6",
+   "para": "3.31.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "bodyFormat +['HTML']",
+    "serverType +['EWS']"
+   ]
+  },
+  {
+   "de": "3.31.0",
+   "para": "3.33.8",
+   "atributosNovos": [
+    "ewsConnectionTimeOut",
+    "importance",
+    "replyTO"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "package": "GenAIRAGGooglePackage",
+ "command": "CreateDataStore",
+ "versoes": [
+  "1.0.1-20240424-180701"
+ ],
+ "versaoMaisRecente": "1.0.1-20240424-180701",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.1-20240424-180701": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "4f7cb44a-7206-4c08-9ba1-87d908fab39b",
+    "commandName": "CreateDataStore",
+    "packageName": "GenAIRAGGooglePackage",
+    "disabled": true,
+    "attributes": []
+   },
+   "exemploArquivo": "GenAIRAGGooglePackage/1.0.1-20240424-180701/CreateDataStore.20261105-145731-797.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

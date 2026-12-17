@@ -1,0 +1,77 @@
+{
+ "package": "Slack",
+ "command": "Get Messages from Channel",
+ "versoes": [
+  "1.0.0-20210824-093750"
+ ],
+ "versaoMaisRecente": "1.0.0-20210824-093750",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.0-20210824-093750": {
+   "atributos": {
+    "channel": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "C064W4MPAKY",
+      "D03RHNLRTBK"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 5,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "c48f8234-f32f-4545-adc1-fdbd51aee13d",
+    "commandName": "Get Messages from Channel",
+    "packageName": "Slack",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "channel",
+      "value": {
+       "type": "STRING",
+       "expression": "$SlackChannelID$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SlackMessages"
+    }
+   },
+   "exemploArquivo": "Slack/1.0.0-20210824-093750/Get Messages from Channel.20261105-154736-872.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

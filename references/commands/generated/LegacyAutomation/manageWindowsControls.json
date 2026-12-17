@@ -1,0 +1,971 @@
+{
+ "package": "LegacyAutomation",
+ "command": "manageWindowsControls",
+ "versoes": [
+  "3.2.0-20201104-062439",
+  "3.3.0-20210121-015801",
+  "4.0.0-20210512-093900"
+ ],
+ "versaoMaisRecente": "4.0.0-20210512-093900",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.2.0-20201104-062439": {
+   "atributos": {
+    "ControlType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ControlTypeToDisplay": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "Option_4_5_1": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "Properties": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "Properties_ControlType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "TEXT"
+     ]
+    },
+    "Properties_Location": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "Properties_Name": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "Properties_Value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "pri"
+     ]
+    },
+    "Text_4_5_1_2_1": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "Value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "pri"
+     ]
+    },
+    "Wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "WindowTitle": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "WndInd": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "optionSetText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "TEXT_VALUE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "1cc2e4e0-ba1d-4d56-9032-3fecb7c7f888",
+    "commandName": "manageWindowsControls",
+    "packageName": "LegacyAutomation",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "WindowTitle",
+      "value": {
+       "type": "STRING",
+       "string": "Save*"
+      }
+     },
+     {
+      "name": "ControlType",
+      "value": {
+       "type": "STRING",
+       "string": "Text Box"
+      }
+     },
+     {
+      "name": "Value",
+      "value": {
+       "type": "STRING",
+       "string": "pri"
+      }
+     },
+     {
+      "name": "Wait",
+      "value": {
+       "type": "NUMBER",
+       "number": "15"
+      }
+     },
+     {
+      "name": "Text_4_5_1_2_1",
+      "value": {
+       "type": "STRING",
+       "expression": "$vPrintFile$"
+      }
+     },
+     {
+      "name": "WndInd",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-26-1-1-1-1$"
+      }
+     },
+     {
+      "name": "Properties",
+      "value": {
+       "type": "STRING",
+       "string": "<?xml version=\"1.0\" encoding=\"utf-16\"?>\n<ControlProperties xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\">\n  <XPK>\n    <CPK>CapturedPositionRelativeToWindow</CPK>\n    <CPK>ChildControlCount</CPK>\n    <CPK>ChildrenList</CPK>\n    <CPK>ClassName</CPK>...(2616 bytes)"
+      }
+     },
+     {
+      "name": "Option_4_5_1",
+      "value": {
+       "type": "STRING",
+       "string": "13"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "LegacyAutomation/3.2.0-20201104-062439/manageWindowsControls.json"
+  },
+  "3.3.0-20210121-015801": {
+   "atributos": {
+    "CSVPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "CV_4_5_1_2_1": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "Caption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Login",
+      "Open"
+     ]
+    },
+    "Col": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ControlType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Tabs"
+     ]
+    },
+    "ControlTypeToDisplay": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Tabs"
+     ]
+    },
+    "FindText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "Index": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "IndexNoToBeSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ItemTextToBeSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "MenuIndex": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "MenuText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "MenuText_4_10_1_5_1": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "Name": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "NewText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "Option": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "Option_4_10_1": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "Option_4_11_1": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "Option_4_1_1": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "Option_4_2_1": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "Option_4_5_1": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "Option_4_7_1": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "Properties": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "Properties_ControlType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CELL",
+      "CLIENT",
+      "TEXT"
+     ]
+    },
+    "Properties_Location": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "Properties_Name": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Answer",
+      "Folders",
+      "Login",
+      "Open",
+      "View"
+     ]
+    },
+    "Properties_Value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "US",
+      "Unchecked",
+      "pri"
+     ]
+    },
+    "Row": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "SelectCheckBoxStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "SelectCheckBoxStatus_4_7_1_2_1": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "SelectedIndex": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "TabToBeSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "TabToBeSelected_4_11_1_5_1": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Folders"
+     ]
+    },
+    "Text": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "TextToAppend": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "TextValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "Text_4_5_1_2_1": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "TrimText": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "TrimText_4_1_1_2_1": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "TrimText_4_1_1_4_1": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "Value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "US",
+      "pri"
+     ]
+    },
+    "Wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "WindowTitle": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "WndInd": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression",
+      "windowResize"
+     ]
+    },
+    "optionSetText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CREDENTIAL",
+      "TEXT_VALUE"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 16,
+   "ocorrencias": 32,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "26381b4b-0ab1-4598-ba1e-aa89a7db5fc0",
+    "commandName": "manageWindowsControls",
+    "packageName": "LegacyAutomation",
+    "attributes": [
+     {
+      "name": "WindowTitle",
+      "value": {
+       "type": "STRING",
+       "expression": "$vCorpTax_PageTitle$"
+      }
+     },
+     {
+      "name": "ControlType",
+      "value": {
+       "type": "STRING",
+       "string": "Get Text"
+      }
+     },
+     {
+      "name": "Value",
+      "value": {
+       "type": "STRING",
+       "string": "1FPNL908AB: CBS INTERNATIONAL TELEVISION AUSTRALIA PTY LTD"
+      }
+     },
+     {
+      "name": "Wait",
+      "value": {
+       "type": "NUMBER",
+       "number": "15"
+      }
+     },
+     {
+      "name": "WndInd",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-2-1-1-1-1$"
+      }
+     },
+     {
+      "name": "Properties",
+      "value": {
+       "type": "STRING",
+       "string": "<?xml version=\"1.0\" encoding=\"utf-16\"?>\n<ControlProperties xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\">\n  <XPK>\n    <CPK>CapturedPositionRelativeToWindow</CPK>\n    <CPK>ChildControlCount</CPK>\n    <CPK>ChildrenList</CPK>\n    <CPK>ClassName</CPK>...(3351 bytes)"
+      }
+     },
+     {
+      "name": "Option_4_1_1",
+      "value": {
+       "type": "STRING",
+       "string": "4"
+      }
+     },
+     {
+      "name": "Name",
+      "value": {
+       "type": "STRING",
+       "string": "Entity Selection row0"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "LegacyAutomation/3.3.0-20210121-015801/manageWindowsControls.json"
+  },
+  "4.0.0-20210512-093900": {
+   "atributos": {
+    "ControlType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ControlTypeToDisplay": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "Option_4_1_1": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "Properties": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "Properties_ControlType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CLIENT"
+     ]
+    },
+    "Properties_Location": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "Properties_Name": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "Properties_Value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "TrimText_4_1_1_4_1": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "Value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "Wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "WindowTitle": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "WndInd": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "caac66a2-e0ec-4c68-97d5-f412cf9270fd",
+    "commandName": "manageWindowsControls",
+    "packageName": "LegacyAutomation",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "WindowTitle",
+      "value": {
+       "type": "STRING",
+       "expression": "*$vTemplateFile$*"
+      }
+     },
+     {
+      "name": "ControlType",
+      "value": {
+       "type": "STRING",
+       "string": "Get Text"
+      }
+     },
+     {
+      "name": "Value",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "Wait",
+      "value": {
+       "type": "NUMBER",
+       "number": "15"
+      }
+     },
+     {
+      "name": "WndInd",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-6-1-1-1-1$"
+      }
+     },
+     {
+      "name": "Properties",
+      "value": {
+       "type": "STRING",
+       "string": "<?xml version=\"1.0\" encoding=\"utf-16\"?>\n<ControlProperties xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\">\n  <XPK>\n    <CPK>CapturedPositionRelativeToWindow</CPK>\n    <CPK>ChildControlCount</CPK>\n    <CPK>ChildrenList</CPK>\n    <CPK>ClassName</CPK>...(2123 bytes)"
+      }
+     },
+     {
+      "name": "Option_4_1_1",
+      "value": {
+       "type": "STRING",
+       "string": "26"
+      }
+     },
+     {
+      "name": "TrimText_4_1_1_4_1",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vTemplateSheets"
+    }
+   },
+   "exemploArquivo": "LegacyAutomation/4.0.0-20210512-093900/manageWindowsControls.20261105-154545-759.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.2.0-20201104-062439",
+   "para": "3.3.0-20210121-015801",
+   "atributosNovos": [
+    "CSVPath",
+    "CV_4_5_1_2_1",
+    "Caption",
+    "Col",
+    "FindText",
+    "Index",
+    "IndexNoToBeSelected",
+    "ItemTextToBeSelected",
+    "MenuIndex",
+    "MenuText",
+    "MenuText_4_10_1_5_1",
+    "Name",
+    "NewText",
+    "Option",
+    "Option_4_10_1",
+    "Option_4_11_1",
+    "Option_4_1_1",
+    "Option_4_2_1",
+    "Option_4_7_1",
+    "Row",
+    "SelectCheckBoxStatus",
+    "SelectCheckBoxStatus_4_7_1_2_1",
+    "SelectedIndex",
+    "TabToBeSelected",
+    "TabToBeSelected_4_11_1_5_1",
+    "Text",
+    "TextToAppend",
+    "TextValue",
+    "TrimText",
+    "TrimText_4_1_1_2_1",
+    "TrimText_4_1_1_4_1"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "ControlType +['Tabs']",
+    "ControlTypeToDisplay +['Tabs']",
+    "Properties_ControlType +['CELL', 'CLIENT']",
+    "Properties_Name +['Answer', 'Folders', 'Login', 'Open', 'View']",
+    "Properties_Value +['US', 'Unchecked']",
+    "Value +['US']",
+    "optionSetText +['CREDENTIAL']"
+   ]
+  },
+  {
+   "de": "3.3.0-20210121-015801",
+   "para": "4.0.0-20210512-093900",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "CSVPath",
+    "CV_4_5_1_2_1",
+    "Caption",
+    "Col",
+    "FindText",
+    "Index",
+    "IndexNoToBeSelected",
+    "ItemTextToBeSelected",
+    "MenuIndex",
+    "MenuText",
+    "MenuText_4_10_1_5_1",
+    "Name",
+    "NewText",
+    "Option",
+    "Option_4_10_1",
+    "Option_4_11_1",
+    "Option_4_2_1",
+    "Option_4_5_1",
+    "Option_4_7_1",
+    "Row",
+    "SelectCheckBoxStatus",
+    "SelectCheckBoxStatus_4_7_1_2_1",
+    "SelectedIndex",
+    "TabToBeSelected",
+    "TabToBeSelected_4_11_1_5_1",
+    "Text",
+    "TextToAppend",
+    "TextValue",
+    "Text_4_5_1_2_1",
+    "TrimText",
+    "TrimText_4_1_1_2_1",
+    "optionSetText"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

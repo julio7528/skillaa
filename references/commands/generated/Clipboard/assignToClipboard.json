@@ -1,0 +1,234 @@
+{
+ "package": "Clipboard",
+ "command": "assignToClipboard",
+ "versoes": [
+  "2.1.0-20210227-025428",
+  "3.0.0-20210504-152804",
+  "3.1.0-20211011-141640",
+  "3.4.0-20220416-233509",
+  "3.8.0",
+  "3.9.1"
+ ],
+ "versaoMaisRecente": "3.9.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0-20210227-025428": {
+   "atributos": {
+    "value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "30f4193c-ee2d-40b0-9cdd-95ab1bbcaee8",
+    "commandName": "assignToClipboard",
+    "packageName": "Clipboard",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "value",
+      "value": {
+       "type": "STRING",
+       "expression": "$BW_File_Path$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Clipboard/2.1.0-20210227-025428/assignToClipboard.20261105-155259-297.json"
+  },
+  "3.0.0-20210504-152804": {
+   "atributos": {
+    "value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "70baa5cd-103c-4b8a-9bb3-6fdebe249880",
+    "commandName": "assignToClipboard",
+    "packageName": "Clipboard",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "value",
+      "value": {
+       "type": "STRING",
+       "expression": "$iPlayWeek$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Clipboard/3.0.0-20210504-152804/assignToClipboard.20261105-155103-197.json"
+  },
+  "3.1.0-20211011-141640": {
+   "atributos": {
+    "value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "d340b327-4e4d-4811-9be0-9a0000fc36bc",
+    "commandName": "assignToClipboard",
+    "packageName": "Clipboard",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "value",
+      "value": {
+       "type": "STRING",
+       "expression": "$ITitle$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Clipboard/3.1.0-20211011-141640/assignToClipboard.20261105-155128-958.json"
+  },
+  "3.4.0-20220416-233509": {
+   "atributos": {
+    "value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "ad8701db-f919-474c-a0af-cf92b39a81aa",
+    "commandName": "assignToClipboard",
+    "packageName": "Clipboard",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "value",
+      "value": {
+       "type": "STRING",
+       "expression": "$vCompanyCode_Values$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Clipboard/3.4.0-20220416-233509/assignToClipboard.20261105-153944-706.json"
+  },
+  "3.8.0": {
+   "atributos": {
+    "value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "9740bf5a-20d3-4aec-8a5d-c564cd1eb42d",
+    "commandName": "assignToClipboard",
+    "packageName": "Clipboard",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "value",
+      "value": {
+       "type": "STRING",
+       "expression": "$vCompanyCodes_Values$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Clipboard/3.8.0/assignToClipboard.20261105-153940-747.json"
+  },
+  "3.9.1": {
+   "atributos": {
+    "value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 8,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "bfe57c61-54d7-4c9e-8d54-9a7543c686af",
+    "commandName": "assignToClipboard",
+    "packageName": "Clipboard",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "value",
+      "value": {
+       "type": "STRING",
+       "string": "https://developers.googleblog.com/en/introducing-embeddinggemma/"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Clipboard/3.9.1/assignToClipboard.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

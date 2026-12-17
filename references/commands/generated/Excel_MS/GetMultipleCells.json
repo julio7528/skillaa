@@ -1,0 +1,1672 @@
+{
+ "package": "Excel_MS",
+ "command": "GetMultipleCells",
+ "versoes": [
+  "5.3.0-20201208-090251",
+  "5.4.0-20210117-080101",
+  "6.3.0-20211028-055115",
+  "6.11.0-20220919-135308",
+  "6.15.1",
+  "6.17.0",
+  "6.19.1",
+  "6.20.0",
+  "6.23.0",
+  "6.23.1",
+  "6.23.2",
+  "6.23.7",
+  "6.23.14",
+  "6.23.20"
+ ],
+ "versaoMaisRecente": "6.23.20",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.3.0-20201208-090251": {
+   "atributos": {
+    "fromCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A32",
+      "A33"
+     ]
+    },
+    "loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CELL_RANGE"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "toCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "I47",
+      "Q85"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 4,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "e801fcc2-2453-4aa7-ac9f-1ac854b0aeb8",
+    "commandName": "GetMultipleCells",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "loopSelection",
+      "value": {
+       "type": "STRING",
+       "string": "CELL_RANGE"
+      }
+     },
+     {
+      "name": "fromCell",
+      "value": {
+       "type": "STRING",
+       "string": "A33"
+      }
+     },
+     {
+      "name": "toCell",
+      "value": {
+       "type": "STRING",
+       "string": "Q85"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "readOption_readCellText_Help",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ICRevReportSession$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "DT_BWCognosDiffData"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.3.0-20201208-090251/GetMultipleCells.20261105-155258-785.json"
+  },
+  "5.4.0-20210117-080101": {
+   "atributos": {
+    "loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "readOption_readCellValue_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "12d908ce-5045-4d03-a8fb-6a84ed68cf90",
+    "commandName": "GetMultipleCells",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "EFT"
+       }
+      }
+     },
+     {
+      "name": "loopSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ALL_ROWS"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_VALUE"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "m-temp-get-multiple-cells-1"
+    }
+   },
+   "exemploArquivo": "Excel_MS/5.4.0-20210117-080101/GetMultipleCells.json"
+  },
+  "6.3.0-20211028-055115": {
+   "atributos": {
+    "fromCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CELL_RANGE"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "toCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 9,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "d2751a48-f96b-4ed2-9064-28e1d3656d5d",
+    "commandName": "GetMultipleCells",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "loopSelection",
+      "value": {
+       "type": "STRING",
+       "string": "CELL_RANGE"
+      }
+     },
+     {
+      "name": "fromCell",
+      "value": {
+       "type": "STRING",
+       "expression": "$StartCellAddress$"
+      }
+     },
+     {
+      "name": "toCell",
+      "value": {
+       "type": "STRING",
+       "expression": "$EndCellAddress$"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ExcelDATASession$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ProjectTypeTable"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.3.0-20211028-055115/GetMultipleCells.20261105-155334-422.json"
+  },
+  "6.11.0-20220919-135308": {
+   "atributos": {
+    "loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "326e86d2-82fe-4efb-a608-d88f62d787a3",
+    "commandName": "GetMultipleCells",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "loopSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ALL_ROWS"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "readOption_readCellText_Help",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vTempProleaseData"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.11.0-20220919-135308/GetMultipleCells.20261105-154539-954.json"
+  },
+  "6.15.1": {
+   "atributos": {
+    "fromCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A2"
+     ]
+    },
+    "loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CELL_RANGE"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "toCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "a520a0f1-8c79-4d3b-8c25-af75a317d996",
+    "commandName": "GetMultipleCells",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "loopSelection",
+      "value": {
+       "type": "STRING",
+       "string": "CELL_RANGE"
+      }
+     },
+     {
+      "name": "fromCell",
+      "value": {
+       "type": "STRING",
+       "string": "A2"
+      }
+     },
+     {
+      "name": "toCell",
+      "value": {
+       "type": "STRING",
+       "expression": "B$TempNumber.Number:toString$"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "readOption_readCellText_Help",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelSheetData"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.15.1/GetMultipleCells.20261105-154600-039.json"
+  },
+  "6.17.0": {
+   "atributos": {
+    "fromRow": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SPECIFIC_ROWS"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "toRow": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "f5171972-7fe9-49e9-a723-5229ac2cfd87",
+    "commandName": "GetMultipleCells",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "loopSelection",
+      "value": {
+       "type": "STRING",
+       "string": "SPECIFIC_ROWS"
+      }
+     },
+     {
+      "name": "fromRow",
+      "value": {
+       "type": "NUMBER",
+       "number": "2"
+      }
+     },
+     {
+      "name": "toRow",
+      "value": {
+       "type": "NUMBER",
+       "number": "2"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SecondRowData"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.17.0/GetMultipleCells.20261105-153927-892.json"
+  },
+  "6.19.1": {
+   "atributos": {
+    "fromCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A27",
+      "A7",
+      "A8",
+      "I8",
+      "L11"
+     ]
+    },
+    "loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS",
+      "CELL_RANGE"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "toCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "L16",
+      "P50"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 10,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "e85c8e55-bd49-4077-887f-33a34f357f73",
+    "commandName": "GetMultipleCells",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "loopSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ALL_ROWS"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "OutputSourceTable"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.19.1/GetMultipleCells.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "fromCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "fromRow": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS",
+      "CELL_RANGE",
+      "SPECIFIC_ROWS"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT",
+      "READ_CELL_VALUE"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "toCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "toRow": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 10,
+   "ocorrencias": 38,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "43388c94-5aaa-416b-a1cc-4ba058397bce",
+    "commandName": "GetMultipleCells",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "loopSelection",
+      "value": {
+       "type": "STRING",
+       "string": "SPECIFIC_ROWS"
+      }
+     },
+     {
+      "name": "fromRow",
+      "value": {
+       "type": "NUMBER",
+       "number": "220"
+      }
+     },
+     {
+      "name": "toRow",
+      "value": {
+       "type": "NUMBER",
+       "number": "229"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Service_content"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.20.0/GetMultipleCells.json"
+  },
+  "6.23.0": {
+   "atributos": {
+    "fromCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A4"
+     ]
+    },
+    "loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS",
+      "CELL_RANGE"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "toCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 6,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "7aaf1dc0-dae8-4649-880d-3d07ef8ae4eb",
+    "commandName": "GetMultipleCells",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "loopSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ALL_ROWS"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$Session_Input$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExcelSheetData"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.0/GetMultipleCells.20261105-154955-070.json"
+  },
+  "6.23.1": {
+   "atributos": {
+    "fromCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "C2"
+     ]
+    },
+    "fromRow": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CELL_RANGE",
+      "SPECIFIC_ROWS"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "readOption_readCellText_Help": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "toCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "toRow": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 6,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "40524219-ba8c-4792-ace8-6e03b245f7c5",
+    "commandName": "GetMultipleCells",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "loopSelection",
+      "value": {
+       "type": "STRING",
+       "string": "CELL_RANGE"
+      }
+     },
+     {
+      "name": "fromCell",
+      "value": {
+       "type": "STRING",
+       "expression": "$Range_From$"
+      }
+     },
+     {
+      "name": "toCell",
+      "value": {
+       "type": "STRING",
+       "expression": "$Range_To$"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ExcelAdvancedViacomSession$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Viacom_Metrics_Table"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.1/GetMultipleCells.20261105-155022-979.json"
+  },
+  "6.23.2": {
+   "atributos": {
+    "fromCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS",
+      "CELL_RANGE"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "toCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "97a0f3d4-dab4-4852-adda-59f47516e602",
+    "commandName": "GetMultipleCells",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "loopSelection",
+      "value": {
+       "type": "STRING",
+       "string": "CELL_RANGE"
+      }
+     },
+     {
+      "name": "fromCell",
+      "value": {
+       "type": "STRING",
+       "expression": "$LineItemCellAddress$"
+      }
+     },
+     {
+      "name": "toCell",
+      "value": {
+       "type": "STRING",
+       "expression": "$Tax-CurrencyCellAddress$"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "LineItemsTableData"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.2/GetMultipleCells.20261105-153947-865.json"
+  },
+  "6.23.7": {
+   "atributos": {
+    "loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "2da77152-218c-4a8a-a02c-99f8bc94ef8b",
+    "commandName": "GetMultipleCells",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "loopSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ALL_ROWS"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "tblJiraPriorityEnumtbl"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.7/GetMultipleCells.20261105-154805-470.json"
+  },
+  "6.23.14": {
+   "atributos": {
+    "loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "3728db71-d75c-44f5-a4ac-099bbbf94f98",
+    "commandName": "GetMultipleCells",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "loopSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ALL_ROWS"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "PromptData"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.14/GetMultipleCells.json"
+  },
+  "6.23.20": {
+   "atributos": {
+    "loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "readOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "READ_CELL_TEXT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "301c7186-b761-4081-8f6b-2adbd5b4ec03",
+    "commandName": "GetMultipleCells",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "loopSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ALL_ROWS"
+      }
+     },
+     {
+      "name": "readOption",
+      "value": {
+       "type": "STRING",
+       "string": "READ_CELL_TEXT"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "oTable"
+    }
+   },
+   "exemploArquivo": "Excel_MS/6.23.20/GetMultipleCells.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "5.3.0-20201208-090251",
+   "para": "5.4.0-20210117-080101",
+   "atributosNovos": [
+    "readOption_readCellValue_Help"
+   ],
+   "atributosAusentes": [
+    "fromCell",
+    "toCell"
+   ],
+   "valoresNovos": [
+    "loopSelection +['ALL_ROWS']",
+    "readOption +['READ_CELL_VALUE']"
+   ]
+  },
+  {
+   "de": "5.4.0-20210117-080101",
+   "para": "6.3.0-20211028-055115",
+   "atributosNovos": [
+    "fromCell",
+    "toCell"
+   ],
+   "atributosAusentes": [
+    "readOption_readCellText_Help",
+    "readOption_readCellValue_Help"
+   ],
+   "valoresNovos": [
+    "loopSelection +['CELL_RANGE']"
+   ]
+  },
+  {
+   "de": "6.3.0-20211028-055115",
+   "para": "6.11.0-20220919-135308",
+   "atributosNovos": [
+    "readOption_readCellText_Help"
+   ],
+   "atributosAusentes": [
+    "fromCell",
+    "toCell"
+   ],
+   "valoresNovos": [
+    "loopSelection +['ALL_ROWS']"
+   ]
+  },
+  {
+   "de": "6.11.0-20220919-135308",
+   "para": "6.15.1",
+   "atributosNovos": [
+    "fromCell",
+    "toCell"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "loopSelection +['CELL_RANGE']"
+   ]
+  },
+  {
+   "de": "6.15.1",
+   "para": "6.17.0",
+   "atributosNovos": [
+    "fromRow",
+    "toRow"
+   ],
+   "atributosAusentes": [
+    "fromCell",
+    "readOption_readCellText_Help",
+    "toCell"
+   ],
+   "valoresNovos": [
+    "loopSelection +['SPECIFIC_ROWS']"
+   ]
+  },
+  {
+   "de": "6.17.0",
+   "para": "6.19.1",
+   "atributosNovos": [
+    "fromCell",
+    "toCell"
+   ],
+   "atributosAusentes": [
+    "fromRow",
+    "toRow"
+   ],
+   "valoresNovos": [
+    "loopSelection +['ALL_ROWS', 'CELL_RANGE']"
+   ]
+  },
+  {
+   "de": "6.19.1",
+   "para": "6.20.0",
+   "atributosNovos": [
+    "fromRow",
+    "toRow"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "loopSelection +['SPECIFIC_ROWS']",
+    "readOption +['READ_CELL_VALUE']"
+   ]
+  },
+  {
+   "de": "6.20.0",
+   "para": "6.23.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "fromRow",
+    "toRow"
+   ],
+   "valoresNovos": [
+    "fromCell +['A4']"
+   ]
+  },
+  {
+   "de": "6.23.0",
+   "para": "6.23.1",
+   "atributosNovos": [
+    "fromRow",
+    "readOption_readCellText_Help",
+    "toRow"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "fromCell +['C2']",
+    "loopSelection +['SPECIFIC_ROWS']"
+   ]
+  },
+  {
+   "de": "6.23.1",
+   "para": "6.23.2",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "fromRow",
+    "readOption_readCellText_Help",
+    "toRow"
+   ],
+   "valoresNovos": [
+    "loopSelection +['ALL_ROWS']"
+   ]
+  },
+  {
+   "de": "6.23.2",
+   "para": "6.23.7",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "fromCell",
+    "toCell"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

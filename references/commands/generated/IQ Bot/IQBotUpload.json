@@ -1,0 +1,89 @@
+{
+ "package": "IQ Bot",
+ "command": "IQBotUpload",
+ "versoes": [
+  "2.0.2-20210113-124647"
+ ],
+ "versaoMaisRecente": "2.0.2-20210113-124647",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.0.2-20210113-124647": {
+   "atributos": {
+    "SelectLearningInstance": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FromServer"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "learningInstanceFromGateWay": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "label",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "0e8ce3a8-1d87-4346-825c-7c2ae03f8b28",
+    "commandName": "IQBotUpload",
+    "packageName": "IQ Bot",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "SelectLearningInstance",
+      "value": {
+       "type": "STRING",
+       "string": "FromServer"
+      }
+     },
+     {
+      "name": "learningInstanceFromGateWay",
+      "value": {
+       "type": "STRING",
+       "string": "77bbbac7-2873-4372-8a8c-01c6a83eea12",
+       "label": "Residuals 500 Report"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file:///C:/Email/Split%20File/$l_split_file_names{name}$.pdf"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "l_reaponse"
+    }
+   },
+   "exemploArquivo": "IQ Bot/2.0.2-20210113-124647/IQBotUpload.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

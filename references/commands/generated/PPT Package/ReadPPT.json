@@ -1,0 +1,54 @@
+{
+ "package": "PPT Package",
+ "command": "ReadPPT",
+ "versoes": [
+  "2.4.1-20220307-123145"
+ ],
+ "versaoMaisRecente": "2.4.1-20220307-123145",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.4.1-20220307-123145": {
+   "atributos": {
+    "inputFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "77c66148-3117-4c5a-9e9b-a55f1f52dce4",
+    "commandName": "ReadPPT",
+    "packageName": "PPT Package",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "inputFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$ProcessFolder$/Users/$ListItemUser$/$FilesInFolder{name}$.$FilesInFolder{extension}$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ExtractedText"
+    }
+   },
+   "exemploArquivo": "PPT Package/2.4.1-20220307-123145/ReadPPT.20261105-154851-808.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

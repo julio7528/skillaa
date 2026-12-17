@@ -1,0 +1,102 @@
+{
+ "package": "ActiveDirectory",
+ "command": "connect",
+ "versoes": [
+  "3.9.0"
+ ],
+ "versaoMaisRecente": "3.9.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.9.0": {
+   "atributos": {
+    "providerPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AA",
+      "mtvn"
+     ]
+    },
+    "userName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ksmith.doe"
+     ]
+    },
+    "userSecureText": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 19,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "8c9522f4-32fc-4ec8-a035-328d5a8ec39b",
+    "commandName": "connect",
+    "packageName": "ActiveDirectory",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "mtvn"
+      }
+     },
+     {
+      "name": "providerPath",
+      "value": {
+       "type": "STRING",
+       "string": "LDAP://mtvn.ad.viacom.com/DC=mtvn,DC=ad,DC=viacom,DC=com"
+      }
+     },
+     {
+      "name": "userName",
+      "value": {
+       "type": "STRING",
+       "string": "CORP\\svc.aabotdev01"
+      }
+     },
+     {
+      "name": "userSecureText",
+      "value": {
+       "type": "STRING",
+       "string": "Vi@comCBSBotDev9741"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ActiveDirectory/3.9.0/connect.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

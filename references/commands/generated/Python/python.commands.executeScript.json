@@ -1,0 +1,128 @@
+{
+ "package": "Python",
+ "command": "python.commands.executeScript",
+ "versoes": [
+  "2.16.0",
+  "2.20.0"
+ ],
+ "versaoMaisRecente": "2.20.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.16.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "1d1b8173-b763-4639-80af-09a3b0da1671",
+    "commandName": "python.commands.executeScript",
+    "packageName": "Python",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "response"
+    }
+   },
+   "exemploArquivo": "Python/2.16.0/python.commands.executeScript.20261105-145750-201.json"
+  },
+  "2.20.0": {
+   "atributos": {
+    "exactMessage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 11,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "b26a1529-b7ba-4d1a-89b8-1fdf78d93438",
+    "commandName": "python.commands.executeScript",
+    "packageName": "Python",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     },
+     {
+      "name": "exactMessage",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SampleString"
+    }
+   },
+   "exemploArquivo": "Python/2.20.0/python.commands.executeScript.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.16.0",
+   "para": "2.20.0",
+   "atributosNovos": [
+    "exactMessage"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  }
+ ]
+}

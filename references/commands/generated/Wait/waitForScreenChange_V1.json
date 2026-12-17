@@ -1,0 +1,628 @@
+{
+ "package": "Wait",
+ "command": "waitForScreenChange_V1",
+ "versoes": [
+  "4.5.0-20220416-235041",
+  "4.10.1",
+  "4.11.0",
+  "4.15.0"
+ ],
+ "versaoMaisRecente": "4.15.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "4.5.0-20220416-235041": {
+   "atributos": {
+    "isThrowException": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "relativeTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SCREEN"
+     ]
+    },
+    "waitTimeBeforeCompare": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "windowArea": {
+     "tipos": [
+      "REGION"
+     ],
+     "payload": [
+      "region"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "5b01ca9a-1a2d-46da-9074-b85da1728bb1",
+    "commandName": "waitForScreenChange_V1",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "relativeTo",
+      "value": {
+       "type": "STRING",
+       "string": "SCREEN"
+      }
+     },
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$vWndRhodeIsland$"
+      }
+     },
+     {
+      "name": "windowArea",
+      "value": {
+       "type": "REGION",
+       "region": {
+        "x": {
+         "type": "NUMBER",
+         "number": "482"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "610"
+        },
+        "width": {
+         "type": "NUMBER",
+         "number": "721"
+        },
+        "height": {
+         "type": "NUMBER",
+         "number": "92"
+        },
+        "capture": {
+         "thumbnailMetadataPath": "90cc3a78-a38f-4372-96ff-66db53f5a718.png",
+         "screenshotMetadataPath": "e48cae06-7d51-4290-8cc8-dc8c4ebc0c02.png",
+         "screenshotRectangle": {
+          "x": 482,
+          "y": 610,
+          "width": 721,
+          "height": 92
+         },
+         "thumbnailRectangle": {
+          "x": 352,
+          "y": 445,
+          "width": 526,
+          "height": 67
+         },
+         "securelyRecorded": false
+        }
+       }
+      }
+     },
+     {
+      "name": "waitTimeBeforeCompare",
+      "value": {
+       "type": "NUMBER",
+       "number": "15"
+      }
+     },
+     {
+      "name": "waitTimeout",
+      "value": {
+       "type": "NUMBER",
+       "number": "5"
+      }
+     },
+     {
+      "name": "isThrowException",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.5.0-20220416-235041/waitForScreenChange_V1.20261105-154219-289.json"
+  },
+  "4.10.1": {
+   "atributos": {
+    "isThrowException": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "relativeTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "WINDOW"
+     ]
+    },
+    "waitTimeBeforeCompare": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "windowArea": {
+     "tipos": [
+      "REGION"
+     ],
+     "payload": [
+      "region"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "621adcbe-d63e-4b64-a128-49cd7757a00c",
+    "commandName": "waitForScreenChange_V1",
+    "packageName": "Wait",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "relativeTo",
+      "value": {
+       "type": "STRING",
+       "string": "WINDOW"
+      }
+     },
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$wMorePrompts$"
+      }
+     },
+     {
+      "name": "windowArea",
+      "value": {
+       "type": "REGION",
+       "region": {
+        "x": {
+         "type": "NUMBER",
+         "number": "421"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "436"
+        },
+        "width": {
+         "type": "NUMBER",
+         "number": "370"
+        },
+        "height": {
+         "type": "NUMBER",
+         "number": "37"
+        },
+        "capture": {
+         "thumbnailMetadataPath": "eb11a34e-af43-430d-bc25-2f06b0c16dcc.png",
+         "screenshotMetadataPath": "eb4c9303-bc66-475f-8e49-04d5ab29dde9.png",
+         "screenshotRectangle": {
+          "x": 421,
+          "y": 436,
+          "width": 370,
+          "height": 37
+         },
+         "thumbnailRectangle": {
+          "x": 421,
+          "y": 436,
+          "width": 370,
+          "height": 37
+         },
+         "securelyRecorded": false
+        }
+       }
+      }
+     },
+     {
+      "name": "waitTimeBeforeCompare",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "waitTimeout",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     },
+     {
+      "name": "isThrowException",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.10.1/waitForScreenChange_V1.20261105-145826-187.json"
+  },
+  "4.11.0": {
+   "atributos": {
+    "isThrowException": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "relativeTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SCREEN",
+      "WINDOW"
+     ]
+    },
+    "waitTimeBeforeCompare": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "windowArea": {
+     "tipos": [
+      "REGION"
+     ],
+     "payload": [
+      "region"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 41,
+   "botsDistintos": 24,
+   "exemplo": {
+    "uid": "75502ea1-d4b4-4b7f-b9ac-f0033e3bafb3",
+    "commandName": "waitForScreenChange_V1",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "relativeTo",
+      "value": {
+       "type": "STRING",
+       "string": "SCREEN"
+      }
+     },
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$WOMaterials$"
+      }
+     },
+     {
+      "name": "windowArea",
+      "value": {
+       "type": "REGION",
+       "region": {
+        "x": {
+         "type": "NUMBER",
+         "number": "11"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "219"
+        },
+        "width": {
+         "type": "NUMBER",
+         "number": "1361"
+        },
+        "height": {
+         "type": "NUMBER",
+         "number": "485"
+        },
+        "capture": {
+         "thumbnailMetadataPath": "94e2517a-cb63-4e27-954d-a4e9e8259754.png",
+         "screenshotMetadataPath": "d63d7555-ecaf-4f86-bed6-1b3c3ecc005a.png",
+         "screenshotRectangle": {
+          "x": 11,
+          "y": 219,
+          "width": 1361,
+          "height": 485
+         },
+         "thumbnailRectangle": {
+          "x": 3,
+          "y": 52,
+          "width": 326,
+          "height": 116
+         },
+         "securelyRecorded": false
+        }
+       }
+      }
+     },
+     {
+      "name": "waitTimeBeforeCompare",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "waitTimeout",
+      "value": {
+       "type": "NUMBER",
+       "number": "20"
+      }
+     },
+     {
+      "name": "isThrowException",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.11.0/waitForScreenChange_V1.json"
+  },
+  "4.15.0": {
+   "atributos": {
+    "isThrowException": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "relativeTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SCREEN",
+      "WINDOW"
+     ]
+    },
+    "waitTimeBeforeCompare": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "windowArea": {
+     "tipos": [
+      "REGION"
+     ],
+     "payload": [
+      "region"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 65,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "917e1501-abe1-470f-9839-1b5d3b602936",
+    "commandName": "waitForScreenChange_V1",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "relativeTo",
+      "value": {
+       "type": "STRING",
+       "string": "SCREEN"
+      }
+     },
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Browser1$"
+      }
+     },
+     {
+      "name": "windowArea",
+      "value": {
+       "type": "REGION",
+       "region": {
+        "x": {
+         "type": "NUMBER",
+         "number": "39"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "186"
+        },
+        "width": {
+         "type": "NUMBER",
+         "number": "1245"
+        },
+        "height": {
+         "type": "NUMBER",
+         "number": "549"
+        },
+        "capture": {
+         "thumbnailMetadataPath": "13c7d213-1199-46d5-adf1-0392d3e2183e.png",
+         "screenshotMetadataPath": "00c3ba03-4d24-42ff-9a00-034a3b06b113.png",
+         "screenshotRectangle": {
+          "x": 39,
+          "y": 186,
+          "width": 1245,
+          "height": 549
+         },
+         "thumbnailRectangle": {
+          "x": 8,
+          "y": 40,
+          "width": 269,
+          "height": 118
+         },
+         "securelyRecorded": false
+        }
+       }
+      }
+     },
+     {
+      "name": "waitTimeBeforeCompare",
+      "value": {
+       "type": "NUMBER",
+       "number": "5"
+      }
+     },
+     {
+      "name": "waitTimeout",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$Delay$"
+      }
+     },
+     {
+      "name": "isThrowException",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.15.0/waitForScreenChange_V1.20261105-154111-082.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "4.5.0-20220416-235041",
+   "para": "4.10.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "relativeTo +['WINDOW']"
+   ]
+  },
+  {
+   "de": "4.10.1",
+   "para": "4.11.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "relativeTo +['SCREEN']"
+   ]
+  }
+ ]
+}

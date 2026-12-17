@@ -1,0 +1,787 @@
+{
+ "package": "Email",
+ "command": "changeStatus",
+ "versoes": [
+  "3.2.0-20201120-062604",
+  "3.3.0-20210109-150633",
+  "3.6.0-20210504-084515",
+  "3.8.0-20211122-062547",
+  "3.10.1-20220206-024553",
+  "3.10.2-20220406-191511",
+  "3.14.3-20220923-220748",
+  "3.19.2",
+  "3.24.2",
+  "3.28.0",
+  "3.29.0",
+  "3.31.0"
+ ],
+ "versaoMaisRecente": "3.31.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.2.0-20201120-062604": {
+   "atributos": {
+    "changeStatusTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Unread"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ReadEmail"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "19870246-6d22-4421-9820-8f87a70b965b",
+    "commandName": "changeStatus",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "ReadEmail"
+      }
+     },
+     {
+      "name": "changeStatusTo",
+      "value": {
+       "type": "STRING",
+       "string": "Unread"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.2.0-20201120-062604/changeStatus.20261105-155359-708.json"
+  },
+  "3.3.0-20210109-150633": {
+   "atributos": {
+    "changeStatusTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Read",
+      "Unread"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession-1",
+      "EmailSession-2",
+      "EmailSession-Address",
+      "EmailSession-Block",
+      "EmailSession-Count",
+      "EmailSession-Extension",
+      "EmailSession-Method",
+      "EmailSession-Terms",
+      "ReadEmail"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 15,
+   "ocorrencias": 33,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "569300ed-0838-4943-8c24-12d224fa363f",
+    "commandName": "changeStatus",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession-Extension"
+      }
+     },
+     {
+      "name": "changeStatusTo",
+      "value": {
+       "type": "STRING",
+       "string": "Unread"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.3.0-20210109-150633/changeStatus.20261105-154148-444.json"
+  },
+  "3.6.0-20210504-084515": {
+   "atributos": {
+    "changeStatusTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Unread"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession-AribaReport",
+      "EmailSession-IT2"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "64bff10f-8f18-4996-ae4d-0fd1f0d83ea3",
+    "commandName": "changeStatus",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession-AribaReport"
+      }
+     },
+     {
+      "name": "changeStatusTo",
+      "value": {
+       "type": "STRING",
+       "string": "Unread"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.6.0-20210504-084515/changeStatus.20261105-154553-557.json"
+  },
+  "3.8.0-20211122-062547": {
+   "atributos": {
+    "changeStatusTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Unread"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ReadEmail-3"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "39bcc4e8-0173-4854-872d-f7eef6ed8033",
+    "commandName": "changeStatus",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "ReadEmail-3"
+      }
+     },
+     {
+      "name": "changeStatusTo",
+      "value": {
+       "type": "STRING",
+       "string": "Unread"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.8.0-20211122-062547/changeStatus.20261105-155130-858.json"
+  },
+  "3.10.1-20220206-024553": {
+   "atributos": {
+    "changeStatusTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Read",
+      "Unread"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ReadEmail",
+      "UnReadEmail"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 9,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "8952c729-2acf-4709-a38a-fa98f10346b7",
+    "commandName": "changeStatus",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "ReadEmail"
+      }
+     },
+     {
+      "name": "changeStatusTo",
+      "value": {
+       "type": "STRING",
+       "string": "Read"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.10.1-20220206-024553/changeStatus.20261105-155201-616.json"
+  },
+  "3.10.2-20220406-191511": {
+   "atributos": {
+    "changeStatusTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Read",
+      "Unread"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ReadEmail"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "e771e5d5-c35c-44a6-bd0e-3bdbcfafb028",
+    "commandName": "changeStatus",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "ReadEmail"
+      }
+     },
+     {
+      "name": "changeStatusTo",
+      "value": {
+       "type": "STRING",
+       "string": "Unread"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.10.2-20220406-191511/changeStatus.20261105-155155-711.json"
+  },
+  "3.14.3-20220923-220748": {
+   "atributos": {
+    "changeStatusTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Unread"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "96805ea0-b571-41d0-96d6-e8ec28d3f12b",
+    "commandName": "changeStatus",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "string": "EmailSession",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "changeStatusTo",
+      "value": {
+       "string": "Unread",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.14.3-20220923-220748/changeStatus.20261105-154550-893.json"
+  },
+  "3.19.2": {
+   "atributos": {
+    "changeStatusTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Read"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "e2eac0d5-921a-4ea3-91e5-f5fa89717b8e",
+    "commandName": "changeStatus",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "changeStatusTo",
+      "value": {
+       "type": "STRING",
+       "string": "Read"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.19.2/changeStatus.20261105-145932-054.json"
+  },
+  "3.24.2": {
+   "atributos": {
+    "changeStatusTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Read"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b9295abd-ca3f-407c-b4b2-aba4a9d6d34c",
+    "commandName": "changeStatus",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "changeStatusTo",
+      "value": {
+       "type": "STRING",
+       "string": "Read"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.24.2/changeStatus.20261105-145756-235.json"
+  },
+  "3.28.0": {
+   "atributos": {
+    "changeStatusTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Read"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "84a944b5-f6ca-4d42-8cad-6772194f7bd3",
+    "commandName": "changeStatus",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "changeStatusTo",
+      "value": {
+       "type": "STRING",
+       "string": "Read"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.28.0/changeStatus.20261105-154745-321.json"
+  },
+  "3.29.0": {
+   "atributos": {
+    "changeStatusTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Read",
+      "Unread"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "2067289c-4955-452b-8e1c-1ad6a8cf8dec",
+    "commandName": "changeStatus",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "changeStatusTo",
+      "value": {
+       "type": "STRING",
+       "string": "Read"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.29.0/changeStatus.20261105-155039-490-1.json"
+  },
+  "3.31.0": {
+   "atributos": {
+    "changeStatusTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Read"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "9db0ec6d-970c-4bd6-a9e9-fc76aea4a4a9",
+    "commandName": "changeStatus",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "changeStatusTo",
+      "value": {
+       "type": "STRING",
+       "string": "Read"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.31.0/changeStatus.20261105-145856-944.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.2.0-20201120-062604",
+   "para": "3.3.0-20210109-150633",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "changeStatusTo +['Read']",
+    "sessionName +['EmailSession-1', 'EmailSession-2', 'EmailSession-Address', 'EmailSession-Block', 'EmailSession-Count', 'EmailSession-Extension', 'EmailSession-Method', 'EmailSession-Terms']"
+   ]
+  },
+  {
+   "de": "3.3.0-20210109-150633",
+   "para": "3.6.0-20210504-084515",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['EmailSession-AribaReport', 'EmailSession-IT2']"
+   ]
+  },
+  {
+   "de": "3.6.0-20210504-084515",
+   "para": "3.8.0-20211122-062547",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['ReadEmail-3']"
+   ]
+  },
+  {
+   "de": "3.8.0-20211122-062547",
+   "para": "3.10.1-20220206-024553",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "changeStatusTo +['Read']",
+    "sessionName +['ReadEmail', 'UnReadEmail']"
+   ]
+  },
+  {
+   "de": "3.10.2-20220406-191511",
+   "para": "3.14.3-20220923-220748",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['EmailSession']"
+   ]
+  },
+  {
+   "de": "3.14.3-20220923-220748",
+   "para": "3.19.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "changeStatusTo +['Read']"
+   ]
+  },
+  {
+   "de": "3.28.0",
+   "para": "3.29.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "changeStatusTo +['Unread']"
+   ]
+  }
+ ]
+}

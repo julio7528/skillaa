@@ -1,0 +1,73 @@
+{
+ "package": "Slack",
+ "command": "Start Session",
+ "versoes": [
+  "1.0.0-20210824-093750"
+ ],
+ "versaoMaisRecente": "1.0.0-20210824-093750",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.0-20210824-093750": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AskingQuestion",
+      "Default"
+     ]
+    },
+    "token": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 15,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "22cedb25-fc21-4e1e-84d5-0e4593a708f0",
+    "commandName": "Start Session",
+    "packageName": "Slack",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "AskingQuestion"
+      }
+     },
+     {
+      "name": "token",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "SlackAPIParamountRPA",
+        "lockerName": "AIApplications",
+        "attributeName": "Token"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Slack/1.0.0-20210824-093750/Start Session.20261105-154851-831.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

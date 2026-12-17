@@ -1,0 +1,813 @@
+{
+ "package": "SAP",
+ "command": "selectItem",
+ "versoes": [
+  "2.2.0-20201126-165852",
+  "2.3.0-20210227-030021",
+  "2.4.0-20210504-153434",
+  "3.1.0-20210722-144736",
+  "3.5.1-20220207-165620",
+  "3.6.0-20220505-215935",
+  "3.12.1",
+  "3.13.0"
+ ],
+ "versaoMaisRecente": "3.13.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20201126-165852": {
+   "atributos": {
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "itemByIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "select": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "INDEX"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SAPConnect"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "02049d1d-b921-4359-9ccd-9b11e6b8ba62",
+    "commandName": "selectItem",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "SAPConnect"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[0]/usr/subSUB0:SAPLMEGUI:0019/subSUB3:SAPLMEVIEWS:1100/subSUB2:SAPLMEVIEWS:1200/subSUB1:SAPLMEGUI:1301/subSUB1:SAPLMEGUI:6000/cmbDYN_6000-LIST"
+      }
+     },
+     {
+      "name": "select",
+      "value": {
+       "type": "STRING",
+       "string": "INDEX"
+      }
+     },
+     {
+      "name": "itemByIndex",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$inLineItemNumber$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/2.2.0-20201126-165852/selectItem.20261105-154204-616.json"
+  },
+  "2.3.0-20210227-030021": {
+   "atributos": {
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "itemByIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "select": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "INDEX"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "sapSession"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "83f1edc9-7f1d-4fce-bfca-b53df3272471",
+    "commandName": "selectItem",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "sapSession"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[1]/usr/cmbG_LISTBOX"
+      }
+     },
+     {
+      "name": "select",
+      "value": {
+       "type": "STRING",
+       "string": "INDEX"
+      }
+     },
+     {
+      "name": "itemByIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "2"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/2.3.0-20210227-030021/selectItem.20261105-155257-691.json"
+  },
+  "2.4.0-20210504-153434": {
+   "atributos": {
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "itemByText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "select": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "TEXT"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "9f624664-4056-4ef2-ac12-7315623d405f",
+    "commandName": "selectItem",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Basic Data"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[0]/usr/tabsTS/tabpMAIN/ssubPAGE:SAPLFDCB:0010/cmbINVFO-BLART"
+      }
+     },
+     {
+      "name": "select",
+      "value": {
+       "type": "STRING",
+       "string": "TEXT"
+      }
+     },
+     {
+      "name": "itemByText",
+      "value": {
+       "type": "STRING",
+       "expression": "$IDocumentType$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/2.4.0-20210504-153434/selectItem.20261105-153932-251.json"
+  },
+  "3.1.0-20210722-144736": {
+   "atributos": {
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "itemByText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "select": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "TEXT"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "43cdbc17-d312-4320-a50e-1a1b91413b57",
+    "commandName": "selectItem",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[0]/usr/subSCREEN_3000_RESIZING_AREA:SAPLBUS_LOCATOR:2036/subSCREEN_1010_RIGHT_AREA:SAPLBUPA_DIALOG_JOEL:1000/ssubSCREEN_1000_WORKAREA_AREA:SAPLBUPA_DIALOG_JOEL:1100/subSCREEN_1100_ROLE_AND_TIME_AREA:SAPLBUPA_DIALOG_JOEL:1110/cmbBUS_JOEL_MAIN-PARTNER_ROLE"
+      }
+     },
+     {
+      "name": "select",
+      "value": {
+       "type": "STRING",
+       "string": "TEXT"
+      }
+     },
+     {
+      "name": "itemByText",
+      "value": {
+       "type": "STRING",
+       "expression": "$IChangeinBPRole$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.1.0-20210722-144736/selectItem.20261105-155128-234.json"
+  },
+  "3.5.1-20220207-165620": {
+   "atributos": {
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "itemByIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "select": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "INDEX"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SAPConnect"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "dea1fef8-539a-4a44-a145-cd55d69f340e",
+    "commandName": "selectItem",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "SAPConnect"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[0]/usr/subSUB0:SAPLMEGUI:0019/subSUB3:SAPLMEVIEWS:1100/subSUB2:SAPLMEVIEWS:1200/subSUB1:SAPLMEGUI:1301/subSUB1:SAPLMEGUI:6000/cmbDYN_6000-LIST"
+      }
+     },
+     {
+      "name": "select",
+      "value": {
+       "type": "STRING",
+       "string": "INDEX"
+      }
+     },
+     {
+      "name": "itemByIndex",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$inLineItemNumber$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.5.1-20220207-165620/selectItem.20261105-154011-269.json"
+  },
+  "3.6.0-20220505-215935": {
+   "atributos": {
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "itemByIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "itemByText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "select": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "INDEX",
+      "TEXT"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "SAPConnect"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "c20aa604-152e-41a9-84a3-a445ffcb9090",
+    "commandName": "selectItem",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "SAPConnect"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[0]/usr/subSUB0:SAPLMEGUI:0019/subSUB3:SAPLMEVIEWS:1100/subSUB2:SAPLMEVIEWS:1200/subSUB1:SAPLMEGUI:1301/subSUB1:SAPLMEGUI:6000/cmbDYN_6000-LIST"
+      }
+     },
+     {
+      "name": "select",
+      "value": {
+       "type": "STRING",
+       "string": "INDEX"
+      }
+     },
+     {
+      "name": "itemByIndex",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$inLineItemNumber$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.6.0-20220505-215935/selectItem.20261105-154010-592.json"
+  },
+  "3.12.1": {
+   "atributos": {
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "itemByText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "select": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "TEXT"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "c455b43c-6b3b-4664-bb47-954eee7afeae",
+    "commandName": "selectItem",
+    "packageName": "SAP",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[1]/usr/tabsG_SELONETABSTRIP/tabpTAB006"
+      }
+     },
+     {
+      "name": "select",
+      "value": {
+       "type": "STRING",
+       "string": "TEXT"
+      }
+     },
+     {
+      "name": "itemByText",
+      "value": {
+       "type": "STRING",
+       "expression": "$TaxID$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.12.1/selectItem.20261105-154029-795.json"
+  },
+  "3.13.0": {
+   "atributos": {
+    "fieldPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "itemByIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "itemByText": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Create"
+     ]
+    },
+    "select": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "INDEX",
+      "TEXT"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 6,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "298276f0-976b-498d-9637-a92e2392e127",
+    "commandName": "selectItem",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "fieldPath",
+      "value": {
+       "type": "STRING",
+       "string": "wnd[0]/usr/cmbRF05A-BUSCS"
+      }
+     },
+     {
+      "name": "select",
+      "value": {
+       "type": "STRING",
+       "string": "INDEX"
+      }
+     },
+     {
+      "name": "itemByIndex",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$TransactionType$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.13.0/selectItem.20261105-153946-143.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.2.0-20201126-165852",
+   "para": "2.3.0-20210227-030021",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['sapSession']"
+   ]
+  },
+  {
+   "de": "2.3.0-20210227-030021",
+   "para": "2.4.0-20210504-153434",
+   "atributosNovos": [
+    "itemByText"
+   ],
+   "atributosAusentes": [
+    "itemByIndex"
+   ],
+   "valoresNovos": [
+    "select +['TEXT']"
+   ]
+  },
+  {
+   "de": "2.4.0-20210504-153434",
+   "para": "3.1.0-20210722-144736",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['Default']"
+   ]
+  },
+  {
+   "de": "3.1.0-20210722-144736",
+   "para": "3.5.1-20220207-165620",
+   "atributosNovos": [
+    "itemByIndex"
+   ],
+   "atributosAusentes": [
+    "itemByText"
+   ],
+   "valoresNovos": [
+    "select +['INDEX']",
+    "sessionName +['SAPConnect']"
+   ]
+  },
+  {
+   "de": "3.5.1-20220207-165620",
+   "para": "3.6.0-20220505-215935",
+   "atributosNovos": [
+    "itemByText"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "select +['TEXT']",
+    "sessionName +['Default']"
+   ]
+  },
+  {
+   "de": "3.6.0-20220505-215935",
+   "para": "3.12.1",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "itemByIndex"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.12.1",
+   "para": "3.13.0",
+   "atributosNovos": [
+    "itemByIndex"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "itemByText +['Create']",
+    "select +['INDEX']"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1853 @@
+{
+ "package": "String",
+ "command": "split",
+ "versoes": [
+  "3.1.0-20201014-043052",
+  "3.1.0-20201126-165909",
+  "3.2.0-20210118-185827",
+  "3.3.0-20210227-030040",
+  "4.1.0-20210427-194725",
+  "4.3.0-20210722-144812",
+  "5.0.0-20211011-142159",
+  "5.3.0-20220118-134628",
+  "5.4.2-20220412-134724",
+  "5.5.2-20221006-094641",
+  "5.6.1-20230104-150822",
+  "5.7.1",
+  "5.8.0",
+  "5.9.0",
+  "5.10.0",
+  "5.11.3",
+  "5.12.2",
+  "5.12.6"
+ ],
+ "versaoMaisRecente": "5.12.6",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.1.0-20201014-043052": {
+   "atributos": {
+    "delimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "substrings": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 42,
+   "botsDistintos": 29,
+   "exemplo": {
+    "uid": "56a8933c-84e4-4657-bf17-857d9486a548",
+    "commandName": "split",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$System:AATaskName$"
+      }
+     },
+     {
+      "name": "delimiter",
+      "value": {
+       "type": "STRING",
+       "string": "\\"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "substrings",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "lstTaskName"
+    }
+   },
+   "exemploArquivo": "String/3.1.0-20201014-043052/split.20261105-154144-534.json"
+  },
+  "3.1.0-20201126-165909": {
+   "atributos": {
+    "delimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Details",
+      "and"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "substrings": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 187,
+   "botsDistintos": 147,
+   "exemplo": {
+    "uid": "575b47c0-251e-4c8d-b519-cd55209f7133",
+    "commandName": "split",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$System:AATaskName$"
+      }
+     },
+     {
+      "name": "delimiter",
+      "value": {
+       "type": "STRING",
+       "string": "\\"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "substrings",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "lstTaskName"
+    }
+   },
+   "exemploArquivo": "String/3.1.0-20201126-165909/split.json"
+  },
+  "3.2.0-20210118-185827": {
+   "atributos": {
+    "delimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "limit": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "substrings": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL",
+      "ONLY"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 27,
+   "botsDistintos": 16,
+   "exemplo": {
+    "uid": "fdf7fb75-2767-4558-ad2d-60df011cb162",
+    "commandName": "split",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vImanageFolderNames$"
+      }
+     },
+     {
+      "name": "delimiter",
+      "value": {
+       "type": "STRING",
+       "string": "|"
+      }
+     },
+     {
+      "name": "limit",
+      "value": {
+       "type": "NUMBER",
+       "number": "-1"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "substrings",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "my-list-variable"
+    }
+   },
+   "exemploArquivo": "String/3.2.0-20210118-185827/split.json"
+  },
+  "3.3.0-20210227-030040": {
+   "atributos": {
+    "delimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "substrings": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 48,
+   "botsDistintos": 23,
+   "exemplo": {
+    "uid": "9948b70b-e92d-4bfd-81cb-04f2e6b08543",
+    "commandName": "split",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vSelectButtonPath$"
+      }
+     },
+     {
+      "name": "delimiter",
+      "value": {
+       "type": "STRING",
+       "string": "|"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "substrings",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vSelectButtonPathList"
+    }
+   },
+   "exemploArquivo": "String/3.3.0-20210227-030040/split.json"
+  },
+  "4.1.0-20210427-194725": {
+   "atributos": {
+    "delimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "substrings": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 50,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "8f45dbd7-67b0-4ff7-869f-fdb8a2de0b36",
+    "commandName": "split",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$Feild$"
+      }
+     },
+     {
+      "name": "delimiter",
+      "value": {
+       "type": "STRING",
+       "string": ","
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "substrings",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "RequiredFeild"
+    }
+   },
+   "exemploArquivo": "String/4.1.0-20210427-194725/split.json"
+  },
+  "4.3.0-20210722-144812": {
+   "atributos": {
+    "delimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "substrings": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 18,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "cbf045b5-9341-4436-8dd9-a75b364d28f4",
+    "commandName": "split",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$System:AATaskName$"
+      }
+     },
+     {
+      "name": "delimiter",
+      "value": {
+       "type": "STRING",
+       "string": "\\"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "substrings",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vTaskNameList"
+    }
+   },
+   "exemploArquivo": "String/4.3.0-20210722-144812/split.20261105-154117-160.json"
+  },
+  "5.0.0-20211011-142159": {
+   "atributos": {
+    "delimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "and"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "substrings": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 25,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "0d598508-1785-468e-81a4-d6770f6da2aa",
+    "commandName": "split",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vRecQueueData{ExceptionReason}$"
+      }
+     },
+     {
+      "name": "delimiter",
+      "value": {
+       "type": "STRING",
+       "expression": "$String:Newline$"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "substrings",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vListExceptionReason"
+    }
+   },
+   "exemploArquivo": "String/5.0.0-20211011-142159/split.json"
+  },
+  "5.3.0-20220118-134628": {
+   "atributos": {
+    "delimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "substrings": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 21,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "b0158017-c851-4ed0-81b8-60bfd5fa331b",
+    "commandName": "split",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrActiveProcessIDs$"
+      }
+     },
+     {
+      "name": "delimiter",
+      "value": {
+       "type": "STRING",
+       "string": ","
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "substrings",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vListActiveProcesses"
+    }
+   },
+   "exemploArquivo": "String/5.3.0-20220118-134628/split.json"
+  },
+  "5.4.2-20220412-134724": {
+   "atributos": {
+    "delimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "substrings": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 116,
+   "botsDistintos": 30,
+   "exemplo": {
+    "uid": "6c5ac1ea-6da5-4387-a2d2-abf218aead7b",
+    "commandName": "split",
+    "packageName": "String",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$ActiveProcess$"
+      }
+     },
+     {
+      "name": "delimiter",
+      "value": {
+       "type": "STRING",
+       "string": ","
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "substrings",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ActiveProcesses"
+    }
+   },
+   "exemploArquivo": "String/5.4.2-20220412-134724/split.json"
+  },
+  "5.5.2-20221006-094641": {
+   "atributos": {
+    "delimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "substrings": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 67,
+   "botsDistintos": 25,
+   "exemplo": {
+    "uid": "994c0da5-85ce-4aa2-bdd4-83404dcc258c",
+    "commandName": "split",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$VIN_TableRow[1]$"
+      }
+     },
+     {
+      "name": "delimiter",
+      "value": {
+       "type": "STRING",
+       "string": "/"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "substrings",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "name"
+    }
+   },
+   "exemploArquivo": "String/5.5.2-20221006-094641/split.json"
+  },
+  "5.6.1-20230104-150822": {
+   "atributos": {
+    "delimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "substrings": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "ff6b43b3-1f33-49a8-bb5e-999000e16d52",
+    "commandName": "split",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$ConfigDict{\"Email Subject_Input file\"}$"
+      }
+     },
+     {
+      "name": "delimiter",
+      "value": {
+       "type": "STRING",
+       "string": ","
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "substrings",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Subject"
+    }
+   },
+   "exemploArquivo": "String/5.6.1-20230104-150822/split.20261105-154623-226.json"
+  },
+  "5.7.1": {
+   "atributos": {
+    "delimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SitePages",
+      "airing",
+      "and"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "substrings": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 158,
+   "botsDistintos": 36,
+   "exemplo": {
+    "uid": "7feb137b-7c33-4a72-b50c-e6585acd3f1b",
+    "commandName": "split",
+    "packageName": "String",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$ActiveProcess$"
+      }
+     },
+     {
+      "name": "delimiter",
+      "value": {
+       "type": "STRING",
+       "string": ","
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "substrings",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ActiveProcesses"
+    }
+   },
+   "exemploArquivo": "String/5.7.1/split.json"
+  },
+  "5.8.0": {
+   "atributos": {
+    "delimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "substrings": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 48,
+   "botsDistintos": 17,
+   "exemplo": {
+    "uid": "4362a74f-28dc-429b-a149-897b9db6fd53",
+    "commandName": "split",
+    "packageName": "String",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$ActiveProcess$"
+      }
+     },
+     {
+      "name": "delimiter",
+      "value": {
+       "type": "STRING",
+       "string": ","
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "substrings",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ActiveProcesses"
+    }
+   },
+   "exemploArquivo": "String/5.8.0/split.json"
+  },
+  "5.9.0": {
+   "atributos": {
+    "delimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "or"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "limit": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "substrings": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL",
+      "ONLY"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 775,
+   "botsDistintos": 267,
+   "exemplo": {
+    "uid": "9d6c179f-1ba0-43c7-8738-0805eef7cd8b",
+    "commandName": "split",
+    "packageName": "String",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$ActiveProcess$"
+      }
+     },
+     {
+      "name": "delimiter",
+      "value": {
+       "type": "STRING",
+       "string": ","
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "substrings",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ActiveProcesses"
+    }
+   },
+   "exemploArquivo": "String/5.9.0/split.json"
+  },
+  "5.10.0": {
+   "atributos": {
+    "delimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "substrings": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 16,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "586ec001-10f4-47de-9f33-73230bafe5d2",
+    "commandName": "split",
+    "packageName": "String",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$ActiveProcess$"
+      }
+     },
+     {
+      "name": "delimiter",
+      "value": {
+       "type": "STRING",
+       "string": ","
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "substrings",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ActiveProcesses"
+    }
+   },
+   "exemploArquivo": "String/5.10.0/split.json"
+  },
+  "5.11.3": {
+   "atributos": {
+    "delimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Page",
+      "and",
+      "form",
+      "or"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "substrings": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 472,
+   "botsDistintos": 157,
+   "exemplo": {
+    "uid": "c8051bf3-cf9c-4018-838a-d758430ffb43",
+    "commandName": "split",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$MultipleCustomerNames$"
+      }
+     },
+     {
+      "name": "delimiter",
+      "value": {
+       "type": "STRING",
+       "string": "|"
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "substrings",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "CustomerNamesList"
+    }
+   },
+   "exemploArquivo": "String/5.11.3/split.json"
+  },
+  "5.12.2": {
+   "atributos": {
+    "delimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "substrings": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 159,
+   "botsDistintos": 49,
+   "exemplo": {
+    "uid": "f62bbfbc-a66e-433a-82d2-93910bdf24b0",
+    "commandName": "split",
+    "packageName": "String",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$ActiveProcess$"
+      }
+     },
+     {
+      "name": "delimiter",
+      "value": {
+       "type": "STRING",
+       "string": ","
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "substrings",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ActiveProcesses"
+    }
+   },
+   "exemploArquivo": "String/5.12.2/split.json"
+  },
+  "5.12.6": {
+   "atributos": {
+    "delimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isCaseSensitive": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "substrings": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 71,
+   "botsDistintos": 20,
+   "exemplo": {
+    "uid": "7114ad07-5a58-457a-ae21-d165d1d61ebc",
+    "commandName": "split",
+    "packageName": "String",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$ActiveProcess$"
+      }
+     },
+     {
+      "name": "delimiter",
+      "value": {
+       "type": "STRING",
+       "string": ","
+      }
+     },
+     {
+      "name": "isCaseSensitive",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "substrings",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ActiveProcesses"
+    }
+   },
+   "exemploArquivo": "String/5.12.6/split.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.1.0-20201014-043052",
+   "para": "3.1.0-20201126-165909",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "delimiter +['Details', 'and']"
+   ]
+  },
+  {
+   "de": "3.1.0-20201126-165909",
+   "para": "3.2.0-20210118-185827",
+   "atributosNovos": [
+    "limit"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "substrings +['ONLY']"
+   ]
+  },
+  {
+   "de": "3.2.0-20210118-185827",
+   "para": "3.3.0-20210227-030040",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "limit"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.3.0-20210227-030040",
+   "para": "4.1.0-20210427-194725",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "isCaseSensitive +['true']"
+   ]
+  },
+  {
+   "de": "4.3.0-20210722-144812",
+   "para": "5.0.0-20211011-142159",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "delimiter +['and']",
+    "isCaseSensitive +['true']"
+   ]
+  },
+  {
+   "de": "5.3.0-20220118-134628",
+   "para": "5.4.2-20220412-134724",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "isCaseSensitive +['true']"
+   ]
+  },
+  {
+   "de": "5.6.1-20230104-150822",
+   "para": "5.7.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "delimiter +['SitePages', 'airing', 'and']"
+   ]
+  },
+  {
+   "de": "5.8.0",
+   "para": "5.9.0",
+   "atributosNovos": [
+    "limit"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "delimiter +['or']",
+    "isCaseSensitive +['true']",
+    "substrings +['ONLY']"
+   ]
+  },
+  {
+   "de": "5.9.0",
+   "para": "5.10.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "limit"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "5.10.0",
+   "para": "5.11.3",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "delimiter +['Page', 'and', 'form', 'or']"
+   ]
+  }
+ ]
+}

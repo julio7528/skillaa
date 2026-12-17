@@ -1,0 +1,91 @@
+{
+ "package": "LogToFile",
+ "command": "logToServer",
+ "versoes": [
+  "3.11.1"
+ ],
+ "versaoMaisRecente": "3.11.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.11.1": {
+   "atributos": {
+    "logLevel": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Error",
+      "Info"
+     ]
+    },
+    "tags": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "textToLog": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "variables": {
+     "tipos": [
+      "VARIABLEMAP"
+     ],
+     "payload": [
+      "variableMapNames"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 30,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "18449746-be90-4702-93ec-15dc787254ed",
+    "commandName": "logToServer",
+    "packageName": "LogToFile",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "textToLog",
+      "value": {
+       "type": "STRING",
+       "string": "XLS_ReadSheetToTable Started"
+      }
+     },
+     {
+      "name": "tags",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "logLevel",
+      "value": {
+       "type": "STRING",
+       "string": "Info"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "LogToFile/3.11.1/logToServer.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,63 @@
+{
+ "package": "MSWordPackage",
+ "command": "AddParagraph",
+ "versoes": [
+  "1.0.11-20200503-114430"
+ ],
+ "versaoMaisRecente": "1.0.11-20200503-114430",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.11-20200503-114430": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "paragraph": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 15,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "22687684-8468-4bfd-bc13-bf9719084bbb",
+    "commandName": "AddParagraph",
+    "packageName": "MSWordPackage",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$sDocusignEnvelopeDocumentDocxPath$"
+      }
+     },
+     {
+      "name": "paragraph",
+      "value": {
+       "type": "STRING",
+       "expression": "$sWLMSnowMaxContractSigningLimit$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "MSWordPackage/1.0.11-20200503-114430/AddParagraph.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

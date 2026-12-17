@@ -1,0 +1,49 @@
+{
+ "package": "TriggerLoop",
+ "command": "TriggerLoop.commands.break",
+ "versoes": [
+  "0.6.0-20211103-165914",
+  "0.7.0-20220715-220725"
+ ],
+ "versaoMaisRecente": "0.7.0-20220715-220725",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "0.6.0-20211103-165914": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "34a66894-e967-404e-bacf-44f76f871f97",
+    "commandName": "TriggerLoop.commands.break",
+    "packageName": "TriggerLoop",
+    "disabled": false
+   },
+   "exemploArquivo": "TriggerLoop/0.6.0-20211103-165914/TriggerLoop.commands.break.20261105-154436-523.json"
+  },
+  "0.7.0-20220715-220725": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "13d1eb5c-d749-4b79-b76e-7b9cd57b1073",
+    "commandName": "TriggerLoop.commands.break",
+    "packageName": "TriggerLoop",
+    "disabled": false
+   },
+   "exemploArquivo": "TriggerLoop/0.7.0-20220715-220725/TriggerLoop.commands.break.20261105-145943-615.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

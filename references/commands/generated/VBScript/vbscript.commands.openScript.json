@@ -1,0 +1,928 @@
+{
+ "package": "VBScript",
+ "command": "vbscript.commands.openScript",
+ "versoes": [
+  "2.3.0-20201105-205228",
+  "2.5.0-20210128-041527",
+  "2.6.0-20210227-030054",
+  "2.7.0-20210504-153509",
+  "2.9.0-20210722-144827",
+  "2.9.0-20211013-090620",
+  "2.13.1-20220207-165826",
+  "2.16.0-20220628-195244",
+  "2.16.2-20221020-051711",
+  "2.20.0",
+  "2.21.1"
+ ],
+ "versaoMaisRecente": "2.21.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.3.0-20201105-205228": {
+   "atributos": {
+    "file": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FILE"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UserName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "6c9e21b2-ad95-404b-b7f7-7d2af54f9c0a",
+    "commandName": "vbscript.commands.openScript",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "UserName"
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "FILE"
+      }
+     },
+     {
+      "name": "file",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Paramount/MDG_VendorChanges/Logger/GetUsername.vbs"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.3.0-20201105-205228/vbscript.commands.openScript.20261105-154157-016.json"
+  },
+  "2.5.0-20210128-041527": {
+   "atributos": {
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SCRIPT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "7837c46c-8f32-4d6b-981f-1bb90ae62d5d",
+    "commandName": "vbscript.commands.openScript",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "Function ReadJson()\n\nDim fso, file  \nSet fso = CreateObject(\"Scripting.FileSystemObject\")\nSet file = fso.OpenTextFile(\"C:\\Users\\csetenz\\OneDrive - Viacom\\@PROJECT\\OtC - Aging Project\\Process Development\\OtC-04 - Query definitions.json.txt\", 1)\ncontent = file.ReadAll\n  \n  ReadJson = content\n  \nEnd Fu...(306 bytes)"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.5.0-20210128-041527/vbscript.commands.openScript.20261105-155139-108.json"
+  },
+  "2.6.0-20210227-030054": {
+   "atributos": {
+    "file": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FILE",
+      "SCRIPT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "ExcelToPDF",
+      "FormatDate",
+      "ValidateDate",
+      "WordToPDF"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 59,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "40317022-de42-4472-9261-1e94c203e58a",
+    "commandName": "vbscript.commands.openScript",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "Function getUsername()\n  getUserName = CreateObject(\"WScript.Network\").UserName\nEnd Function"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.6.0-20210227-030054/vbscript.commands.openScript.20261105-154200-679.json"
+  },
+  "2.7.0-20210504-153509": {
+   "atributos": {
+    "file": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FILE",
+      "SCRIPT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AribaReport",
+      "Default",
+      "FormatDate",
+      "IT2Report",
+      "Roundup",
+      "ValidateNumber"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 16,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "cf870ed5-f0d1-470f-a36a-f1fc51ca4c8a",
+    "commandName": "vbscript.commands.openScript",
+    "packageName": "VBScript",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "Function Numberformat(excelFileSheet)\n\nSet objExcel= CreateObject(\"Excel.Application\")\nexcelFile = Split(excelFileSheet,\"***-***\")\nSet objWorkbook=objExcel.Workbooks.Open(excelFile(0))\nSet objWorksheet=objWorkbook.Worksheets(excelFile(1))\n  \nobjExcel.Application.Visible=True\nobjWorkbook.Sheets(excel...(397 bytes)"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.7.0-20210504-153509/vbscript.commands.openScript.json"
+  },
+  "2.9.0-20210722-144827": {
+   "atributos": {
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SCRIPT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 12,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "a20228c1-29f5-406d-b2e2-facc5184343b",
+    "commandName": "vbscript.commands.openScript",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "Function GeneralTab\n\nIf Not IsObject(application) Then\n   Set SapGuiAuto  = GetObject(\"SAPGUI\")\n   Set application = SapGuiAuto.GetScriptingEngine\nEnd If\nIf Not IsObject(connection) Then\n   Set connection = application.Children(0)\nEnd If\nIf Not IsObject(session) Then\n   Set session    = connection.C...(785 bytes)"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.9.0-20210722-144827/vbscript.commands.openScript.20261105-155123-169.json"
+  },
+  "2.9.0-20211013-090620": {
+   "atributos": {
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SCRIPT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "23b84935-ffbf-4fc1-8f49-139359c9d31e",
+    "commandName": "vbscript.commands.openScript",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "Function Add (Num)\n  For i=0 To UBound(Num)\n    Add = Add + Num(i)\n  Next\nEnd Function"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.9.0-20211013-090620/vbscript.commands.openScript.20261105-155100-470.json"
+  },
+  "2.13.1-20220207-165826": {
+   "atributos": {
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SCRIPT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "23b84935-ffbf-4fc1-8f49-139359c9d31e",
+    "commandName": "vbscript.commands.openScript",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "Function Add (Num)\n  For i=0 To UBound(Num)\n    Add = Add + Num(i)\n  Next\nEnd Function"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.13.1-20220207-165826/vbscript.commands.openScript.20261105-155105-142.json"
+  },
+  "2.16.0-20220628-195244": {
+   "atributos": {
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SCRIPT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "23b84935-ffbf-4fc1-8f49-139359c9d31e",
+    "commandName": "vbscript.commands.openScript",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "Function Add (Num)\n  For i=0 To UBound(Num)\n    Add = Add + Num(i)\n  Next\nEnd Function"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.16.0-20220628-195244/vbscript.commands.openScript.20261105-155107-740.json"
+  },
+  "2.16.2-20221020-051711": {
+   "atributos": {
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SCRIPT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "c758b88f-2d50-4f35-b6d4-326f900e1742",
+    "commandName": "vbscript.commands.openScript",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "Function SentenceToTitleCase([MyStr])\n  SentenceToTitleCase = PCase([MyStr])\nEnd Function\n\nFunction PCase(strInput)\n  Dim iPosition\n  Dim iSpace\n  Dim strOutput\n  iPosition = 1\n  Do While InStr(iPosition, strInput, \" \", 1) <> 0\n    iSpace = InStr(iPosition, strInput, \" \", 1)\n    strOutput = strOutpu...(612 bytes)"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.16.2-20221020-051711/vbscript.commands.openScript.20261105-150047-658.json"
+  },
+  "2.20.0": {
+   "atributos": {
+    "file": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FILE",
+      "SCRIPT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CSNumber",
+      "DateAdd",
+      "DateDiff",
+      "DateSubtract",
+      "Default",
+      "Default8",
+      "GetCurrentMonth",
+      "GetNextMonth",
+      "GetPreviousMonth",
+      "KDateFormat",
+      "LDateFormat",
+      "XDateFormat",
+      "YDateFormat"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 19,
+   "ocorrencias": 193,
+   "botsDistintos": 39,
+   "exemplo": {
+    "uid": "06fec356-6406-4380-ac9c-3e8287bc4c19",
+    "commandName": "vbscript.commands.openScript",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "Function FormatColumnsAsText(input())\n  \n  Dim objExcel\n  Dim objWorkbook\n  Dim objSheet\n  Dim colNumber\n  Dim i\n  Dim colLetter\n  Dim colNumbers\n  Dim sheetIndex\n  Dim filePath\n  \n  colNumbers=Split(input(0),\",\")\n  sheetIndex=CInt(input(1))\n  filePath=input(2)\n  \n  \n  ' Create an Excel application ...(1145 bytes)"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.20.0/vbscript.commands.openScript.json"
+  },
+  "2.21.1": {
+   "atributos": {
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SCRIPT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 75,
+   "botsDistintos": 31,
+   "exemplo": {
+    "uid": "6114ed27-b797-448c-acfb-3a9d9ed6ca5f",
+    "commandName": "vbscript.commands.openScript",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "Set objFSO = CreateObject(\"Scripting.FileSystemObject\")\nSet objFile = objFSO.CreateTextFile(\"C:\\Users\\kintalip\\Desktop\\processoutput.txt\", True)\n\nSet objWMIService = GetObject(\"winmgmts:\\\\.\\root\\cimv2\")\nSet colProcesses = objWMIService.ExecQuery(\"SELECT Name, ProcessId, WorkingSetSize FROM Win32_Pro...(542 bytes)"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.21.1/vbscript.commands.openScript.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.3.0-20201105-205228",
+   "para": "2.5.0-20210128-041527",
+   "atributosNovos": [
+    "script"
+   ],
+   "atributosAusentes": [
+    "file"
+   ],
+   "valoresNovos": [
+    "scriptOption +['SCRIPT']",
+    "session +['Default']"
+   ]
+  },
+  {
+   "de": "2.5.0-20210128-041527",
+   "para": "2.6.0-20210227-030054",
+   "atributosNovos": [
+    "file"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "scriptOption +['FILE']",
+    "session +['ExcelToPDF', 'FormatDate', 'ValidateDate', 'WordToPDF']"
+   ]
+  },
+  {
+   "de": "2.6.0-20210227-030054",
+   "para": "2.7.0-20210504-153509",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['AribaReport', 'IT2Report', 'Roundup', 'ValidateNumber']"
+   ]
+  },
+  {
+   "de": "2.7.0-20210504-153509",
+   "para": "2.9.0-20210722-144827",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "file"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "2.16.2-20221020-051711",
+   "para": "2.20.0",
+   "atributosNovos": [
+    "file"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "scriptOption +['FILE']",
+    "session +['CSNumber', 'DateAdd', 'DateDiff', 'DateSubtract', 'Default8', 'GetCurrentMonth', 'GetNextMonth', 'GetPreviousMonth', 'KDateFormat', 'LDateFormat', 'XDateFormat', 'YDateFormat']"
+   ]
+  },
+  {
+   "de": "2.20.0",
+   "para": "2.21.1",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "file"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

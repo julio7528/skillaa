@@ -1,0 +1,31 @@
+{
+ "package": "GenAIRAGPackageMain",
+ "command": "AddDataSourceAndIngestContent",
+ "versoes": [
+  "1.0.0-20240613-132242"
+ ],
+ "versaoMaisRecente": "1.0.0-20240613-132242",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.0-20240613-132242": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "7390cc33-038e-4fea-861a-7f186e83acf4",
+    "commandName": "AddDataSourceAndIngestContent",
+    "packageName": "GenAIRAGPackageMain",
+    "disabled": true,
+    "attributes": []
+   },
+   "exemploArquivo": "GenAIRAGPackageMain/1.0.0-20240613-132242/AddDataSourceAndIngestContent.20261105-145731-823.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

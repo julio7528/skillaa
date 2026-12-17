@@ -1,0 +1,475 @@
+{
+ "package": "DataTable",
+ "command": "merge",
+ "versoes": [
+  "4.6.0-20220920-155212",
+  "4.7.2-20230106-071425",
+  "4.8.0",
+  "4.10.0",
+  "4.11.0",
+  "4.12.1",
+  "4.14.0",
+  "4.15.2"
+ ],
+ "versaoMaisRecente": "4.15.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "4.6.0-20220920-155212": {
+   "atributos": {
+    "firstDataTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "secondDataTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "19e61cb6-15c4-47ab-952b-aff1f2e85f0a",
+    "commandName": "merge",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "firstDataTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTbl_FinalMergedOutput"
+      }
+     },
+     {
+      "name": "secondDataTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTbl_ProLeaseReport"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vTbl_FinalMergedOutput"
+    }
+   },
+   "exemploArquivo": "DataTable/4.6.0-20220920-155212/merge.20261105-154540-261.json"
+  },
+  "4.7.2-20230106-071425": {
+   "atributos": {
+    "firstDataTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "secondDataTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "8360ef67-06d4-4ffc-9544-b0643def2c2d",
+    "commandName": "merge",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "firstDataTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "NonPOInvoiceChildData"
+      }
+     },
+     {
+      "name": "secondDataTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "TempChildQueueItemData"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "NonPOInvoiceChildData"
+    }
+   },
+   "exemploArquivo": "DataTable/4.7.2-20230106-071425/merge.20261105-154447-204.json"
+  },
+  "4.8.0": {
+   "atributos": {
+    "firstDataTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "secondDataTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "8360ef67-06d4-4ffc-9544-b0643def2c2d",
+    "commandName": "merge",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "firstDataTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "GRInvoiceChildData"
+      }
+     },
+     {
+      "name": "secondDataTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "TempChildQueueItemData"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "GRInvoiceChildData"
+    }
+   },
+   "exemploArquivo": "DataTable/4.8.0/merge.20261105-154453-730.json"
+  },
+  "4.10.0": {
+   "atributos": {
+    "firstDataTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "secondDataTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "12e1dbda-2945-4378-b899-030a46ccf51a",
+    "commandName": "merge",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "firstDataTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "MDGErrorData"
+      }
+     },
+     {
+      "name": "secondDataTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "OracleErrorData"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "AllErrorData"
+    }
+   },
+   "exemploArquivo": "DataTable/4.10.0/merge.json"
+  },
+  "4.11.0": {
+   "atributos": {
+    "firstDataTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "secondDataTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "c6113ad8-2450-4a7e-ac1b-106c1b81ff42",
+    "commandName": "merge",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "firstDataTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "AsanaBodyData"
+      }
+     },
+     {
+      "name": "secondDataTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "AsanaFullData"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "AsanaFullData"
+    }
+   },
+   "exemploArquivo": "DataTable/4.11.0/merge.20261105-154804-367.json"
+  },
+  "4.12.1": {
+   "atributos": {
+    "firstDataTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "secondDataTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "7184de18-8e0e-44cd-8899-caf777c0ecdd",
+    "commandName": "merge",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "firstDataTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "NationalMappedTable"
+      }
+     },
+     {
+      "name": "secondDataTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "FinalThematicData"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "MergedTable"
+    }
+   },
+   "exemploArquivo": "DataTable/4.12.1/merge.20261105-154657-475.json"
+  },
+  "4.14.0": {
+   "atributos": {
+    "firstDataTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "secondDataTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "fb279a17-897a-4d8d-806d-1500439595b0",
+    "commandName": "merge",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "firstDataTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "FinalDataTable"
+      }
+     },
+     {
+      "name": "secondDataTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "OutputTable"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "OutputTable"
+    }
+   },
+   "exemploArquivo": "DataTable/4.14.0/merge.20261105-145752-243.json"
+  },
+  "4.15.2": {
+   "atributos": {
+    "firstDataTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "secondDataTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "fb279a17-897a-4d8d-806d-1500439595b0",
+    "commandName": "merge",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "firstDataTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "OutputTable"
+      }
+     },
+     {
+      "name": "secondDataTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "FinalDataTable"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "OutputTable"
+    }
+   },
+   "exemploArquivo": "DataTable/4.15.2/merge.20261105-154227-263.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

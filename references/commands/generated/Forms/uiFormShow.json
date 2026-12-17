@@ -1,0 +1,48 @@
+{
+ "package": "Forms",
+ "command": "uiFormShow",
+ "versoes": [
+  "4.4.5"
+ ],
+ "versaoMaisRecente": "4.4.5",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "4.4.5": {
+   "atributos": {
+    "formVar": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "e156b2c8-2349-411b-97a8-11f82f0f5b18",
+    "commandName": "uiFormShow",
+    "packageName": "Forms",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "formVar",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "myForm"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Forms/4.4.5/uiFormShow.20261105-145943-584.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

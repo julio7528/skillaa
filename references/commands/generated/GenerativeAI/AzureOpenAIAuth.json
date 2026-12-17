@@ -1,0 +1,319 @@
+{
+ "package": "GenerativeAI",
+ "command": "AzureOpenAIAuth",
+ "versoes": [
+  "1.10.3",
+  "1.12.0",
+  "1.16.1",
+  "1.18.1"
+ ],
+ "versaoMaisRecente": "1.18.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.10.3": {
+   "atributos": {
+    "apiKey": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "apiVersion": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "endpoint": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 8,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "f3b4ca8e-6f7f-4599-897e-3938f2a78148",
+    "commandName": "AzureOpenAIAuth",
+    "packageName": "GenerativeAI",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "apiVersion",
+      "value": {
+       "string": "2024-02-01",
+       "type": "STRING"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionTarget": "LOCAL",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     }
+    }
+   },
+   "exemploArquivo": "GenerativeAI/1.10.3/AzureOpenAIAuth.json"
+  },
+  "1.12.0": {
+   "atributos": {
+    "apiKey": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "apiVersion": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "endpoint": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "f1fbd864-87f8-4023-a553-0a63ef1b1c56",
+    "commandName": "AzureOpenAIAuth",
+    "packageName": "GenerativeAI",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "endpoint",
+      "value": {
+       "type": "STRING",
+       "expression": "$APIEndpoint$"
+      }
+     },
+     {
+      "name": "apiKey",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "AzureAPILogin",
+        "lockerName": "AIApplications",
+        "attributeName": "APIKey"
+       }
+      }
+     },
+     {
+      "name": "apiVersion",
+      "value": {
+       "type": "STRING",
+       "string": "2024-02-01"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "ParamountAI"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "GenerativeAI/1.12.0/AzureOpenAIAuth.json"
+  },
+  "1.16.1": {
+   "atributos": {
+    "apiKey": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "apiVersion": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "endpoint": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 5,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "995b679d-61d5-405e-8959-4ea9d59338b3",
+    "commandName": "AzureOpenAIAuth",
+    "packageName": "GenerativeAI",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "endpoint",
+      "value": {
+       "type": "STRING",
+       "string": "https://a360rpaparamount.openai.azure.com/"
+      }
+     },
+     {
+      "name": "apiKey",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "AzureAPILogin",
+        "lockerName": "AIApplications",
+        "attributeName": "APIKey"
+       }
+      }
+     },
+     {
+      "name": "apiVersion",
+      "value": {
+       "type": "STRING",
+       "string": "2025-01-01-preview"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "expression": "$ExcelRow{Company}$"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "GenerativeAI/1.16.1/AzureOpenAIAuth.json"
+  },
+  "1.18.1": {
+   "atributos": {
+    "apiKey": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "apiVersion": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "endpoint": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 5,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "a0daf9cc-ccc1-47b7-87f7-35f8064f36c6",
+    "commandName": "AzureOpenAIAuth",
+    "packageName": "GenerativeAI",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "endpoint",
+      "value": {
+       "type": "STRING",
+       "string": "https://a360rpaparamount.openai.azure.com/"
+      }
+     },
+     {
+      "name": "apiKey",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "AzureAPILogin",
+        "lockerName": "AIApplications",
+        "attributeName": "APIKey"
+       }
+      }
+     },
+     {
+      "name": "apiVersion",
+      "value": {
+       "type": "STRING",
+       "string": "2025-01-01-preview"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "GenerativeAI/1.18.1/AzureOpenAIAuth.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,786 @@
+{
+ "package": "Datetime",
+ "command": "add",
+ "versoes": [
+  "2.2.0-20210118-185018",
+  "2.2.0-20210227-025439",
+  "2.2.0-20210504-152815",
+  "2.2.0-20210722-143808",
+  "2.8.8-20220628-071423",
+  "2.12.1",
+  "2.14.0",
+  "2.15.0",
+  "2.16.1"
+ ],
+ "versaoMaisRecente": "2.16.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20210118-185018": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "packageName",
+      "variableName"
+     ]
+    },
+    "unit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DAYS",
+      "SECONDS"
+     ]
+    },
+    "val": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 28,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "aed13c1d-f911-462f-bbeb-a6311745578d",
+    "commandName": "add",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "VARIABLE",
+       "packageName": "System",
+       "variableName": "Date"
+      }
+     },
+     {
+      "name": "val",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$vDaysLag_Number$"
+      }
+     },
+     {
+      "name": "unit",
+      "value": {
+       "type": "STRING",
+       "string": "DAYS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vNextPaymentDate_DateTime"
+    }
+   },
+   "exemploArquivo": "Datetime/2.2.0-20210118-185018/add.20261105-155231-699.json"
+  },
+  "2.2.0-20210227-025439": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "packageName",
+      "variableName"
+     ]
+    },
+    "unit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MINUTES",
+      "SECONDS"
+     ]
+    },
+    "val": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "90ea5171-1491-40bd-b1d7-2f3db6d4508b",
+    "commandName": "add",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "VARIABLE",
+       "packageName": "System",
+       "variableName": "Date"
+      }
+     },
+     {
+      "name": "val",
+      "value": {
+       "type": "NUMBER",
+       "number": "15"
+      }
+     },
+     {
+      "name": "unit",
+      "value": {
+       "type": "STRING",
+       "string": "SECONDS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Wait"
+    }
+   },
+   "exemploArquivo": "Datetime/2.2.0-20210227-025439/add.20261105-155132-195.json"
+  },
+  "2.2.0-20210504-152815": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "packageName",
+      "variableName"
+     ]
+    },
+    "unit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DAYS",
+      "MINUTES"
+     ]
+    },
+    "val": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 14,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "aed13c1d-f911-462f-bbeb-a6311745578d",
+    "commandName": "add",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "VARIABLE",
+       "packageName": "System",
+       "variableName": "Date"
+      }
+     },
+     {
+      "name": "val",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$vDaysLag_Number$"
+      }
+     },
+     {
+      "name": "unit",
+      "value": {
+       "type": "STRING",
+       "string": "DAYS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vNextPaymentDate_DateTime"
+    }
+   },
+   "exemploArquivo": "Datetime/2.2.0-20210504-152815/add.20261105-154118-986.json"
+  },
+  "2.2.0-20210722-143808": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "packageName",
+      "variableName"
+     ]
+    },
+    "unit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MINUTES",
+      "SECONDS"
+     ]
+    },
+    "val": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "1e6d8232-8721-4f8c-9ee2-07c859a97346",
+    "commandName": "add",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "VARIABLE",
+       "packageName": "System",
+       "variableName": "Date"
+      }
+     },
+     {
+      "name": "val",
+      "value": {
+       "type": "NUMBER",
+       "number": "90"
+      }
+     },
+     {
+      "name": "unit",
+      "value": {
+       "type": "STRING",
+       "string": "SECONDS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "WaitForOutlookDate"
+    }
+   },
+   "exemploArquivo": "Datetime/2.2.0-20210722-143808/add.20261105-155134-111.json"
+  },
+  "2.8.8-20220628-071423": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "packageName",
+      "variableName"
+     ]
+    },
+    "unit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MONTHS"
+     ]
+    },
+    "val": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "9c44078d-b4a5-4cbf-9baa-e76215b73c3f",
+    "commandName": "add",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "VARIABLE",
+       "packageName": "System",
+       "variableName": "Date"
+      }
+     },
+     {
+      "name": "val",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "unit",
+      "value": {
+       "type": "STRING",
+       "string": "MONTHS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "NextMonth"
+    }
+   },
+   "exemploArquivo": "Datetime/2.8.8-20220628-071423/add.20261105-154620-059.json"
+  },
+  "2.12.1": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "unit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MINUTES",
+      "MONTHS"
+     ]
+    },
+    "val": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "581c67c5-baba-4463-a803-0ebcbcc36ecf",
+    "commandName": "add",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "DATETIME",
+       "expression": "$dFirstDate_CurrentMonth$"
+      }
+     },
+     {
+      "name": "val",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "unit",
+      "value": {
+       "type": "STRING",
+       "string": "MONTHS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "dLastDate_CurrentMonth"
+    }
+   },
+   "exemploArquivo": "Datetime/2.12.1/add.20261105-154246-681.json"
+  },
+  "2.14.0": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "unit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DAYS",
+      "MINUTES",
+      "MONTHS",
+      "YEARS"
+     ]
+    },
+    "val": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 9,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "a2e41c0c-4b49-40ad-8414-63fd5bba790c",
+    "commandName": "add",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "DATETIME",
+       "expression": "$vChangedDate$"
+      }
+     },
+     {
+      "name": "val",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "unit",
+      "value": {
+       "type": "STRING",
+       "string": "YEARS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vChangedDate"
+    }
+   },
+   "exemploArquivo": "Datetime/2.14.0/add.20261105-155341-600.json"
+  },
+  "2.15.0": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "unit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DAYS",
+      "MILLIS",
+      "SECONDS",
+      "YEARS"
+     ]
+    },
+    "val": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 16,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "271eb8a3-25b0-4cef-8546-da85191a9654",
+    "commandName": "add",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "DATETIME",
+       "expression": "$System:Date$"
+      }
+     },
+     {
+      "name": "val",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "unit",
+      "value": {
+       "type": "STRING",
+       "string": "DAYS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "dateSelectTo"
+    }
+   },
+   "exemploArquivo": "Datetime/2.15.0/add.json"
+  },
+  "2.16.1": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "unit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DAYS"
+     ]
+    },
+    "val": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 10,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "71290be0-dfce-4504-9394-5491f1c53340",
+    "commandName": "add",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "DATETIME",
+       "expression": "$System:Date$"
+      }
+     },
+     {
+      "name": "val",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "unit",
+      "value": {
+       "type": "STRING",
+       "string": "DAYS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "TempDate"
+    }
+   },
+   "exemploArquivo": "Datetime/2.16.1/add.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.2.0-20210118-185018",
+   "para": "2.2.0-20210227-025439",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "unit +['MINUTES']"
+   ]
+  },
+  {
+   "de": "2.2.0-20210227-025439",
+   "para": "2.2.0-20210504-152815",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "unit +['DAYS']"
+   ]
+  },
+  {
+   "de": "2.2.0-20210504-152815",
+   "para": "2.2.0-20210722-143808",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "unit +['SECONDS']"
+   ]
+  },
+  {
+   "de": "2.2.0-20210722-143808",
+   "para": "2.8.8-20220628-071423",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "unit +['MONTHS']"
+   ]
+  },
+  {
+   "de": "2.8.8-20220628-071423",
+   "para": "2.12.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "unit +['MINUTES']"
+   ]
+  },
+  {
+   "de": "2.12.1",
+   "para": "2.14.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "unit +['DAYS', 'YEARS']"
+   ]
+  },
+  {
+   "de": "2.14.0",
+   "para": "2.15.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "unit +['MILLIS', 'SECONDS']"
+   ]
+  }
+ ]
+}

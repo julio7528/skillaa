@@ -1,0 +1,5774 @@
+{
+ "package": "If",
+ "command": "if",
+ "versoes": [
+  "2.1.0-20200825-071156",
+  "2.1.0-20200921-085758",
+  "2.1.0-20201126-165201",
+  "2.1.0-20210118-185039",
+  "2.1.0-20210227-025501",
+  "3.0.0-20210504-152844",
+  "3.0.0-20210722-143856",
+  "3.1.0-20211011-141741",
+  "3.4.0-20220127-062702",
+  "3.5.0-20220928-201537",
+  "3.6.1-20230106-055132",
+  "3.6.2-20230316-161323",
+  "3.7.14-20231116-000453",
+  "3.8.0-20241115-115929"
+ ],
+ "versaoMaisRecente": "3.8.0-20241115-115929",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0-20200825-071156": {
+   "atributos": {
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Number:numberVariable",
+      "conditionalName=String:stringVariable"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "LT"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "number",
+      "string"
+     ],
+     "valoresObservados": [
+      "NYVVCRPISTABOR1"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "If.else",
+    "If.elseIf"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 21,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "2dc85236-1446-4981-b901-b153b63c825f",
+    "commandName": "if",
+    "packageName": "If",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "dba29639-7f08-4747-9af3-375dbc11e4a2",
+      "commandName": "increment",
+      "packageName": "Number",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "source",
+        "value": {
+         "type": "NUMBER",
+         "expression": "$l_row_num$"
+        }
+       },
+       {
+        "name": "by",
+        "value": {
+         "type": "NUMBER",
+         "number": "1"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "l_row_num"
+      }
+     },
+     {
+      "uid": "e6c2fe84-c28b-4166-9c2a-5b7c95996f7c",
+      "commandName": "toString",
+      "packageName": "Number",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "input",
+        "value": {
+         "type": "NUMBER",
+         "expression": "$l_row_num$"
+        }
+       },
+       {
+        "name": "numFormatDigits",
+        "value": {
+         "type": "NUMBER",
+         "number": "0"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "l_row_num_st"
+      }
+     },
+     {
+      "uid": "eb7cecc7-7167-48a6-9aac-322ed71f2c7b",
+      "commandName": "SetCell",
+      "packageName": "Excel_MS",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "session",
+        "value": {
+         "type": "STRING",
+         "string": "PR"
+        }
+       },
+       {
+        "name": "cellOption",
+        "value": {
+         "type": "STRING",
+         "string": "SPECIFIC_CELL"
+        }
+       },
+       {
+        "name": "cell",
+        "value": {
+         "type": "STRING",
+         "expression": "H$l_row_num_st$"
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "STRING",
+         "expression": "$l_bonus_tbl[0]$"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "213cb34a-e5cc-4ebc-988a-093bb501edec",
+      "commandName": "SetCell",
+      "packageName": "Excel_MS",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "session",
+        "value": {
+         "type": "STRING",
+         "string": "PR"
+        }
+       },
+       {
+        "name": "cellOption",
+        "value": {
+         "type": "STRING",
+         "string": "SPECIFIC_CELL"
+        }
+       },
+       {
+        "name": "cell",
+        "value": {
+         "type": "STRING",
+         "expression": "I$l_row_num_st$"
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "STRING",
+         "expression": "$l_bonus_tbl[1]$"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "f986d333-d9d4-4165-8a69-836a8a539207",
+      "commandName": "SetCell",
+      "packageName": "Excel_MS",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "session",
+        "value": {
+         "type": "STRING",
+         "string": "PR"
+        }
+       },
+       {
+        "name": "cellOption",
+        "value": {
+         "type": "STRING",
+         "string": "SPECIFIC_CELL"
+        }
+       },
+       {
+        "name": "cell",
+        "value": {
+         "type": "STRING",
+         "expression": "J$l_row_num_st$"
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "STRING",
+         "expression": "$l_bonus_tbl[2]$"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "6005ecd7-0f52-4684-b028-894f22f3eaf0",
+      "commandName": "SetCell",
+      "packageName": "Excel_MS",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "session",
+        "value": {
+         "type": "STRING",
+         "string": "PR"
+        }
+       },
+       {
+        "name": "cellOption",
+        "value": {
+         "type": "STRING",
+         "string": "SPECIFIC_CELL"
+        }
+       },
+       {
+        "name": "cell",
+        "value": {
+         "type": "STRING",
+         "expression": "K$l_row_num_st$"
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "STRING",
+         "expression": "$l_bonus_tbl[3]$"
+        }
+       }
+      ]
+     }
+    ],
+    "branches": [],
+    "attributes": [
+     {
+      "name": "condition",
+      "attributes": [
+       {
+        "name": "variable",
+        "value": {
+         "type": "NUMBER",
+         "expression": "$l_bonus_cnt$"
+        }
+       },
+       {
+        "name": "operator",
+        "value": {
+         "type": "STRING",
+         "string": "LT"
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "NUMBER",
+         "number": "6"
+        }
+       }
+      ],
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "numberVariable",
+       "packageName": "Number"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "If/2.1.0-20200825-071156/if.2.json"
+  },
+  "2.1.0-20200921-085758": {
+   "atributos": {
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Boolean:booleanVariable",
+      "conditionalName=File:fileExists",
+      "conditionalName=File:fileNotExists",
+      "conditionalName=Folder:folderDoesNotExists",
+      "conditionalName=Folder:folderExists",
+      "conditionalName=LegacyAutomation:ifWindowControlActive",
+      "conditionalName=LegacyAutomation:windowExists",
+      "conditionalName=Number:numberVariable",
+      "conditionalName=Recorder:capture",
+      "conditionalName=String:stringVariable",
+      "conditionalName=Window:windowExists",
+      "conditionalName=Window:windowNotExists"
+     ]
+    },
+    "condition.ControlType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.Properties": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.Properties_ControlType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.Properties_Location": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.Properties_Name": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Save"
+     ]
+    },
+    "condition.Properties_Value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.Wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.WndInd": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "GT",
+      "INCLUDE",
+      "NEQ"
+     ]
+    },
+    "condition.sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "boolean",
+      "expression",
+      "number",
+      "string"
+     ],
+     "valoresObservados": [
+      "CSCEntity",
+      "DEV",
+      "Dev",
+      "Set",
+      "Unhandled"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AND",
+      "OR"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "If.else",
+    "If.elseIf"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 36,
+   "ocorrencias": 381,
+   "botsDistintos": 55,
+   "exemplo": {
+    "uid": "aabeabb3-e99c-4f8d-8813-29647c2b161d",
+    "commandName": "if",
+    "packageName": "If",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "94f80d0e-ef6b-4bbd-b943-659ee7de6d66",
+      "commandName": "loop.commands.break",
+      "packageName": "Loop",
+      "disabled": false
+     }
+    ],
+    "branches": [],
+    "attributes": [
+     {
+      "name": "condition",
+      "attributes": [
+       {
+        "name": "variable",
+        "value": {
+         "type": "STRING",
+         "expression": "$vTempColumnValue$"
+        }
+       },
+       {
+        "name": "operator",
+        "value": {
+         "type": "STRING",
+         "string": "EQ"
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "STRING",
+         "string": ""
+        }
+       },
+       {
+        "name": "matchCase",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       },
+       {
+        "name": "isIgnoreCarriage",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": true
+        }
+       }
+      ],
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "stringVariable",
+       "packageName": "String"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "If/2.1.0-20200921-085758/if.json"
+  },
+  "2.1.0-20201126-165201": {
+   "atributos": {
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Application:applicationRunningExists",
+      "conditionalName=Boolean:booleanVariable",
+      "conditionalName=File:fileExists",
+      "conditionalName=Folder:folderDoesNotExists",
+      "conditionalName=Folder:folderExists",
+      "conditionalName=Number:numberVariable",
+      "conditionalName=Recorder:capture",
+      "conditionalName=String:stringVariable",
+      "conditionalName=Window:windowExists",
+      "conditionalName=Window:windowNotExists"
+     ]
+    },
+    "condition.applicationPath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "INCLUDE",
+      "LTE",
+      "NEQ"
+     ]
+    },
+    "condition.sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "boolean",
+      "expression",
+      "number",
+      "string"
+     ],
+     "valoresObservados": [
+      "DEV",
+      "Dev"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "If.else",
+    "If.elseIf"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 30,
+   "ocorrencias": 937,
+   "botsDistintos": 213,
+   "exemplo": {
+    "uid": "a1d9b1e8-bc08-45a3-b58a-dc737a3c4691",
+    "commandName": "if",
+    "packageName": "If",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "93303e0b-150c-4c88-a7a9-ee7f51472750",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "expression": "$vEmailWatermark$,$vRegion$"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "vRegion"
+      }
+     }
+    ],
+    "branches": [],
+    "attributes": [
+     {
+      "name": "condition",
+      "attributes": [
+       {
+        "name": "variable",
+        "value": {
+         "type": "STRING",
+         "expression": "$vEmailWatermark$"
+        }
+       },
+       {
+        "name": "operator",
+        "value": {
+         "type": "STRING",
+         "string": "NEQ"
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "STRING",
+         "string": ""
+        }
+       },
+       {
+        "name": "matchCase",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       },
+       {
+        "name": "isIgnoreCarriage",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       }
+      ],
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "stringVariable",
+       "packageName": "String"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "If/2.1.0-20201126-165201/if.json"
+  },
+  "2.1.0-20210118-185039": {
+   "atributos": {
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Boolean:booleanVariable",
+      "conditionalName=File:fileExists",
+      "conditionalName=File:fileNotExists",
+      "conditionalName=Folder:folderDoesNotExists",
+      "conditionalName=Folder:folderExists",
+      "conditionalName=LegacyAutomation:ifWindowControlActive",
+      "conditionalName=LegacyAutomation:ifWindowControlDoesNotExist",
+      "conditionalName=LegacyAutomation:ifWindowControlExists",
+      "conditionalName=List:listVariable",
+      "conditionalName=Number:numberVariable",
+      "conditionalName=Recorder:capture",
+      "conditionalName=String:stringVariable",
+      "conditionalName=Window:windowExists",
+      "conditionalName=Window:windowNotExists"
+     ]
+    },
+    "condition.ControlType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Tabs"
+     ]
+    },
+    "condition.Properties": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.Properties_ControlType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CELL"
+     ]
+    },
+    "condition.Properties_Location": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.Properties_Name": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Folders"
+     ]
+    },
+    "condition.Properties_Value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.Wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.WndInd": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression",
+      "windowResize"
+     ]
+    },
+    "condition.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "GT",
+      "GTE",
+      "INCLUDE",
+      "LT",
+      "NEQ"
+     ]
+    },
+    "condition.sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.stringValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "iManage"
+     ]
+    },
+    "condition.subtype": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "String"
+     ]
+    },
+    "condition.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "boolean",
+      "expression",
+      "number",
+      "string"
+     ],
+     "valoresObservados": [
+      "Attributes",
+      "BNARunningReports",
+      "EFT",
+      "UAT",
+      "Unhandled",
+      "Workpapers"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING",
+      "VARIABLE"
+     ],
+     "payload": [
+      "expression",
+      "variableName"
+     ]
+    },
+    "condition.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AND",
+      "OR"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "If.else",
+    "If.elseIf"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 55,
+   "ocorrencias": 1140,
+   "botsDistintos": 100,
+   "exemplo": {
+    "uid": "86290375-ab5c-482e-9a84-8b641e4e92be",
+    "commandName": "if",
+    "packageName": "If",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "cccb83ae-4134-4184-9cf7-143111ee3c0d",
+      "commandName": "messageBox",
+      "packageName": "MessageBox",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "title",
+        "value": {
+         "type": "STRING",
+         "string": "Automation Anywhere Enterprise Client"
+        }
+       },
+       {
+        "name": "content",
+        "value": {
+         "type": "STRING",
+         "string": "Bot Name and Vendor Name are required values - please provide their values using the value assignments on the preceding lines."
+        }
+       },
+       {
+        "name": "scrollLines",
+        "value": {
+         "type": "NUMBER",
+         "number": "30"
+        }
+       },
+       {
+        "name": "closeMsgBox",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       }
+      ]
+     },
+     {
+      "uid": "6c5e48fa-5a3e-4f27-b086-a152601cc46b",
+      "commandName": "stopTask",
+      "packageName": "TaskBot",
+      "disabled": false
+     }
+    ],
+    "branches": [],
+    "attributes": [
+     {
+      "attributes": [
+       {
+        "name": "variable",
+        "value": {
+         "type": "STRING",
+         "expression": "$sBotName$"
+        }
+       },
+       {
+        "name": "operator",
+        "value": {
+         "type": "STRING",
+         "string": "EQ"
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "STRING",
+         "expression": "$sNull$"
+        }
+       },
+       {
+        "name": "matchCase",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       },
+       {
+        "name": "isIgnoreCarriage",
+        "value": {
+         "boolean": false,
+         "type": "BOOLEAN"
+        }
+       }
+      ],
+      "name": "condition",
+      "operatorAttribute": {
+       "value": {
+        "type": "CONDITIONAL",
+        "conditionalName": "stringVariable",
+        "packageName": "String"
+       },
+       "attributes": [
+        {
+         "name": "variable",
+         "value": {
+          "type": "STRING",
+          "expression": "$sVendorName$"
+         }
+        },
+        {
+         "name": "operator",
+         "value": {
+          "type": "STRING",
+          "string": "EQ"
+         }
+        },
+        {
+         "name": "value",
+         "value": {
+          "type": "STRING",
+          "expression": "$sNull$"
+         }
+        },
+        {
+         "name": "matchCase",
+         "value": {
+          "type": "BOOLEAN",
+          "boolean": false
+         }
+        },
+        {
+         "name": "isIgnoreCarriage",
+         "value": {
+          "boolean": false,
+          "type": "BOOLEAN"
+         }
+        }
+       ],
+       "operator": "OR"
+      },
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "stringVariable",
+       "packageName": "String"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "If/2.1.0-20210118-185039/if.json"
+  },
+  "2.1.0-20210227-025501": {
+   "atributos": {
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Application:applicationDoesNotRunning",
+      "conditionalName=Application:applicationRunningExists",
+      "conditionalName=Boolean:booleanVariable",
+      "conditionalName=DataTable:tableEmpty",
+      "conditionalName=DataTable:tableRowCondition",
+      "conditionalName=Datetime:dateVariable",
+      "conditionalName=File:fileExists",
+      "conditionalName=File:fileNotExists",
+      "conditionalName=Folder:folderDoesNotExists",
+      "conditionalName=ImageRecognition:windowImageExistInWindowImage",
+      "conditionalName=LegacyAutomation:windowExists",
+      "conditionalName=List:listVariable",
+      "conditionalName=Number:numberVariable",
+      "conditionalName=Recorder:capture",
+      "conditionalName=String:stringVariable",
+      "conditionalName=Window:windowExists",
+      "conditionalName=Window:windowNotExists"
+     ]
+    },
+    "condition.applicationPath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.compareMode": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.condition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEQ"
+     ]
+    },
+    "condition.destDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "condition.destDateTime": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.hasClickOption": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.hasRepeatOptionSet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.isMigratedBot": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchPercentage": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.occurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.offsetX": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.offsetY": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "GT",
+      "INCLUDE",
+      "NOTINCLUDE"
+     ]
+    },
+    "condition.repeatTimes": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.rowCount": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.selectClickOrOffsetMatch": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "OffsetMatch"
+     ]
+    },
+    "condition.sourceDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "condition.sourceDateTime": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.sourceWindowArea": {
+     "tipos": [
+      "REGION"
+     ],
+     "payload": [
+      "region"
+     ]
+    },
+    "condition.stringValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.subtype": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "String"
+     ]
+    },
+    "condition.table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.targetImage": {
+     "tipos": [
+      "IMAGE"
+     ],
+     "payload": [
+      "screenshotMetadataPath",
+      "thumbnailMetadataPath"
+     ]
+    },
+    "condition.tolerance": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "boolean",
+      "expression",
+      "number",
+      "string"
+     ],
+     "valoresObservados": [
+      "BRE",
+      "CAD",
+      "False"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING",
+      "VARIABLE"
+     ],
+     "payload": [
+      "expression",
+      "variableName"
+     ]
+    },
+    "condition.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "condition.waitBeforeCapture": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.waitBetweenRepeats": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "operator": {
+     "tipos": [],
+     "payload": []
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "If.else",
+    "If.elseIf"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 47,
+   "ocorrencias": 688,
+   "botsDistintos": 98,
+   "exemplo": {
+    "uid": "d78a21cd-c9d2-497e-87a4-df7700221f16",
+    "commandName": "if",
+    "packageName": "If",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "dcda8402-1241-427b-a326-45785d39d3a5",
+      "commandName": "SetTitle",
+      "packageName": "Window",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceWindow",
+        "value": {
+         "type": "WINDOW",
+         "expression": "$window-1-1-1-1-1$"
+        }
+       },
+       {
+        "name": "newTitle",
+        "value": {
+         "type": "STRING",
+         "expression": "$vBNAWindowTitle$"
+        }
+       },
+       {
+        "name": "filterType",
+        "value": {
+         "string": "StringValue",
+         "type": "STRING"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "ab2b3b74-c356-4985-b98e-ca7dc6b51040",
+      "commandName": "capture",
+      "packageName": "Recorder",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "wait",
+        "value": {
+         "type": "NUMBER",
+         "number": "15"
+        }
+       },
+       {
+        "name": "uiObject",
+        "value": {
+         "type": "UIOBJECT",
+         "uiObject": {
+          "controlType": "BUTTON",
+          "technologyType": "HTML",
+          "browserType": null,
+          "criteria": [
+           "Class",
+           "ClickX",
+           "ClickY",
+           "DOMXPath",
+           "DefaultAction",
+           "Description",
+           "HTML Alt",
+           "HTML Class",
+           "HTML ClassId",
+           "HTML FrameName",
+           "HTML FramePath",
+           "HTML FrameSrc"
+          ]
+         },
+         "uiObjectWindow": {
+          "expression": "$window-1-1-1-1-1$",
+          "type": "WINDOW"
+         }
+        }
+       },
+       {
+        "name": "buttonAction",
+        "value": {
+         "type": "STRING",
+         "string": "CLICK"
+        }
+       },
+       {
+        "name": "typeOfInput",
+        "value": {
+         "type": "STRING",
+         "string": "VALUE"
+        }
+       }
+      ]
+     }
+    ],
+    "branches": [],
+    "attributes": [
+     {
+      "name": "condition",
+      "attributes": [
+       {
+        "name": "wait",
+        "value": {
+         "type": "NUMBER",
+         "number": "45"
+        }
+       },
+       {
+        "name": "uiObject",
+        "value": {
+         "type": "UIOBJECT",
+         "uiObject": {
+          "controlType": "BUTTON",
+          "technologyType": "HTML",
+          "browserType": null,
+          "criteria": [
+           "Class",
+           "ClickX",
+           "ClickY",
+           "DOMXPath",
+           "DefaultAction",
+           "Description",
+           "HTML Alt",
+           "HTML Class",
+           "HTML ClassId",
+           "HTML FrameName",
+           "HTML FramePath",
+           "HTML FrameSrc"
+          ]
+         },
+         "uiObjectWindow": {
+          "expression": "$window-1-1-1-1-1$",
+          "type": "WINDOW"
+         }
+        }
+       }
+      ],
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "capture",
+       "packageName": "Recorder"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "If/2.1.0-20210227-025501/if.9.json"
+  },
+  "3.0.0-20210504-152844": {
+   "atributos": {
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Application:applicationRunningExists",
+      "conditionalName=Boolean:booleanVariable",
+      "conditionalName=DataTable:tableEmpty",
+      "conditionalName=DataTable:tableRowCondition",
+      "conditionalName=Datetime:dateVariable",
+      "conditionalName=Dictionary:keyExists",
+      "conditionalName=File:fileExists",
+      "conditionalName=File:fileNotExists",
+      "conditionalName=Folder:folderDoesNotExists",
+      "conditionalName=Folder:folderExists",
+      "conditionalName=ImageRecognition:fileImageExistInWindowImage",
+      "conditionalName=List:listVariable",
+      "conditionalName=Number:numberVariable",
+      "conditionalName=Recorder:capture",
+      "conditionalName=String:stringVariable",
+      "conditionalName=Window:windowExists",
+      "conditionalName=Window:windowNotExists"
+     ]
+    },
+    "condition.applicationPath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.compareMode": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.condition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "GT"
+     ]
+    },
+    "condition.destDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "condition.destDateTime": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "condition.hasClickOption": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.hasRepeatOptionSet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.isMigratedBot": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchPercentage": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.occurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.offsetX": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.offsetY": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "GT",
+      "GTE",
+      "INCLUDE",
+      "NEQ"
+     ]
+    },
+    "condition.repeatTimes": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.rowCount": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.selectClickOrOffsetMatch": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "OffsetMatch"
+     ]
+    },
+    "condition.sourceDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "condition.sourceDateTime": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "packageName",
+      "variableName"
+     ]
+    },
+    "condition.sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.sourceWindowArea": {
+     "tipos": [
+      "REGION"
+     ],
+     "payload": [
+      "region"
+     ]
+    },
+    "condition.stringValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.subtype": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "String"
+     ]
+    },
+    "condition.table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.targetImage": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.threshold": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.tolerance": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "boolean",
+      "expression",
+      "number",
+      "string"
+     ],
+     "valoresObservados": [
+      "DEV",
+      "Invoice",
+      "Submitted",
+      "ValidToEmailAddress"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING",
+      "VARIABLE"
+     ],
+     "payload": [
+      "expression",
+      "variableName"
+     ]
+    },
+    "condition.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "condition.waitBeforeCapture": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.waitBetweenRepeats": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "condition.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "If.else",
+    "If.elseIf"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 56,
+   "ocorrencias": 1935,
+   "botsDistintos": 235,
+   "exemplo": {
+    "uid": "b2dd9787-0ce0-42d1-92f2-202dd1341a30",
+    "commandName": "if",
+    "packageName": "If",
+    "children": [
+     {
+      "uid": "1d8673e8-a81f-407c-81ce-ddf288703ddc",
+      "commandName": "logToFile",
+      "packageName": "LogToFile",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "filePath",
+        "value": {
+         "type": "FILE",
+         "string": "file:///D:/CBS/Log.txt"
+        }
+       },
+       {
+        "name": "logContent",
+        "value": {
+         "type": "STRING",
+         "expression": "Document ID:$InDocumentId$, Comapny code: $InCompanyCode$"
+        }
+       },
+       {
+        "name": "appendTimestamp",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": true
+        }
+       },
+       {
+        "name": "logOption",
+        "value": {
+         "type": "STRING",
+         "string": "APPEND_FILE"
+        }
+       },
+       {
+        "name": "encodingValue",
+        "value": {
+         "type": "STRING",
+         "string": "ANSI"
+        }
+       }
+      ]
+     }
+    ],
+    "branches": [],
+    "disabled": false,
+    "attributes": [
+     {
+      "attributes": [
+       {
+        "name": "variable",
+        "value": {
+         "type": "STRING",
+         "expression": "$vAAEnvironment$"
+        }
+       },
+       {
+        "name": "operator",
+        "value": {
+         "type": "STRING",
+         "string": "EQ"
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "STRING",
+         "string": "DEV"
+        }
+       },
+       {
+        "name": "matchCase",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": true
+        }
+       },
+       {
+        "name": "isIgnoreCarriage",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       }
+      ],
+      "name": "condition",
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "stringVariable",
+       "packageName": "String"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "If/3.0.0-20210504-152844/if.json"
+  },
+  "3.0.0-20210722-143856": {
+   "atributos": {
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Boolean:booleanVariable",
+      "conditionalName=DataTable:tableEmpty",
+      "conditionalName=DataTable:tableRowCondition",
+      "conditionalName=Datetime:dateVariable",
+      "conditionalName=File:fileExists",
+      "conditionalName=File:fileNotExists",
+      "conditionalName=Folder:folderDoesNotExists",
+      "conditionalName=Folder:folderExists",
+      "conditionalName=Number:numberVariable",
+      "conditionalName=Recorder:capture",
+      "conditionalName=Recorder:captureObjectNotExist",
+      "conditionalName=String:stringVariable",
+      "conditionalName=Window:windowExists",
+      "conditionalName=Window:windowNotExists",
+      "conditionalName=Window:windowTitleExists"
+     ]
+    },
+    "condition.condition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEQ"
+     ]
+    },
+    "condition.destDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "condition.destDateTime": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "GT",
+      "GTE",
+      "INCLUDE",
+      "LT",
+      "LTE"
+     ]
+    },
+    "condition.rowCount": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.sourceDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "condition.sourceDateTime": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "boolean",
+      "expression",
+      "number",
+      "string"
+     ],
+     "valoresObservados": [
+      "DEV"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "If.else",
+    "If.elseIf"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 38,
+   "ocorrencias": 490,
+   "botsDistintos": 55,
+   "exemplo": {
+    "uid": "7bdd4b73-6c1f-4850-8d88-27281aec7e2c",
+    "commandName": "if",
+    "packageName": "If",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "f128f3da-2c62-4308-8db8-264c2f54d160",
+      "commandName": "throw",
+      "packageName": "ErrorHandler",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "message",
+        "value": {
+         "type": "STRING",
+         "string": "Unable to find the Deal memo application, hence bot process has been stopped "
+        }
+       },
+       {
+        "name": "exceptionType",
+        "value": {
+         "type": "EXCEPTION",
+         "exceptionName": "BotException",
+         "packageName": "ErrorHandler"
+        }
+       }
+      ]
+     }
+    ],
+    "branches": [],
+    "attributes": [
+     {
+      "name": "condition",
+      "attributes": [
+       {
+        "name": "variable",
+        "value": {
+         "type": "NUMBER",
+         "expression": "$vCount$"
+        }
+       },
+       {
+        "name": "operator",
+        "value": {
+         "type": "STRING",
+         "string": "EQ"
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "NUMBER",
+         "number": "10"
+        }
+       }
+      ],
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "numberVariable",
+       "packageName": "Number"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "If/3.0.0-20210722-143856/if.4.json"
+  },
+  "3.1.0-20211011-141741": {
+   "atributos": {
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Boolean:booleanVariable",
+      "conditionalName=DataTable:tableRowCondition",
+      "conditionalName=Datetime:dateVariable",
+      "conditionalName=File:fileExists",
+      "conditionalName=File:fileNotExists",
+      "conditionalName=Folder:folderDoesNotExists",
+      "conditionalName=Folder:folderExists",
+      "conditionalName=Number:numberVariable",
+      "conditionalName=Recorder:capture",
+      "conditionalName=String:stringVariable",
+      "conditionalName=Window:windowExists",
+      "conditionalName=Window:windowNotExists",
+      "conditionalName=Window:windowTitleExists"
+     ]
+    },
+    "condition.condition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "GT"
+     ]
+    },
+    "condition.destDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "condition.destDateTime": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "GT",
+      "GTE",
+      "INCLUDE",
+      "NEQ"
+     ]
+    },
+    "condition.rowCount": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.sourceDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "condition.sourceDateTime": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "condition.table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "boolean",
+      "number",
+      "string"
+     ],
+     "valoresObservados": [
+      "DEV",
+      "Exception",
+      "IPS",
+      "Paramount",
+      "viacom"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "condition.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "If.else",
+    "If.elseIf"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 39,
+   "ocorrencias": 437,
+   "botsDistintos": 53,
+   "exemplo": {
+    "uid": "53d75574-c1bb-4059-8007-6270bf97de4b",
+    "commandName": "if",
+    "packageName": "If",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "1f14826b-82db-470e-9166-79fa39ff2654",
+      "commandName": "deleteFiles",
+      "packageName": "File",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "filePath",
+        "value": {
+         "type": "FILE",
+         "string": "file:///E:/Onedrive_ViacomCBS/OneDrive%20-%20ViacomCBS/SWN/VI_HOME_ZIPCODE.xls"
+        }
+       },
+       {
+        "name": "isSize",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       },
+       {
+        "name": "isDate",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       }
+      ]
+     }
+    ],
+    "branches": [],
+    "attributes": [
+     {
+      "name": "condition",
+      "attributes": [
+       {
+        "name": "sourceFilePath",
+        "value": {
+         "type": "FILE",
+         "string": "file:///E:/Onedrive_ViacomCBS/OneDrive%20-%20ViacomCBS/SWN/VI_HOME_ZIPCODE.xls"
+        }
+       },
+       {
+        "name": "waitTimeout",
+        "value": {
+         "type": "NUMBER",
+         "number": "5"
+        }
+       }
+      ],
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "fileExists",
+       "packageName": "File"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "If/3.1.0-20211011-141741/if.5.json"
+  },
+  "3.4.0-20220127-062702": {
+   "atributos": {
+    "condition": {
+     "tipos": [
+      "CONDITIONAL",
+      "CONDITIONALGROUP"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Application:applicationDoesNotRunning",
+      "conditionalName=Application:applicationRunningExists",
+      "conditionalName=Boolean:booleanVariable",
+      "conditionalName=DataTable:tableEmpty",
+      "conditionalName=DataTable:tableRowCondition",
+      "conditionalName=Datetime:dateVariable",
+      "conditionalName=Dictionary:keyExists",
+      "conditionalName=File:fileDate",
+      "conditionalName=File:fileExists",
+      "conditionalName=File:fileNotExists",
+      "conditionalName=Folder:folderDoesNotExists",
+      "conditionalName=Folder:folderExists",
+      "conditionalName=Number:numberVariable",
+      "conditionalName=Recorder:capture",
+      "conditionalName=Recorder:captureObjectNotExist",
+      "conditionalName=String:stringVariable",
+      "conditionalName=Window:windowExists",
+      "conditionalName=Window:windowNotExists"
+     ]
+    },
+    "condition.advancedWait": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BASIC"
+     ]
+    },
+    "condition.applicationPath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.condition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "GTE"
+     ]
+    },
+    "condition.dateRangeValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Between",
+      "Days"
+     ]
+    },
+    "condition.dateValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Created",
+      "Modified"
+     ]
+    },
+    "condition.days": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.destDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "condition.destDateTime": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.endDate": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "condition.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "condition.hours": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.isEndDateIncluded": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.minutes": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "GT",
+      "GTE",
+      "INCLUDE",
+      "LT",
+      "NOTINCLUDE"
+     ]
+    },
+    "condition.rowCount": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.seconds": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.sourceDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "condition.sourceDateTime": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.startDate": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "condition.table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "boolean",
+      "expression",
+      "number",
+      "string"
+     ],
+     "valoresObservados": [
+      "DEV",
+      "down"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING",
+      "VARIABLE"
+     ],
+     "payload": [
+      "expression",
+      "variableName"
+     ]
+    },
+    "condition.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "condition.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "condition.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "If.else",
+    "If.elseIf"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 61,
+   "ocorrencias": 1740,
+   "botsDistintos": 210,
+   "exemplo": {
+    "uid": "c01c1f9d-ffde-411a-bc80-d4693a8dd370",
+    "commandName": "if",
+    "packageName": "If",
+    "children": [
+     {
+      "uid": "63f99538-b8b2-4a64-99ed-9aff80530e85",
+      "commandName": "changeStatus",
+      "packageName": "Email",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sessionName",
+        "value": {
+         "type": "STRING",
+         "string": "EmailSession"
+        }
+       },
+       {
+        "name": "changeStatusTo",
+        "value": {
+         "type": "STRING",
+         "string": "Read"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "3dbac41f-203c-42be-81e2-4feb0dfa0cd4",
+      "commandName": "SendMailV2",
+      "packageName": "Email",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "toAddress",
+        "value": {
+         "type": "STRING",
+         "string": "MaximilianoJ.Langorta@paramount.com"
+        }
+       },
+       {
+        "name": "cc",
+        "value": {
+         "type": "STRING",
+         "string": ""
+        }
+       },
+       {
+        "name": "bcc",
+        "value": {
+         "type": "STRING",
+         "string": ""
+        }
+       },
+       {
+        "name": "invalidAddress",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       },
+       {
+        "name": "subject",
+        "value": {
+         "type": "STRING",
+         "string": "Airtable status update"
+        }
+       },
+       {
+        "name": "ensureAttachmentsExist",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       },
+       {
+        "name": "bodyFormat",
+        "value": {
+         "type": "STRING",
+         "string": "HTML"
+        }
+       },
+       {
+        "name": "message",
+        "value": {
+         "type": "STRING",
+         "string": "Hi,\n<br>\n<br>\nAlert Received that Airtable is down or partially unavailable, pls verify status at <a href=\"https://status.airtable.com/\" target=\"_blank\">Airtable Status</a>.\n<br>\n<br>\nFor more Information / any queries please reach to hyperautomation_support@paramount.com.\n<br>\n<br>\nBest Regards, \n<...(403 bytes)"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "11b4cee9-057a-48ee-8d1c-0676eecdcf01",
+      "commandName": "messageBox",
+      "packageName": "MessageBox",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "title",
+        "value": {
+         "type": "STRING",
+         "string": "Automation Anywhere Enterprise Client"
+        }
+       },
+       {
+        "name": "content",
+        "value": {
+         "type": "STRING",
+         "string": "Alert - Airtable is down or partially unavailable"
+        }
+       },
+       {
+        "name": "scrollLines",
+        "value": {
+         "type": "NUMBER",
+         "number": "30"
+        }
+       },
+       {
+        "name": "closeMsgBox",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       }
+      ]
+     }
+    ],
+    "branches": [],
+    "disabled": false,
+    "attributes": [
+     {
+      "attributes": [
+       {
+        "name": "variable",
+        "value": {
+         "type": "STRING",
+         "expression": "$EmailDetails{emailSubject}$"
+        }
+       },
+       {
+        "name": "operator",
+        "value": {
+         "type": "STRING",
+         "string": "INCLUDE"
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "STRING",
+         "string": "down"
+        }
+       },
+       {
+        "name": "matchCase",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       },
+       {
+        "name": "isIgnoreCarriage",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       }
+      ],
+      "operatorAttribute": {
+       "operator": "OR",
+       "attributes": [
+        {
+         "name": "variable",
+         "value": {
+          "type": "STRING",
+          "expression": "$EmailDetails{emailSubject}$"
+         }
+        },
+        {
+         "name": "operator",
+         "value": {
+          "type": "STRING",
+          "string": "INCLUDE"
+         }
+        },
+        {
+         "name": "value",
+         "value": {
+          "type": "STRING",
+          "string": "partially unavailable"
+         }
+        },
+        {
+         "name": "matchCase",
+         "value": {
+          "type": "BOOLEAN",
+          "boolean": false
+         }
+        },
+        {
+         "name": "isIgnoreCarriage",
+         "value": {
+          "type": "BOOLEAN",
+          "boolean": false
+         }
+        }
+       ],
+       "value": {
+        "type": "CONDITIONAL",
+        "conditionalName": "stringVariable",
+        "packageName": "String"
+       }
+      },
+      "name": "condition",
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "stringVariable",
+       "packageName": "String"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "If/3.4.0-20220127-062702/if.json"
+  },
+  "3.5.0-20220928-201537": {
+   "atributos": {
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Boolean:booleanVariable",
+      "conditionalName=DataTable:tableColumnCondition",
+      "conditionalName=DataTable:tableEmpty",
+      "conditionalName=DataTable:tableRowCondition",
+      "conditionalName=Datetime:dateVariable",
+      "conditionalName=Dictionary:keyExists",
+      "conditionalName=File:fileExists",
+      "conditionalName=File:fileNotExists",
+      "conditionalName=Folder:folderDoesNotExists",
+      "conditionalName=Folder:folderExists",
+      "conditionalName=Number:numberVariable",
+      "conditionalName=Recorder:capture",
+      "conditionalName=Recorder:captureObjectNotExist",
+      "conditionalName=String:stringVariable",
+      "conditionalName=Window:windowExists",
+      "conditionalName=Window:windowNotExists"
+     ]
+    },
+    "condition.advancedWait": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BASIC"
+     ]
+    },
+    "condition.columnCount": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.condition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "GTE"
+     ]
+    },
+    "condition.destDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "condition.destDateTime": {
+     "tipos": [
+      "DATETIME",
+      "VARIABLE"
+     ],
+     "payload": [
+      "expression",
+      "variableName"
+     ]
+    },
+    "condition.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "emailMessage"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "GT",
+      "INCLUDE",
+      "LT",
+      "LTE",
+      "NEQ"
+     ]
+    },
+    "condition.rowCount": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.sourceDateFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.sourceDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "condition.sourceDateTime": {
+     "tipos": [
+      "DATETIME",
+      "VARIABLE"
+     ],
+     "payload": [
+      "expression",
+      "variableName"
+     ]
+    },
+    "condition.sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "condition.sourceFixedDate": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "boolean",
+      "expression",
+      "number",
+      "string"
+     ],
+     "valoresObservados": [
+      "CBS",
+      "Monday",
+      "Percentage"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING",
+      "VARIABLE"
+     ],
+     "payload": [
+      "expression",
+      "variableName"
+     ]
+    },
+    "condition.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "If.else",
+    "If.elseIf"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 49,
+   "ocorrencias": 947,
+   "botsDistintos": 98,
+   "exemplo": {
+    "uid": "805bc42d-800c-4526-82d6-d4a21fb98fdd",
+    "commandName": "if",
+    "packageName": "If",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "8027415e-4c28-4814-9425-f2296a265b1e",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "expression": "$SF_TableRow[0]$"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "Broadcastshow_ID"
+      }
+     }
+    ],
+    "branches": [],
+    "attributes": [
+     {
+      "attributes": [
+       {
+        "name": "variable",
+        "value": {
+         "type": "STRING",
+         "expression": "$Show_temp$"
+        }
+       },
+       {
+        "name": "operator",
+        "value": {
+         "type": "STRING",
+         "string": "EQ"
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "STRING",
+         "expression": "$Sfshow_temp$"
+        }
+       },
+       {
+        "name": "matchCase",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       },
+       {
+        "name": "isIgnoreCarriage",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       }
+      ],
+      "name": "condition",
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "stringVariable",
+       "packageName": "String"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "If/3.5.0-20220928-201537/if.json"
+  },
+  "3.6.1-20230106-055132": {
+   "atributos": {
+    "condition": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Boolean:booleanVariable",
+      "conditionalName=DataTable:tableEmpty",
+      "conditionalName=DataTable:tableRowCondition",
+      "conditionalName=Datetime:dateVariable",
+      "conditionalName=File:fileExists",
+      "conditionalName=File:fileNotExists",
+      "conditionalName=Folder:folderDoesNotExists",
+      "conditionalName=Folder:folderExists",
+      "conditionalName=List:listVariable",
+      "conditionalName=Number:numberVariable",
+      "conditionalName=Recorder:capture",
+      "conditionalName=Recorder:captureObjectNotExist",
+      "conditionalName=String:stringVariable",
+      "conditionalName=Window:windowExists",
+      "conditionalName=Window:windowTitleDoesNotExists"
+     ]
+    },
+    "condition.advancedWait": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BASIC"
+     ]
+    },
+    "condition.condition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "GT"
+     ]
+    },
+    "condition.destDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "condition.destDateTime": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "GT",
+      "GTE",
+      "INCLUDE",
+      "LTE",
+      "NEQ"
+     ]
+    },
+    "condition.rowCount": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.sourceDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "condition.sourceDateTime": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "condition.stringValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Sheet1"
+     ]
+    },
+    "condition.subtype": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "String"
+     ]
+    },
+    "condition.table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "boolean",
+      "number",
+      "string"
+     ],
+     "valoresObservados": [
+      "K",
+      "title"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING",
+      "VARIABLE"
+     ],
+     "payload": [
+      "expression",
+      "variableName"
+     ]
+    },
+    "condition.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "condition.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "If.else",
+    "If.elseIf"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 36,
+   "ocorrencias": 563,
+   "botsDistintos": 56,
+   "exemplo": {
+    "uid": "be6654e4-80d5-4f22-abb3-00d9a7a32c17",
+    "commandName": "if",
+    "packageName": "If",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "0f473e85-a646-477d-8a3b-3e9c07c9de80",
+      "commandName": "deleteFiles",
+      "packageName": "File",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "filePath",
+        "value": {
+         "type": "FILE",
+         "string": "file:///D:/Google%20Ad%20manager/GAM%20Export.xlsx"
+        }
+       },
+       {
+        "name": "isSize",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       },
+       {
+        "name": "isDate",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       }
+      ]
+     }
+    ],
+    "branches": [],
+    "attributes": [
+     {
+      "attributes": [
+       {
+        "name": "sourceFilePath",
+        "value": {
+         "type": "FILE",
+         "string": "file:///D:/Google%20Ad%20manager/GAM%20Export.xlsx"
+        }
+       },
+       {
+        "name": "waitTimeout",
+        "value": {
+         "type": "NUMBER",
+         "number": "0"
+        }
+       }
+      ],
+      "name": "condition",
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "fileExists",
+       "packageName": "File"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "If/3.6.1-20230106-055132/if.json"
+  },
+  "3.6.2-20230316-161323": {
+   "atributos": {
+    "condition": {
+     "tipos": [
+      "CONDITIONAL",
+      "CONDITIONALGROUP"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Boolean:booleanVariable",
+      "conditionalName=DataTable:tableEmpty",
+      "conditionalName=DataTable:tableRowCondition",
+      "conditionalName=Datetime:dateVariable",
+      "conditionalName=File:fileExists",
+      "conditionalName=File:fileNotExists",
+      "conditionalName=Folder:folderDoesNotExists",
+      "conditionalName=Folder:folderExists",
+      "conditionalName=List:listVariable",
+      "conditionalName=Number:numberVariable",
+      "conditionalName=Recorder:capture",
+      "conditionalName=Recorder:captureObjectNotExist",
+      "conditionalName=String:stringVariable",
+      "conditionalName=Utils:emptystring",
+      "conditionalName=Utils:notemptystring",
+      "conditionalName=Window:windowExists",
+      "conditionalName=Window:windowNotExists",
+      "conditionalName=Window:windowTitleDoesNotExists",
+      "conditionalName=Window:windowTitleExists"
+     ]
+    },
+    "condition.advancedWait": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BASIC"
+     ]
+    },
+    "condition.condition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "GT"
+     ]
+    },
+    "condition.destDateFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.destDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "condition.destDateTime": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.destFixedDate": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "GT",
+      "GTE",
+      "INCLUDE",
+      "LT"
+     ]
+    },
+    "condition.rowCount": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.sourceDateFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.sourceDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "condition.sourceDateTime": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.sourceFixedDate": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.stringValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.subtype": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "String"
+     ]
+    },
+    "condition.table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.text": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "boolean",
+      "expression",
+      "number",
+      "string"
+     ],
+     "valoresObservados": [
+      "Agree",
+      "DEV",
+      "PROD"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING",
+      "VARIABLE"
+     ],
+     "payload": [
+      "expression",
+      "variableName"
+     ]
+    },
+    "condition.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "If.else",
+    "If.elseIf"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 66,
+   "ocorrencias": 1381,
+   "botsDistintos": 108,
+   "exemplo": {
+    "uid": "5fb30311-ccbe-45bb-a8a2-31a01f72c757",
+    "commandName": "if",
+    "packageName": "If",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "6d8e15c8-3a26-4637-b7ef-a0ff24b78bc6",
+      "commandName": "createFolder",
+      "packageName": "Folder",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "folderPath",
+        "value": {
+         "type": "STRING",
+         "expression": "$LocalFolder$\\Configuration"
+        }
+       },
+       {
+        "name": "isOverwrite",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": true
+        }
+       }
+      ]
+     }
+    ],
+    "branches": [],
+    "attributes": [
+     {
+      "attributes": [
+       {
+        "name": "folderPath",
+        "value": {
+         "type": "STRING",
+         "expression": "$LocalFolder$\\Configuration"
+        }
+       },
+       {
+        "name": "waitTimeout",
+        "value": {
+         "type": "NUMBER",
+         "number": "0"
+        }
+       }
+      ],
+      "name": "condition",
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "folderDoesNotExists",
+       "packageName": "Folder"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "If/3.6.2-20230316-161323/if.json"
+  },
+  "3.7.14-20231116-000453": {
+   "atributos": {
+    "condition": {
+     "tipos": [
+      "CONDITIONAL",
+      "CONDITIONALGROUP"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Application:applicationRunningExists",
+      "conditionalName=Boolean:booleanVariable",
+      "conditionalName=DataTable:tableEmpty",
+      "conditionalName=DataTable:tableRowCondition",
+      "conditionalName=Datetime:dateVariable",
+      "conditionalName=Dictionary:valueExistsForKey",
+      "conditionalName=File:fileExists",
+      "conditionalName=File:fileNotExists",
+      "conditionalName=Folder:folderDoesNotExists",
+      "conditionalName=Folder:folderExists",
+      "conditionalName=ImageRecognition:fileImageExistInWindowImage",
+      "conditionalName=ImageRecognition:fileImageNotExistInWindowImage",
+      "conditionalName=ImageRecognition:windowImageExistInWindowImage",
+      "conditionalName=List:listVariable",
+      "conditionalName=Number:numberVariable",
+      "conditionalName=Recorder:capture",
+      "conditionalName=Recorder:captureObjectNotExist",
+      "conditionalName=String:stringVariable",
+      "conditionalName=Utils:emptystring",
+      "conditionalName=Window:windowExists",
+      "conditionalName=Window:windowNotExists"
+     ]
+    },
+    "condition.advancedWait": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BASIC"
+     ]
+    },
+    "condition.applicationPath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.compareMode": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.condition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "GT"
+     ]
+    },
+    "condition.destDateFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.destDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "condition.destDateTime": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.destFixedDate": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.dictionary": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "condition.hasClickOption": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.hasRepeatOptionSet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.isMigratedBot": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Name"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.matchPercentage": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.occurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "GT",
+      "GTE",
+      "INCLUDE",
+      "LT",
+      "LTE",
+      "NEQ"
+     ]
+    },
+    "condition.repeatTimes": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.rowCount": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.selectClickOrOffsetMatch": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ClickMatch"
+     ]
+    },
+    "condition.sourceDateFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.sourceDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "condition.sourceDateTime": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "condition.sourceFixedDate": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.sourceWindowArea": {
+     "tipos": [
+      "REGION"
+     ],
+     "payload": [
+      "region"
+     ]
+    },
+    "condition.stringOperator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "INCLUDE"
+     ]
+    },
+    "condition.stringTargetValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Canada"
+     ]
+    },
+    "condition.stringValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Sheet1"
+     ]
+    },
+    "condition.subtype": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "String"
+     ]
+    },
+    "condition.table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.targetImage": {
+     "tipos": [
+      "FILE",
+      "IMAGE"
+     ],
+     "payload": [
+      "expression",
+      "screenshotMetadataPath",
+      "securelyRecorded",
+      "string",
+      "thumbnailMetadataPath",
+      "unsavedSecurelyRecorded",
+      "window"
+     ]
+    },
+    "condition.text": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.threshold": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.tolerance": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "boolean",
+      "expression",
+      "number",
+      "string"
+     ],
+     "valoresObservados": [
+      "Bi-weekly",
+      "DEV",
+      "EstimatedPaymentsData",
+      "Extension"
+     ]
+    },
+    "condition.valueType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "String"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING",
+      "VARIABLE"
+     ],
+     "payload": [
+      "expression",
+      "variableName"
+     ]
+    },
+    "condition.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.waitBeforeCapture": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.waitBetweenRepeats": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "condition.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression",
+      "windowResize"
+     ]
+    },
+    "operator": {
+     "tipos": [],
+     "payload": []
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "If.else",
+    "If.elseIf",
+    "LogToFile.logToFile",
+    "Number.increment",
+    "String.assign"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 99,
+   "ocorrencias": 9302,
+   "botsDistintos": 703,
+   "exemplo": {
+    "uid": "760402b6-7d45-4e9a-bdd4-489433a8bd64",
+    "commandName": "if",
+    "packageName": "If",
+    "children": [
+     {
+      "uid": "7e748754-51ac-403a-b555-2b504c23c5ae",
+      "commandName": "SetCell",
+      "packageName": "Excel_MS",
+      "disabled": true,
+      "attributes": [
+       {
+        "name": "cellOption",
+        "value": {
+         "type": "STRING",
+         "string": "SPECIFIC_CELL"
+        }
+       },
+       {
+        "name": "cell",
+        "value": {
+         "type": "STRING",
+         "string": "A2"
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "STRING",
+         "string": "01-01-2022"
+        }
+       },
+       {
+        "name": "session",
+        "value": {
+         "type": "SESSION",
+         "sessionName": {
+          "type": "STRING",
+          "string": "Default"
+         }
+        }
+       }
+      ]
+     }
+    ],
+    "branches": [],
+    "disabled": true,
+    "attributes": [
+     {
+      "attributes": [
+       {
+        "name": "variable",
+        "value": {
+         "type": "STRING",
+         "expression": "$LastRunDate$"
+        }
+       },
+       {
+        "name": "operator",
+        "value": {
+         "type": "STRING",
+         "string": "EQ"
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "STRING",
+         "string": ""
+        }
+       },
+       {
+        "name": "matchCase",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": true
+        }
+       },
+       {
+        "name": "isIgnoreCarriage",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       }
+      ],
+      "name": "condition",
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "stringVariable",
+       "packageName": "String"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "If/3.7.14-20231116-000453/if.json"
+  },
+  "3.8.0-20241115-115929": {
+   "atributos": {
+    "condition": {
+     "tipos": [
+      "CONDITIONAL",
+      "CONDITIONALGROUP"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Application:applicationDoesNotRunning",
+      "conditionalName=Boolean:booleanVariable",
+      "conditionalName=DataTable:tableColumnCondition",
+      "conditionalName=DataTable:tableEmpty",
+      "conditionalName=DataTable:tableRowCondition",
+      "conditionalName=Datetime:dateVariable",
+      "conditionalName=Dictionary:keyExists",
+      "conditionalName=File:fileDate",
+      "conditionalName=File:fileExists",
+      "conditionalName=File:fileNotExists",
+      "conditionalName=Folder:folderDoesNotExists",
+      "conditionalName=Folder:folderExists",
+      "conditionalName=LegacyAutomation:legacyConditionVariable",
+      "conditionalName=List:listVariable",
+      "conditionalName=Number:numberVariable",
+      "conditionalName=Recorder:capture",
+      "conditionalName=Recorder:captureObjectNotExist",
+      "conditionalName=String:stringVariable",
+      "conditionalName=Utils:emptystring",
+      "conditionalName=Utils:notemptystring",
+      "conditionalName=Window:windowExists",
+      "conditionalName=Window:windowNotExists",
+      "conditionalName=Window:windowTitleExists"
+     ]
+    },
+    "condition.advancedWait": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BASIC"
+     ]
+    },
+    "condition.applicationPath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.columnCount": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.condition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "GT",
+      "LT"
+     ]
+    },
+    "condition.dateRangeValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "On"
+     ]
+    },
+    "condition.dateValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Modified"
+     ]
+    },
+    "condition.destDateFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.destDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.destFixedDate": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "condition.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.key": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "x-slack-failure"
+     ]
+    },
+    "condition.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "condition.onDate": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EQ",
+      "EqualsTo",
+      "GT",
+      "GTE",
+      "GreaterThanOrEqualTo",
+      "INCLUDE"
+     ]
+    },
+    "condition.rowCount": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.sourceDateFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.sourceDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "condition.sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "condition.sourceFixedDate": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "condition.stringValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Sheet1"
+     ]
+    },
+    "condition.subtype": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "String"
+     ]
+    },
+    "condition.table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.text": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "condition.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "condition.value": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING"
+     ],
+     "payload": [
+      "boolean",
+      "number",
+      "string"
+     ],
+     "valoresObservados": [
+      "CapEx",
+      "DEV",
+      "R.598"
+     ]
+    },
+    "condition.variable": {
+     "tipos": [
+      "BOOLEAN",
+      "NUMBER",
+      "STRING",
+      "VARIABLE"
+     ],
+     "payload": [
+      "expression",
+      "variableName"
+     ]
+    },
+    "condition.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "condition.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "If.else",
+    "If.elseIf"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 89,
+   "ocorrencias": 5640,
+   "botsDistintos": 439,
+   "exemplo": {
+    "uid": "ae41dcd8-bb5c-4ca9-8b83-f25b8f0a9d45",
+    "commandName": "if",
+    "packageName": "If",
+    "children": [
+     {
+      "uid": "f195fc62-691f-4f4f-9623-c4df27f33b7d",
+      "commandName": "loop.commands.break",
+      "packageName": "Loop",
+      "disabled": false,
+      "attributes": []
+     }
+    ],
+    "branches": [],
+    "disabled": false,
+    "attributes": [
+     {
+      "attributes": [
+       {
+        "name": "variable",
+        "value": {
+         "type": "STRING",
+         "expression": "$SitePath$"
+        }
+       },
+       {
+        "name": "operator",
+        "value": {
+         "type": "STRING",
+         "string": "EQ"
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "STRING",
+         "string": ""
+        }
+       },
+       {
+        "name": "matchCase",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": true
+        }
+       },
+       {
+        "name": "isIgnoreCarriage",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       }
+      ],
+      "name": "condition",
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "stringVariable",
+       "packageName": "String"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "If/3.8.0-20241115-115929/if.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.1.0-20200825-071156",
+   "para": "2.1.0-20200921-085758",
+   "atributosNovos": [
+    "condition.ControlType",
+    "condition.Properties",
+    "condition.Properties_ControlType",
+    "condition.Properties_Location",
+    "condition.Properties_Name",
+    "condition.Properties_Value",
+    "condition.Wait",
+    "condition.WndInd",
+    "condition.folderPath",
+    "condition.sourceFilePath",
+    "condition.uiObject",
+    "condition.wait",
+    "condition.waitTimeout",
+    "condition.window",
+    "condition.windowValue",
+    "operator"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "condition.operator +['GT', 'INCLUDE', 'NEQ']",
+    "condition.value +['CSCEntity', 'DEV', 'Dev', 'Set', 'Unhandled']"
+   ]
+  },
+  {
+   "de": "2.1.0-20200921-085758",
+   "para": "2.1.0-20201126-165201",
+   "atributosNovos": [
+    "condition.applicationPath"
+   ],
+   "atributosAusentes": [
+    "condition.ControlType",
+    "condition.Properties",
+    "condition.Properties_ControlType",
+    "condition.Properties_Location",
+    "condition.Properties_Name",
+    "condition.Properties_Value",
+    "condition.Wait",
+    "condition.WndInd",
+    "condition.windowValue",
+    "operator"
+   ],
+   "valoresNovos": [
+    "condition.operator +['LTE']"
+   ]
+  },
+  {
+   "de": "2.1.0-20201126-165201",
+   "para": "2.1.0-20210118-185039",
+   "atributosNovos": [
+    "condition.ControlType",
+    "condition.Properties",
+    "condition.Properties_ControlType",
+    "condition.Properties_Location",
+    "condition.Properties_Name",
+    "condition.Properties_Value",
+    "condition.Wait",
+    "condition.WndInd",
+    "condition.stringValue",
+    "condition.subtype",
+    "operator"
+   ],
+   "atributosAusentes": [
+    "condition.applicationPath"
+   ],
+   "valoresNovos": [
+    "condition.operator +['GT', 'GTE', 'LT']",
+    "condition.value +['Attributes', 'BNARunningReports', 'EFT', 'UAT', 'Unhandled', 'Workpapers']"
+   ]
+  },
+  {
+   "de": "2.1.0-20210118-185039",
+   "para": "2.1.0-20210227-025501",
+   "atributosNovos": [
+    "condition.applicationPath",
+    "condition.compareMode",
+    "condition.condition",
+    "condition.destDateOption",
+    "condition.destDateTime",
+    "condition.hasClickOption",
+    "condition.hasRepeatOptionSet",
+    "condition.isMigratedBot",
+    "condition.matchPercentage",
+    "condition.occurrence",
+    "condition.offsetX",
+    "condition.offsetY",
+    "condition.repeatTimes",
+    "condition.rowCount",
+    "condition.selectClickOrOffsetMatch",
+    "condition.sourceDateOption",
+    "condition.sourceDateTime",
+    "condition.sourceWindowArea",
+    "condition.table",
+    "condition.targetImage",
+    "condition.tolerance",
+    "condition.waitBeforeCapture",
+    "condition.waitBetweenRepeats",
+    "condition.windowTitle",
+    "condition.windowValue"
+   ],
+   "atributosAusentes": [
+    "condition.ControlType",
+    "condition.Properties",
+    "condition.Properties_ControlType",
+    "condition.Properties_Location",
+    "condition.Properties_Name",
+    "condition.Properties_Value",
+    "condition.Wait",
+    "condition.WndInd"
+   ],
+   "valoresNovos": [
+    "condition.operator +['NOTINCLUDE']",
+    "condition.value +['BRE', 'CAD', 'False']"
+   ]
+  },
+  {
+   "de": "2.1.0-20210227-025501",
+   "para": "3.0.0-20210504-152844",
+   "atributosNovos": [
+    "condition.key",
+    "condition.threshold"
+   ],
+   "atributosAusentes": [
+    "condition.windowValue",
+    "operator"
+   ],
+   "valoresNovos": [
+    "condition.condition +['GT']",
+    "condition.operator +['GTE', 'NEQ']",
+    "condition.value +['DEV', 'Invoice', 'Submitted', 'ValidToEmailAddress']"
+   ]
+  },
+  {
+   "de": "3.0.0-20210504-152844",
+   "para": "3.0.0-20210722-143856",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "condition.applicationPath",
+    "condition.compareMode",
+    "condition.hasClickOption",
+    "condition.hasRepeatOptionSet",
+    "condition.isMigratedBot",
+    "condition.key",
+    "condition.matchPercentage",
+    "condition.occurrence",
+    "condition.offsetX",
+    "condition.offsetY",
+    "condition.repeatTimes",
+    "condition.selectClickOrOffsetMatch",
+    "condition.sourceWindowArea",
+    "condition.stringValue",
+    "condition.subtype",
+    "condition.targetImage",
+    "condition.threshold",
+    "condition.tolerance",
+    "condition.waitBeforeCapture",
+    "condition.waitBetweenRepeats",
+    "condition.windowTitle"
+   ],
+   "valoresNovos": [
+    "condition.condition +['NEQ']",
+    "condition.operator +['LT', 'LTE']"
+   ]
+  },
+  {
+   "de": "3.0.0-20210722-143856",
+   "para": "3.1.0-20211011-141741",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "condition.condition +['EQ', 'GT']",
+    "condition.operator +['NEQ']",
+    "condition.value +['Exception', 'IPS', 'Paramount', 'viacom']"
+   ]
+  },
+  {
+   "de": "3.1.0-20211011-141741",
+   "para": "3.4.0-20220127-062702",
+   "atributosNovos": [
+    "condition.advancedWait",
+    "condition.applicationPath",
+    "condition.dateRangeValue",
+    "condition.dateValue",
+    "condition.days",
+    "condition.endDate",
+    "condition.hours",
+    "condition.isEndDateIncluded",
+    "condition.key",
+    "condition.minutes",
+    "condition.seconds",
+    "condition.startDate"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "condition.condition +['GTE']",
+    "condition.operator +['LT', 'NOTINCLUDE']",
+    "condition.value +['down']"
+   ]
+  },
+  {
+   "de": "3.4.0-20220127-062702",
+   "para": "3.5.0-20220928-201537",
+   "atributosNovos": [
+    "condition.columnCount",
+    "condition.sourceDateFormat",
+    "condition.sourceFixedDate"
+   ],
+   "atributosAusentes": [
+    "condition.applicationPath",
+    "condition.dateRangeValue",
+    "condition.dateValue",
+    "condition.days",
+    "condition.endDate",
+    "condition.hours",
+    "condition.isEndDateIncluded",
+    "condition.minutes",
+    "condition.seconds",
+    "condition.startDate"
+   ],
+   "valoresNovos": [
+    "condition.key +['emailMessage']",
+    "condition.operator +['LTE', 'NEQ']",
+    "condition.value +['CBS', 'Monday', 'Percentage']"
+   ]
+  },
+  {
+   "de": "3.5.0-20220928-201537",
+   "para": "3.6.1-20230106-055132",
+   "atributosNovos": [
+    "condition.stringValue",
+    "condition.subtype"
+   ],
+   "atributosAusentes": [
+    "condition.columnCount",
+    "condition.key",
+    "condition.sourceDateFormat",
+    "condition.sourceFixedDate"
+   ],
+   "valoresNovos": [
+    "condition.condition +['GT']",
+    "condition.operator +['GTE']",
+    "condition.value +['K', 'title']"
+   ]
+  },
+  {
+   "de": "3.6.1-20230106-055132",
+   "para": "3.6.2-20230316-161323",
+   "atributosNovos": [
+    "condition.destDateFormat",
+    "condition.destFixedDate",
+    "condition.sourceDateFormat",
+    "condition.sourceFixedDate",
+    "condition.text"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "condition.condition +['EQ']",
+    "condition.operator +['LT']",
+    "condition.value +['Agree', 'DEV', 'PROD']"
+   ]
+  },
+  {
+   "de": "3.6.2-20230316-161323",
+   "para": "3.7.14-20231116-000453",
+   "atributosNovos": [
+    "condition.applicationPath",
+    "condition.compareMode",
+    "condition.dictionary",
+    "condition.hasClickOption",
+    "condition.hasRepeatOptionSet",
+    "condition.isMigratedBot",
+    "condition.key",
+    "condition.matchPercentage",
+    "condition.occurrence",
+    "condition.repeatTimes",
+    "condition.selectClickOrOffsetMatch",
+    "condition.sourceWindowArea",
+    "condition.stringOperator",
+    "condition.stringTargetValue",
+    "condition.targetImage",
+    "condition.threshold",
+    "condition.tolerance",
+    "condition.valueType",
+    "condition.waitBeforeCapture",
+    "condition.waitBetweenRepeats",
+    "condition.windowTitle",
+    "operator"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "condition.operator +['LTE', 'NEQ']",
+    "condition.stringValue +['Sheet1']",
+    "condition.value +['Bi-weekly', 'EstimatedPaymentsData', 'Extension']"
+   ]
+  },
+  {
+   "de": "3.7.14-20231116-000453",
+   "para": "3.8.0-20241115-115929",
+   "atributosNovos": [
+    "condition.columnCount",
+    "condition.dateRangeValue",
+    "condition.dateValue",
+    "condition.onDate"
+   ],
+   "atributosAusentes": [
+    "condition.compareMode",
+    "condition.destDateTime",
+    "condition.dictionary",
+    "condition.hasClickOption",
+    "condition.hasRepeatOptionSet",
+    "condition.isMigratedBot",
+    "condition.matchPercentage",
+    "condition.occurrence",
+    "condition.repeatTimes",
+    "condition.selectClickOrOffsetMatch",
+    "condition.sourceDateTime",
+    "condition.sourceWindowArea",
+    "condition.stringOperator",
+    "condition.stringTargetValue",
+    "condition.targetImage",
+    "condition.threshold",
+    "condition.tolerance",
+    "condition.valueType",
+    "condition.waitBeforeCapture",
+    "condition.waitBetweenRepeats",
+    "condition.windowTitle",
+    "operator"
+   ],
+   "valoresNovos": [
+    "condition.condition +['EQ', 'LT']",
+    "condition.key +['x-slack-failure']",
+    "condition.operator +['EqualsTo', 'GreaterThanOrEqualTo']",
+    "condition.value +['CapEx', 'R.598']"
+   ]
+  }
+ ]
+}

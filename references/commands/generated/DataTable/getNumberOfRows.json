@@ -1,0 +1,1174 @@
+{
+ "package": "DataTable",
+ "command": "getNumberOfRows",
+ "versoes": [
+  "2.3.0-20201030-143334",
+  "2.5.0-20201201-130615",
+  "2.6.0-20210118-185831",
+  "2.7.0-20210227-030044",
+  "2.8.0-20210504-153459",
+  "3.0.0-20210722-144817",
+  "4.0.0-20211011-142205",
+  "4.3.0-20220118-154751",
+  "4.5.1-20220509-073253",
+  "4.6.0-20220920-155212",
+  "4.7.2-20230106-071425",
+  "4.8.0",
+  "4.10.0",
+  "4.11.0",
+  "4.12.1",
+  "4.14.0",
+  "4.15.2",
+  "4.18.0"
+ ],
+ "versaoMaisRecente": "4.18.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.3.0-20201030-143334": {
+   "atributos": {
+    "rowCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "totalRowSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "22147c77-fc91-4e1d-9a62-dac9cff88f91",
+    "commandName": "getNumberOfRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "FailedPaymentTable"
+      }
+     },
+     {
+      "name": "rowCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "totalRowSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "FailedPaymentCount"
+    }
+   },
+   "exemploArquivo": "DataTable/2.3.0-20201030-143334/getNumberOfRows.20261105-154124-142.json"
+  },
+  "2.5.0-20201201-130615": {
+   "atributos": {
+    "rowCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "totalRowSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "7a355d92-5ea6-4b85-9abc-e715cb126635",
+    "commandName": "getNumberOfRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "DT_BWCognosDiffData"
+      }
+     },
+     {
+      "name": "rowCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "totalRowSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "NumberOfRows"
+    }
+   },
+   "exemploArquivo": "DataTable/2.5.0-20201201-130615/getNumberOfRows.20261105-155258-767.json"
+  },
+  "2.6.0-20210118-185831": {
+   "atributos": {
+    "rowCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "nonEmptyRowSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "0e3132ee-6cad-4416-83e8-db7c1f08f517",
+    "commandName": "getNumberOfRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vItem_DataTable"
+      }
+     },
+     {
+      "name": "rowCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "nonEmptyRowSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vGlobal-Work_Queue_Count"
+    }
+   },
+   "exemploArquivo": "DataTable/2.6.0-20210118-185831/getNumberOfRows.20261105-155231-865.json"
+  },
+  "2.7.0-20210227-030044": {
+   "atributos": {
+    "rowCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "nonEmptyRowSelection",
+      "totalRowSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 10,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "efeb2d5c-e850-4984-a11f-76070754468c",
+    "commandName": "getNumberOfRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "statement_SummarySheet"
+      }
+     },
+     {
+      "name": "rowCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "totalRowSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "statement_SummarySheet_RecordNumber"
+    }
+   },
+   "exemploArquivo": "DataTable/2.7.0-20210227-030044/getNumberOfRows.20261105-155141-830.json"
+  },
+  "2.8.0-20210504-153459": {
+   "atributos": {
+    "rowCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "nonEmptyRowSelection",
+      "totalRowSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 28,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "641927f8-0258-4db1-8969-278e304025e4",
+    "commandName": "getNumberOfRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTableAuditItem"
+      }
+     },
+     {
+      "name": "rowCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "nonEmptyRowSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vTableAuditItemRowCount"
+    }
+   },
+   "exemploArquivo": "DataTable/2.8.0-20210504-153459/getNumberOfRows.20261105-155304-168.json"
+  },
+  "3.0.0-20210722-144817": {
+   "atributos": {
+    "rowCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "nonEmptyRowSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "0880ce09-d72f-4415-8322-053cdf8efd10",
+    "commandName": "getNumberOfRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "pTbMarketData"
+      }
+     },
+     {
+      "name": "rowCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "nonEmptyRowSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "pNumRows"
+    }
+   },
+   "exemploArquivo": "DataTable/3.0.0-20210722-144817/getNumberOfRows.20261105-155335-039.json"
+  },
+  "4.0.0-20211011-142205": {
+   "atributos": {
+    "rowCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "nonEmptyRowSelection",
+      "totalRowSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 5,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "4170a449-8558-426c-acae-13ae4de1742c",
+    "commandName": "getNumberOfRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vProjectTable"
+      }
+     },
+     {
+      "name": "rowCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "totalRowSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vNumProjectTableRow"
+    }
+   },
+   "exemploArquivo": "DataTable/4.0.0-20211011-142205/getNumberOfRows.20261105-150051-833.json"
+  },
+  "4.3.0-20220118-154751": {
+   "atributos": {
+    "rowCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "totalRowSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "bd60295f-73c5-4dfa-8269-80fbd12322f1",
+    "commandName": "getNumberOfRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "DataTableLoaded"
+      }
+     },
+     {
+      "name": "rowCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "totalRowSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "TableNumberofRows"
+    }
+   },
+   "exemploArquivo": "DataTable/4.3.0-20220118-154751/getNumberOfRows.json"
+  },
+  "4.5.1-20220509-073253": {
+   "atributos": {
+    "rowCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "nonEmptyRowSelection",
+      "totalRowSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 22,
+   "botsDistintos": 16,
+   "exemplo": {
+    "uid": "5974cc63-c233-4b39-82d7-233f809d1fba",
+    "commandName": "getNumberOfRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTableQueueItems"
+      }
+     },
+     {
+      "name": "rowCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "totalRowSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vTotalEmailCount"
+    }
+   },
+   "exemploArquivo": "DataTable/4.5.1-20220509-073253/getNumberOfRows.json"
+  },
+  "4.6.0-20220920-155212": {
+   "atributos": {
+    "rowCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "nonEmptyRowSelection",
+      "totalRowSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 56,
+   "botsDistintos": 21,
+   "exemplo": {
+    "uid": "3e279656-a6e9-410d-a82c-37588096a20a",
+    "commandName": "getNumberOfRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "Cnt_Table"
+      }
+     },
+     {
+      "name": "rowCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "totalRowSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "no_ofrows"
+    }
+   },
+   "exemploArquivo": "DataTable/4.6.0-20220920-155212/getNumberOfRows.json"
+  },
+  "4.7.2-20230106-071425": {
+   "atributos": {
+    "rowCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "nonEmptyRowSelection",
+      "totalRowSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 9,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "30f02a79-ef66-42a0-ae11-cf2632eb2d98",
+    "commandName": "getNumberOfRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "Captured_Inter-Company_Reports"
+      }
+     },
+     {
+      "name": "rowCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "nonEmptyRowSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "RowCount"
+    }
+   },
+   "exemploArquivo": "DataTable/4.7.2-20230106-071425/getNumberOfRows.20261105-154357-283.json"
+  },
+  "4.8.0": {
+   "atributos": {
+    "rowCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "totalRowSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 14,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "a7446532-d048-4b64-b912-cbaa5d6415e3",
+    "commandName": "getNumberOfRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "TableInvoiceStatus"
+      }
+     },
+     {
+      "name": "rowCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "totalRowSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "RowCount_InvoiceTable"
+    }
+   },
+   "exemploArquivo": "DataTable/4.8.0/getNumberOfRows.20261105-145815-437.json"
+  },
+  "4.10.0": {
+   "atributos": {
+    "rowCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "nonEmptyRowSelection",
+      "totalRowSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 10,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "cdda6a81-1f23-454c-b6ab-1964e7142356",
+    "commandName": "getNumberOfRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ExcelWorksheetData"
+      }
+     },
+     {
+      "name": "rowCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "totalRowSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SampleNumber"
+    }
+   },
+   "exemploArquivo": "DataTable/4.10.0/getNumberOfRows.json"
+  },
+  "4.11.0": {
+   "atributos": {
+    "rowCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "nonEmptyRowSelection",
+      "totalRowSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 17,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "0e3132ee-6cad-4416-83e8-db7c1f08f517",
+    "commandName": "getNumberOfRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vItem_DataTable"
+      }
+     },
+     {
+      "name": "rowCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "nonEmptyRowSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vGlobal-Work_Queue_Count"
+    }
+   },
+   "exemploArquivo": "DataTable/4.11.0/getNumberOfRows.20261105-154118-455.json"
+  },
+  "4.12.1": {
+   "atributos": {
+    "rowCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "nonEmptyRowSelection",
+      "totalRowSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 27,
+   "botsDistintos": 20,
+   "exemplo": {
+    "uid": "596a74b0-6d0a-419a-9c60-ecd4afdae157",
+    "commandName": "getNumberOfRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "WinopDataTable"
+      }
+     },
+     {
+      "name": "rowCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "totalRowSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "NumOfRows"
+    }
+   },
+   "exemploArquivo": "DataTable/4.12.1/getNumberOfRows.json"
+  },
+  "4.14.0": {
+   "atributos": {
+    "rowCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "totalRowSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "ae99f212-ee66-450a-9f22-3ae13592d039",
+    "commandName": "getNumberOfRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "WinopDataTable"
+      }
+     },
+     {
+      "name": "rowCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "totalRowSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "NumOfRows"
+    }
+   },
+   "exemploArquivo": "DataTable/4.14.0/getNumberOfRows.20261105-154745-747.json"
+  },
+  "4.15.2": {
+   "atributos": {
+    "rowCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "nonEmptyRowSelection",
+      "totalRowSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 5,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "346dbb01-ad3b-4568-a9c2-eda8f0b0fe00",
+    "commandName": "getNumberOfRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "SAPPOTableData"
+      }
+     },
+     {
+      "name": "rowCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "nonEmptyRowSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SAPTotalLineItems"
+    }
+   },
+   "exemploArquivo": "DataTable/4.15.2/getNumberOfRows.20261105-150047-835.json"
+  },
+  "4.18.0": {
+   "atributos": {
+    "rowCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "totalRowSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "c66e9c0a-23ba-4aa2-881b-a4e2b5ebf7dd",
+    "commandName": "getNumberOfRows",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "TableInputData"
+      }
+     },
+     {
+      "name": "rowCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "totalRowSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "NumberofRecords"
+    }
+   },
+   "exemploArquivo": "DataTable/4.18.0/getNumberOfRows.20261105-155116-791.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.5.0-20201201-130615",
+   "para": "2.6.0-20210118-185831",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "rowCountSelection +['nonEmptyRowSelection']"
+   ]
+  },
+  {
+   "de": "2.6.0-20210118-185831",
+   "para": "2.7.0-20210227-030044",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "rowCountSelection +['totalRowSelection']"
+   ]
+  },
+  {
+   "de": "3.0.0-20210722-144817",
+   "para": "4.0.0-20211011-142205",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "rowCountSelection +['totalRowSelection']"
+   ]
+  },
+  {
+   "de": "4.3.0-20220118-154751",
+   "para": "4.5.1-20220509-073253",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "rowCountSelection +['nonEmptyRowSelection']"
+   ]
+  },
+  {
+   "de": "4.8.0",
+   "para": "4.10.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "rowCountSelection +['nonEmptyRowSelection']"
+   ]
+  },
+  {
+   "de": "4.14.0",
+   "para": "4.15.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "rowCountSelection +['nonEmptyRowSelection']"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "package": "FileFolderAttributes",
+ "command": "FileAttributes",
+ "versoes": [
+  "2.1.0-20211018-153636"
+ ],
+ "versaoMaisRecente": "2.1.0-20211018-153636",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0-20211018-153636": {
+   "atributos": {
+    "inputFile": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "c8eaccc5-cd09-4eeb-8d15-db06a0073378",
+    "commandName": "FileAttributes",
+    "packageName": "FileFolderAttributes",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "inputFile",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$CurrentFileName$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "FileProperty"
+    }
+   },
+   "exemploArquivo": "FileFolderAttributes/2.1.0-20211018-153636/FileAttributes.20261105-145948-418.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

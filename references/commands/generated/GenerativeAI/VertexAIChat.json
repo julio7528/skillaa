@@ -1,0 +1,153 @@
+{
+ "package": "GenerativeAI",
+ "command": "VertexAIChat",
+ "versoes": [
+  "1.18.1"
+ ],
+ "versaoMaisRecente": "1.18.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.18.1": {
+   "atributos": {
+    "locationOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "us-central1"
+     ]
+    },
+    "maxTokens": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "modelOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "gemini-2.0-flash-001"
+     ]
+    },
+    "publisherOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "google"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "showMoreOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "No"
+     ]
+    },
+    "temperature": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "1e669515-8a85-4c7f-8729-64afa8aaadd4",
+    "commandName": "VertexAIChat",
+    "packageName": "GenerativeAI",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "locationOptions",
+      "value": {
+       "string": "us-central1",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "publisherOptions",
+      "value": {
+       "string": "google",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "modelOptions",
+      "value": {
+       "string": "gemini-2.0-flash-001",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "maxTokens",
+      "value": {
+       "number": "256",
+       "type": "NUMBER"
+      }
+     },
+     {
+      "name": "temperature",
+      "value": {
+       "number": "0.2",
+       "type": "NUMBER"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     },
+     {
+      "name": "showMoreOptions",
+      "value": {
+       "string": "No",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "GenerativeAI/1.18.1/VertexAIChat.20261105-145731-848.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

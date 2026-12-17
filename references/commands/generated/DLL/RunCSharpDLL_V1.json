@@ -1,0 +1,2754 @@
+{
+ "package": "DLL",
+ "command": "RunCSharpDLL_V1",
+ "versoes": [
+  "3.4.0-20210118-185806",
+  "4.0.0-20210227-030019",
+  "5.0.0-20210426-170653",
+  "6.0.0-20210722-144734",
+  "6.1.0-20211011-142122",
+  "6.3.2-20220225-032329",
+  "6.5.0-20220502-073458",
+  "6.6.1-20220617-052638",
+  "6.7.1-20221027-124401",
+  "6.8.2-20230103-110720",
+  "6.9.0",
+  "6.10.2",
+  "6.11.0",
+  "6.12.1"
+ ],
+ "versaoMaisRecente": "6.12.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.4.0-20210118-185806": {
+   "atributos": {
+    "className": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "S3UploadDownload"
+     ]
+    },
+    "dllParamEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DeleteFromS3",
+      "DownloadFromS3",
+      "UploadToS3",
+      "set_AccessKeyID",
+      "set_BucketName",
+      "set_CreateBucket",
+      "set_DeleteFileName",
+      "set_DownloadFileName",
+      "set_DownloadFilePath",
+      "set_Region",
+      "set_SecretKey",
+      "set_UploadFileName",
+      "set_UploadFilePath"
+     ]
+    },
+    "nameSpace": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AWSS3Buckets"
+     ]
+    },
+    "runFunctionInBackground": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 36,
+   "ocorrencias": 129,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "7c2960fe-0971-4135-9310-2b0a3d794efa",
+    "commandName": "RunCSharpDLL_V1",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "nameSpace",
+      "value": {
+       "type": "STRING",
+       "string": "AWSS3Buckets"
+      }
+     },
+     {
+      "name": "className",
+      "value": {
+       "type": "STRING",
+       "string": "S3UploadDownload"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "set_Region"
+      }
+     },
+     {
+      "name": "dllParamEntryList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DLL/3.4.0-20210118-185806/RunCSharpDLL_V1.json"
+  },
+  "4.0.0-20210227-030019": {
+   "atributos": {
+    "className": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ExcelTaskbatch"
+     ]
+    },
+    "dllParamEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "dllReflection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AddR1C1Formulas",
+      "CountOccurences",
+      "ExtractData",
+      "FormatTotals",
+      "OpenExcelFile",
+      "Save",
+      "SetAlignment",
+      "SetCellValue",
+      "SetNumberFormat"
+     ]
+    },
+    "nameSpace": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AdvancedStringOperations",
+      "BasicExcelUtility"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AdvancedStringOperations",
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 12,
+   "ocorrencias": 32,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "0dbde0ed-69ab-4a3c-acbe-31444d5be04c",
+    "commandName": "RunCSharpDLL_V1",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "dllReflection",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "AdvancedStringOperations"
+      }
+     },
+     {
+      "name": "nameSpace",
+      "value": {
+       "type": "STRING",
+       "string": "AdvancedStringOperations"
+      }
+     },
+     {
+      "name": "className",
+      "value": {
+       "type": "STRING",
+       "string": "PerformAdvancedStringOperations"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "CountOccurences"
+      }
+     },
+     {
+      "name": "dllParamEntryList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vExtractTextPosition"
+    }
+   },
+   "exemploArquivo": "DLL/4.0.0-20210227-030019/RunCSharpDLL_V1.20261105-155343-163.json"
+  },
+  "5.0.0-20210426-170653": {
+   "atributos": {
+    "className": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FileSplitterAdvanced",
+      "ImportTask",
+      "LargeExcelFileSplit",
+      "OutlookTaskSession",
+      "StringMatch",
+      "TextFileOrganize"
+     ]
+    },
+    "dllParamEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "dllReflection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CalculateSimilarity",
+      "CountOccurences",
+      "GetEmailbody",
+      "GetEntryID",
+      "LoadMapping",
+      "MoveMail",
+      "MoveMailGetNewEntryID",
+      "OpenExcelFile",
+      "Process",
+      "ReorganizeText",
+      "Reply",
+      "ReplyWithAttachments",
+      "SaveAttachments",
+      "SaveClose",
+      "SaveEmail",
+      "SetParameterAdvanced",
+      "SetWorkingFolderTo",
+      "SplitRowsWithAllColumns",
+      "importFileData"
+     ]
+    },
+    "nameSpace": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AdvancedStringOperations",
+      "BasicOutlookUtility",
+      "ExcelDataImportUtility",
+      "ExcelFileSplitter",
+      "PTP_ReOrganizeText",
+      "StringMatchFuzzyLogicDLL",
+      "TaxDatafileSplitter"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 38,
+   "ocorrencias": 94,
+   "botsDistintos": 19,
+   "exemplo": {
+    "uid": "08de8905-2df0-4f49-af41-a8fb060f7e0c",
+    "commandName": "RunCSharpDLL_V1",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "dllReflection",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     },
+     {
+      "name": "nameSpace",
+      "value": {
+       "type": "STRING",
+       "string": "BasicOutlookUtility"
+      }
+     },
+     {
+      "name": "className",
+      "value": {
+       "type": "STRING",
+       "string": "OutlookTaskSession"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "SetWorkingFolderTo"
+      }
+     },
+     {
+      "name": "dllParamEntryList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ResultOfActivity"
+    }
+   },
+   "exemploArquivo": "DLL/5.0.0-20210426-170653/RunCSharpDLL_V1.json"
+  },
+  "6.0.0-20210722-144734": {
+   "atributos": {
+    "className": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "dllParamEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "dllReflection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CountOccurences",
+      "FileMove"
+     ]
+    },
+    "nameSpace": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AdvancedStringOperations"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 5,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "9052b3cf-42e9-4d1e-9c42-aca389f638d6",
+    "commandName": "RunCSharpDLL_V1",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "dllReflection",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "DLLFileMove"
+       }
+      }
+     },
+     {
+      "name": "nameSpace",
+      "value": {
+       "type": "STRING",
+       "string": "AdvancedFileFolderOperationsDLL"
+      }
+     },
+     {
+      "name": "className",
+      "value": {
+       "type": "STRING",
+       "string": "AdvancedFileFolderOperations"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "FileMove"
+      }
+     },
+     {
+      "name": "dllParamEntryList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "oResult"
+    }
+   },
+   "exemploArquivo": "DLL/6.0.0-20210722-144734/RunCSharpDLL_V1.20261105-155335-469.json"
+  },
+  "6.1.0-20211011-142122": {
+   "atributos": {
+    "className": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DateTimeWrapper"
+     ]
+    },
+    "dllParamEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "dllReflection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DiffTotalSeconds",
+      "FileMove"
+     ]
+    },
+    "nameSpace": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DateFunctions"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 8,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "13071036-c4b7-42dd-91ee-7e3dd8c6c95a",
+    "commandName": "RunCSharpDLL_V1",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "dllReflection",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$vSessionDll$"
+      }
+     },
+     {
+      "name": "nameSpace",
+      "value": {
+       "type": "STRING",
+       "string": "AdvancedFileFolderOperationsDLL"
+      }
+     },
+     {
+      "name": "className",
+      "value": {
+       "type": "STRING",
+       "string": "AdvancedFileFolderOperations"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "FileMove"
+      }
+     },
+     {
+      "name": "dllParamEntryList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vStrMoveFileStatus"
+    }
+   },
+   "exemploArquivo": "DLL/6.1.0-20211011-142122/RunCSharpDLL_V1.20261105-145755-015.json"
+  },
+  "6.3.2-20220225-032329": {
+   "atributos": {
+    "className": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DateTimeWrapper",
+      "FileSplitterAdvanced"
+     ]
+    },
+    "dllParamEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "dllReflection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DayOfWeek",
+      "DiffTotalSeconds",
+      "FileMove",
+      "Process",
+      "SetParameterAdvanced"
+     ]
+    },
+    "nameSpace": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DateFunctions",
+      "TaxDatafileSplitter"
+     ]
+    },
+    "runFunctionInBackground": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 14,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "402e62a1-b21b-4d8b-b895-d6d4866eded4",
+    "commandName": "RunCSharpDLL_V1",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "dllReflection",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     },
+     {
+      "name": "nameSpace",
+      "value": {
+       "type": "STRING",
+       "string": "TaxDatafileSplitter"
+      }
+     },
+     {
+      "name": "className",
+      "value": {
+       "type": "STRING",
+       "string": "FileSplitterAdvanced"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "SetParameterAdvanced"
+      }
+     },
+     {
+      "name": "dllParamEntryList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "runFunctionInBackground",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DLL/6.3.2-20220225-032329/RunCSharpDLL_V1.20261105-155341-795.json"
+  },
+  "6.5.0-20220502-073458": {
+   "atributos": {
+    "className": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DateTimeWrapper"
+     ]
+    },
+    "dllParamEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "dllReflection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DiffTotalSeconds",
+      "FileMove"
+     ]
+    },
+    "nameSpace": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DateFunctions"
+     ]
+    },
+    "runFunctionInBackground": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 7,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "4a94e2d1-1f91-49b0-9c6c-954de35439f0",
+    "commandName": "RunCSharpDLL_V1",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "fileMove"
+       }
+      }
+     },
+     {
+      "name": "nameSpace",
+      "value": {
+       "type": "STRING",
+       "string": "AdvancedFileFolderOperationsDLL"
+      }
+     },
+     {
+      "name": "className",
+      "value": {
+       "type": "STRING",
+       "string": "AdvancedFileFolderOperations"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "FileMove"
+      }
+     },
+     {
+      "name": "dllParamEntryList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "runFunctionInBackground",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DLL/6.5.0-20220502-073458/RunCSharpDLL_V1.20261105-154232-718.json"
+  },
+  "6.6.1-20220617-052638": {
+   "atributos": {
+    "className": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AdvancedExcelOperations",
+      "DateTimeWrapper",
+      "EmailEWSBasic",
+      "OutlookTaskSession",
+      "WordOperations"
+     ]
+    },
+    "dllParamEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "dllReflection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DiffTotalSeconds",
+      "DownloadEmail",
+      "FileMove",
+      "ReadWordData",
+      "ReplaceText",
+      "SaveDatainHTMLText",
+      "SendEmailAs",
+      "SendEmailAsAndSaveCopy"
+     ]
+    },
+    "nameSpace": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BasicOutlookUtility",
+      "DateFunctions",
+      "EmailEWSBasicAuthDLL",
+      "WordOperationsDLL"
+     ]
+    },
+    "runFunctionInBackground": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 14,
+   "ocorrencias": 80,
+   "botsDistintos": 29,
+   "exemplo": {
+    "uid": "b7f77949-393d-4758-949d-4c56064b64bc",
+    "commandName": "RunCSharpDLL_V1",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "dllReflection",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$vSessionDll$"
+      }
+     },
+     {
+      "name": "nameSpace",
+      "value": {
+       "type": "STRING",
+       "string": "AdvancedFileFolderOperationsDLL"
+      }
+     },
+     {
+      "name": "className",
+      "value": {
+       "type": "STRING",
+       "string": "AdvancedFileFolderOperations"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "FileMove"
+      }
+     },
+     {
+      "name": "dllParamEntryList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "runFunctionInBackground",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "oStrFilemoveResult"
+    }
+   },
+   "exemploArquivo": "DLL/6.6.1-20220617-052638/RunCSharpDLL_V1.json"
+  },
+  "6.7.1-20221027-124401": {
+   "atributos": {
+    "className": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DateTimeWrapper"
+     ]
+    },
+    "dllParamEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "dllReflection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DiffTotalSeconds",
+      "FileMove"
+     ]
+    },
+    "nameSpace": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DateFunctions"
+     ]
+    },
+    "runFunctionInBackground": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 15,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "6fbda905-69b1-4a22-af07-7c57c3546e9f",
+    "commandName": "RunCSharpDLL_V1",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "dllReflection",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$vSessionDll$"
+      }
+     },
+     {
+      "name": "nameSpace",
+      "value": {
+       "type": "STRING",
+       "string": "AdvancedFileFolderOperationsDLL"
+      }
+     },
+     {
+      "name": "className",
+      "value": {
+       "type": "STRING",
+       "string": "AdvancedFileFolderOperations"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "FileMove"
+      }
+     },
+     {
+      "name": "dllParamEntryList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "runFunctionInBackground",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "oStrFilemoveResult"
+    }
+   },
+   "exemploArquivo": "DLL/6.7.1-20221027-124401/RunCSharpDLL_V1.20261105-155100-514.json"
+  },
+  "6.8.2-20230103-110720": {
+   "atributos": {
+    "className": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AdvancedExcelOperations",
+      "DateTimeWrapper"
+     ]
+    },
+    "dllParamEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "dllReflection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DiffTotalSeconds",
+      "ExtractURLs"
+     ]
+    },
+    "nameSpace": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DateFunctions"
+     ]
+    },
+    "runFunctionInBackground": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 11,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "6f2e6530-aba6-453e-a7f6-e93f0ed2a515",
+    "commandName": "RunCSharpDLL_V1",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "dllReflection",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     },
+     {
+      "name": "nameSpace",
+      "value": {
+       "type": "STRING",
+       "string": "AdvancedExcelOperationsDLL"
+      }
+     },
+     {
+      "name": "className",
+      "value": {
+       "type": "STRING",
+       "string": "AdvancedExcelOperations"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "ExcelColumnsAutofitAllSheets"
+      }
+     },
+     {
+      "name": "dllParamEntryList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "runFunctionInBackground",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SampleString"
+    }
+   },
+   "exemploArquivo": "DLL/6.8.2-20230103-110720/RunCSharpDLL_V1.20261105-154736-759.json"
+  },
+  "6.9.0": {
+   "atributos": {
+    "className": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DateTimeWrapper"
+     ]
+    },
+    "dllParamEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "dllReflection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DiffTotalSeconds",
+      "FileMove"
+     ]
+    },
+    "nameSpace": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DateFunctions"
+     ]
+    },
+    "runFunctionInBackground": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 20,
+   "botsDistintos": 17,
+   "exemplo": {
+    "uid": "4f33da25-2ee2-46c4-be9e-4bab429600a7",
+    "commandName": "RunCSharpDLL_V1",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "dllReflection",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "BotMetrics"
+       }
+      }
+     },
+     {
+      "name": "nameSpace",
+      "value": {
+       "type": "STRING",
+       "string": "DateFunctions"
+      }
+     },
+     {
+      "name": "className",
+      "value": {
+       "type": "STRING",
+       "string": "DateTimeWrapper"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "DiffTotalSeconds"
+      }
+     },
+     {
+      "name": "dllParamEntryList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "runFunctionInBackground",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "TotalTimeBotExecution"
+    }
+   },
+   "exemploArquivo": "DLL/6.9.0/RunCSharpDLL_V1.20261105-154430-341.json"
+  },
+  "6.10.2": {
+   "atributos": {
+    "className": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AdvancedExcelOperations",
+      "DateTimeWrapper",
+      "ImportTask",
+      "S3UploadDownload",
+      "WordOperations"
+     ]
+    },
+    "dllParamEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "dllReflection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ChangeExcelColor",
+      "CopyExcelToWord",
+      "DeleteFromS3",
+      "DiffTotalDays",
+      "DiffTotalSeconds",
+      "DownloadFromS3",
+      "ExcelResizeCell",
+      "ExtractEmails",
+      "FileMove",
+      "LoadMapping",
+      "OpenExcelFile",
+      "ReadWordData",
+      "ReplaceText",
+      "SaveClose",
+      "SaveDatainHTMLText",
+      "UploadToS3",
+      "XlstoXlsxConvert",
+      "set_AccessKeyID",
+      "set_BucketName",
+      "set_CreateBucket",
+      "set_DeleteFileName",
+      "set_DownloadFileName",
+      "set_DownloadFilePath",
+      "set_Region"
+     ],
+     "valoresObservadosTruncados": 27
+    },
+    "nameSpace": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AWSS3Buckets",
+      "DateFunctions",
+      "ExcelDataImportUtility",
+      "WordOperationsDLL"
+     ]
+    },
+    "runFunctionInBackground": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 54,
+   "ocorrencias": 202,
+   "botsDistintos": 75,
+   "exemplo": {
+    "uid": "fefee244-c22b-4c41-a2a3-f3dbee0f8ded",
+    "commandName": "RunCSharpDLL_V1",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "SessionDll"
+       }
+      }
+     },
+     {
+      "name": "nameSpace",
+      "value": {
+       "type": "STRING",
+       "string": "AdvancedFileFolderOperationsDLL"
+      }
+     },
+     {
+      "name": "className",
+      "value": {
+       "type": "STRING",
+       "string": "AdvancedFileFolderOperations"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "FileMove"
+      }
+     },
+     {
+      "name": "dllParamEntryList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "runFunctionInBackground",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DLL/6.10.2/RunCSharpDLL_V1.json"
+  },
+  "6.11.0": {
+   "atributos": {
+    "className": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AdvancedExcelOperations",
+      "DateTimeWrapper"
+     ]
+    },
+    "dllParamEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "dllReflection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DiffTotalDays",
+      "DiffTotalSeconds",
+      "FileMove"
+     ]
+    },
+    "nameSpace": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DateFunctions"
+     ]
+    },
+    "runFunctionInBackground": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 11,
+   "ocorrencias": 124,
+   "botsDistintos": 82,
+   "exemplo": {
+    "uid": "ca800811-72ff-4eb1-8872-f1fee1730670",
+    "commandName": "RunCSharpDLL_V1",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "dllReflection",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "BotMetrics"
+       }
+      }
+     },
+     {
+      "name": "nameSpace",
+      "value": {
+       "type": "STRING",
+       "string": "DateFunctions"
+      }
+     },
+     {
+      "name": "className",
+      "value": {
+       "type": "STRING",
+       "string": "DateTimeWrapper"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "DiffTotalSeconds"
+      }
+     },
+     {
+      "name": "dllParamEntryList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "runFunctionInBackground",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "TotalTimeBotExecution"
+    }
+   },
+   "exemploArquivo": "DLL/6.11.0/RunCSharpDLL_V1.json"
+  },
+  "6.12.1": {
+   "atributos": {
+    "className": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AdvancedExcelOperations",
+      "DateTimeWrapper",
+      "GetActiveProcesses",
+      "S3UploadDownload"
+     ]
+    },
+    "dllParamEntryList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "dllReflection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": []
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DiffTotalSeconds",
+      "ExcelCopyWorksheet",
+      "ExcelQueryRefreshAllSave",
+      "FileMove",
+      "UploadToS3",
+      "set_AccessKeyID",
+      "set_BucketName",
+      "set_CreateBucket",
+      "set_Region",
+      "set_SecretKey",
+      "set_UploadFileName",
+      "set_UploadFilePath"
+     ]
+    },
+    "nameSpace": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AWSS3Buckets",
+      "DateFunctions",
+      "GetMachineProcesses"
+     ]
+    },
+    "runFunctionInBackground": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 18,
+   "ocorrencias": 86,
+   "botsDistintos": 63,
+   "exemplo": {
+    "uid": "780cc8de-d3ef-416a-b6e9-66303d17d760",
+    "commandName": "RunCSharpDLL_V1",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "dllReflection",
+      "value": {
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "BotMetrics"
+       }
+      }
+     },
+     {
+      "name": "nameSpace",
+      "value": {
+       "type": "STRING",
+       "string": "DateFunctions"
+      }
+     },
+     {
+      "name": "className",
+      "value": {
+       "type": "STRING",
+       "string": "DateTimeWrapper"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "DiffTotalSeconds"
+      }
+     },
+     {
+      "name": "dllParamEntryList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "runFunctionInBackground",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "TotalTimeBotExecution"
+    }
+   },
+   "exemploArquivo": "DLL/6.12.1/RunCSharpDLL_V1.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.4.0-20210118-185806",
+   "para": "4.0.0-20210227-030019",
+   "atributosNovos": [
+    "dllReflection"
+   ],
+   "atributosAusentes": [
+    "runFunctionInBackground"
+   ],
+   "valoresNovos": [
+    "className +['ExcelTaskbatch']",
+    "functionName +['AddR1C1Formulas', 'CountOccurences', 'ExtractData', 'FormatTotals', 'OpenExcelFile', 'Save', 'SetAlignment', 'SetCellValue', 'SetNumberFormat']",
+    "nameSpace +['AdvancedStringOperations', 'BasicExcelUtility']",
+    "session +['AdvancedStringOperations']"
+   ]
+  },
+  {
+   "de": "4.0.0-20210227-030019",
+   "para": "5.0.0-20210426-170653",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "className +['FileSplitterAdvanced', 'ImportTask', 'LargeExcelFileSplit', 'OutlookTaskSession', 'StringMatch', 'TextFileOrganize']",
+    "functionName +['CalculateSimilarity', 'GetEmailbody', 'GetEntryID', 'LoadMapping', 'MoveMail', 'MoveMailGetNewEntryID', 'Process', 'ReorganizeText', 'Reply', 'ReplyWithAttachments', 'SaveAttachments', 'SaveClose', 'SaveEmail', 'SetParameterAdvanced', 'SetWorkingFolderTo', 'SplitRowsWithAllColumns', 'importFileData']",
+    "nameSpace +['BasicOutlookUtility', 'ExcelDataImportUtility', 'ExcelFileSplitter', 'PTP_ReOrganizeText', 'StringMatchFuzzyLogicDLL', 'TaxDatafileSplitter']"
+   ]
+  },
+  {
+   "de": "5.0.0-20210426-170653",
+   "para": "6.0.0-20210722-144734",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "functionName +['FileMove']"
+   ]
+  },
+  {
+   "de": "6.0.0-20210722-144734",
+   "para": "6.1.0-20211011-142122",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "className +['DateTimeWrapper']",
+    "functionName +['DiffTotalSeconds']",
+    "nameSpace +['DateFunctions']"
+   ]
+  },
+  {
+   "de": "6.1.0-20211011-142122",
+   "para": "6.3.2-20220225-032329",
+   "atributosNovos": [
+    "runFunctionInBackground"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "className +['FileSplitterAdvanced']",
+    "functionName +['DayOfWeek', 'Process', 'SetParameterAdvanced']",
+    "nameSpace +['TaxDatafileSplitter']"
+   ]
+  },
+  {
+   "de": "6.5.0-20220502-073458",
+   "para": "6.6.1-20220617-052638",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "className +['AdvancedExcelOperations', 'EmailEWSBasic', 'OutlookTaskSession', 'WordOperations']",
+    "functionName +['DownloadEmail', 'ReadWordData', 'ReplaceText', 'SaveDatainHTMLText', 'SendEmailAs', 'SendEmailAsAndSaveCopy']",
+    "nameSpace +['BasicOutlookUtility', 'EmailEWSBasicAuthDLL', 'WordOperationsDLL']"
+   ]
+  },
+  {
+   "de": "6.7.1-20221027-124401",
+   "para": "6.8.2-20230103-110720",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "className +['AdvancedExcelOperations']",
+    "functionName +['ExtractURLs']"
+   ]
+  },
+  {
+   "de": "6.8.2-20230103-110720",
+   "para": "6.9.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "functionName +['FileMove']"
+   ]
+  },
+  {
+   "de": "6.9.0",
+   "para": "6.10.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "className +['AdvancedExcelOperations', 'ImportTask', 'S3UploadDownload', 'WordOperations']",
+    "functionName +['ChangeExcelColor', 'CopyExcelToWord', 'DeleteFromS3', 'DiffTotalDays', 'DownloadFromS3', 'ExcelResizeCell', 'ExtractEmails', 'LoadMapping', 'OpenExcelFile', 'ReadWordData', 'ReplaceText', 'SaveClose', 'SaveDatainHTMLText', 'UploadToS3', 'XlstoXlsxConvert', 'set_AccessKeyID', 'set_BucketName', 'set_CreateBucket', 'set_DeleteFileName', 'set_DownloadFileName', 'set_DownloadFilePath', 'set_Region']",
+    "nameSpace +['AWSS3Buckets', 'ExcelDataImportUtility', 'WordOperationsDLL']"
+   ]
+  },
+  {
+   "de": "6.11.0",
+   "para": "6.12.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "className +['GetActiveProcesses', 'S3UploadDownload']",
+    "functionName +['ExcelCopyWorksheet', 'ExcelQueryRefreshAllSave', 'UploadToS3', 'set_AccessKeyID', 'set_BucketName', 'set_CreateBucket', 'set_Region', 'set_SecretKey', 'set_UploadFileName', 'set_UploadFilePath']",
+    "nameSpace +['AWSS3Buckets', 'GetMachineProcesses']"
+   ]
+  }
+ ]
+}

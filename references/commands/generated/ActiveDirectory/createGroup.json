@@ -1,0 +1,120 @@
+{
+ "package": "ActiveDirectory",
+ "command": "createGroup",
+ "versoes": [
+  "3.9.0"
+ ],
+ "versaoMaisRecente": "3.9.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.9.0": {
+   "atributos": {
+    "description": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "groupName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PG-RPA"
+     ]
+    },
+    "groupScope": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "GLOBAL"
+     ]
+    },
+    "groupType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DISTRIBUTION"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AA"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "fc4c0fad-416d-42a0-9764-b438782a54af",
+    "commandName": "createGroup",
+    "packageName": "ActiveDirectory",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "AA"
+      }
+     },
+     {
+      "name": "groupName",
+      "value": {
+       "type": "STRING",
+       "string": "PG-RPA"
+      }
+     },
+     {
+      "name": "description",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "groupScope",
+      "value": {
+       "type": "STRING",
+       "string": "GLOBAL"
+      }
+     },
+     {
+      "name": "groupType",
+      "value": {
+       "type": "STRING",
+       "string": "DISTRIBUTION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ActiveDirectory/3.9.0/createGroup.20261105-145933-661.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

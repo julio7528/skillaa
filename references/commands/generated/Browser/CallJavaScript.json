@@ -1,0 +1,176 @@
+{
+ "package": "Browser",
+ "command": "CallJavaScript",
+ "versoes": [
+  "4.4.4"
+ ],
+ "versaoMaisRecente": "4.4.4",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "4.4.4": {
+   "atributos": {
+    "functionArguments": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "findElementInIframe"
+     ]
+    },
+    "returnJavaScriptType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NONE"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "ba3766e9-98e2-44cc-8924-282ea99e998c",
+    "commandName": "CallJavaScript",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$workWindow-IN$"
+      }
+     },
+     {
+      "name": "uiObject",
+      "value": {
+       "type": "UIOBJECT",
+       "uiObject": {
+        "controlType": "",
+        "technologyType": "",
+        "browserType": "",
+        "criteria": "(vazio)"
+       }
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "findElementInIframe"
+      }
+     },
+     {
+      "name": "functionArguments",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     },
+     {
+      "name": "returnJavaScriptType",
+      "value": {
+       "type": "STRING",
+       "string": "NONE"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/4.4.4/CallJavaScript.20261105-154359-069.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

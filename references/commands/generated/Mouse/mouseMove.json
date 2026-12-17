@@ -1,0 +1,318 @@
+{
+ "package": "Mouse",
+ "command": "mouseMove",
+ "versoes": [
+  "2.17.1",
+  "2.19.4",
+  "2.20.0"
+ ],
+ "versaoMaisRecente": "2.20.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.17.1": {
+   "atributos": {
+    "coordinateFrom": {
+     "tipos": [
+      "COORDINATE"
+     ],
+     "payload": [
+      "coordinate"
+     ]
+    },
+    "coordinateTo": {
+     "tipos": [
+      "COORDINATE"
+     ],
+     "payload": [
+      "coordinate"
+     ]
+    },
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "7a554240-6e06-4f32-8814-679f32f6d52c",
+    "commandName": "mouseMove",
+    "packageName": "Mouse",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "coordinateFrom",
+      "value": {
+       "type": "COORDINATE",
+       "coordinate": {
+        "x": {
+         "type": "NUMBER",
+         "number": "1820"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "781"
+        },
+        "capture": {
+         "thumbnailMetadataPath": "b4813f2a-390d-43e2-a3a4-d21dd2e20e3a.png",
+         "screenshotMetadataPath": "b5c8e73d-b184-481b-b1dc-ed10192ec90c.png",
+         "screenshotPoint": {
+          "x": 1820,
+          "y": 781
+         },
+         "screenshotX": 0,
+         "screenshotY": 0,
+         "screenshotWidth": 0,
+         "screenshotHeight": 0,
+         "securelyRecorded": false
+        }
+       }
+      }
+     },
+     {
+      "name": "coordinateTo",
+      "value": {
+       "type": "COORDINATE",
+       "coordinate": {
+        "x": {
+         "type": "NUMBER",
+         "number": "1826"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "847"
+        },
+        "capture": {
+         "thumbnailMetadataPath": "7c2cf521-b9e1-4bca-a710-6c7475a59c5e.png",
+         "screenshotMetadataPath": "b144d0fa-bb8a-4cc0-aaf2-22ea2cc7f49c.png",
+         "screenshotPoint": {
+          "x": 1826,
+          "y": 847
+         },
+         "screenshotX": 0,
+         "screenshotY": 0,
+         "screenshotWidth": 0,
+         "screenshotHeight": 0,
+         "securelyRecorded": false
+        }
+       }
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Mouse/2.17.1/mouseMove.json"
+  },
+  "2.19.4": {
+   "atributos": {
+    "coordinateFrom": {
+     "tipos": [
+      "COORDINATE"
+     ],
+     "payload": [
+      "coordinate"
+     ]
+    },
+    "coordinateTo": {
+     "tipos": [
+      "COORDINATE"
+     ],
+     "payload": [
+      "coordinate"
+     ]
+    },
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "af8711f5-a20a-4921-b6d0-d851589514fb",
+    "commandName": "mouseMove",
+    "packageName": "Mouse",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "coordinateFrom",
+      "value": {
+       "type": "COORDINATE",
+       "coordinate": {
+        "x": {
+         "type": "NUMBER",
+         "number": "195"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "547"
+        }
+       }
+      }
+     },
+     {
+      "name": "coordinateTo",
+      "value": {
+       "type": "COORDINATE",
+       "coordinate": {
+        "x": {
+         "type": "NUMBER",
+         "number": "460"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "415"
+        }
+       }
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "100"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Mouse/2.19.4/mouseMove.json"
+  },
+  "2.20.0": {
+   "atributos": {
+    "coordinateFrom": {
+     "tipos": [
+      "COORDINATE"
+     ],
+     "payload": [
+      "coordinate"
+     ]
+    },
+    "coordinateTo": {
+     "tipos": [
+      "COORDINATE"
+     ],
+     "payload": [
+      "coordinate"
+     ]
+    },
+    "delay": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 20,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "9614d9f4-a635-48b2-b72d-0785b46fbcda",
+    "commandName": "mouseMove",
+    "packageName": "Mouse",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "coordinateFrom",
+      "value": {
+       "type": "COORDINATE",
+       "coordinate": {
+        "x": {
+         "type": "NUMBER",
+         "number": "356"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "128"
+        },
+        "capture": {
+         "thumbnailMetadataPath": "18ddcf83-c989-48e5-bbfa-61dcaae4ed6e.png",
+         "screenshotMetadataPath": "400b4573-29b7-49c5-9c84-8a948706e769.png",
+         "screenshotPoint": {
+          "x": 356,
+          "y": 128
+         },
+         "screenshotX": 0,
+         "screenshotY": 0,
+         "screenshotWidth": 0,
+         "screenshotHeight": 0,
+         "securelyRecorded": false
+        }
+       }
+      }
+     },
+     {
+      "name": "coordinateTo",
+      "value": {
+       "type": "COORDINATE",
+       "coordinate": {
+        "x": {
+         "type": "NUMBER",
+         "number": "459"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "450"
+        },
+        "capture": {
+         "thumbnailMetadataPath": "1fba4c35-a78a-4ed8-bd11-0dd88c60f421.png",
+         "screenshotMetadataPath": "a3b259b9-a70d-40b5-8d67-4a3cdc24295e.png",
+         "screenshotPoint": {
+          "x": 459,
+          "y": 450
+         },
+         "screenshotX": 0,
+         "screenshotY": 0,
+         "screenshotWidth": 0,
+         "screenshotHeight": 0,
+         "securelyRecorded": false
+        }
+       }
+      }
+     },
+     {
+      "name": "delay",
+      "value": {
+       "type": "NUMBER",
+       "number": "50"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Mouse/2.20.0/mouseMove.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

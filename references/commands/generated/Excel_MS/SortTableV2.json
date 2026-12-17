@@ -1,0 +1,179 @@
+{
+ "package": "Excel_MS",
+ "command": "SortTableV2",
+ "versoes": [
+  "6.23.14"
+ ],
+ "versaoMaisRecente": "6.23.14",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "6.23.14": {
+   "atributos": {
+    "applySortOnColumnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "columnOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ColumnName"
+     ]
+    },
+    "hasHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "numberSortOrder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sortBy": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SortByNumber"
+     ]
+    },
+    "sortOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SortWorksheet"
+     ]
+    },
+    "worksheetColumnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "B"
+     ]
+    },
+    "worksheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Sheet1"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "5c64137d-bc44-4f78-b333-ad24f16ed158",
+    "commandName": "SortTableV2",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sortOption",
+      "value": {
+       "type": "STRING",
+       "string": "SortWorksheet"
+      }
+     },
+     {
+      "name": "worksheetName",
+      "value": {
+       "type": "STRING",
+       "string": "Sheet1"
+      }
+     },
+     {
+      "name": "columnOption",
+      "value": {
+       "type": "STRING",
+       "string": "ColumnName"
+      }
+     },
+     {
+      "name": "worksheetColumnName",
+      "value": {
+       "type": "STRING",
+       "string": "B"
+      }
+     },
+     {
+      "name": "applySortOnColumnName",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "hasHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "sortBy",
+      "value": {
+       "type": "STRING",
+       "string": "SortByNumber"
+      }
+     },
+     {
+      "name": "numberSortOrder",
+      "value": {
+       "type": "STRING",
+       "string": "Smallest to largest"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.14/SortTableV2.20261105-154255-832.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

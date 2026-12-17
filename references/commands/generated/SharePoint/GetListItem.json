@@ -1,0 +1,304 @@
+{
+ "package": "SharePoint",
+ "command": "GetListItem",
+ "versoes": [
+  "2.1.2",
+  "2.13.2"
+ ],
+ "versaoMaisRecente": "2.13.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.2": {
+   "atributos": {
+    "filters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "allListItems"
+     ]
+    },
+    "listName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "options": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "no"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "site": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "defaultSite"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b7416a93-88a6-4207-91ff-fa04798c99c2",
+    "commandName": "GetListItem",
+    "packageName": "SharePoint",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "site",
+      "value": {
+       "type": "STRING",
+       "string": "defaultSite"
+      }
+     },
+     {
+      "name": "listName",
+      "value": {
+       "type": "STRING",
+       "string": "Audit Title"
+      }
+     },
+     {
+      "name": "filters",
+      "value": {
+       "type": "STRING",
+       "string": "allListItems"
+      }
+     },
+     {
+      "name": "options",
+      "value": {
+       "type": "STRING",
+       "string": "no"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "title"
+    }
+   },
+   "exemploArquivo": "SharePoint/2.1.2/GetListItem.20261105-145753-336.json"
+  },
+  "2.13.2": {
+   "atributos": {
+    "destinationFolderForFiles": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "filters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "allListItems"
+     ]
+    },
+    "listName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Audits"
+     ]
+    },
+    "options": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "no"
+     ]
+    },
+    "optionsForFileDownload": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "no",
+      "yes"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "site": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "defaultSite"
+     ]
+    },
+    "useDisplayName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 18,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "f9df00ac-da6c-4589-ad4f-1e7f533ea98a",
+    "commandName": "GetListItem",
+    "packageName": "SharePoint",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "site",
+      "value": {
+       "type": "STRING",
+       "string": "defaultSite"
+      }
+     },
+     {
+      "name": "listName",
+      "value": {
+       "type": "STRING",
+       "string": "Audits"
+      }
+     },
+     {
+      "name": "filters",
+      "value": {
+       "type": "STRING",
+       "string": "allListItems"
+      }
+     },
+     {
+      "name": "optionsForFileDownload",
+      "value": {
+       "type": "STRING",
+       "string": "no"
+      }
+     },
+     {
+      "name": "options",
+      "value": {
+       "type": "STRING",
+       "string": "no"
+      }
+     },
+     {
+      "name": "useDisplayName",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "list"
+    }
+   },
+   "exemploArquivo": "SharePoint/2.13.2/GetListItem.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.1.2",
+   "para": "2.13.2",
+   "atributosNovos": [
+    "destinationFolderForFiles",
+    "optionsForFileDownload",
+    "useDisplayName"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "listName +['Audits']"
+   ]
+  }
+ ]
+}

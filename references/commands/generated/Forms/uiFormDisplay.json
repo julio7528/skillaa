@@ -1,0 +1,271 @@
+{
+ "package": "Forms",
+ "command": "uiFormDisplay",
+ "versoes": [
+  "2.22.3-20210831-203722",
+  "2.23.6-20211115-062705",
+  "2.29.1-20230403-101855",
+  "3.0.0",
+  "4.4.5"
+ ],
+ "versaoMaisRecente": "4.4.5",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.22.3-20210831-203722": {
+   "atributos": {
+    "alwaysOnTop": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "formVar": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "958fe769-8896-4a43-8fcb-66a4d99dbae5",
+    "commandName": "uiFormDisplay",
+    "packageName": "Forms",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "formVar",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vFormUserValidation"
+      }
+     },
+     {
+      "name": "alwaysOnTop",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Forms/2.22.3-20210831-203722/uiFormDisplay.20261105-154436-237.json"
+  },
+  "2.23.6-20211115-062705": {
+   "atributos": {
+    "alwaysOnTop": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "formVar": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "bf95b4a7-eb62-49e8-9ad1-46734a4932aa",
+    "commandName": "uiFormDisplay",
+    "packageName": "Forms",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "formVar",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "TrainingForm"
+      }
+     },
+     {
+      "name": "alwaysOnTop",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Forms/2.23.6-20211115-062705/uiFormDisplay.20261105-154436-489.json"
+  },
+  "2.29.1-20230403-101855": {
+   "atributos": {
+    "alwaysOnTop": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "formVar": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "051f8ee6-e25a-43c8-b45a-3eb9514a96be",
+    "commandName": "uiFormDisplay",
+    "packageName": "Forms",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "formVar",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "IRForm"
+      }
+     },
+     {
+      "name": "alwaysOnTop",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Forms/2.29.1-20230403-101855/uiFormDisplay.20261105-154803-256.json"
+  },
+  "3.0.0": {
+   "atributos": {
+    "alwaysOnTop": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "formVar": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "91929c0c-7e90-48b5-8f29-ded048ae0cd4",
+    "commandName": "uiFormDisplay",
+    "packageName": "Forms",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "formVar",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ContractDoc"
+      }
+     },
+     {
+      "name": "alwaysOnTop",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Forms/3.0.0/uiFormDisplay.20261105-154436-426.json"
+  },
+  "4.4.5": {
+   "atributos": {
+    "alwaysOnTop": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "formVar": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "33ffe8de-3821-4bab-a067-2361131c4f3e",
+    "commandName": "uiFormDisplay",
+    "packageName": "Forms",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "formVar",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "IRCopilotRecordForm"
+      }
+     },
+     {
+      "name": "alwaysOnTop",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Forms/4.4.5/uiFormDisplay.20261105-154838-937.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

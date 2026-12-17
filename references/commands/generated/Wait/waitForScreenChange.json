@@ -1,0 +1,164 @@
+{
+ "package": "Wait",
+ "command": "waitForScreenChange",
+ "versoes": [
+  "4.0.0-20210504-153512"
+ ],
+ "versaoMaisRecente": "4.0.0-20210504-153512",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "4.0.0-20210504-153512": {
+   "atributos": {
+    "bottom": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "isThrowException": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "left": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "relativeTo": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "WINDOW"
+     ]
+    },
+    "right": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "top": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "waitTimeBeforeCompare": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "e1804906-a6d3-4292-864b-197a8c1da032",
+    "commandName": "waitForScreenChange",
+    "packageName": "Wait",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "relativeTo",
+      "value": {
+       "type": "STRING",
+       "string": "WINDOW"
+      }
+     },
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-2$"
+      }
+     },
+     {
+      "name": "left",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     },
+     {
+      "name": "top",
+      "value": {
+       "type": "NUMBER",
+       "number": "500"
+      }
+     },
+     {
+      "name": "right",
+      "value": {
+       "type": "NUMBER",
+       "number": "100"
+      }
+     },
+     {
+      "name": "bottom",
+      "value": {
+       "type": "NUMBER",
+       "number": "500"
+      }
+     },
+     {
+      "name": "waitTimeBeforeCompare",
+      "value": {
+       "type": "NUMBER",
+       "number": "20"
+      }
+     },
+     {
+      "name": "waitTimeout",
+      "value": {
+       "type": "NUMBER",
+       "number": "20"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.0.0-20210504-153512/waitForScreenChange.20261105-155257-708.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,226 @@
+{
+ "package": "File",
+ "command": "assign",
+ "versoes": [
+  "6.2.0-20220118-133652",
+  "6.3.6-20220425-102827",
+  "6.4.0-20220615-171851",
+  "6.5.0-20221003-160340",
+  "6.11.0"
+ ],
+ "versaoMaisRecente": "6.11.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "6.2.0-20220118-133652": {
+   "atributos": {
+    "sourceFile": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "f1203195-5649-4428-b37e-3de0c2b0a5e4",
+    "commandName": "assign",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFile",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vTempListItem$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vFileTemp"
+    }
+   },
+   "exemploArquivo": "File/6.2.0-20220118-133652/assign.20261105-155143-110.json"
+  },
+  "6.3.6-20220425-102827": {
+   "atributos": {
+    "sourceFile": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "a3972f54-2fcf-42ea-9ec5-c7655f9af9a8",
+    "commandName": "assign",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFile",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vStrTemplistitem$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vFileTemp"
+    }
+   },
+   "exemploArquivo": "File/6.3.6-20220425-102827/assign.20261105-155108-450.json"
+  },
+  "6.4.0-20220615-171851": {
+   "atributos": {
+    "sourceFile": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 15,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "c642d379-de0d-4dc8-8881-d62411522e70",
+    "commandName": "assign",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFile",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vStrTemplistitem$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vFileTemp"
+    }
+   },
+   "exemploArquivo": "File/6.4.0-20220615-171851/assign.20261105-155105-177.json"
+  },
+  "6.5.0-20221003-160340": {
+   "atributos": {
+    "sourceFile": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 17,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "b91314b2-62ee-4e2a-8a7f-b2161acf3c4d",
+    "commandName": "assign",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFile",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$iNewLease_Notification_Filepath$/NewLease_$VRegional_Record{Region12345}$_$VDate$.xlsx"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vNewLease_Notification_FileName"
+    }
+   },
+   "exemploArquivo": "File/6.5.0-20221003-160340/assign.20261105-150054-780.json"
+  },
+  "6.11.0": {
+   "atributos": {
+    "sourceFile": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 45,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "0b9bd8e2-4b7c-401c-8ead-63583f095cc8",
+    "commandName": "assign",
+    "packageName": "File",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceFile",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$ReportLogFolderFileName$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ReportFileTemp"
+    }
+   },
+   "exemploArquivo": "File/6.11.0/assign.20261105-154621-277.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

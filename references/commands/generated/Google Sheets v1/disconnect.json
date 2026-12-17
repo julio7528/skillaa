@@ -1,0 +1,81 @@
+{
+ "package": "Google Sheets v1",
+ "command": "disconnect",
+ "versoes": [
+  "2.18.1"
+ ],
+ "versaoMaisRecente": "2.18.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.18.1": {
+   "atributos": {
+    "isLogout": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "userEmailAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 7,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "2a5cdfe2-1ba1-472a-bd18-6b476a912295",
+    "commandName": "disconnect",
+    "packageName": "Google Sheets v1",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "userEmailAddress",
+      "value": {
+       "type": "STRING",
+       "string": "svc.rpagapps@paramount.com"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "isLogout",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Google Sheets v1/2.18.1/disconnect.20261105-154215-109.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

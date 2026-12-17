@@ -1,0 +1,1353 @@
+{
+ "package": "Excel_MS",
+ "command": "SetCellFormula",
+ "versoes": [
+  "5.1.1-20201126-171913",
+  "5.3.0-20201208-090251",
+  "5.4.0-20210117-080101",
+  "5.7.0-20210419-191213",
+  "6.3.0-20211028-055115",
+  "6.8.0-20220409-020138",
+  "6.10.4-20220714-144826",
+  "6.14.0-20221221-171419",
+  "6.19.1",
+  "6.20.0",
+  "6.21.7",
+  "6.23.0",
+  "6.23.1",
+  "6.23.2"
+ ],
+ "versaoMaisRecente": "6.23.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.1.1-20201126-171913": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "C27",
+      "C31"
+     ]
+    },
+    "cellFormulaToApply": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 21,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "cbe3bd27-5700-49f5-95b1-4efa24b2b8dc",
+    "commandName": "SetCellFormula",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Write"
+       }
+      }
+     },
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cellAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "b$v_Cnt_Str$"
+      }
+     },
+     {
+      "name": "cellFormulaToApply",
+      "value": {
+       "type": "STRING",
+       "expression": "$v_excel_rec[1]$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.1.1-20201126-171913/SetCellFormula.json"
+  },
+  "5.3.0-20201208-090251": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "AY3",
+      "AZ3",
+      "BA3",
+      "J2",
+      "K2"
+     ]
+    },
+    "cellFormulaToApply": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 10,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "7574c3f2-2d67-4bee-ba35-f8547490ea8b",
+    "commandName": "SetCellFormula",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cellAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "P$TPCodeRow$"
+      }
+     },
+     {
+      "name": "cellFormulaToApply",
+      "value": {
+       "type": "STRING",
+       "expression": "=SUM(D$TPCodeRow$:O$TPCodeRow$)"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ICRevReportSession$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.3.0-20201208-090251/SetCellFormula.20261105-155258-810.json"
+  },
+  "5.4.0-20210117-080101": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "cellFormulaToApply": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "6e2cf62e-447d-4d82-8c16-84dba7f360a3",
+    "commandName": "SetCellFormula",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cellAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "J$l_row$"
+      }
+     },
+     {
+      "name": "cellFormulaToApply",
+      "value": {
+       "type": "STRING",
+       "expression": "=I$l_row$-K$l_row$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Out"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.4.0-20210117-080101/SetCellFormula.json"
+  },
+  "5.7.0-20210419-191213": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "cellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "AY3",
+      "E6",
+      "J2",
+      "J5",
+      "O5",
+      "k2"
+     ]
+    },
+    "cellFormulaToApply": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 15,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "171eab8d-ea52-4369-a4fe-31bc43b0f3ab",
+    "commandName": "SetCellFormula",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "cellFormulaToApply",
+      "value": {
+       "type": "STRING",
+       "expression": "='MTV-M026 Para'!E$vM026Formatrow$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$inExcelSession$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.7.0-20210419-191213/SetCellFormula.20261105-155317-654.json"
+  },
+  "6.3.0-20211028-055115": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "AB2",
+      "AM2",
+      "AS2",
+      "AY2"
+     ]
+    },
+    "cellFormulaToApply": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 83,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "5213bf96-f758-4833-bd4e-0bea27bd61b2",
+    "commandName": "SetCellFormula",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cellAddress",
+      "value": {
+       "type": "STRING",
+       "string": "AB2"
+      }
+     },
+     {
+      "name": "cellFormulaToApply",
+      "value": {
+       "type": "STRING",
+       "string": "=M2"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Out"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.3.0-20211028-055115/SetCellFormula.20261105-155335-398.json"
+  },
+  "6.8.0-20220409-020138": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "cellFormulaToApply": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 72,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "274dbabc-f9f8-4709-afb5-d9f0348b513b",
+    "commandName": "SetCellFormula",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cellAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "Q$vNumTempRowIndex.Number:toString$"
+      }
+     },
+     {
+      "name": "cellFormulaToApply",
+      "value": {
+       "type": "STRING",
+       "expression": "=VALUE($vAnyTemp$)"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "S1"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.8.0-20220409-020138/SetCellFormula.20261105-155105-105.json"
+  },
+  "6.10.4-20220714-144826": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "cellFormulaToApply": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 18,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "274dbabc-f9f8-4709-afb5-d9f0348b513b",
+    "commandName": "SetCellFormula",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cellAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "G$vNumTempRowIndex.Number:toString$"
+      }
+     },
+     {
+      "name": "cellFormulaToApply",
+      "value": {
+       "type": "STRING",
+       "expression": "=VALUE($vAnyTemp$)"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "S1"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.10.4-20220714-144826/SetCellFormula.20261105-155107-707.json"
+  },
+  "6.14.0-20221221-171419": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "cellFormulaToApply": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "d1dc6e02-44d0-42f4-8ab3-b05167134e37",
+    "commandName": "SetCellFormula",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     },
+     {
+      "name": "cellFormulaToApply",
+      "value": {
+       "type": "STRING",
+       "expression": "=proper(\"$ExcelCellContents$\")"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.14.0-20221221-171419/SetCellFormula.20261105-154736-808.json"
+  },
+  "6.19.1": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "cellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "AE2",
+      "AF2",
+      "AG2",
+      "B2",
+      "C2",
+      "F2",
+      "H2",
+      "N2",
+      "O2",
+      "P2",
+      "Q2",
+      "U2",
+      "V2",
+      "Y2"
+     ]
+    },
+    "cellFormulaToApply": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 31,
+   "ocorrencias": 68,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "28f9db63-bfe8-47df-914d-b73f24b55a33",
+    "commandName": "SetCellFormula",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cellAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "Z$Current_RowNumber.Number:toString$"
+      }
+     },
+     {
+      "name": "cellFormulaToApply",
+      "value": {
+       "type": "STRING",
+       "expression": "$Formula$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "MasterFile"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.19.1/SetCellFormula.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "cellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "cellFormulaToApply": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "25d9450b-9acc-49ac-9870-67e87b274e10",
+    "commandName": "SetCellFormula",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cellAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "A$ExcelRowCounter.Number:toString$"
+      }
+     },
+     {
+      "name": "cellFormulaToApply",
+      "value": {
+       "type": "STRING",
+       "expression": "=0&$VendorID$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Natioanl output session"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.20.0/SetCellFormula.20261105-154657-418.json"
+  },
+  "6.21.7": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A2",
+      "B2",
+      "D2",
+      "E2",
+      "F2",
+      "G2",
+      "H2",
+      "V2",
+      "W2",
+      "X2",
+      "Y2",
+      "Z2"
+     ]
+    },
+    "cellFormulaToApply": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 13,
+   "ocorrencias": 168,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "ed80584e-7b40-4cc5-afb0-a659e8acce6e",
+    "commandName": "SetCellFormula",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cellAddress",
+      "value": {
+       "type": "STRING",
+       "string": "F2"
+      }
+     },
+     {
+      "name": "cellFormulaToApply",
+      "value": {
+       "type": "STRING",
+       "expression": "=XLOOKUP($$L2,'[$System:Year.Number:toString$ MS Promo Naming Template.xlsx]$sNextShortMonthName$'!$$J:$$J,'[$System:Year.Number:toString$ MS Promo Naming Template.xlsx]$sNextShortMonthName$'!$$K:$$K)"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "F4"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.21.7/SetCellFormula.20261105-154656-095.json"
+  },
+  "6.23.0": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "cellFormulaToApply": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 93,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "4203c5ab-b863-4a07-8165-6959ec5bffe6",
+    "commandName": "SetCellFormula",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cellAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "F$numRowConuter.Number:toString$"
+      }
+     },
+     {
+      "name": "cellFormulaToApply",
+      "value": {
+       "type": "STRING",
+       "expression": "=C$numRowConuter.Number:toString$-B$numRowConuter.Number:toString$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$Session_Input$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.0/SetCellFormula.20261105-154955-086.json"
+  },
+  "6.23.1": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "cellFormulaToApply": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 8,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "98cdb375-e6a2-49a9-9baf-857efde73bfa",
+    "commandName": "SetCellFormula",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cellAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "F$nWinopRowCounter.Number:toString$"
+      }
+     },
+     {
+      "name": "cellFormulaToApply",
+      "value": {
+       "type": "STRING",
+       "expression": "=$Winop_F_Formula$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ExcelAdvancedSession$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.1/SetCellFormula.20261105-154745-793.json"
+  },
+  "6.23.2": {
+   "atributos": {
+    "activeCell": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "cellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "F1"
+     ]
+    },
+    "cellFormulaToApply": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Comment"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "1d1cbf35-c0f0-4aed-bcb1-18dc453e5ff1",
+    "commandName": "SetCellFormula",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "activeCell",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     },
+     {
+      "name": "cellAddress",
+      "value": {
+       "type": "STRING",
+       "string": "F1"
+      }
+     },
+     {
+      "name": "cellFormulaToApply",
+      "value": {
+       "type": "STRING",
+       "string": "Comment"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$SKUManagerSession$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.2/SetCellFormula.20261105-154957-072.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "5.1.1-20201126-171913",
+   "para": "5.3.0-20201208-090251",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "cellAddress +['AY3', 'AZ3', 'BA3', 'J2', 'K2']"
+   ]
+  },
+  {
+   "de": "5.4.0-20210117-080101",
+   "para": "5.7.0-20210419-191213",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "activeCell +['true']",
+    "cellAddress +['AY3', 'E6', 'J2', 'J5', 'O5', 'k2']"
+   ]
+  },
+  {
+   "de": "5.7.0-20210419-191213",
+   "para": "6.3.0-20211028-055115",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "cellAddress +['AB2', 'AM2', 'AS2', 'AY2']"
+   ]
+  },
+  {
+   "de": "6.10.4-20220714-144826",
+   "para": "6.14.0-20221221-171419",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "cellAddress"
+   ],
+   "valoresNovos": [
+    "activeCell +['true']"
+   ]
+  },
+  {
+   "de": "6.14.0-20221221-171419",
+   "para": "6.19.1",
+   "atributosNovos": [
+    "cellAddress"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "activeCell +['false']"
+   ]
+  },
+  {
+   "de": "6.20.0",
+   "para": "6.21.7",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "cellAddress +['A2', 'B2', 'D2', 'E2', 'F2', 'G2', 'H2', 'V2', 'W2', 'X2', 'Y2', 'Z2']"
+   ]
+  },
+  {
+   "de": "6.23.1",
+   "para": "6.23.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "cellAddress +['F1']",
+    "cellFormulaToApply +['Comment']"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,263 @@
+{
+ "package": "Browser",
+ "command": "RunJavaScript",
+ "versoes": [
+  "4.4.1",
+  "4.4.4"
+ ],
+ "versaoMaisRecente": "4.4.4",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "4.4.1": {
+   "atributos": {
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SCRIPT"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 42,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "5a0e944e-12c7-4cb3-ab59-e2d36ca5a2e0",
+    "commandName": "RunJavaScript",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Browser2$"
+      }
+     },
+     {
+      "name": "uiObject",
+      "value": {
+       "type": "UIOBJECT",
+       "uiObject": {
+        "controlType": "",
+        "technologyType": "",
+        "browserType": "",
+        "criteria": "(vazio)"
+       }
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "(function() {\n  var allBtns = [];\n  function findAllInShadow(root) {\n    root.querySelectorAll('button').forEach(el =>\n      allBtns.push(el));\n    root.querySelectorAll('*').forEach(el => {\n      if (el.shadowRoot) findAllInShadow(el.shadowRoot);\n    });\n  }\n  findAllInShadow(document.body);\n\n  // ...(861 bytes)"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "InvoiceNumber"
+    }
+   },
+   "exemploArquivo": "Browser/4.4.1/RunJavaScript.20261105-154532-792.json"
+  },
+  "4.4.4": {
+   "atributos": {
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SCRIPT"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "58297526-24ac-48cb-bff6-772df9ca4d2d",
+    "commandName": "RunJavaScript",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$workWindow-IN$"
+      }
+     },
+     {
+      "name": "uiObject",
+      "value": {
+       "type": "UIOBJECT",
+       "uiObject": {
+        "controlType": "",
+        "technologyType": "",
+        "browserType": "",
+        "criteria": "(vazio)"
+       }
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "(function () {\n  window.findElementInIframe = function (iframeXPath, innerXPath) {\n    // Step 1: find the iframe element in the main document\n    const iframeResult = document.evaluate(\n      iframeXPath,\n      document,\n      null,\n      XPathResult.FIRST_ORDERED_NODE_TYPE,\n      null\n    );\n    c...(1251 bytes)"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ErrorMessage"
+    }
+   },
+   "exemploArquivo": "Browser/4.4.4/RunJavaScript.20261105-154359-075.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

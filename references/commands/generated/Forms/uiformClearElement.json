@@ -1,0 +1,65 @@
+{
+ "package": "Forms",
+ "command": "uiformClearElement",
+ "versoes": [
+  "2.29.1-20230403-101855"
+ ],
+ "versaoMaisRecente": "2.29.1-20230403-101855",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.29.1-20230403-101855": {
+   "atributos": {
+    "formElementId": {
+     "tipos": [
+      "FORMELEMENT"
+     ],
+     "payload": [
+      "formElementId",
+      "formElementType"
+     ]
+    },
+    "formVar": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "0cb72f05-35f0-4a3e-b961-7bf1ff0eee63",
+    "commandName": "uiformClearElement",
+    "packageName": "Forms",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "formVar",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "IRForm"
+      }
+     },
+     {
+      "name": "formElementId",
+      "value": {
+       "type": "FORMELEMENT",
+       "formElementId": "Dynamic0",
+       "formElementType": "Dynamic"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Forms/2.29.1-20230403-101855/uiformClearElement.20261105-154803-267.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,499 @@
+{
+ "package": "SAP",
+ "command": "sendVirtualkey",
+ "versoes": [
+  "2.3.0-20210227-030021",
+  "2.4.0-20210504-153434",
+  "3.1.0-20210722-144736",
+  "3.2.0-20211011-142124",
+  "3.6.0-20220505-215935",
+  "3.7.1-20220616-055414",
+  "3.12.1",
+  "3.13.0"
+ ],
+ "versaoMaisRecente": "3.13.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.3.0-20210227-030021": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "virtualKeyToSend": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "f7471bf5-a880-43bd-9ad2-19d820009422",
+    "commandName": "sendVirtualkey",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "virtualKeyToSend",
+      "value": {
+       "string": "0",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/2.3.0-20210227-030021/sendVirtualkey.20261105-154203-272.json"
+  },
+  "2.4.0-20210504-153434": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "Freight",
+      "Header"
+     ]
+    },
+    "virtualKeyToSend": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 31,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "75b0e7c7-3417-4206-910a-151d74c2d855",
+    "commandName": "sendVirtualkey",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "virtualKeyToSend",
+      "value": {
+       "type": "STRING",
+       "string": "12"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/2.4.0-20210504-153434/sendVirtualkey.20261105-153943-698.json"
+  },
+  "3.1.0-20210722-144736": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "virtualKeyToSend": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 44,
+   "botsDistintos": 21,
+   "exemplo": {
+    "uid": "6b5c2f6a-b5cd-45b3-91b1-47a7178b0b48",
+    "commandName": "sendVirtualkey",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "virtualKeyToSend",
+      "value": {
+       "type": "STRING",
+       "string": "3"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.1.0-20210722-144736/sendVirtualkey.20261105-153934-322.json"
+  },
+  "3.2.0-20211011-142124": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "virtualKeyToSend": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "eb2d5a13-5ad3-4f2c-9428-a860a920d832",
+    "commandName": "sendVirtualkey",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "virtualKeyToSend",
+      "value": {
+       "type": "STRING",
+       "string": "82"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.2.0-20211011-142124/sendVirtualkey.20261105-155126-092.json"
+  },
+  "3.6.0-20220505-215935": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "S1"
+     ]
+    },
+    "virtualKeyToSend": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 9,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "08552318-e9ff-4e64-852d-7351dda82203",
+    "commandName": "sendVirtualkey",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "virtualKeyToSend",
+      "value": {
+       "type": "STRING",
+       "string": "4"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.6.0-20220505-215935/sendVirtualkey.20261105-155126-935.json"
+  },
+  "3.7.1-20220616-055414": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "Refresh"
+     ]
+    },
+    "virtualKeyToSend": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 9,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "8e2e92ca-61a2-44d6-9378-f22823b41362",
+    "commandName": "sendVirtualkey",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "virtualKeyToSend",
+      "value": {
+       "type": "STRING",
+       "string": "16"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.7.1-20220616-055414/sendVirtualkey.20261105-153936-979.json"
+  },
+  "3.12.1": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "virtualKeyToSend": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 19,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b2b3b646-9af1-4ea6-93b6-8c75b5fd6ab9",
+    "commandName": "sendVirtualkey",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "virtualKeyToSend",
+      "value": {
+       "type": "STRING",
+       "string": "4"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.12.1/sendVirtualkey.20261105-154029-802.json"
+  },
+  "3.13.0": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CJI3",
+      "Default",
+      "InvoiceValidation",
+      "KSB1",
+      "S1",
+      "S5",
+      "SAPLogon",
+      "session1"
+     ]
+    },
+    "virtualKeyToSend": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 10,
+   "ocorrencias": 330,
+   "botsDistintos": 46,
+   "exemplo": {
+    "uid": "d6840d2c-f77a-4f91-8141-02903ed64409",
+    "commandName": "sendVirtualkey",
+    "packageName": "SAP",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "virtualKeyToSend",
+      "value": {
+       "type": "STRING",
+       "string": "0"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "SAP/3.13.0/sendVirtualkey.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.3.0-20210227-030021",
+   "para": "2.4.0-20210504-153434",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['Freight', 'Header']"
+   ]
+  },
+  {
+   "de": "3.2.0-20211011-142124",
+   "para": "3.6.0-20220505-215935",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['S1']"
+   ]
+  },
+  {
+   "de": "3.6.0-20220505-215935",
+   "para": "3.7.1-20220616-055414",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['Refresh']"
+   ]
+  },
+  {
+   "de": "3.12.1",
+   "para": "3.13.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['CJI3', 'InvoiceValidation', 'KSB1', 'S1', 'S5', 'SAPLogon', 'session1']"
+   ]
+  }
+ ]
+}

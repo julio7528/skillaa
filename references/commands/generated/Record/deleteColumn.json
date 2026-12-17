@@ -1,0 +1,99 @@
+{
+ "package": "Record",
+ "command": "deleteColumn",
+ "versoes": [
+  "1.10.0"
+ ],
+ "versaoMaisRecente": "1.10.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.10.0": {
+   "atributos": {
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "channel_actions_count",
+      "messages.inviter",
+      "messages.is_locked",
+      "messages.subtype",
+      "messages.text",
+      "messages.ts",
+      "messages.type",
+      "messages.upload",
+      "messages.user",
+      "pin_count"
+     ]
+    },
+    "deleteColumnBy": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Name"
+     ]
+    },
+    "sourceRecord": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 10,
+   "ocorrencias": 10,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "748f1d8f-a9a0-438e-a365-a7ed3a7b32d5",
+    "commandName": "deleteColumn",
+    "packageName": "Record",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceRecord",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "TempTableRow"
+      }
+     },
+     {
+      "name": "deleteColumnBy",
+      "value": {
+       "type": "STRING",
+       "string": "Name"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "string": "messages.inviter"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "TempTableRow"
+    }
+   },
+   "exemploArquivo": "Record/1.10.0/deleteColumn.20261105-154851-632-1.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,1468 @@
+{
+ "package": "ErrorHandler",
+ "command": "try",
+ "versoes": [
+  "2.1.0-20200831-031055",
+  "2.2.0-20201014-042541",
+  "2.3.0-20201126-165148",
+  "2.4.0-20210118-185029",
+  "2.5.0-20210227-025450",
+  "2.6.0-20210504-152835",
+  "2.7.0-20210722-143834",
+  "2.8.0-20211011-141720",
+  "2.9.0-20220127-062650",
+  "2.10.0-20220929-040735",
+  "2.11.2-20230106-100001",
+  "2.11.3-20230316-162433",
+  "2.12.1-20231117-175338",
+  "2.13.0-20241115-120032"
+ ],
+ "versaoMaisRecente": "2.13.0-20241115-120032",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0-20200831-031055": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "ErrorHandler.catch"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 17,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "c541f16f-e3fe-40c9-8d18-ab8c4723d475",
+    "commandName": "try",
+    "packageName": "ErrorHandler",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "7439f1be-2c93-441e-bffb-034480cfb5b2",
+      "commandName": "step",
+      "packageName": "Step",
+      "disabled": false,
+      "children": [
+       {
+        "uid": "0c4385f9-43e5-4bd4-9d40-a65d073e38a3",
+        "commandName": "try",
+        "packageName": "ErrorHandler",
+        "disabled": false,
+        "children": [
+         {
+          "uid": "cd441cc2-8dac-493b-bccd-1d862dae1198",
+          "commandName": "deleteFolder",
+          "packageName": "Folder",
+          "disabled": false,
+          "attributes": [
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           },
+           {
+            "name": "...",
+            "value": "..."
+           }
+          ]
+         }
+        ],
+        "branches": [
+         {
+          "uid": "ee099ff4-dccb-47e1-9b73-6b61d950f2da",
+          "commandName": "catch",
+          "packageName": "ErrorHandler",
+          "disabled": false,
+          "children": [
+           {
+            "uid": "...",
+            "commandName": "...",
+            "packageName": "...",
+            "disabled": "...",
+            "attributes": "..."
+           }
+          ],
+          "attributes": [
+           {
+            "name": "...",
+            "value": "..."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "uid": "62c65699-110d-4a8e-9500-e933663da961",
+        "commandName": "createFolder",
+        "packageName": "Folder",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "folderPath",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "isOverwrite",
+          "value": {
+           "type": "...",
+           "boolean": "..."
+          }
+         }
+        ]
+       },
+       {
+        "uid": "96a9283f-825b-4080-a4f1-3cb81fbb2a8c",
+        "commandName": "createFolder",
+        "packageName": "Folder",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "folderPath",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "isOverwrite",
+          "value": {
+           "type": "...",
+           "boolean": "..."
+          }
+         }
+        ]
+       },
+       {
+        "uid": "09168d6f-571a-4837-bf21-d245c4a16201",
+        "commandName": "createFolder",
+        "packageName": "Folder",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "folderPath",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "isOverwrite",
+          "value": {
+           "type": "...",
+           "boolean": "..."
+          }
+         }
+        ]
+       },
+       {
+        "uid": "a392a68b-324b-44d0-b3a2-ffbbc77ce4fa",
+        "commandName": "createFolder",
+        "packageName": "Folder",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "folderPath",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "isOverwrite",
+          "value": {
+           "type": "...",
+           "boolean": "..."
+          }
+         }
+        ]
+       },
+       {
+        "uid": "3d961f42-ebfe-4fbc-8edd-6e35ea9430ea",
+        "commandName": "createFile",
+        "packageName": "File",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "filePath",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "isOverwrite",
+          "value": {
+           "type": "...",
+           "boolean": "..."
+          }
+         }
+        ]
+       }
+      ],
+      "attributes": [
+       {
+        "name": "title",
+        "value": {
+         "type": "STRING",
+         "string": "Folder Action"
+        }
+       }
+      ]
+     }
+    ],
+    "branches": [
+     {
+      "uid": "bfe21098-438b-47a4-a7f4-3849f764904f",
+      "commandName": "catch",
+      "packageName": "ErrorHandler",
+      "disabled": false,
+      "children": [
+       {
+        "uid": "2a2cac49-e2c0-406e-abba-8259aa6a9c5d",
+        "commandName": "createFile",
+        "packageName": "File",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "filePath",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "isOverwrite",
+          "value": {
+           "type": "...",
+           "boolean": "..."
+          }
+         }
+        ]
+       },
+       {
+        "uid": "c308bfba-6a61-4028-9d2c-f7b782fc42f3",
+        "commandName": "logToFile",
+        "packageName": "LogToFile",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "filePath",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "logContent",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "appendTimestamp",
+          "value": {
+           "type": "...",
+           "boolean": "..."
+          }
+         },
+         {
+          "name": "logOption",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "encodingValue",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         }
+        ]
+       }
+      ],
+      "attributes": [
+       {
+        "name": "exceptionType",
+        "value": {
+         "type": "EXCEPTION",
+         "exceptionName": "BotException",
+         "packageName": "ErrorHandler"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "exemploArquivo": "ErrorHandler/2.1.0-20200831-031055/try.json"
+  },
+  "2.2.0-20201014-042541": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "ErrorHandler.catch",
+    "ErrorHandler.finally"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 145,
+   "botsDistintos": 79,
+   "exemplo": {
+    "uid": "c8aecdad-6ed8-456a-bfc4-ede6380fc9be",
+    "commandName": "try",
+    "packageName": "ErrorHandler",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "86987490-ff9d-4c0e-9713-3171f6e0db5b",
+      "commandName": "Comment",
+      "packageName": "Comment",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "comment",
+        "value": {
+         "type": "STRING",
+         "string": "Get the task name & assign to variable"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "575b47c0-251e-4c8d-b519-cd55209f7133",
+      "commandName": "split",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "expression": "$System:AATaskName$"
+        }
+       },
+       {
+        "name": "delimiter",
+        "value": {
+         "type": "STRING",
+         "string": "\\"
+        }
+       },
+       {
+        "name": "isCaseSensitive",
+        "value": {
+         "type": "STRING",
+         "string": "false"
+        }
+       },
+       {
+        "name": "substrings",
+        "value": {
+         "type": "STRING",
+         "string": "ALL"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "lstTaskName"
+      }
+     },
+     {
+      "uid": "84bc75ed-8704-4db1-a56a-8a71ab09d635",
+      "commandName": "listSize",
+      "packageName": "List",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceList",
+        "value": {
+         "type": "VARIABLE",
+         "variableName": "lstTaskName"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "vCounter"
+      }
+     },
+     {
+      "uid": "af8139ba-b75b-455b-b542-1aa9e3d286ac",
+      "commandName": "get",
+      "packageName": "List",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceList",
+        "value": {
+         "type": "VARIABLE",
+         "variableName": "lstTaskName"
+        }
+       },
+       {
+        "name": "itemPositionNumber",
+        "value": {
+         "type": "NUMBER",
+         "expression": "$vCounter$-1"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "vTaskName"
+      }
+     },
+     {
+      "uid": "027f5300-6381-419d-96ab-3110d4b3740d",
+      "commandName": "Comment",
+      "packageName": "Comment",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "comment",
+        "value": {
+         "type": "STRING",
+         "string": "Launch SAP 760 & enter the system name"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "2aaead80-b532-491b-8637-16b7794d28e1",
+      "commandName": "runApp",
+      "packageName": "Application",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "filePath",
+        "value": {
+         "type": "FILE",
+         "expression": "file://$vSAPPath$"
+        }
+       },
+       {
+        "name": "startInPath",
+        "value": {
+         "type": "STRING",
+         "string": ""
+        }
+       },
+       {
+        "name": "parameters",
+        "value": {
+         "type": "STRING",
+         "string": ""
+        }
+       }
+      ]
+     },
+     {
+      "uid": "6d12caed-8f0e-49c5-919c-af13662aeaa3",
+      "commandName": "waitForWindow",
+      "packageName": "Wait",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "waitType",
+        "value": {
+         "type": "STRING",
+         "string": "OPEN"
+        }
+       },
+       {
+        "name": "window",
+        "value": {
+         "type": "WINDOW",
+         "expression": "$window-1$"
+        }
+       },
+       {
+        "name": "waitTimeout",
+        "value": {
+         "type": "NUMBER",
+         "number": "10"
+        }
+       },
+       {
+        "name": "isThrowException",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": true
+        }
+       }
+      ]
+     },
+     {
+      "uid": "0a3632fd-9b59-4c8c-aba6-2383ec3d9bbc",
+      "commandName": "activateWindow",
+      "packageName": "Window",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "window",
+        "value": {
+         "type": "WINDOW",
+         "expression": "$window-1$"
+        }
+       }
+      ]
+     }
+    ],
+    "branches": [
+     {
+      "uid": "5da4af38-92e8-4733-8b80-9e1c78ae5dda",
+      "commandName": "catch",
+      "packageName": "ErrorHandler",
+      "disabled": false,
+      "children": [
+       {
+        "uid": "23ca674f-22f0-4210-8591-3f61212cace2",
+        "commandName": "throw",
+        "packageName": "ErrorHandler",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "message",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "exceptionType",
+          "value": {
+           "type": "...",
+           "exceptionName": "...",
+           "packageName": "..."
+          }
+         }
+        ]
+       }
+      ],
+      "attributes": [
+       {
+        "name": "exceptionType",
+        "value": {
+         "type": "EXCEPTION",
+         "exceptionName": "BotException",
+         "packageName": "ErrorHandler"
+        }
+       }
+      ],
+      "returns": {
+       "errorMessage": {
+        "type": "VARIABLE",
+        "variableName": "vExceptionMessage"
+       },
+       "errorLineNumber": {
+        "type": "VARIABLE",
+        "variableName": "vlineNumber"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "ErrorHandler/2.2.0-20201014-042541/try.json"
+  },
+  "2.3.0-20201126-165148": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "ErrorHandler.catch",
+    "ErrorHandler.finally"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 353,
+   "botsDistintos": 137,
+   "exemplo": {
+    "uid": "970cdc8d-498b-4e96-a373-1a47ab2c6b92",
+    "commandName": "try",
+    "packageName": "ErrorHandler",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "df89e2f1-1d0b-49bf-85c7-95ace430d492",
+      "commandName": "disconnect",
+      "packageName": "Database",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "session",
+        "value": {
+         "string": "Default",
+         "type": "STRING"
+        }
+       }
+      ]
+     }
+    ],
+    "branches": []
+   },
+   "exemploArquivo": "ErrorHandler/2.3.0-20201126-165148/try.20261105-155140-216.json"
+  },
+  "2.4.0-20210118-185029": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "ErrorHandler.catch",
+    "ErrorHandler.finally"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 183,
+   "botsDistintos": 80,
+   "exemplo": {
+    "uid": "c140016f-b9c0-4ec6-9d96-63e19bb9ad68",
+    "commandName": "try",
+    "packageName": "ErrorHandler",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "cd7b8e07-837d-4ec0-88a8-628f9e2601da",
+      "commandName": "capture",
+      "packageName": "Recorder",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "uiObject",
+        "value": {
+         "type": "UIOBJECT",
+         "uiObject": {
+          "controlType": "BUTTON",
+          "technologyType": "HTML",
+          "browserType": "CHROME",
+          "criteria": [
+           "Class",
+           "DOMXPath",
+           "DefaultAction",
+           "Description",
+           "FrameDOMXPath",
+           "HTML Alt",
+           "HTML Class",
+           "HTML ClassId",
+           "HTML FrameName",
+           "HTML FramePath",
+           "HTML FrameSrc",
+           "HTML HasFrame"
+          ]
+         },
+         "uiObjectWindow": {
+          "type": "WINDOW",
+          "expression": "$Window11$"
+         }
+        }
+       },
+       {
+        "name": "buttonAction",
+        "value": {
+         "type": "STRING",
+         "string": "CLICK"
+        }
+       },
+       {
+        "name": "runInBackground",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       },
+       {
+        "name": "advancedWait",
+        "value": {
+         "type": "STRING",
+         "string": "ADVANCED"
+        }
+       },
+       {
+        "name": "advancedBrowserWait",
+        "value": {
+         "type": "NUMBER",
+         "number": "15"
+        }
+       },
+       {
+        "name": "timeAfterLapsed",
+        "value": {
+         "type": "STRING",
+         "string": "stopMessage"
+        }
+       },
+       {
+        "name": "advancedObjectWait",
+        "value": {
+         "type": "NUMBER",
+         "number": "15"
+        }
+       }
+      ]
+     }
+    ],
+    "branches": [
+     {
+      "uid": "db38f89f-99e0-4f74-baf5-bd620118e8ed",
+      "commandName": "catch",
+      "packageName": "ErrorHandler",
+      "disabled": false,
+      "children": [
+       {
+        "uid": "5b243f24-8f21-4b78-a965-6fc98a8c6a65",
+        "commandName": "loop.commands.break",
+        "packageName": "Loop",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "anchor",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         }
+        ]
+       }
+      ],
+      "attributes": [
+       {
+        "name": "exceptionType",
+        "value": {
+         "type": "EXCEPTION",
+         "exceptionName": "BotException",
+         "packageName": "ErrorHandler"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "exemploArquivo": "ErrorHandler/2.4.0-20210118-185029/try.json"
+  },
+  "2.5.0-20210227-025450": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "ErrorHandler.catch",
+    "ErrorHandler.finally"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 361,
+   "botsDistintos": 145,
+   "exemplo": {
+    "uid": "e29e52e0-b3d0-4f79-8ecd-df47fa01ec4e",
+    "commandName": "try",
+    "packageName": "ErrorHandler",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "cceaeb0d-2b43-493d-a1b7-e4dc1c2d2483",
+      "commandName": "subString",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "expression": "$CsvTxtRow[0]$"
+        }
+       },
+       {
+        "name": "startIndex",
+        "value": {
+         "type": "NUMBER",
+         "number": "92"
+        }
+       },
+       {
+        "name": "subStringLength",
+        "value": {
+         "type": "NUMBER",
+         "number": "18"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "v_prod_type"
+      }
+     },
+     {
+      "uid": "765c11a9-0291-4a72-8216-55ba240f0400",
+      "commandName": "subString",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sourceString",
+        "value": {
+         "type": "STRING",
+         "expression": "$CsvTxtRow[0]$"
+        }
+       },
+       {
+        "name": "startIndex",
+        "value": {
+         "type": "NUMBER",
+         "number": "161"
+        }
+       },
+       {
+        "name": "subStringLength",
+        "value": {
+         "type": "NUMBER",
+         "number": "10"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "v_client_prod"
+      }
+     }
+    ],
+    "branches": [
+     {
+      "uid": "7735cb20-c579-43d9-a1c3-d6c6200fdb02",
+      "commandName": "catch",
+      "packageName": "ErrorHandler",
+      "disabled": false,
+      "children": [
+       {
+        "uid": "175f8e92-696a-45e7-ba93-f0675822eefc",
+        "commandName": "messageBox",
+        "packageName": "MessageBox",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "title",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "content",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "scrollLines",
+          "value": {
+           "type": "...",
+           "number": "..."
+          }
+         },
+         {
+          "name": "closeMsgBox",
+          "value": {
+           "type": "...",
+           "boolean": "..."
+          }
+         },
+         {
+          "name": "timeOut",
+          "value": {
+           "type": "...",
+           "number": "..."
+          }
+         }
+        ]
+       }
+      ],
+      "attributes": [
+       {
+        "name": "exceptionType",
+        "value": {
+         "type": "EXCEPTION",
+         "exceptionName": "BotException",
+         "packageName": "ErrorHandler"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "exemploArquivo": "ErrorHandler/2.5.0-20210227-025450/try.json"
+  },
+  "2.6.0-20210504-152835": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "ErrorHandler.catch",
+    "ErrorHandler.finally"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 101,
+   "botsDistintos": 57,
+   "exemplo": {
+    "uid": "1d4bd4fd-ffee-4052-85bd-9db37a206b39",
+    "commandName": "try",
+    "packageName": "ErrorHandler",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "17467cfd-1ba2-44e8-a66d-bca9a626ef85",
+      "commandName": "Close",
+      "packageName": "DLL",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "session",
+        "value": {
+         "type": "SESSION",
+         "sessionName": {
+          "type": "STRING",
+          "string": "DefaultSaveEmail"
+         }
+        }
+       }
+      ]
+     }
+    ],
+    "branches": []
+   },
+   "exemploArquivo": "ErrorHandler/2.6.0-20210504-152835/try.3.json"
+  },
+  "2.7.0-20210722-143834": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "ErrorHandler.catch",
+    "ErrorHandler.finally"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 165,
+   "botsDistintos": 64,
+   "exemplo": {
+    "uid": "885a46ea-d6ec-44b1-ab21-484425bc40e4",
+    "commandName": "try",
+    "packageName": "ErrorHandler",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "4bd13a27-3d7b-4d09-a75e-c8c8b85f680a",
+      "commandName": "sendVirtualkey",
+      "packageName": "SAP",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "sessionName",
+        "value": {
+         "type": "STRING",
+         "string": "Default"
+        }
+       },
+       {
+        "name": "virtualKeyToSend",
+        "value": {
+         "type": "STRING",
+         "string": "3"
+        }
+       }
+      ]
+     }
+    ],
+    "branches": []
+   },
+   "exemploArquivo": "ErrorHandler/2.7.0-20210722-143834/try.20261105-154006-695.json"
+  },
+  "2.8.0-20211011-141720": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "ErrorHandler.catch",
+    "ErrorHandler.finally"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 231,
+   "botsDistintos": 123,
+   "exemplo": {
+    "uid": "b55460a8-3fb7-4451-80f3-5b0b7342c49a",
+    "commandName": "try",
+    "packageName": "ErrorHandler",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "0cbf89ef-4709-4340-b580-b18f3e290ecb",
+      "commandName": "if",
+      "packageName": "If",
+      "disabled": false,
+      "children": [
+       {
+        "uid": "6a09455c-7abd-4fdf-8aa9-58ff84d39c09",
+        "commandName": "activateWindow",
+        "packageName": "Window",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "window",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         }
+        ]
+       },
+       {
+        "uid": "e375c3f3-2181-4ec1-b803-e8bf95e68a1f",
+        "commandName": "Keystrokes",
+        "packageName": "Keystrokes",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "windowValue",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "typeOfInputStringToType",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "stringToType",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "delay",
+          "value": {
+           "type": "...",
+           "number": "..."
+          }
+         }
+        ]
+       }
+      ],
+      "branches": [],
+      "attributes": [
+       {
+        "name": "condition",
+        "attributes": [
+         {
+          "name": "window",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "waitTimeout",
+          "value": {
+           "type": "...",
+           "number": "..."
+          }
+         }
+        ],
+        "value": {
+         "type": "CONDITIONAL",
+         "conditionalName": "windowExists",
+         "packageName": "Window"
+        }
+       }
+      ]
+     }
+    ],
+    "branches": []
+   },
+   "exemploArquivo": "ErrorHandler/2.8.0-20211011-141720/try.20261105-155209-539.json"
+  },
+  "2.9.0-20220127-062650": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "ErrorHandler.catch",
+    "ErrorHandler.finally"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 579,
+   "botsDistintos": 218,
+   "exemplo": {
+    "uid": "9b1b063e-6343-4a03-a078-5ed242bbf8db",
+    "commandName": "try",
+    "packageName": "ErrorHandler",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "0d38f047-43b0-4d34-957e-360e62d5c311",
+      "commandName": "if",
+      "packageName": "If",
+      "disabled": false,
+      "children": [
+       {
+        "uid": "3bb1c842-b887-4cff-9582-50e1118c81e4",
+        "commandName": "activateWindow",
+        "packageName": "Window",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "window",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         }
+        ]
+       },
+       {
+        "uid": "5ca0de18-e689-44d0-9859-eaa200ab63fd",
+        "commandName": "Keystrokes",
+        "packageName": "Keystrokes",
+        "disabled": false,
+        "attributes": [
+         {
+          "name": "windowValue",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "typeOfInputStringToType",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "stringToType",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "name": "delay",
+          "value": {
+           "type": "...",
+           "number": "..."
+          }
+         }
+        ]
+       }
+      ],
+      "branches": [],
+      "attributes": [
+       {
+        "name": "condition",
+        "attributes": [
+         {
+          "name": "window",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "name": "waitTimeout",
+          "value": {
+           "type": "...",
+           "number": "..."
+          }
+         }
+        ],
+        "value": {
+         "type": "CONDITIONAL",
+         "conditionalName": "windowExists",
+         "packageName": "Window"
+        }
+       }
+      ]
+     }
+    ],
+    "branches": []
+   },
+   "exemploArquivo": "ErrorHandler/2.9.0-20220127-062650/try.3.json"
+  },
+  "2.10.0-20220929-040735": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "ErrorHandler.catch",
+    "ErrorHandler.finally"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 290,
+   "botsDistintos": 114,
+   "exemplo": null,
+   "exemploArquivo": null
+  },
+  "2.11.2-20230106-100001": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "ErrorHandler.catch",
+    "ErrorHandler.finally"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 140,
+   "botsDistintos": 65,
+   "exemplo": null,
+   "exemploArquivo": null
+  },
+  "2.11.3-20230316-162433": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "ErrorHandler.catch",
+    "ErrorHandler.finally"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 278,
+   "botsDistintos": 106,
+   "exemplo": null,
+   "exemploArquivo": null
+  },
+  "2.12.1-20231117-175338": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "ErrorHandler.catch",
+    "ErrorHandler.finally"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 1583,
+   "botsDistintos": 673,
+   "exemplo": {
+    "uid": "9ee7532a-80fd-42a3-bcf7-d6d9c6f2d7d1",
+    "commandName": "try",
+    "packageName": "ErrorHandler",
+    "disabled": false,
+    "children": [
+     {
+      "uid": "f6ac5f66-4c15-43c8-b915-b0aa7978663b",
+      "commandName": "Comment",
+      "packageName": "Comment",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "comment",
+        "value": {
+         "type": "STRING",
+         "string": "Deleting all files from logs folder older than nLoggingPeriod days since last modification"
+        }
+       }
+      ]
+     },
+     {
+      "uid": "637e2353-c4e9-4975-b453-fc8021f35511",
+      "commandName": "deleteFiles",
+      "packageName": "File",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "filePath",
+        "value": {
+         "type": "FILE",
+         "expression": "file://$sLogFolder$/*.csv"
+        }
+       },
+       {
+        "name": "isSize",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       },
+       {
+        "name": "isDate",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": true
+        }
+       },
+       {
+        "name": "dateValue",
+        "value": {
+         "type": "STRING",
+         "string": "Modified"
+        }
+       },
+       {
+        "name": "dateRangeValue",
+        "value": {
+         "type": "STRING",
+         "string": "Before"
+        }
+       },
+       {
+        "name": "beforeDate",
+        "value": {
+         "type": "STRING",
+         "expression": "$sLogCutoffDate$"
+        }
+       },
+       {
+        "name": "isParallelDelete",
+        "value": {
+         "boolean": false,
+         "type": "BOOLEAN"
+        }
+       },
+       {
+        "name": "isBeforeDateIncluded",
+        "value": {
+         "boolean": false,
+         "type": "BOOLEAN"
+        }
+       }
+      ]
+     }
+    ],
+    "branches": []
+   },
+   "exemploArquivo": "ErrorHandler/2.12.1-20231117-175338/try.3.json"
+  },
+  "2.13.0-20241115-120032": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": true,
+   "ramos": [
+    "ErrorHandler.catch",
+    "ErrorHandler.finally"
+   ],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 1023,
+   "botsDistintos": 418,
+   "exemplo": {
+    "uid": "1626ba87-f35c-4ca0-9d71-d5a92ce04a7b",
+    "commandName": "try",
+    "packageName": "ErrorHandler",
+    "children": [
+     {
+      "uid": "0b71282d-10a0-4f7d-bc20-b174532d63b2",
+      "commandName": "capture",
+      "packageName": "Recorder",
+      "disabled": false,
+      "attributes": [
+       {
+        "name": "uiObject",
+        "value": {
+         "type": "UIOBJECT",
+         "uiObject": {
+          "controlType": "LABEL",
+          "technologyType": "HTML",
+          "browserType": "CHROME",
+          "criteria": [
+           "CSS Selector",
+           "Class",
+           "ClickX",
+           "ClickY",
+           "DOMXPath",
+           "DefaultAction",
+           "Description",
+           "HTML Alt",
+           "HTML Class",
+           "HTML ClassId",
+           "HTML FrameName",
+           "HTML FramePath"
+          ]
+         },
+         "uiObjectWindow": {
+          "type": "WINDOW",
+          "expression": "$winPaymentDetailWindowTitle$"
+         }
+        }
+       },
+       {
+        "name": "labelAction",
+        "value": {
+         "type": "STRING",
+         "string": "GETPROPERTY"
+        }
+       },
+       {
+        "name": "runInBackground",
+        "value": {
+         "type": "BOOLEAN",
+         "boolean": false
+        }
+       },
+       {
+        "name": "value",
+        "value": {
+         "type": "STRING",
+         "string": "HTML InnerText"
+        }
+       },
+       {
+        "name": "advancedWait",
+        "value": {
+         "type": "STRING",
+         "string": "BASIC"
+        }
+       },
+       {
+        "name": "wait",
+        "value": {
+         "type": "NUMBER",
+         "number": "15"
+        }
+       }
+      ],
+      "returnTo": {
+       "type": "VARIABLE",
+       "variableName": "strPaymentStatus"
+      }
+     }
+    ],
+    "branches": [],
+    "disabled": false
+   },
+   "exemploArquivo": "ErrorHandler/2.13.0-20241115-120032/try.20261105-154229-929.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

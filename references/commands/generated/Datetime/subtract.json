@@ -1,0 +1,979 @@
+{
+ "package": "Datetime",
+ "command": "subtract",
+ "versoes": [
+  "2.2.0-20210118-185018",
+  "2.2.0-20210504-152815",
+  "2.2.0-20210722-143808",
+  "2.7.0-20220118-153714",
+  "2.8.8-20220628-071423",
+  "2.10.3-20220919-051216",
+  "2.11.1-20230104-114826",
+  "2.12.1",
+  "2.14.0",
+  "2.15.0",
+  "2.16.1",
+  "2.17.3"
+ ],
+ "versaoMaisRecente": "2.17.3",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20210118-185018": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "packageName",
+      "variableName"
+     ]
+    },
+    "unit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DAYS",
+      "MONTHS"
+     ]
+    },
+    "val": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 5,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "d268f370-3182-4164-a28b-7ff908707f08",
+    "commandName": "subtract",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "VARIABLE",
+       "packageName": "System",
+       "variableName": "Date"
+      }
+     },
+     {
+      "name": "val",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$nLoggingPeriod$"
+      }
+     },
+     {
+      "name": "unit",
+      "value": {
+       "type": "STRING",
+       "string": "DAYS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "dtLogCutoffDate"
+    }
+   },
+   "exemploArquivo": "Datetime/2.2.0-20210118-185018/subtract.json"
+  },
+  "2.2.0-20210504-152815": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "unit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MONTHS"
+     ]
+    },
+    "val": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "8fda5b2b-340f-4147-985c-337757952d37",
+    "commandName": "subtract",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "iProcess_Run_Date"
+      }
+     },
+     {
+      "name": "val",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "unit",
+      "value": {
+       "type": "STRING",
+       "string": "MONTHS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vPreviousMonth"
+    }
+   },
+   "exemploArquivo": "Datetime/2.2.0-20210504-152815/subtract.20261105-155318-365.json"
+  },
+  "2.2.0-20210722-143808": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "packageName",
+      "variableName"
+     ]
+    },
+    "unit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DAYS"
+     ]
+    },
+    "val": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 7,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "d60d3e5f-d0e6-452a-94f5-6d68266fae9d",
+    "commandName": "subtract",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "VARIABLE",
+       "packageName": "System",
+       "variableName": "Date"
+      }
+     },
+     {
+      "name": "val",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$IQueueReportDays.String:toNumber$"
+      }
+     },
+     {
+      "name": "unit",
+      "value": {
+       "type": "STRING",
+       "string": "DAYS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vDate_Report_FromDate"
+    }
+   },
+   "exemploArquivo": "Datetime/2.2.0-20210722-143808/subtract.20261105-154116-477.json"
+  },
+  "2.7.0-20220118-153714": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "packageName",
+      "variableName"
+     ]
+    },
+    "unit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DAYS",
+      "HOURS"
+     ]
+    },
+    "val": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "c1f2cfa7-7a58-4f95-bf33-1fd50032d5c3",
+    "commandName": "subtract",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "Date"
+      }
+     },
+     {
+      "name": "val",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "unit",
+      "value": {
+       "type": "STRING",
+       "string": "DAYS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Date"
+    }
+   },
+   "exemploArquivo": "Datetime/2.7.0-20220118-153714/subtract.20261105-150017-400.json"
+  },
+  "2.8.8-20220628-071423": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "packageName",
+      "variableName"
+     ]
+    },
+    "unit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DAYS"
+     ]
+    },
+    "val": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "657d7cc6-54e1-4921-9264-e119906cf9cb",
+    "commandName": "subtract",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "VARIABLE",
+       "packageName": "System",
+       "variableName": "Date"
+      }
+     },
+     {
+      "name": "val",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$iFromDays$"
+      }
+     },
+     {
+      "name": "unit",
+      "value": {
+       "type": "STRING",
+       "string": "DAYS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vFromDate"
+    }
+   },
+   "exemploArquivo": "Datetime/2.8.8-20220628-071423/subtract.20261105-150011-140.json"
+  },
+  "2.10.3-20220919-051216": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "unit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DAYS"
+     ]
+    },
+    "val": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "f31f1f0c-8732-43cf-a4a0-6dcbbc4011f0",
+    "commandName": "subtract",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "DATETIME",
+       "expression": "$Input_date$"
+      }
+     },
+     {
+      "name": "val",
+      "value": {
+       "type": "NUMBER",
+       "number": "7"
+      }
+     },
+     {
+      "name": "unit",
+      "value": {
+       "type": "STRING",
+       "string": "DAYS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "StartDate"
+    }
+   },
+   "exemploArquivo": "Datetime/2.10.3-20220919-051216/subtract.20261105-154540-120.json"
+  },
+  "2.11.1-20230104-114826": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "unit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DAYS",
+      "MONTHS"
+     ]
+    },
+    "val": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "3a5923a5-01ad-4aa7-adda-b79ed4a7a95e",
+    "commandName": "subtract",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "DATETIME",
+       "expression": "$System:Date$"
+      }
+     },
+     {
+      "name": "val",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "unit",
+      "value": {
+       "type": "STRING",
+       "string": "DAYS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "DateUntilWhen"
+    }
+   },
+   "exemploArquivo": "Datetime/2.11.1-20230104-114826/subtract.20261105-154621-647.json"
+  },
+  "2.12.1": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "unit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DAYS",
+      "HOURS",
+      "MONTHS"
+     ]
+    },
+    "val": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 7,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "64f1ab41-62ca-423f-99b9-cf336d01f92d",
+    "commandName": "subtract",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "DATETIME",
+       "expression": "$dLastDate_CurrentMonth$"
+      }
+     },
+     {
+      "name": "val",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "unit",
+      "value": {
+       "type": "STRING",
+       "string": "DAYS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "dLastDate_CurrentMonth"
+    }
+   },
+   "exemploArquivo": "Datetime/2.12.1/subtract.20261105-154246-683.json"
+  },
+  "2.14.0": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "unit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DAYS",
+      "HOURS",
+      "MONTHS"
+     ]
+    },
+    "val": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 30,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "9452c1fc-a1af-45eb-a299-1fad0e5d7718",
+    "commandName": "subtract",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "DATETIME",
+       "expression": "$System:Date$"
+      }
+     },
+     {
+      "name": "val",
+      "value": {
+       "type": "NUMBER",
+       "number": "7"
+      }
+     },
+     {
+      "name": "unit",
+      "value": {
+       "type": "STRING",
+       "string": "DAYS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vTempDate"
+    }
+   },
+   "exemploArquivo": "Datetime/2.14.0/subtract.json"
+  },
+  "2.15.0": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "unit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DAYS",
+      "MONTHS"
+     ]
+    },
+    "val": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 21,
+   "botsDistintos": 15,
+   "exemplo": {
+    "uid": "b110471f-f57b-4390-8700-c75fcede7d85",
+    "commandName": "subtract",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "DATETIME",
+       "expression": "$System:Date$"
+      }
+     },
+     {
+      "name": "val",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$numOffsetDays$"
+      }
+     },
+     {
+      "name": "unit",
+      "value": {
+       "type": "STRING",
+       "string": "DAYS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "dateSelectFrom"
+    }
+   },
+   "exemploArquivo": "Datetime/2.15.0/subtract.json"
+  },
+  "2.16.1": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "unit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DAYS"
+     ]
+    },
+    "val": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "3993e612-181a-4a74-9d50-cf65242e2b5a",
+    "commandName": "subtract",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "DATETIME",
+       "expression": "$dCurrentDate$"
+      }
+     },
+     {
+      "name": "val",
+      "value": {
+       "type": "NUMBER",
+       "number": "3"
+      }
+     },
+     {
+      "name": "unit",
+      "value": {
+       "type": "STRING",
+       "string": "DAYS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "dThreeDaysBeforeDate"
+    }
+   },
+   "exemploArquivo": "Datetime/2.16.1/subtract.20261105-154637-733.json"
+  },
+  "2.17.3": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "unit": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DAYS"
+     ]
+    },
+    "val": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "767a6f50-afa3-46cd-a92c-73272678b489",
+    "commandName": "subtract",
+    "packageName": "Datetime",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "DATETIME",
+       "expression": "$System:Date$"
+      }
+     },
+     {
+      "name": "val",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$Configuration{\"Queue Report Run Period - In Days\"}.String:toNumber$"
+      }
+     },
+     {
+      "name": "unit",
+      "value": {
+       "type": "STRING",
+       "string": "DAYS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "StartDateReport"
+    }
+   },
+   "exemploArquivo": "Datetime/2.17.3/subtract.20261105-154442-669.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.2.0-20210504-152815",
+   "para": "2.2.0-20210722-143808",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "unit +['DAYS']"
+   ]
+  },
+  {
+   "de": "2.2.0-20210722-143808",
+   "para": "2.7.0-20220118-153714",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "unit +['HOURS']"
+   ]
+  },
+  {
+   "de": "2.10.3-20220919-051216",
+   "para": "2.11.1-20230104-114826",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "unit +['MONTHS']"
+   ]
+  },
+  {
+   "de": "2.11.1-20230104-114826",
+   "para": "2.12.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "unit +['HOURS']"
+   ]
+  }
+ ]
+}

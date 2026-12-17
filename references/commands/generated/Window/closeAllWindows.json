@@ -1,0 +1,144 @@
+{
+ "package": "Window",
+ "command": "closeAllWindows",
+ "versoes": [
+  "5.8.0-20220923-081314",
+  "5.10.0",
+  "5.11.0"
+ ],
+ "versaoMaisRecente": "5.11.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.8.0-20220923-081314": {
+   "atributos": {
+    "openWindowList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "8b287e62-f19d-4623-993b-a20504dad54c",
+    "commandName": "closeAllWindows",
+    "packageName": "Window",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "openWindowList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/5.8.0-20220923-081314/closeAllWindows.20261105-154625-155.json"
+  },
+  "5.10.0": {
+   "atributos": {
+    "openWindowList": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 16,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "52b71af7-2d7a-464a-9e9c-46e0d6afb20d",
+    "commandName": "closeAllWindows",
+    "packageName": "Window",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "openWindowList",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/5.10.0/closeAllWindows.json"
+  },
+  "5.11.0": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 19,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "e275127f-7508-42a0-94f1-d50728b1b753",
+    "commandName": "closeAllWindows",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": []
+   },
+   "exemploArquivo": "Window/5.11.0/closeAllWindows.20261105-154108-714.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "5.10.0",
+   "para": "5.11.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "openWindowList"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

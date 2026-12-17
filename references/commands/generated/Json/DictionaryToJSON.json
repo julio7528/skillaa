@@ -1,0 +1,140 @@
+{
+ "package": "Json",
+ "command": "DictionaryToJSON",
+ "versoes": [
+  "1.6.0",
+  "1.9.1",
+  "1.11.0"
+ ],
+ "versaoMaisRecente": "1.11.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.6.0": {
+   "atributos": {
+    "dictionary": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 37,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "6f650bda-288a-464d-87ac-f29b377e1d66",
+    "commandName": "DictionaryToJSON",
+    "packageName": "Json",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "dictionary",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "dSnowData"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "sSnowJsonParentListItemData"
+    }
+   },
+   "exemploArquivo": "Json/1.6.0/DictionaryToJSON.json"
+  },
+  "1.9.1": {
+   "atributos": {
+    "dictionary": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "c5808978-fdae-40ae-9419-0c6c9477deed",
+    "commandName": "DictionaryToJSON",
+    "packageName": "Json",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "dictionary",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "SlackAPIResult"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SampleString"
+    }
+   },
+   "exemploArquivo": "Json/1.9.1/DictionaryToJSON.20261105-145800-061.json"
+  },
+  "1.11.0": {
+   "atributos": {
+    "dictionary": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 9,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "d4ac7daf-f14b-493f-96bf-e2982a7d6b58",
+    "commandName": "DictionaryToJSON",
+    "packageName": "Json",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "dictionary",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vXMLDictionaryResponse"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vXMLJSONResponse"
+    }
+   },
+   "exemploArquivo": "Json/1.11.0/DictionaryToJSON.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,881 @@
+{
+ "package": "JavaScript",
+ "command": "javascript.commands.executeFunction",
+ "versoes": [
+  "2.5.0-20210118-185244",
+  "2.6.0-20210227-025705",
+  "2.7.0-20210504-152923",
+  "2.8.0-20210722-144315",
+  "2.11.0-20220120-073751",
+  "2.13.0-20220620-094839",
+  "2.14.1-20221229-051614",
+  "2.15.0",
+  "2.16.0",
+  "2.18.2"
+ ],
+ "versaoMaisRecente": "2.18.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.5.0-20210118-185244": {
+   "atributos": {
+    "argument": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "alphaNumerize",
+      "extractDate"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "cdea564a-68b8-48f8-8e63-288596d0fbbc",
+    "commandName": "javascript.commands.executeFunction",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "extractDate"
+      }
+     },
+     {
+      "name": "argument",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "temp_CellValueToBrowse"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "temp_AgingDate"
+    }
+   },
+   "exemploArquivo": "JavaScript/2.5.0-20210118-185244/javascript.commands.executeFunction.20261105-155139-414.json"
+  },
+  "2.6.0-20210227-025705": {
+   "atributos": {
+    "argument": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "uniqueListString"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 9,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "09814073-68bf-4eb2-999c-63609695663a",
+    "commandName": "javascript.commands.executeFunction",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "uniqueListString"
+      }
+     },
+     {
+      "name": "argument",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "I_CustomerEmails"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "I_CustomerEmails"
+    }
+   },
+   "exemploArquivo": "JavaScript/2.6.0-20210227-025705/javascript.commands.executeFunction.20261105-155142-586.json"
+  },
+  "2.7.0-20210504-152923": {
+   "atributos": {
+    "argument": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "GetDay",
+      "GetHour",
+      "GetMinute",
+      "GetMonth",
+      "GetSecond",
+      "GetValue",
+      "GetYear"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 13,
+   "ocorrencias": 19,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "12f9e20c-bdf4-46c1-bf6f-7b46b659c301",
+    "commandName": "javascript.commands.executeFunction",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "GetDay"
+      }
+     },
+     {
+      "name": "argument",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "I_DateString"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "strDay"
+    }
+   },
+   "exemploArquivo": "JavaScript/2.7.0-20210504-152923/javascript.commands.executeFunction.json"
+  },
+  "2.8.0-20210722-144315": {
+   "atributos": {
+    "argument": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "GetDocNumber",
+      "GetEmailList"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "cd2c472e-4f46-4e53-86ce-bbfc232e65f2",
+    "commandName": "javascript.commands.executeFunction",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "GetDocNumber"
+      }
+     },
+     {
+      "name": "argument",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "parameters"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "RegexResult"
+    }
+   },
+   "exemploArquivo": "JavaScript/2.8.0-20210722-144315/javascript.commands.executeFunction.20261105-155136-513.json"
+  },
+  "2.11.0-20220120-073751": {
+   "atributos": {
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "test"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "517d53f7-846c-4c21-bc8e-755ce0ff6af0",
+    "commandName": "javascript.commands.executeFunction",
+    "packageName": "JavaScript",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "test"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "prompt-assignment"
+    }
+   },
+   "exemploArquivo": "JavaScript/2.11.0-20220120-073751/javascript.commands.executeFunction.20261105-150055-260.json"
+  },
+  "2.13.0-20220620-094839": {
+   "atributos": {
+    "argument": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SentenceToTitleCase"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "5926970e-e0b6-4ab4-9c89-8dbbdf0333d2",
+    "commandName": "javascript.commands.executeFunction",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "SentenceToTitleCase"
+      }
+     },
+     {
+      "name": "argument",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vInputString"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vJSOutput"
+    }
+   },
+   "exemploArquivo": "JavaScript/2.13.0-20220620-094839/javascript.commands.executeFunction.20261105-150047-644.json"
+  },
+  "2.14.1-20221229-051614": {
+   "atributos": {
+    "argument": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "clickSACUIButton"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "446bebc2-7630-4534-8455-2a22348c5f56",
+    "commandName": "javascript.commands.executeFunction",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "clickSACUIButton"
+      }
+     },
+     {
+      "name": "argument",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "__button213-img"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "JSOutput"
+    }
+   },
+   "exemploArquivo": "JavaScript/2.14.1-20221229-051614/javascript.commands.executeFunction.20261105-145841-981.json"
+  },
+  "2.15.0": {
+   "atributos": {
+    "argument": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "truncate"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "273bf76e-5cda-4293-abce-79aee89ae256",
+    "commandName": "javascript.commands.executeFunction",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "truncate"
+      }
+     },
+     {
+      "name": "argument",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "QuantityNumber"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "QuantityTruncated"
+    }
+   },
+   "exemploArquivo": "JavaScript/2.15.0/javascript.commands.executeFunction.20261105-155335-083.json"
+  },
+  "2.16.0": {
+   "atributos": {
+    "argument": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "dateConvert",
+      "fileDateConversion"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "7216b791-56fc-4b93-89a4-703abc4e65dd",
+    "commandName": "javascript.commands.executeFunction",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "fileDateConversion"
+      }
+     },
+     {
+      "name": "argument",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "EpDate"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "FileAirDate"
+    }
+   },
+   "exemploArquivo": "JavaScript/2.16.0/javascript.commands.executeFunction.20261105-154700-481-1.json"
+  },
+  "2.18.2": {
+   "atributos": {
+    "argument": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "compareDueDate"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "6707b971-7de5-451b-82a7-84edfee510b3",
+    "commandName": "javascript.commands.executeFunction",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "compareDueDate"
+      }
+     },
+     {
+      "name": "argument",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "DueDate"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "DueDateStatus"
+    }
+   },
+   "exemploArquivo": "JavaScript/2.18.2/javascript.commands.executeFunction.20261105-154533-821.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.5.0-20210118-185244",
+   "para": "2.6.0-20210227-025705",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "functionName +['uniqueListString']"
+   ]
+  },
+  {
+   "de": "2.6.0-20210227-025705",
+   "para": "2.7.0-20210504-152923",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "functionName +['GetDay', 'GetHour', 'GetMinute', 'GetMonth', 'GetSecond', 'GetValue', 'GetYear']"
+   ]
+  },
+  {
+   "de": "2.7.0-20210504-152923",
+   "para": "2.8.0-20210722-144315",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "functionName +['GetDocNumber', 'GetEmailList']"
+   ]
+  },
+  {
+   "de": "2.8.0-20210722-144315",
+   "para": "2.11.0-20220120-073751",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "argument"
+   ],
+   "valoresNovos": [
+    "functionName +['test']"
+   ]
+  },
+  {
+   "de": "2.11.0-20220120-073751",
+   "para": "2.13.0-20220620-094839",
+   "atributosNovos": [
+    "argument"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "functionName +['SentenceToTitleCase']"
+   ]
+  },
+  {
+   "de": "2.13.0-20220620-094839",
+   "para": "2.14.1-20221229-051614",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "functionName +['clickSACUIButton']"
+   ]
+  },
+  {
+   "de": "2.14.1-20221229-051614",
+   "para": "2.15.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "functionName +['truncate']"
+   ]
+  },
+  {
+   "de": "2.15.0",
+   "para": "2.16.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "functionName +['dateConvert', 'fileDateConversion']"
+   ]
+  },
+  {
+   "de": "2.16.0",
+   "para": "2.18.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "functionName +['compareDueDate']"
+   ]
+  }
+ ]
+}

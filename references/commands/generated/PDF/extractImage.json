@@ -1,0 +1,602 @@
+{
+ "package": "PDF",
+ "command": "extractImage",
+ "versoes": [
+  "3.8.0-20221222-051223",
+  "3.10.0",
+  "3.11.0"
+ ],
+ "versaoMaisRecente": "3.11.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.8.0-20221222-051223": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "filePrefix": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "imageColorBitsRgb": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BITS_32"
+     ]
+    },
+    "imageColorType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "RGB"
+     ]
+    },
+    "imageFileType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PNG"
+     ]
+    },
+    "outputDirectory": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "overwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "ownerSecureText": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "pageOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "resolutionX": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "resolutionY": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "userSecureText": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "9c6b3e65-8eb1-4447-879e-9589b73e1d1b",
+    "commandName": "extractImage",
+    "packageName": "PDF",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file:///D:/Copyright%20POC/SplitPDF/$FilesInFolder{name}$.$FilesInFolder{extension}$"
+      }
+     },
+     {
+      "name": "userSecureText",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "",
+        "lockerName": "",
+        "attributeName": ""
+       }
+      }
+     },
+     {
+      "name": "ownerSecureText",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "",
+        "lockerName": "",
+        "attributeName": ""
+       }
+      }
+     },
+     {
+      "name": "pageOption",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     },
+     {
+      "name": "imageFileType",
+      "value": {
+       "type": "STRING",
+       "string": "PNG"
+      }
+     },
+     {
+      "name": "outputDirectory",
+      "value": {
+       "type": "STRING",
+       "string": "D:\\Copyright POC\\Images"
+      }
+     },
+     {
+      "name": "filePrefix",
+      "value": {
+       "type": "STRING",
+       "expression": "$FilesInFolder{name}$"
+      }
+     },
+     {
+      "name": "overwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "PDF/3.8.0-20221222-051223/extractImage.20261105-154229-775.json"
+  },
+  "3.10.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "filePrefix": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "extract"
+     ]
+    },
+    "imageColorBitsRgb": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BITS_32"
+     ]
+    },
+    "imageColorType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "RGB"
+     ]
+    },
+    "imageFileType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PNG"
+     ]
+    },
+    "outputDirectory": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "overwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "pageOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "resolutionX": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "resolutionY": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "423fbffd-2a0f-4b1e-a360-f0cdba9570e7",
+    "commandName": "extractImage",
+    "packageName": "PDF",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$PDFFileSource$"
+      }
+     },
+     {
+      "name": "pageOption",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     },
+     {
+      "name": "imageFileType",
+      "value": {
+       "type": "STRING",
+       "string": "PNG"
+      }
+     },
+     {
+      "name": "outputDirectory",
+      "value": {
+       "type": "STRING",
+       "expression": "$TemporaryFolder$\\TempAI\\Images"
+      }
+     },
+     {
+      "name": "filePrefix",
+      "value": {
+       "type": "STRING",
+       "string": "extract"
+      }
+     },
+     {
+      "name": "overwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "resolutionX",
+      "value": {
+       "type": "NUMBER",
+       "number": "300"
+      }
+     },
+     {
+      "name": "resolutionY",
+      "value": {
+       "type": "NUMBER",
+       "number": "300"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "APIResponse"
+    }
+   },
+   "exemploArquivo": "PDF/3.10.0/extractImage.json"
+  },
+  "3.11.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "filePrefix": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Invoice",
+      "extract",
+      "test"
+     ]
+    },
+    "imageColorBitsRgb": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BITS_32"
+     ]
+    },
+    "imageColorType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "RGB"
+     ]
+    },
+    "imageFileType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "JPEG",
+      "PNG"
+     ]
+    },
+    "jpegQuality": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "outputDirectory": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "overwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "pageOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "resolutionX": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "resolutionY": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 5,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "37f50d66-411f-4b4f-953d-b05835b8ae7e",
+    "commandName": "extractImage",
+    "packageName": "PDF",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$PDFpath$"
+      }
+     },
+     {
+      "name": "pageOption",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     },
+     {
+      "name": "imageFileType",
+      "value": {
+       "type": "STRING",
+       "string": "PNG"
+      }
+     },
+     {
+      "name": "outputDirectory",
+      "value": {
+       "type": "STRING",
+       "expression": "$ImagePath$"
+      }
+     },
+     {
+      "name": "filePrefix",
+      "value": {
+       "type": "STRING",
+       "string": "test"
+      }
+     },
+     {
+      "name": "overwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "resolutionX",
+      "value": {
+       "type": "NUMBER",
+       "number": "300"
+      }
+     },
+     {
+      "name": "resolutionY",
+      "value": {
+       "type": "NUMBER",
+       "number": "300"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "PDFProp"
+    }
+   },
+   "exemploArquivo": "PDF/3.11.0/extractImage.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.8.0-20221222-051223",
+   "para": "3.10.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "ownerSecureText",
+    "userSecureText"
+   ],
+   "valoresNovos": [
+    "filePrefix +['extract']"
+   ]
+  },
+  {
+   "de": "3.10.0",
+   "para": "3.11.0",
+   "atributosNovos": [
+    "jpegQuality"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "filePrefix +['Invoice', 'test']",
+    "imageFileType +['JPEG']"
+   ]
+  }
+ ]
+}

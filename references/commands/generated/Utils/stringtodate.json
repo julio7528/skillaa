@@ -1,0 +1,73 @@
+{
+ "package": "Utils",
+ "command": "stringtodate",
+ "versoes": [
+  "1.0.4-20200329-180246"
+ ],
+ "versaoMaisRecente": "1.0.4-20200329-180246",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.4-20200329-180246": {
+   "atributos": {
+    "datestring": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "format": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MM-dd-yyyy",
+      "yyyy-MM-dd"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 10,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "7f3fe18b-d384-4f14-8b91-5cf78e64f682",
+    "commandName": "stringtodate",
+    "packageName": "Utils",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "datestring",
+      "value": {
+       "type": "STRING",
+       "expression": "$TableRow{\"result.due_date\"}$"
+      }
+     },
+     {
+      "name": "format",
+      "value": {
+       "type": "STRING",
+       "string": "yyyy-MM-dd HH:mm:ss"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "TempDueDate"
+    }
+   },
+   "exemploArquivo": "Utils/1.0.4-20200329-180246/stringtodate.20261105-154804-096.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

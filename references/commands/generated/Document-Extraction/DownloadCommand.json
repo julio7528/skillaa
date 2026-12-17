@@ -1,0 +1,117 @@
+{
+ "package": "Document-Extraction",
+ "command": "DownloadCommand",
+ "versoes": [
+  "3.34.7"
+ ],
+ "versaoMaisRecente": "3.34.7",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.34.7": {
+   "atributos": {
+    "DocumentTypeSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FromVariable"
+     ]
+    },
+    "deleteDocumentAfterDownload": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "documentID": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "documentTypeFromVariable": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "outputFolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "c9fc46b0-5128-466a-9a81-f6483cfc84b5",
+    "commandName": "DownloadCommand",
+    "packageName": "Document-Extraction",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "documentID",
+      "value": {
+       "type": "STRING",
+       "expression": "$DocumentID$"
+      }
+     },
+     {
+      "name": "DocumentTypeSelection",
+      "value": {
+       "type": "STRING",
+       "string": "FromVariable"
+      }
+     },
+     {
+      "name": "documentTypeFromVariable",
+      "value": {
+       "type": "STRING",
+       "expression": "$DocumentType$"
+      }
+     },
+     {
+      "name": "outputFolderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$OutputFolder$"
+      }
+     },
+     {
+      "name": "deleteDocumentAfterDownload",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "DownloadOutputStatus"
+    }
+   },
+   "exemploArquivo": "Document-Extraction/3.34.7/DownloadCommand.20261105-145732-872.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

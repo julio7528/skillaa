@@ -1,0 +1,93 @@
+{
+ "package": "Folder",
+ "command": "renameFolder",
+ "versoes": [
+  "6.13.0"
+ ],
+ "versaoMaisRecente": "6.13.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "6.13.0": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "newFolderName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "44efb27d-3266-4877-a418-ebfa6edffdfd",
+    "commandName": "renameFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$TempFolder_Path$"
+      }
+     },
+     {
+      "name": "newFolderName",
+      "value": {
+       "type": "STRING",
+       "string": "KCAL Outputs"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.13.0/renameFolder.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

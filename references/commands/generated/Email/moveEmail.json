@@ -1,0 +1,1670 @@
+{
+ "package": "Email",
+ "command": "moveEmail",
+ "versoes": [
+  "3.6.0-20210504-084515",
+  "3.7.1-20210831-091101",
+  "3.8.0-20211122-062547",
+  "3.10.1-20220206-024553",
+  "3.10.2-20220406-191511",
+  "3.13.1-20220713-173156",
+  "3.14.3-20220923-220748",
+  "3.15.2-20221006-075826",
+  "3.17.6",
+  "3.18.2",
+  "3.21.1",
+  "3.23.2",
+  "3.33.5"
+ ],
+ "versaoMaisRecente": "3.33.5",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.6.0-20210504-084515": {
+   "atributos": {
+    "destinationfolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    },
+    "sourceFolder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b0067419-e282-48f3-8213-e777866c8cf9",
+    "commandName": "moveEmail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "destinationfolderPath",
+      "value": {
+       "type": "STRING",
+       "string": "Inbox/RPA - Invoice Change Requests"
+      }
+     },
+     {
+      "name": "readStatus",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     },
+     {
+      "name": "sourceFolder",
+      "value": {
+       "type": "STRING",
+       "expression": "$TableRow[0]$"
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "expression": "$EmailDetails{emailSubject}$"
+      }
+     },
+     {
+      "name": "from",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.6.0-20210504-084515/moveEmail.20261105-145854-055.json"
+  },
+  "3.7.1-20210831-091101": {
+   "atributos": {
+    "destinationfolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    },
+    "sourceFolder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "e3d9319c-453d-42c0-9d61-68a3862ae45c",
+    "commandName": "moveEmail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "destinationfolderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vConfigDictionery{\"Global - PtP - Invoice Changes - Complete Email Folder\"}$"
+      }
+     },
+     {
+      "name": "readStatus",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     },
+     {
+      "name": "sourceFolder",
+      "value": {
+       "type": "STRING",
+       "expression": "$vConfigDictionery{\"Global - PtP - Invoice Changes - Root Email Folder\"}$"
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "expression": "$vEmailSubject$"
+      }
+     },
+     {
+      "name": "from",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.7.1-20210831-091101/moveEmail.20261105-155213-899.json"
+  },
+  "3.8.0-20211122-062547": {
+   "atributos": {
+    "destinationfolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UNREAD"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ReadEmail-4"
+     ]
+    },
+    "sourceFolder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "469edf59-69ac-4483-80b5-ae28f5746b9e",
+    "commandName": "moveEmail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "ReadEmail-4"
+      }
+     },
+     {
+      "name": "destinationfolderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$ICompletedFolder$"
+      }
+     },
+     {
+      "name": "readStatus",
+      "value": {
+       "type": "STRING",
+       "string": "UNREAD"
+      }
+     },
+     {
+      "name": "sourceFolder",
+      "value": {
+       "type": "STRING",
+       "expression": "$ISubFolder$"
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "from",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.8.0-20211122-062547/moveEmail.20261105-155130-880.json"
+  },
+  "3.10.1-20220206-024553": {
+   "atributos": {
+    "destinationfolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MoveProcessFolder"
+     ]
+    },
+    "sourceFolder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "8fc1c502-4e4d-45de-9547-c775b7d21f3f",
+    "commandName": "moveEmail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "MoveProcessFolder"
+      }
+     },
+     {
+      "name": "destinationfolderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vProcessFolder$"
+      }
+     },
+     {
+      "name": "readStatus",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     },
+     {
+      "name": "sourceFolder",
+      "value": {
+       "type": "STRING",
+       "expression": "$vMoveFolder$"
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "from",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.10.1-20220206-024553/moveEmail.20261105-155201-653.json"
+  },
+  "3.10.2-20220406-191511": {
+   "atributos": {
+    "destinationfolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UNREAD"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ReadEmail",
+      "ReadEmail1"
+     ]
+    },
+    "sourceFolder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "dcdf8054-b927-4e49-bf22-fd511e53db0b",
+    "commandName": "moveEmail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "ReadEmail"
+      }
+     },
+     {
+      "name": "destinationfolderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vProcessedEmailFolder$"
+      }
+     },
+     {
+      "name": "readStatus",
+      "value": {
+       "type": "STRING",
+       "string": "UNREAD"
+      }
+     },
+     {
+      "name": "sourceFolder",
+      "value": {
+       "type": "STRING",
+       "expression": "$vFolder$"
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "expression": "$vSubject$"
+      }
+     },
+     {
+      "name": "from",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.10.2-20220406-191511/moveEmail.20261105-155155-728.json"
+  },
+  "3.13.1-20220713-173156": {
+   "atributos": {
+    "destinationfolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UNREAD"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession-Folder"
+     ]
+    },
+    "since": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceFolder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "693c650a-8c6a-47c8-874c-0b094a6fc924",
+    "commandName": "moveEmail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession-Folder"
+      }
+     },
+     {
+      "name": "destinationfolderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$IEmailSubFolder$"
+      }
+     },
+     {
+      "name": "readStatus",
+      "value": {
+       "type": "STRING",
+       "string": "UNREAD"
+      }
+     },
+     {
+      "name": "sourceFolder",
+      "value": {
+       "type": "STRING",
+       "expression": "$IEmailFolder$"
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "expression": "$IEmailSubject$"
+      }
+     },
+     {
+      "name": "from",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.13.1-20220713-173156/moveEmail.20261105-154116-668.json"
+  },
+  "3.14.3-20220923-220748": {
+   "atributos": {
+    "destinationfolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    },
+    "sourceFolder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "b1bd40f4-95c0-4c39-a2d7-12e3895ff9ae",
+    "commandName": "moveEmail",
+    "packageName": "Email",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "destinationfolderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$IDictConfig{\"Global - Email - Archive Folder\"}$"
+      }
+     },
+     {
+      "name": "readStatus",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     },
+     {
+      "name": "sourceFolder",
+      "value": {
+       "type": "STRING",
+       "expression": "$IDictConfig{\"Global - Email - Folder\"}$"
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "from",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.14.3-20220923-220748/moveEmail.20261105-154550-927.json"
+  },
+  "3.15.2-20221006-075826": {
+   "atributos": {
+    "destinationfolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sourceFolder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Inbox"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "874cc8c1-4d3c-44b3-9d14-8fd2c52fa87a",
+    "commandName": "moveEmail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "BotProdAccountEmailSession"
+      }
+     },
+     {
+      "name": "destinationfolderPath",
+      "value": {
+       "type": "STRING",
+       "string": "Inbox/RTR-01 Input Emails"
+      }
+     },
+     {
+      "name": "readStatus",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     },
+     {
+      "name": "sourceFolder",
+      "value": {
+       "type": "STRING",
+       "string": "Inbox"
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "string": "Request ID"
+      }
+     },
+     {
+      "name": "from",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.15.2-20221006-075826/moveEmail.20261105-155335-503.json"
+  },
+  "3.17.6": {
+   "atributos": {
+    "destinationfolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    },
+    "sourceFolder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "70d4f778-9dcb-4c55-ab10-969ff282ece0",
+    "commandName": "moveEmail",
+    "packageName": "Email",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "destinationfolderPath",
+      "value": {
+       "type": "STRING",
+       "string": "Inbox/TestCompleted"
+      }
+     },
+     {
+      "name": "readStatus",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     },
+     {
+      "name": "sourceFolder",
+      "value": {
+       "type": "STRING",
+       "string": "Inbox/Test"
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "from",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.17.6/moveEmail.20261105-150011-252.json"
+  },
+  "3.18.2": {
+   "atributos": {
+    "destinationfolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    },
+    "sourceFolder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Inbox"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "5ac29713-46ae-44dd-b95f-b4f985f48162",
+    "commandName": "moveEmail",
+    "packageName": "Email",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "destinationfolderPath",
+      "value": {
+       "type": "STRING",
+       "string": "Inbox/LEG-01 Input Emails"
+      }
+     },
+     {
+      "name": "readStatus",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     },
+     {
+      "name": "sourceFolder",
+      "value": {
+       "type": "STRING",
+       "string": "Inbox"
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "from",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.18.2/moveEmail.20261105-154218-375.json"
+  },
+  "3.21.1": {
+   "atributos": {
+    "destinationfolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    },
+    "sourceFolder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Inbox"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "4a4fc2a3-6e5a-41d6-9618-b50f4d182275",
+    "commandName": "moveEmail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "destinationfolderPath",
+      "value": {
+       "type": "STRING",
+       "string": "Inbox/HR-07 Processed Emails"
+      }
+     },
+     {
+      "name": "readStatus",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     },
+     {
+      "name": "sourceFolder",
+      "value": {
+       "type": "STRING",
+       "string": "Inbox"
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "string": "Bot: Send Orientation Emails"
+      }
+     },
+     {
+      "name": "from",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.21.1/moveEmail.20261105-154626-811.json"
+  },
+  "3.23.2": {
+   "atributos": {
+    "destinationfolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL",
+      "READ"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    },
+    "sourceFolder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Inbox"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "b6c27958-4ba8-4b2e-ac6e-4b2fa7c55f49",
+    "commandName": "moveEmail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "destinationfolderPath",
+      "value": {
+       "type": "STRING",
+       "string": "Inbox/HR-11_2_Processed Emails"
+      }
+     },
+     {
+      "name": "readStatus",
+      "value": {
+       "type": "STRING",
+       "string": "ALL"
+      }
+     },
+     {
+      "name": "sourceFolder",
+      "value": {
+       "type": "STRING",
+       "string": "Inbox"
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "string": "RE: HR-11.2 Docusign Retrieve - Process Complete"
+      }
+     },
+     {
+      "name": "from",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.23.2/moveEmail.20261105-154632-534.json"
+  },
+  "3.33.5": {
+   "atributos": {
+    "destinationfolderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "from": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "readStatus": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UNREAD"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailSession"
+     ]
+    },
+    "sourceFolder": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Inbox"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "788bddad-c09b-458d-9a13-731d8007a2f1",
+    "commandName": "moveEmail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "EmailSession"
+      }
+     },
+     {
+      "name": "destinationfolderPath",
+      "value": {
+       "type": "STRING",
+       "string": "Inbox/PGM/Input"
+      }
+     },
+     {
+      "name": "readStatus",
+      "value": {
+       "type": "STRING",
+       "string": "UNREAD"
+      }
+     },
+     {
+      "name": "sourceFolder",
+      "value": {
+       "type": "STRING",
+       "string": "Inbox"
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "expression": "$strEmailSubject$"
+      }
+     },
+     {
+      "name": "from",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.33.5/moveEmail.20261105-154617-704.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.7.1-20210831-091101",
+   "para": "3.8.0-20211122-062547",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "readStatus +['UNREAD']",
+    "sessionName +['ReadEmail-4']"
+   ]
+  },
+  {
+   "de": "3.8.0-20211122-062547",
+   "para": "3.10.1-20220206-024553",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "readStatus +['ALL']",
+    "sessionName +['MoveProcessFolder']"
+   ]
+  },
+  {
+   "de": "3.10.1-20220206-024553",
+   "para": "3.10.2-20220406-191511",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "readStatus +['UNREAD']",
+    "sessionName +['ReadEmail', 'ReadEmail1']"
+   ]
+  },
+  {
+   "de": "3.10.2-20220406-191511",
+   "para": "3.13.1-20220713-173156",
+   "atributosNovos": [
+    "since"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['EmailSession-Folder']"
+   ]
+  },
+  {
+   "de": "3.13.1-20220713-173156",
+   "para": "3.14.3-20220923-220748",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "since"
+   ],
+   "valoresNovos": [
+    "readStatus +['ALL']",
+    "sessionName +['EmailSession']"
+   ]
+  },
+  {
+   "de": "3.14.3-20220923-220748",
+   "para": "3.15.2-20221006-075826",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sourceFolder +['Inbox']"
+   ]
+  },
+  {
+   "de": "3.15.2-20221006-075826",
+   "para": "3.17.6",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['EmailSession']"
+   ]
+  },
+  {
+   "de": "3.17.6",
+   "para": "3.18.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sourceFolder +['Inbox']"
+   ]
+  },
+  {
+   "de": "3.21.1",
+   "para": "3.23.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "readStatus +['READ']"
+   ]
+  },
+  {
+   "de": "3.23.2",
+   "para": "3.33.5",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "readStatus +['UNREAD']"
+   ]
+  }
+ ]
+}

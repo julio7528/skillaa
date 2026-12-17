@@ -1,0 +1,137 @@
+{
+ "package": "Excel_MS",
+ "command": "ConvertToPDF",
+ "versoes": [
+  "6.19.1"
+ ],
+ "versaoMaisRecente": "6.19.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "6.19.1": {
+   "atributos": {
+    "convertSheetType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SPECIFIC_SHEET"
+     ]
+    },
+    "fileStorageLocation": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "overwriteFile": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "OVERWRITE"
+     ]
+    },
+    "pdfFileName": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Coversheet"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "b2ca936d-42a4-40da-b03b-c167a5655c47",
+    "commandName": "ConvertToPDF",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "convertSheetType",
+      "value": {
+       "type": "STRING",
+       "string": "SPECIFIC_SHEET"
+      }
+     },
+     {
+      "name": "sheetName",
+      "value": {
+       "type": "STRING",
+       "expression": "$CoverSheetName$"
+      }
+     },
+     {
+      "name": "pdfFileName",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$strIndexNum$-$CompanyName$-$strJuris_Abbrev$-$strCorptaxCode$-$strReturnType$.pdf"
+      }
+     },
+     {
+      "name": "fileStorageLocation",
+      "value": {
+       "type": "STRING",
+       "expression": "$PdfFiles$"
+      }
+     },
+     {
+      "name": "overwriteFile",
+      "value": {
+       "type": "STRING",
+       "string": "OVERWRITE"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "CoverSheetValidation"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.19.1/ConvertToPDF.2.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

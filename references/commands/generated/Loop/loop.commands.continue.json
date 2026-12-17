@@ -1,0 +1,408 @@
+{
+ "package": "Loop",
+ "command": "loop.commands.continue",
+ "versoes": [
+  "2.1.0-20201014-042808",
+  "2.1.0-20201126-165429",
+  "2.1.0-20210118-185321",
+  "2.2.0-20210227-025721",
+  "3.0.0-20210504-152940",
+  "3.0.0-20210722-144335",
+  "3.1.0-20211011-141812",
+  "3.4.0-20220127-062837",
+  "3.5.0-20220416-233919",
+  "3.6.0-20220928-191723",
+  "3.7.4-20230214-021503",
+  "3.7.5-20230316-155504",
+  "3.8.1-20231117-175130",
+  "3.9.2-20241212-064706",
+  "3.10.0-20251030-061555"
+ ],
+ "versaoMaisRecente": "3.10.0-20251030-061555",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0-20201014-042808": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 8,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "dc637dc9-be5a-4178-876c-3e51e45923de",
+    "commandName": "loop.commands.continue",
+    "packageName": "Loop",
+    "disabled": false
+   },
+   "exemploArquivo": "Loop/2.1.0-20201014-042808/loop.commands.continue.json"
+  },
+  "2.1.0-20201126-165429": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 29,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "efbb28f1-0a37-4a6d-ba99-424e5bda9fc8",
+    "commandName": "loop.commands.continue",
+    "packageName": "Loop",
+    "disabled": false
+   },
+   "exemploArquivo": "Loop/2.1.0-20201126-165429/loop.commands.continue.20261105-155201-706.json"
+  },
+  "2.1.0-20210118-185321": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 54,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "1c86ea45-64f2-4dbd-a8d5-5353278713dd",
+    "commandName": "loop.commands.continue",
+    "packageName": "Loop",
+    "disabled": false
+   },
+   "exemploArquivo": "Loop/2.1.0-20210118-185321/loop.commands.continue.json"
+  },
+  "2.2.0-20210227-025721": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 29,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "a2a449bb-02eb-4d0f-be2a-2c057def095f",
+    "commandName": "loop.commands.continue",
+    "packageName": "Loop",
+    "disabled": false
+   },
+   "exemploArquivo": "Loop/2.2.0-20210227-025721/loop.commands.continue.20261105-154116-766.json"
+  },
+  "3.0.0-20210504-152940": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 92,
+   "botsDistintos": 20,
+   "exemplo": {
+    "uid": "2c93e078-6e64-428f-ba55-ce7bc9ae5198",
+    "commandName": "loop.commands.continue",
+    "packageName": "Loop",
+    "disabled": false
+   },
+   "exemploArquivo": "Loop/3.0.0-20210504-152940/loop.commands.continue.json"
+  },
+  "3.0.0-20210722-144335": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 17,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "ff7cdbcc-6dd4-452d-8c85-56dec779ccbf",
+    "commandName": "loop.commands.continue",
+    "packageName": "Loop",
+    "disabled": false
+   },
+   "exemploArquivo": "Loop/3.0.0-20210722-144335/loop.commands.continue.20261105-155122-754.json"
+  },
+  "3.1.0-20211011-141812": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 9,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "6b111e71-092d-4a71-ae9a-6b794f74370d",
+    "commandName": "loop.commands.continue",
+    "packageName": "Loop",
+    "disabled": false
+   },
+   "exemploArquivo": "Loop/3.1.0-20211011-141812/loop.commands.continue.json"
+  },
+  "3.4.0-20220127-062837": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 23,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "5fa4beab-600c-4ba4-b47d-5004d457312c",
+    "commandName": "loop.commands.continue",
+    "packageName": "Loop",
+    "disabled": false
+   },
+   "exemploArquivo": "Loop/3.4.0-20220127-062837/loop.commands.continue.json"
+  },
+  "3.5.0-20220416-233919": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 31,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "2086b9e1-7469-4be6-b4e2-3536b0fa9789",
+    "commandName": "loop.commands.continue",
+    "packageName": "Loop",
+    "disabled": false
+   },
+   "exemploArquivo": "Loop/3.5.0-20220416-233919/loop.commands.continue.20261105-154012-526.json"
+  },
+  "3.6.0-20220928-191723": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 42,
+   "botsDistintos": 19,
+   "exemplo": {
+    "uid": "6b4ea117-57e9-40f8-9190-f96e186a1187",
+    "commandName": "loop.commands.continue",
+    "packageName": "Loop",
+    "disabled": false
+   },
+   "exemploArquivo": "Loop/3.6.0-20220928-191723/loop.commands.continue.json"
+  },
+  "3.7.4-20230214-021503": {
+   "atributos": {
+    "anchor": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 32,
+   "botsDistintos": 17,
+   "exemplo": {
+    "uid": "1fc100fd-dd50-4d44-84cf-22ef03f3f841",
+    "commandName": "loop.commands.continue",
+    "packageName": "Loop",
+    "disabled": false,
+    "attributes": []
+   },
+   "exemploArquivo": "Loop/3.7.4-20230214-021503/loop.commands.continue.json"
+  },
+  "3.7.5-20230316-155504": {
+   "atributos": {
+    "anchor": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 81,
+   "botsDistintos": 21,
+   "exemplo": {
+    "uid": "61572060-c837-4f56-8a7c-102a0e92c9fc",
+    "commandName": "loop.commands.continue",
+    "packageName": "Loop",
+    "disabled": false,
+    "attributes": []
+   },
+   "exemploArquivo": "Loop/3.7.5-20230316-155504/loop.commands.continue.json"
+  },
+  "3.8.1-20231117-175130": {
+   "atributos": {
+    "anchor": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Agreements",
+      "CheckEnvelopeStatus",
+      "Continue",
+      "IDOCFILE",
+      "IndividualRowID",
+      "PROMPT",
+      "Report",
+      "Retry",
+      "UserSysIDList3",
+      "UserSysIDList4",
+      "allsnowfields"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 19,
+   "ocorrencias": 537,
+   "botsDistintos": 153,
+   "exemplo": {
+    "uid": "447fd34e-6a09-4189-964b-83d75bd917bd",
+    "commandName": "loop.commands.continue",
+    "packageName": "Loop",
+    "disabled": false,
+    "attributes": []
+   },
+   "exemploArquivo": "Loop/3.8.1-20231117-175130/loop.commands.continue.json"
+  },
+  "3.9.2-20241212-064706": {
+   "atributos": {
+    "anchor": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EmailLoop",
+      "PPC",
+      "Paramount",
+      "Viacom",
+      "taskgidlist"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 201,
+   "botsDistintos": 65,
+   "exemplo": {
+    "uid": "bf75c8bc-0b68-4a73-8f02-0708f88ff74d",
+    "commandName": "loop.commands.continue",
+    "packageName": "Loop",
+    "disabled": false,
+    "attributes": []
+   },
+   "exemploArquivo": "Loop/3.9.2-20241212-064706/loop.commands.continue.json"
+  },
+  "3.10.0-20251030-061555": {
+   "atributos": {
+    "anchor": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CSVTblLoop",
+      "CheckSCTaskSnowSyncValue",
+      "EmailLoop"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 209,
+   "botsDistintos": 62,
+   "exemplo": {
+    "uid": "62a693fd-e16b-413b-b76c-9938376b6857",
+    "commandName": "loop.commands.continue",
+    "packageName": "Loop",
+    "disabled": false,
+    "attributes": []
+   },
+   "exemploArquivo": "Loop/3.10.0-20251030-061555/loop.commands.continue.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.6.0-20220928-191723",
+   "para": "3.7.4-20230214-021503",
+   "atributosNovos": [
+    "anchor"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.7.5-20230316-155504",
+   "para": "3.8.1-20231117-175130",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "anchor +['Agreements', 'CheckEnvelopeStatus', 'Continue', 'IDOCFILE', 'IndividualRowID', 'PROMPT', 'Report', 'Retry', 'UserSysIDList3', 'UserSysIDList4', 'allsnowfields']"
+   ]
+  },
+  {
+   "de": "3.8.1-20231117-175130",
+   "para": "3.9.2-20241212-064706",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "anchor +['EmailLoop', 'PPC', 'Paramount', 'Viacom', 'taskgidlist']"
+   ]
+  },
+  {
+   "de": "3.9.2-20241212-064706",
+   "para": "3.10.0-20251030-061555",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "anchor +['CSVTblLoop', 'CheckSCTaskSnowSyncValue']"
+   ]
+  }
+ ]
+}

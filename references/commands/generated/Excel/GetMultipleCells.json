@@ -1,0 +1,627 @@
+{
+ "package": "Excel",
+ "command": "GetMultipleCells",
+ "versoes": [
+  "2.4.0-20201126-165604",
+  "2.8.0-20210504-153127",
+  "6.10.3-20220630-102036",
+  "6.11.0-20220919-135307",
+  "6.15.0",
+  "6.18.1",
+  "6.20.0",
+  "6.23.8",
+  "6.23.15"
+ ],
+ "versaoMaisRecente": "6.23.15",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.4.0-20201126-165604": {
+   "atributos": {
+    "loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 11,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "c80812a7-85a0-453d-acc3-d1379fd7a295",
+    "commandName": "GetMultipleCells",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "loopSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ALL_ROWS"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Customer Setup Fields Map"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "OCustomerSetupFieldsMap"
+    }
+   },
+   "exemploArquivo": "Excel/2.4.0-20201126-165604/GetMultipleCells.20261105-155129-806.json"
+  },
+  "2.8.0-20210504-153127": {
+   "atributos": {
+    "loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 16,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "59bea600-a10c-44c4-bcd2-bf59484c0066",
+    "commandName": "GetMultipleCells",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "loopSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ALL_ROWS"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "CompanyCountryMap"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "OCompanyCountryMap"
+    }
+   },
+   "exemploArquivo": "Excel/2.8.0-20210504-153127/GetMultipleCells.20261105-154116-256.json"
+  },
+  "6.10.3-20220630-102036": {
+   "atributos": {
+    "loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "58622d67-7654-4723-bc6b-1a02f2882d09",
+    "commandName": "GetMultipleCells",
+    "packageName": "Excel",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "loopSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ALL_ROWS"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vWorkitemExcelData"
+    }
+   },
+   "exemploArquivo": "Excel/6.10.3-20220630-102036/GetMultipleCells.20261105-155150-227.json"
+  },
+  "6.11.0-20220919-135307": {
+   "atributos": {
+    "loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "a058117b-7376-4765-a6a1-8bb4c2ce6cbc",
+    "commandName": "GetMultipleCells",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "loopSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ALL_ROWS"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vAllActivePropTableData"
+    }
+   },
+   "exemploArquivo": "Excel/6.11.0-20220919-135307/GetMultipleCells.20261105-150056-281.json"
+  },
+  "6.15.0": {
+   "atributos": {
+    "loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "e8a26537-b40d-4fcb-aeff-a82aa89f3701",
+    "commandName": "GetMultipleCells",
+    "packageName": "Excel",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "loopSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ALL_ROWS"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "TempFile"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "TempExcelData"
+    }
+   },
+   "exemploArquivo": "Excel/6.15.0/GetMultipleCells.20261105-150204-855.json"
+  },
+  "6.18.1": {
+   "atributos": {
+    "loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 9,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "68d25423-5ba0-406a-8c9a-0718b40358f3",
+    "commandName": "GetMultipleCells",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "loopSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ALL_ROWS"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Input"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SourceReportTable"
+    }
+   },
+   "exemploArquivo": "Excel/6.18.1/GetMultipleCells.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "fromRow": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS",
+      "SPECIFIC_ROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "toRow": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 18,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "8c627e0c-2f02-4e47-8f3f-c257c6e1fddd",
+    "commandName": "GetMultipleCells",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "loopSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ALL_ROWS"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "OutputTable"
+    }
+   },
+   "exemploArquivo": "Excel/6.20.0/GetMultipleCells.json"
+  },
+  "6.23.8": {
+   "atributos": {
+    "loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "c6cfc436-c220-4ae7-99cb-0fd080a86f4d",
+    "commandName": "GetMultipleCells",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "loopSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ALL_ROWS"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "tChatDataTable"
+    }
+   },
+   "exemploArquivo": "Excel/6.23.8/GetMultipleCells.20261105-154851-348.json"
+  },
+  "6.23.15": {
+   "atributos": {
+    "loopSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ALL_ROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 8,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "174327a6-6afa-4be5-99fc-019124512374",
+    "commandName": "GetMultipleCells",
+    "packageName": "Excel",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "loopSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ALL_ROWS"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "S1"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "USedtypedata"
+    }
+   },
+   "exemploArquivo": "Excel/6.23.15/GetMultipleCells.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "6.18.1",
+   "para": "6.20.0",
+   "atributosNovos": [
+    "fromRow",
+    "toRow"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "loopSelection +['SPECIFIC_ROWS']"
+   ]
+  },
+  {
+   "de": "6.20.0",
+   "para": "6.23.8",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "fromRow",
+    "toRow"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

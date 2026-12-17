@@ -1,0 +1,562 @@
+{
+ "package": "Excel_MS",
+ "command": "RunMacro",
+ "versoes": [
+  "6.7.0-20220120-073818",
+  "6.11.0-20220919-135308",
+  "6.14.0-20221221-171419",
+  "6.16.4",
+  "6.19.1",
+  "6.20.0",
+  "6.23.12"
+ ],
+ "versaoMaisRecente": "6.23.12",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "6.7.0-20220120-073818": {
+   "atributos": {
+    "macroArgs": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "macroName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FormatCell"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "f4ecdca1-cc38-4920-abb2-1b760fd8d343",
+    "commandName": "RunMacro",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "macroName",
+      "value": {
+       "type": "STRING",
+       "string": "FormatCell"
+      }
+     },
+     {
+      "name": "macroArgs",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Macro"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.7.0-20220120-073818/RunMacro.20261105-150055-255.json"
+  },
+  "6.11.0-20220919-135308": {
+   "atributos": {
+    "macroArgs": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "macroName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "MoveWorksheet"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 5,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "2a8ec51d-224c-40da-9423-01d2b37aaf0e",
+    "commandName": "RunMacro",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "macroName",
+      "value": {
+       "type": "STRING",
+       "string": "ChangeCaseToTitleWithArguments"
+      }
+     },
+     {
+      "name": "macroArgs",
+      "value": {
+       "type": "STRING",
+       "expression": "$column$,$Contact_sheet$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.11.0-20220919-135308/RunMacro.20261105-150047-517.json"
+  },
+  "6.14.0-20221221-171419": {
+   "atributos": {
+    "macroArgs": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "macroName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "d6b235b1-b3a0-407c-bcc9-28ab60837a53",
+    "commandName": "RunMacro",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "macroName",
+      "value": {
+       "type": "STRING",
+       "string": "ChangeCaseToTitleWithArguments"
+      }
+     },
+     {
+      "name": "macroArgs",
+      "value": {
+       "type": "STRING",
+       "expression": "$column$,$Showsheet$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.14.0-20221221-171419/RunMacro.20261105-154623-552.json"
+  },
+  "6.16.4": {
+   "atributos": {
+    "macroArgs": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "macroName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FormatAndSort"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "a74ee922-c9bd-4652-97f9-b9968b8ed965",
+    "commandName": "RunMacro",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "macroName",
+      "value": {
+       "type": "STRING",
+       "string": "FormatAndSort"
+      }
+     },
+     {
+      "name": "macroArgs",
+      "value": {
+       "type": "STRING",
+       "expression": "$filePath$$fileName$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.16.4/RunMacro.20261105-154748-653.json"
+  },
+  "6.19.1": {
+   "atributos": {
+    "macroArgs": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "macroName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Autofit_Border",
+      "CopyExcelDataToPPT_3",
+      "CopyExcelDataToPPT_4",
+      "DeleteEmptyRowsInSheet",
+      "DeleteSheet",
+      "FormatCell",
+      "Num_Date_Format",
+      "Retrieve",
+      "Update_Coc"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 15,
+   "ocorrencias": 21,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "bed60864-fd7d-4dbc-ad18-d27b2d7e8fc5",
+    "commandName": "RunMacro",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "macroName",
+      "value": {
+       "type": "STRING",
+       "string": "DeleteEmptyRowsInSheet"
+      }
+     },
+     {
+      "name": "macroArgs",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "MacroFile"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.19.1/RunMacro.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "macroArgs": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "macroName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "ConvertFGHIJtoNumber",
+      "ConvertKLtoDollar"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 32,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "98420b5e-17d6-4c37-b6d7-318c18f6846a",
+    "commandName": "RunMacro",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "macroName",
+      "value": {
+       "type": "STRING",
+       "expression": "$MacrosConvertCurrency$"
+      }
+     },
+     {
+      "name": "macroArgs",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ExcelPivotAppend$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.20.0/RunMacro.json"
+  },
+  "6.23.12": {
+   "atributos": {
+    "macroArgs": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "macroName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "c1ca8877-1658-4add-80f4-d0667997ef74",
+    "commandName": "RunMacro",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "macroName",
+      "value": {
+       "type": "STRING",
+       "string": "Remove_Unused_Rows_From_Campaigns"
+      }
+     },
+     {
+      "name": "macroArgs",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.12/RunMacro.20261105-154111-024.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "6.7.0-20220120-073818",
+   "para": "6.11.0-20220919-135308",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "macroName +['MoveWorksheet']"
+   ]
+  },
+  {
+   "de": "6.14.0-20221221-171419",
+   "para": "6.16.4",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "macroName +['FormatAndSort']"
+   ]
+  },
+  {
+   "de": "6.16.4",
+   "para": "6.19.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "macroName +['Autofit_Border', 'CopyExcelDataToPPT_3', 'CopyExcelDataToPPT_4', 'DeleteEmptyRowsInSheet', 'DeleteSheet', 'FormatCell', 'Num_Date_Format', 'Retrieve', 'Update_Coc']"
+   ]
+  },
+  {
+   "de": "6.19.1",
+   "para": "6.20.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "macroName +['ConvertFGHIJtoNumber', 'ConvertKLtoDollar']"
+   ]
+  }
+ ]
+}

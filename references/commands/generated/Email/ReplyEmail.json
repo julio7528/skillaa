@@ -1,0 +1,287 @@
+{
+ "package": "Email",
+ "command": "ReplyEmail",
+ "versoes": [
+  "3.6.0-20210504-084515",
+  "3.10.1-20220206-024553"
+ ],
+ "versaoMaisRecente": "3.10.1-20220206-024553",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.6.0-20210504-084515": {
+   "atributos": {
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PLAINTEXT"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "OUTLOOK"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "c719b806-2a5e-4573-a5b9-02675a33b639",
+    "commandName": "ReplyEmail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "PLAINTEXT"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "$vEmail_Message$"
+      }
+     },
+     {
+      "name": "goGreen",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "OUTLOOK"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.6.0-20210504-084515/ReplyEmail.20261105-155214-557.json"
+  },
+  "3.10.1-20220206-024553": {
+   "atributos": {
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PLAINTEXT"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "7b89c63e-1ffa-4eb6-9984-3c21aad15245",
+    "commandName": "ReplyEmail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "expression": "$vErrorEmailCC$"
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "PLAINTEXT"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "Hello!,<br/><br/>Email subject is invalid, hence unable to process this request. please resend the email request with correct email subject to proceed further.<br/><br/>Regards<br/>$vUserName$\n\n"
+      }
+     },
+     {
+      "name": "goGreen",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "EWS"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.10.1-20220206-024553/ReplyEmail.20261105-155201-615.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.6.0-20210504-084515",
+   "para": "3.10.1-20220206-024553",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "serverType +['EWS']"
+   ]
+  }
+ ]
+}

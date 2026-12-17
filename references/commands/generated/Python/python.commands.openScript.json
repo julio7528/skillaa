@@ -1,0 +1,409 @@
+{
+ "package": "Python",
+ "command": "python.commands.openScript",
+ "versoes": [
+  "2.5.0-20210128-041208",
+  "2.16.0",
+  "2.19.0",
+  "2.20.0"
+ ],
+ "versaoMaisRecente": "2.20.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.5.0-20210128-041208": {
+   "atributos": {
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SCRIPT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "4e2784a3-df58-475c-8b77-0ecccfd8a367",
+    "commandName": "python.commands.openScript",
+    "packageName": "Python",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "import PyPDF2\nimport re\nimport os\n\n\ndef test(Z):\n  object = PyPDF2.PdfFileReader(\"510 Report Sample 1.pdf\")\n  Z = os.getcwd()\n  NumPages  = object.getNumPages()\n  String = \"PRODUCT SUMMARY REPORT\"\n  l_page_num = \"\"\n  l_bk_pnt = \"\"\n  l_marker = \"\"\n  page_list = []\n  for i in range(0, NumPages):\n    P...(874 bytes)"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "STRING",
+       "string": "3"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Python/2.5.0-20210128-041208/python.commands.openScript.json"
+  },
+  "2.16.0": {
+   "atributos": {
+    "file": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FILE"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "f75705a6-b85c-4a32-a481-9ebc78461865",
+    "commandName": "python.commands.openScript",
+    "packageName": "Python",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Script Xlsx Processing"
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "FILE"
+      }
+     },
+     {
+      "name": "file",
+      "value": {
+       "type": "FILE",
+       "string": "repository:///Automation%20Anywhere/Bot%20Store/test.py"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "STRING",
+       "string": "3"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Python/2.16.0/python.commands.openScript.20261105-145750-206.json"
+  },
+  "2.19.0": {
+   "atributos": {
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SCRIPT"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 8,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "2fb12d6e-42cb-4e99-ad21-bfa2b817780f",
+    "commandName": "python.commands.openScript",
+    "packageName": "Python",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "import re\nfrom datetime import datetime\nfrom openpyxl import load_workbook\n\ndef format_excel_dates(file_path):\n    wb = load_workbook(filename=file_path)\n    ws = wb.active\n    error_log = []\n\n    def parse_date(value, row_num, col_letter):\n        try:\n            if isinstance(value, datetime):\n  ...(2103 bytes)"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "STRING",
+       "string": "3"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Python/2.19.0/python.commands.openScript.20261105-154227-314.json"
+  },
+  "2.20.0": {
+   "atributos": {
+    "file": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "pythonInterpreterPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FILE",
+      "SCRIPT"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 245,
+   "botsDistintos": 90,
+   "exemplo": {
+    "uid": "611527ff-a078-4c98-9bd6-51c7755fdd92",
+    "commandName": "python.commands.openScript",
+    "packageName": "Python",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "import zipfile\nimport re\nimport os\nimport sys\nimport json\nimport traceback\nfrom datetime import datetime\n\n\nprint(\"Script loaded successfully\")\n\n\n# ============================================================\n# LOG WRITER\n# ============================================================\n\ndef write_log(l...(17845 bytes)"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "STRING",
+       "string": "3"
+      }
+     },
+     {
+      "name": "pythonInterpreterPath",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "Python/2.20.0/python.commands.openScript.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.5.0-20210128-041208",
+   "para": "2.16.0",
+   "atributosNovos": [
+    "file"
+   ],
+   "atributosAusentes": [
+    "script"
+   ],
+   "valoresNovos": [
+    "scriptOption +['FILE']"
+   ]
+  },
+  {
+   "de": "2.16.0",
+   "para": "2.19.0",
+   "atributosNovos": [
+    "script"
+   ],
+   "atributosAusentes": [
+    "file",
+    "session"
+   ],
+   "valoresNovos": [
+    "scriptOption +['SCRIPT']"
+   ]
+  },
+  {
+   "de": "2.19.0",
+   "para": "2.20.0",
+   "atributosNovos": [
+    "file",
+    "pythonInterpreterPath"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "scriptOption +['FILE']"
+   ]
+  }
+ ]
+}

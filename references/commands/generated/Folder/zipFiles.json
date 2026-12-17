@@ -1,0 +1,848 @@
+{
+ "package": "Folder",
+ "command": "zipFiles",
+ "versoes": [
+  "2.2.0-20200831-031100",
+  "4.0.0-20210504-152839",
+  "6.8.0",
+  "6.11.0",
+  "6.12.1",
+  "6.13.0"
+ ],
+ "versaoMaisRecente": "6.13.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20200831-031100": {
+   "atributos": {
+    "compressionLevel": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Normal"
+     ]
+    },
+    "filterExtensions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isDeleteOriginalFiles": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isUpdateNewer": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "password": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "sourcePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "targetPath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "7810738f-25fe-4763-a4ba-3d9fd9b3657c",
+    "commandName": "zipFiles",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourcePath",
+      "value": {
+       "type": "STRING",
+       "expression": "$l_comp_out$"
+      }
+     },
+     {
+      "name": "filterExtensions",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "targetPath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$l_comp_out$$l_file_ext$.zip"
+      }
+     },
+     {
+      "name": "isUpdateNewer",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "isDeleteOriginalFiles",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "compressionLevel",
+      "value": {
+       "type": "STRING",
+       "string": "Normal"
+      }
+     },
+     {
+      "name": "password",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "",
+        "lockerName": "",
+        "attributeName": ""
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/2.2.0-20200831-031100/zipFiles.json"
+  },
+  "4.0.0-20210504-152839": {
+   "atributos": {
+    "compressionLevel": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Normal"
+     ]
+    },
+    "filterExtensions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "filterType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "StringValue"
+     ]
+    },
+    "isDeleteOriginalFiles": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isUpdateNewer": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "password": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "sourcePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "targetPath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "528b51f4-dbad-445a-8170-c8ba855975a1",
+    "commandName": "zipFiles",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourcePath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrReportFolderPath$\\$vCurrentDateTime$"
+      }
+     },
+     {
+      "name": "filterType",
+      "value": {
+       "type": "STRING",
+       "string": "StringValue"
+      }
+     },
+     {
+      "name": "filterExtensions",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "targetPath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vStrReportFolderPath$/$vCurrentDateTime$/CompressedFiles.zip"
+      }
+     },
+     {
+      "name": "isUpdateNewer",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDeleteOriginalFiles",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "compressionLevel",
+      "value": {
+       "type": "STRING",
+       "string": "Normal"
+      }
+     },
+     {
+      "name": "password",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "",
+        "lockerName": "",
+        "attributeName": ""
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/4.0.0-20210504-152839/zipFiles.20261105-154801-039.json"
+  },
+  "6.8.0": {
+   "atributos": {
+    "compressionLevel": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Normal"
+     ]
+    },
+    "filterExtensions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "filterType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "StringValue"
+     ]
+    },
+    "isDeleteOriginalFiles": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isUpdateNewer": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourcePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "targetPath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "75b589c3-086e-4713-85f9-a4318c91c91f",
+    "commandName": "zipFiles",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourcePath",
+      "value": {
+       "type": "STRING",
+       "string": "D:\\RPA\\AD-01\\FCC Orders and Invoices\\Screenshots\\Error"
+      }
+     },
+     {
+      "name": "filterType",
+      "value": {
+       "type": "STRING",
+       "string": "StringValue"
+      }
+     },
+     {
+      "name": "filterExtensions",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "targetPath",
+      "value": {
+       "type": "FILE",
+       "expression": "file:///D:/RPA/AD-01/FCC%20Orders%20and%20Invoices/Screenshots/Errors%20-%20$DateTimeinString$.zip"
+      }
+     },
+     {
+      "name": "isUpdateNewer",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDeleteOriginalFiles",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "compressionLevel",
+      "value": {
+       "type": "STRING",
+       "string": "Normal"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.8.0/zipFiles.20261105-150204-651.json"
+  },
+  "6.11.0": {
+   "atributos": {
+    "compressionLevel": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Normal"
+     ]
+    },
+    "filterExtensions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "filterType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "StringValue"
+     ]
+    },
+    "isDeleteOriginalFiles": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isUpdateNewer": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourcePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "targetPath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "80328c07-7743-410d-89c9-cd09c68f8db9",
+    "commandName": "zipFiles",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourcePath",
+      "value": {
+       "type": "STRING",
+       "expression": "$TempFolder_Screenshot_ReqId$"
+      }
+     },
+     {
+      "name": "filterType",
+      "value": {
+       "type": "STRING",
+       "string": "StringValue"
+      }
+     },
+     {
+      "name": "filterExtensions",
+      "value": {
+       "type": "STRING",
+       "string": "*.jpeg"
+      }
+     },
+     {
+      "name": "targetPath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$TempFolder_Zip$/$Email_RequisitionId$.zip"
+      }
+     },
+     {
+      "name": "isUpdateNewer",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDeleteOriginalFiles",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "compressionLevel",
+      "value": {
+       "type": "STRING",
+       "string": "Normal"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.11.0/zipFiles.20261105-154622-440.json"
+  },
+  "6.12.1": {
+   "atributos": {
+    "compressionLevel": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Normal"
+     ]
+    },
+    "filterExtensions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "filterType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "StringValue"
+     ]
+    },
+    "isDeleteOriginalFiles": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isUpdateNewer": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourcePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "targetPath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 5,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "c0f643f5-5f46-4278-b597-9dd44257a205",
+    "commandName": "zipFiles",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourcePath",
+      "value": {
+       "type": "STRING",
+       "expression": "$LocalFolder$\\Screenshot\\"
+      }
+     },
+     {
+      "name": "filterType",
+      "value": {
+       "type": "STRING",
+       "string": "StringValue"
+      }
+     },
+     {
+      "name": "filterExtensions",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "targetPath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$LocalFolder$/Screenshot/Errors%20-%20$DateTimeinString$.zip"
+      }
+     },
+     {
+      "name": "isUpdateNewer",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDeleteOriginalFiles",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "compressionLevel",
+      "value": {
+       "type": "STRING",
+       "string": "Normal"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.12.1/zipFiles.json"
+  },
+  "6.13.0": {
+   "atributos": {
+    "compressionLevel": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Normal"
+     ]
+    },
+    "filterExtensions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "filterType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "StringValue"
+     ]
+    },
+    "isDeleteOriginalFiles": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isUpdateNewer": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sourcePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "targetPath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 7,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "f625a19b-8ee2-4752-a180-7e453bde0c74",
+    "commandName": "zipFiles",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourcePath",
+      "value": {
+       "type": "STRING",
+       "expression": "$Screenshot_FolderPath$"
+      }
+     },
+     {
+      "name": "filterType",
+      "value": {
+       "type": "STRING",
+       "string": "StringValue"
+      }
+     },
+     {
+      "name": "filterExtensions",
+      "value": {
+       "type": "STRING",
+       "string": "*"
+      }
+     },
+     {
+      "name": "targetPath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$TempFolder_Path$/Screenshot.zip"
+      }
+     },
+     {
+      "name": "isUpdateNewer",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDeleteOriginalFiles",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "compressionLevel",
+      "value": {
+       "type": "STRING",
+       "string": "Normal"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.13.0/zipFiles.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.2.0-20200831-031100",
+   "para": "4.0.0-20210504-152839",
+   "atributosNovos": [
+    "filterType"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "4.0.0-20210504-152839",
+   "para": "6.8.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "password"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

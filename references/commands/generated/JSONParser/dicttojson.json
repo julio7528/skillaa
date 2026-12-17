@@ -1,0 +1,54 @@
+{
+ "package": "JSONParser",
+ "command": "dicttojson",
+ "versoes": [
+  "1.1.0-20200606-131428"
+ ],
+ "versaoMaisRecente": "1.1.0-20200606-131428",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.1.0-20200606-131428": {
+   "atributos": {
+    "inputdict": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 16,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "fea0c0df-d490-445f-b668-1ed846a62e00",
+    "commandName": "dicttojson",
+    "packageName": "JSONParser",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "inputdict",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "dSCTASKStaeCheck"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "strSCTASStateJson"
+    }
+   },
+   "exemploArquivo": "JSONParser/1.1.0-20200606-131428/dicttojson.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

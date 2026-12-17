@@ -1,0 +1,51 @@
+{
+ "package": "msword",
+ "command": "saveDocument",
+ "versoes": [
+  "1.3.0"
+ ],
+ "versaoMaisRecente": "1.3.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.3.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "37a19dea-8717-43bb-a95c-fda9d9fce16d",
+    "commandName": "saveDocument",
+    "packageName": "msword",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "CreateWordDocSession"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "msword/1.3.0/saveDocument.20261105-154229-644.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

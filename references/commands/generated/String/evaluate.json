@@ -1,0 +1,71 @@
+{
+ "package": "String",
+ "command": "evaluate",
+ "versoes": [
+  "5.11.3"
+ ],
+ "versaoMaisRecente": "5.11.3",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.11.3": {
+   "atributos": {
+    "sourceMap": {
+     "tipos": [
+      "VARIABLEMAP"
+     ],
+     "payload": [
+      "variableMapFilter"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "1fd88736-df65-4020-b43f-8937f5d795b4",
+    "commandName": "evaluate",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$Configuration{\"Start Email Body\"}$"
+      }
+     },
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLEMAP",
+       "variableMapFilter": [
+        "STRING"
+       ]
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "EmailBody"
+    }
+   },
+   "exemploArquivo": "String/5.11.3/evaluate.20261105-154925-062.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

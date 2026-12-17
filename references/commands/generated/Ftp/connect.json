@@ -1,0 +1,421 @@
+{
+ "package": "Ftp",
+ "command": "connect",
+ "versoes": [
+  "2.3.0-20210504-152842",
+  "2.13.0"
+ ],
+ "versaoMaisRecente": "2.13.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.3.0-20210504-152842": {
+   "atributos": {
+    "authenticationType1": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "username-password"
+     ]
+    },
+    "defaultDirectory": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isReconnectEnabled": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "password1": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "reconnectAttempts": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "reconnectIntervalInSecond": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "serverName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "serverPort": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ftp"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FtpSession-IT2"
+     ]
+    },
+    "transferMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "passive"
+     ]
+    },
+    "transferType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "binary"
+     ]
+    },
+    "username1": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "fc8ce316-ab30-4806-8722-390e4ca41be3",
+    "commandName": "connect",
+    "packageName": "Ftp",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "FtpSession-IT2"
+      }
+     },
+     {
+      "name": "serverName",
+      "value": {
+       "type": "STRING",
+       "expression": "$IFTPServerHostName$"
+      }
+     },
+     {
+      "name": "serverPort",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$IFTPServerPort.String:toNumber$"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "ftp"
+      }
+     },
+     {
+      "name": "authenticationType1",
+      "value": {
+       "type": "STRING",
+       "string": "username-password"
+      }
+     },
+     {
+      "name": "username1",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "IT2_FTP_Credentials",
+        "lockerName": "IT2_FTP_Locker",
+        "attributeName": "FTPUserName"
+       }
+      }
+     },
+     {
+      "name": "password1",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "IT2_FTP_Credentials",
+        "lockerName": "IT2_FTP_Locker",
+        "attributeName": "FTPPassword"
+       }
+      }
+     },
+     {
+      "name": "transferMode",
+      "value": {
+       "type": "STRING",
+       "string": "passive"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Ftp/2.3.0-20210504-152842/connect.20261105-154604-180.json"
+  },
+  "2.13.0": {
+   "atributos": {
+    "authenticationType1": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "username-password"
+     ]
+    },
+    "defaultDirectory": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isReconnectEnabled": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "password1": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "reconnectAttempts": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "reconnectIntervalInSecond": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "serverName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "serverPort": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ftp"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "FtpSession-IT2"
+     ]
+    },
+    "transferMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "passive"
+     ]
+    },
+    "transferType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "binary"
+     ]
+    },
+    "username1": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "db490f7b-b3d9-404b-8613-7bb920c3dc22",
+    "commandName": "connect",
+    "packageName": "Ftp",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "FtpSession-IT2"
+      }
+     },
+     {
+      "name": "serverName",
+      "value": {
+       "type": "STRING",
+       "expression": "$FTPServerHostName$"
+      }
+     },
+     {
+      "name": "serverPort",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$FTPServerPort.String:toNumber$"
+      }
+     },
+     {
+      "name": "serverType",
+      "value": {
+       "type": "STRING",
+       "string": "ftp"
+      }
+     },
+     {
+      "name": "authenticationType1",
+      "value": {
+       "type": "STRING",
+       "string": "username-password"
+      }
+     },
+     {
+      "name": "username1",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "IT2_FTP_Credentials",
+        "lockerName": "IT2_FTP_Locker",
+        "attributeName": "FTPUserName"
+       }
+      }
+     },
+     {
+      "name": "password1",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "IT2_FTP_Credentials",
+        "lockerName": "IT2_FTP_Locker",
+        "attributeName": "FTPPassword"
+       }
+      }
+     },
+     {
+      "name": "transferMode",
+      "value": {
+       "type": "STRING",
+       "string": "passive"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Ftp/2.13.0/connect.20261105-154552-578.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

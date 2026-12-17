@@ -1,0 +1,70 @@
+{
+ "package": "Base64Conversion",
+ "command": "Base64Decode",
+ "versoes": [
+  "2.0.5-20201127-164329"
+ ],
+ "versaoMaisRecente": "2.0.5-20201127-164329",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.0.5-20201127-164329": {
+   "atributos": {
+    "strBase64": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "strTargetPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "9c052767-0b0e-4f55-9f33-c59cad477211",
+    "commandName": "Base64Decode",
+    "packageName": "Base64Conversion",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "strBase64",
+      "value": {
+       "type": "STRING",
+       "expression": "$dDocusignDocumentDownloadJson{Body}$"
+      }
+     },
+     {
+      "name": "strTargetPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$sDocusignEnvelopeDocumentDownloadPath$\\$sDocusignEnvelopeID$.pdf"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "sDocusignDocumentBase64DecodeCode"
+    }
+   },
+   "exemploArquivo": "Base64Conversion/2.0.5-20201127-164329/Base64Decode.20261105-145845-169.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

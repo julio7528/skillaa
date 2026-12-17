@@ -1,0 +1,51 @@
+{
+ "package": "Google Sheets v1",
+ "command": "CloseSpreadsheet",
+ "versoes": [
+  "2.18.1"
+ ],
+ "versaoMaisRecente": "2.18.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.18.1": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 8,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "27a64c18-fe13-49cb-9088-2de73c3503dc",
+    "commandName": "CloseSpreadsheet",
+    "packageName": "Google Sheets v1",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Google Sheets v1/2.18.1/CloseSpreadsheet.20261105-154215-081.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

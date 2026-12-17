@@ -1,0 +1,243 @@
+{
+ "package": "Screen",
+ "command": "captureArea",
+ "versoes": [
+  "2.12.0",
+  "2.13.1"
+ ],
+ "versaoMaisRecente": "2.13.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.12.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "windowArea": {
+     "tipos": [
+      "REGION"
+     ],
+     "payload": [
+      "region"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "1c30cdd0-180c-4b11-9996-468b1a685af2",
+    "commandName": "captureArea",
+    "packageName": "Screen",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$MyWorklist$"
+      }
+     },
+     {
+      "name": "windowArea",
+      "value": {
+       "type": "REGION",
+       "region": {
+        "x": {
+         "type": "NUMBER",
+         "number": "374"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "186"
+        },
+        "width": {
+         "type": "NUMBER",
+         "number": "759"
+        },
+        "height": {
+         "type": "NUMBER",
+         "number": "161"
+        },
+        "capture": {
+         "thumbnailMetadataPath": "af4ababb-74eb-4ae3-a7d9-7ed42cad29af.png",
+         "screenshotMetadataPath": "a36a8c56-f95e-4832-9092-d0ad64a493bc.png",
+         "screenshotRectangle": {
+          "x": 374,
+          "y": 186,
+          "width": 759,
+          "height": 161
+         },
+         "thumbnailRectangle": {
+          "x": 201,
+          "y": 100,
+          "width": 407,
+          "height": 86
+         },
+         "securelyRecorded": false
+        }
+       }
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$Configuration{InvoicesTempFolder}$/temp.jpeg"
+      }
+     },
+     {
+      "name": "isOverwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Screen/2.12.0/captureArea.json"
+  },
+  "2.13.1": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "windowArea": {
+     "tipos": [
+      "REGION"
+     ],
+     "payload": [
+      "region"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "53ba726a-6afc-4c39-b540-07dcb9aac570",
+    "commandName": "captureArea",
+    "packageName": "Screen",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$winSalesLoad$"
+      }
+     },
+     {
+      "name": "windowArea",
+      "value": {
+       "type": "REGION",
+       "region": {
+        "x": {
+         "type": "NUMBER",
+         "number": "161"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "85"
+        },
+        "width": {
+         "type": "NUMBER",
+         "number": "1213"
+        },
+        "height": {
+         "type": "NUMBER",
+         "number": "652"
+        },
+        "capture": {
+         "thumbnailMetadataPath": "d053bf1e-914e-4232-ba28-b4e217ac903a.png",
+         "screenshotMetadataPath": "0384a563-d4a1-422c-900f-ad0daa5ef053.png",
+         "screenshotRectangle": {
+          "x": 161,
+          "y": 85,
+          "width": 1213,
+          "height": 652
+         },
+         "thumbnailRectangle": {
+          "x": 30,
+          "y": 16,
+          "width": 226,
+          "height": 121
+         },
+         "securelyRecorded": false
+        }
+       }
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$strSharePointFolder$/Input/Zero%20Royalty/$strContractDetails$/$strImagePathName$"
+      }
+     },
+     {
+      "name": "isOverwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Screen/2.13.1/captureArea.20261105-154958-231.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

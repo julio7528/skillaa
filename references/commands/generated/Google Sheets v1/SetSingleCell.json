@@ -1,0 +1,99 @@
+{
+ "package": "Google Sheets v1",
+ "command": "SetSingleCell",
+ "versoes": [
+  "2.18.1"
+ ],
+ "versaoMaisRecente": "2.18.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.18.1": {
+   "atributos": {
+    "cellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "cellOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SPECIFICCELL"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 28,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "fac085c7-022f-46a7-a5dc-c83571fc9d24",
+    "commandName": "SetSingleCell",
+    "packageName": "Google Sheets v1",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "cellOption",
+      "value": {
+       "type": "STRING",
+       "string": "SPECIFICCELL"
+      }
+     },
+     {
+      "name": "cellAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "A$numCounter.Number:toString$"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "STRING",
+       "expression": "$strSysDate$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Google Sheets v1/2.18.1/SetSingleCell.20261105-154215-089.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

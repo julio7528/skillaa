@@ -1,0 +1,54 @@
+{
+ "package": "String",
+ "command": "randomString",
+ "versoes": [
+  "5.11.3"
+ ],
+ "versaoMaisRecente": "5.11.3",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.11.3": {
+   "atributos": {
+    "randomStringLength": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "4d0915aa-4a2b-4c18-99d5-ce81a9267c86",
+    "commandName": "randomString",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "randomStringLength",
+      "value": {
+       "type": "NUMBER",
+       "number": "10"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SampleString"
+    }
+   },
+   "exemploArquivo": "String/5.11.3/randomString.20261105-145848-586.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,178 @@
+{
+ "package": "XML",
+ "command": "insertNode",
+ "versoes": [
+  "3.14.2"
+ ],
+ "versaoMaisRecente": "3.14.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.14.2": {
+   "atributos": {
+    "beforeRefChildName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "size"
+     ]
+    },
+    "defaultNamespace": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "insertType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "overwrite"
+     ]
+    },
+    "nodeName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "bundle_only",
+      "cleared_for_sale",
+      "file_name",
+      "sales_start_date",
+      "territory"
+     ]
+    },
+    "nodeValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "position": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "before",
+      "last"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "xPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 14,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "8a69daf6-386e-4961-913c-1bc1876ae279",
+    "commandName": "insertNode",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "xPath",
+      "value": {
+       "type": "STRING",
+       "string": "//package/video/assets/asset/data_file[@role='source']"
+      }
+     },
+     {
+      "name": "nodeName",
+      "value": {
+       "type": "STRING",
+       "string": "file_name"
+      }
+     },
+     {
+      "name": "nodeValue",
+      "value": {
+       "type": "STRING",
+       "expression": "$TableRow{\"VENDOR ID\"}$.mov"
+      }
+     },
+     {
+      "name": "insertType",
+      "value": {
+       "type": "STRING",
+       "string": "overwrite"
+      }
+     },
+     {
+      "name": "position",
+      "value": {
+       "type": "STRING",
+       "string": "before"
+      }
+     },
+     {
+      "name": "beforeRefChildName",
+      "value": {
+       "type": "STRING",
+       "string": "size"
+      }
+     },
+     {
+      "name": "defaultNamespace",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "XML/3.14.2/insertNode.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

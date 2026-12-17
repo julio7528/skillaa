@@ -1,0 +1,1115 @@
+{
+ "package": "List",
+ "command": "addItem",
+ "versoes": [
+  "2.2.0-20201126-165427",
+  "2.2.0-20210118-185319",
+  "2.3.0-20210227-025719",
+  "2.3.0-20210504-152938",
+  "2.4.0-20210722-144333",
+  "2.5.0-20211016-065558",
+  "2.8.0-20220118-153952",
+  "2.9.2-20220919-103920",
+  "2.10.3-20230104-171708",
+  "2.11.0",
+  "2.13.0",
+  "2.14.0",
+  "2.15.0",
+  "2.16.2"
+ ],
+ "versaoMaisRecente": "2.16.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20201126-165427": {
+   "atributos": {
+    "itemPosition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "END"
+     ]
+    },
+    "listItem": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "d5d5af79-a6b8-47fc-9fc1-7195091be83f",
+    "commandName": "addItem",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vOrderCurrency"
+      }
+     },
+     {
+      "name": "listItem",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vCurrency"
+      }
+     },
+     {
+      "name": "itemPosition",
+      "value": {
+       "type": "STRING",
+       "string": "END"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "List/2.2.0-20201126-165427/addItem.20261105-154143-793.json"
+  },
+  "2.2.0-20210118-185319": {
+   "atributos": {
+    "itemPosition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "END"
+     ]
+    },
+    "listItem": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 8,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "0d24fe0d-af91-4ff8-8f43-994634602c03",
+    "commandName": "addItem",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "m-temp-runscript-list"
+      }
+     },
+     {
+      "name": "listItem",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "m-temp-runscript-string"
+      }
+     },
+     {
+      "name": "itemPosition",
+      "value": {
+       "type": "STRING",
+       "string": "END"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "List/2.2.0-20210118-185319/addItem.json"
+  },
+  "2.3.0-20210227-025719": {
+   "atributos": {
+    "itemPosition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "END"
+     ]
+    },
+    "listItem": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 19,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "80329ba9-de3d-438b-8c4a-fe08631ec436",
+    "commandName": "addItem",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "OIDFilteredList"
+      }
+     },
+     {
+      "name": "listItem",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vID"
+      }
+     },
+     {
+      "name": "itemPosition",
+      "value": {
+       "type": "STRING",
+       "string": "END"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "List/2.3.0-20210227-025719/addItem.20261105-153929-260.json"
+  },
+  "2.3.0-20210504-152938": {
+   "atributos": {
+    "itemPosition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANY",
+      "END"
+     ]
+    },
+    "listItem": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "positionNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 14,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "b917cd78-4635-458f-bc6f-73d218cdf074",
+    "commandName": "addItem",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "OutUniqueFileData"
+      }
+     },
+     {
+      "name": "listItem",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vAuditItemtemp"
+      }
+     },
+     {
+      "name": "itemPosition",
+      "value": {
+       "type": "STRING",
+       "string": "ANY"
+      }
+     },
+     {
+      "name": "positionNumber",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$vColumn$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "List/2.3.0-20210504-152938/addItem.20261105-155302-627.json"
+  },
+  "2.4.0-20210722-144333": {
+   "atributos": {
+    "itemPosition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "END"
+     ]
+    },
+    "listItem": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 9,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "58952158-f5b0-4399-aee7-67e491b96dd0",
+    "commandName": "addItem",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "email_ListOfAttacmentPaths"
+      }
+     },
+     {
+      "name": "listItem",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "RequestFormPath"
+      }
+     },
+     {
+      "name": "itemPosition",
+      "value": {
+       "type": "STRING",
+       "string": "END"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "List/2.4.0-20210722-144333/addItem.20261105-155134-323.json"
+  },
+  "2.5.0-20211016-065558": {
+   "atributos": {
+    "itemPosition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "END"
+     ]
+    },
+    "listItem": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 33,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "a01c8c7f-63fa-425d-82d7-e63b25bbe9bb",
+    "commandName": "addItem",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vListOpenAmount"
+      }
+     },
+     {
+      "name": "listItem",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vNumTemp"
+      }
+     },
+     {
+      "name": "itemPosition",
+      "value": {
+       "type": "STRING",
+       "string": "END"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "List/2.5.0-20211016-065558/addItem.20261105-155100-457.json"
+  },
+  "2.8.0-20220118-153952": {
+   "atributos": {
+    "itemPosition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANY",
+      "END"
+     ]
+    },
+    "listItem": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "positionNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 62,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "f3e5c3c5-f999-49cb-bc55-7a87ead828c2",
+    "commandName": "addItem",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vList_File_Name"
+      }
+     },
+     {
+      "name": "listItem",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "prompt-assignment"
+      }
+     },
+     {
+      "name": "itemPosition",
+      "value": {
+       "type": "STRING",
+       "string": "END"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "List/2.8.0-20220118-153952/addItem.20261105-154138-823.json"
+  },
+  "2.9.2-20220919-103920": {
+   "atributos": {
+    "itemPosition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "END"
+     ]
+    },
+    "listItem": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 46,
+   "botsDistintos": 15,
+   "exemplo": {
+    "uid": "4da41b4e-016b-47f6-89f7-497d848aed47",
+    "commandName": "addItem",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "Attachments"
+      }
+     },
+     {
+      "name": "listItem",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "TempFolderPath"
+      }
+     },
+     {
+      "name": "itemPosition",
+      "value": {
+       "type": "STRING",
+       "string": "END"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "List/2.9.2-20220919-103920/addItem.json"
+  },
+  "2.10.3-20230104-171708": {
+   "atributos": {
+    "itemPosition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "END"
+     ]
+    },
+    "listItem": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "89b1a513-024e-4933-ba9e-024585144a4f",
+    "commandName": "addItem",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "Attachments"
+      }
+     },
+     {
+      "name": "listItem",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "temp"
+      }
+     },
+     {
+      "name": "itemPosition",
+      "value": {
+       "type": "STRING",
+       "string": "END"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "List/2.10.3-20230104-171708/addItem.20261105-154446-523.json"
+  },
+  "2.11.0": {
+   "atributos": {
+    "itemPosition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "END"
+     ]
+    },
+    "listItem": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 67,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "2ec0da01-b081-4b5b-a0d5-8870f7dbbb34",
+    "commandName": "addItem",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "listofQuestion"
+      }
+     },
+     {
+      "name": "listItem",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "Q1"
+      }
+     },
+     {
+      "name": "itemPosition",
+      "value": {
+       "type": "STRING",
+       "string": "END"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "List/2.11.0/addItem.json"
+  },
+  "2.13.0": {
+   "atributos": {
+    "itemPosition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANY",
+      "END"
+     ]
+    },
+    "listItem": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "positionNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 161,
+   "botsDistintos": 54,
+   "exemplo": {
+    "uid": "77a63b08-b2b8-4d51-a042-2fadc98f6c12",
+    "commandName": "addItem",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "AlreadyMappedAdvertisers"
+      }
+     },
+     {
+      "name": "listItem",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "MappedAdvertisers"
+      }
+     },
+     {
+      "name": "itemPosition",
+      "value": {
+       "type": "STRING",
+       "string": "END"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "List/2.13.0/addItem.json"
+  },
+  "2.14.0": {
+   "atributos": {
+    "itemPosition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "END"
+     ]
+    },
+    "listItem": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 8,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "27a2fd0a-2c20-4409-b837-f76b1b108cb3",
+    "commandName": "addItem",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "lstData"
+      }
+     },
+     {
+      "name": "listItem",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "strArg1"
+      }
+     },
+     {
+      "name": "itemPosition",
+      "value": {
+       "type": "STRING",
+       "string": "END"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "List/2.14.0/addItem.20261105-154216-875.json"
+  },
+  "2.15.0": {
+   "atributos": {
+    "itemPosition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANY",
+      "END"
+     ]
+    },
+    "listItem": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "positionNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 362,
+   "botsDistintos": 70,
+   "exemplo": {
+    "uid": "b7259883-1df5-4e66-83f6-d8dc577da90c",
+    "commandName": "addItem",
+    "packageName": "List",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "lstRecordIDList"
+      }
+     },
+     {
+      "name": "listItem",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "strRecordID"
+      }
+     },
+     {
+      "name": "itemPosition",
+      "value": {
+       "type": "STRING",
+       "string": "END"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "List/2.15.0/addItem.json"
+  },
+  "2.16.2": {
+   "atributos": {
+    "itemPosition": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "END"
+     ]
+    },
+    "listItem": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 249,
+   "botsDistintos": 20,
+   "exemplo": {
+    "uid": "ffebd3d4-a9c3-467f-9e9e-fb1de670f98b",
+    "commandName": "addItem",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "lstAustraliaPyArguments"
+      }
+     },
+     {
+      "name": "listItem",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "strAutraliaTemplatePath"
+      }
+     },
+     {
+      "name": "itemPosition",
+      "value": {
+       "type": "STRING",
+       "string": "END"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "List/2.16.2/addItem.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.3.0-20210227-025719",
+   "para": "2.3.0-20210504-152938",
+   "atributosNovos": [
+    "positionNumber"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "itemPosition +['ANY']"
+   ]
+  },
+  {
+   "de": "2.3.0-20210504-152938",
+   "para": "2.4.0-20210722-144333",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "positionNumber"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "2.5.0-20211016-065558",
+   "para": "2.8.0-20220118-153952",
+   "atributosNovos": [
+    "positionNumber"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "itemPosition +['ANY']"
+   ]
+  },
+  {
+   "de": "2.8.0-20220118-153952",
+   "para": "2.9.2-20220919-103920",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "positionNumber"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "2.11.0",
+   "para": "2.13.0",
+   "atributosNovos": [
+    "positionNumber"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "itemPosition +['ANY']"
+   ]
+  },
+  {
+   "de": "2.13.0",
+   "para": "2.14.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "positionNumber"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "2.14.0",
+   "para": "2.15.0",
+   "atributosNovos": [
+    "positionNumber"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "itemPosition +['ANY']"
+   ]
+  },
+  {
+   "de": "2.15.0",
+   "para": "2.16.2",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "positionNumber"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

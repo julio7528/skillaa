@@ -1,0 +1,1262 @@
+{
+ "package": "Folder",
+ "command": "deleteFolder",
+ "versoes": [
+  "2.2.0-20200831-031100",
+  "3.0.0-20201016-065517",
+  "3.1.0-20210118-185034",
+  "3.2.0-20210227-025456",
+  "4.0.0-20210504-152839",
+  "5.0.0-20210722-143841",
+  "5.1.0-20211011-141725",
+  "6.2.0-20220118-133654",
+  "6.3.6-20220425-102827",
+  "6.4.0-20220615-171851",
+  "6.5.0-20221003-160340",
+  "6.6.0-20221227-142432",
+  "6.7.0",
+  "6.8.0",
+  "6.10.1",
+  "6.11.0",
+  "6.12.1",
+  "6.13.0"
+ ],
+ "versaoMaisRecente": "6.13.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20200831-031100": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "cd441cc2-8dac-493b-bccd-1d862dae1198",
+    "commandName": "deleteFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$l_comp_folder$"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/2.2.0-20200831-031100/deleteFolder.json"
+  },
+  "3.0.0-20201016-065517": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "f435cde5-4366-44ab-a6e6-1e088ca88434",
+    "commandName": "deleteFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vAAApplicationPath$$vInputFolder$"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/3.0.0-20201016-065517/deleteFolder.json"
+  },
+  "3.1.0-20210118-185034": {
+   "atributos": {
+    "dateValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Created"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "sizeValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Atleast"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 48,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "7c5986a5-ddfb-4509-a8c3-a5be5c3e5d53",
+    "commandName": "deleteFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vAAAplicationPath$$vInputFolder$"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/3.1.0-20210118-185034/deleteFolder.json"
+  },
+  "3.2.0-20210227-025456": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 8,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "6da27867-d180-4635-8620-56af2a065dec",
+    "commandName": "deleteFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "C:\\Residuals"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/3.2.0-20210227-025456/deleteFolder.json"
+  },
+  "4.0.0-20210504-152839": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 21,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "78de0b01-cb9d-4f2e-a496-5f0682dc17d4",
+    "commandName": "deleteFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrLocalFolder$\\Temp"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/4.0.0-20210504-152839/deleteFolder.20261105-154436-862.json"
+  },
+  "5.0.0-20210722-143841": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "2e52e4fa-e50a-464c-a4ae-dce12d79a2d8",
+    "commandName": "deleteFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vPtP-PaymentProposal-TemporaryFilePath$"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/5.0.0-20210722-143841/deleteFolder.20261105-154002-764.json"
+  },
+  "5.1.0-20211011-141725": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "2509d9cc-6ba1-49b9-8d7a-a03ede1edcb3",
+    "commandName": "deleteFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vAttachPath2$"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/5.1.0-20211011-141725/deleteFolder.20261105-155155-776.json"
+  },
+  "6.2.0-20220118-133654": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 5,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "c06f4d01-7f16-472b-8097-75b2b93d7ce8",
+    "commandName": "deleteFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrLocalFolder$\\Temp"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.2.0-20220118-133654/deleteFolder.20261105-150017-446.json"
+  },
+  "6.3.6-20220425-102827": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b886893c-26ef-4de2-9146-b1caafb4b61e",
+    "commandName": "deleteFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrLocalFolder$\\Temp"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.3.6-20220425-102827/deleteFolder.20261105-154218-421.json"
+  },
+  "6.4.0-20220615-171851": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 19,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "04f72961-acad-4c05-b9a6-ff5a9c8fffba",
+    "commandName": "deleteFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$LocalFolder$\\Temp"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.4.0-20220615-171851/deleteFolder.20261105-145856-972.json"
+  },
+  "6.5.0-20221003-160340": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 8,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "ef7ba39d-c9a1-40ad-bca1-6beb64acf33a",
+    "commandName": "deleteFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$LocalFolder$\\Temp"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.5.0-20221003-160340/deleteFolder.20261105-154445-149.json"
+  },
+  "6.6.0-20221227-142432": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 28,
+   "botsDistintos": 23,
+   "exemplo": {
+    "uid": "b5f98d38-b222-4757-933c-0ab3ecda6898",
+    "commandName": "deleteFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "D:\\Copyright POC\\Input\\Printer Output"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.6.0-20221227-142432/deleteFolder.20261105-154229-765.json"
+  },
+  "6.7.0": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 8,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "02de7076-8f49-4337-ba0c-9e309e934d83",
+    "commandName": "deleteFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "C:\\RPA\\PTP-12"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.7.0/deleteFolder.20261105-154436-422.json"
+  },
+  "6.8.0": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 12,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "6cc214e7-421d-4240-8ecc-80bd43ccfac1",
+    "commandName": "deleteFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "C:\\RPA\\AD-01\\FCC Orders and Invoices\\InvoiceExport\\$DateinString$\\Temp"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.8.0/deleteFolder.json"
+  },
+  "6.10.1": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 90,
+   "botsDistintos": 71,
+   "exemplo": {
+    "uid": "c115f53e-bf9d-4dd7-867b-89276be1bee1",
+    "commandName": "deleteFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$ProcessFolder$\\Temp"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.10.1/deleteFolder.json"
+  },
+  "6.11.0": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 59,
+   "botsDistintos": 36,
+   "exemplo": {
+    "uid": "40243b4c-7686-4db8-8c32-e4fe6faa5910",
+    "commandName": "deleteFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$LocalFolder$\\Temp"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.11.0/deleteFolder.json"
+  },
+  "6.12.1": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 48,
+   "botsDistintos": 30,
+   "exemplo": {
+    "uid": "819d745a-9985-4048-9df3-863b21264ba1",
+    "commandName": "deleteFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$LocalFolder$\\Temp"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.12.1/deleteFolder.json"
+  },
+  "6.13.0": {
+   "atributos": {
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isDate": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "isSize": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 128,
+   "botsDistintos": 80,
+   "exemplo": {
+    "uid": "2b827b19-bfb6-42cd-bd5f-f648f8539980",
+    "commandName": "deleteFolder",
+    "packageName": "Folder",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$strFeedbackBasePath$\\News Bias"
+      }
+     },
+     {
+      "name": "isSize",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "isDate",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Folder/6.13.0/deleteFolder.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.0.0-20201016-065517",
+   "para": "3.1.0-20210118-185034",
+   "atributosNovos": [
+    "dateValue",
+    "sizeValue"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.1.0-20210118-185034",
+   "para": "3.2.0-20210227-025456",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "dateValue",
+    "sizeValue"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

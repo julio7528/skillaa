@@ -1,0 +1,1244 @@
+{
+ "package": "SharePoint",
+ "command": "Authentication",
+ "versoes": [
+  "2.1.2",
+  "2.6.0",
+  "2.9.6",
+  "2.13.2",
+  "2.14.0",
+  "2.15.1",
+  "2.16.1"
+ ],
+ "versaoMaisRecente": "2.16.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.2": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AuthenticateViaPackage"
+     ]
+    },
+    "clientId": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "clientSecret": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "connection": {
+     "tipos": [
+      "OAUTHCONNECTION"
+     ],
+     "payload": [
+      "oauthConnection"
+     ]
+    },
+    "isTeams": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "options": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "cloud"
+     ]
+    },
+    "siteName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "subdomain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "tenantId": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "a3a53b45-1b4a-4ce2-bd62-a08b0242086c",
+    "commandName": "Authentication",
+    "packageName": "SharePoint",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "AuthenticateViaPackage"
+      }
+     },
+     {
+      "name": "clientId",
+      "value": {
+       "type": "STRING",
+       "string": "48fe304d-9140-4c38-a240-ca953dce0a33"
+      }
+     },
+     {
+      "name": "clientSecret",
+      "value": {
+       "type": "STRING",
+       "string": "vzm3o6Oz82rBJ/pOicu2zIn0H1/zxHN6uvowrxk5fj0="
+      }
+     },
+     {
+      "name": "tenantId",
+      "value": {
+       "type": "STRING",
+       "string": "60ae5b28-c69f-4658-85bf-98ac6db337fa"
+      }
+     },
+     {
+      "name": "options",
+      "value": {
+       "type": "STRING",
+       "string": "cloud"
+      }
+     },
+     {
+      "name": "subdomain",
+      "value": {
+       "type": "STRING",
+       "string": "https://viacom.sharepoint.com"
+      }
+     },
+     {
+      "name": "siteName",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "isTeams",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "SharePoint/2.1.2/Authentication.2.json"
+  },
+  "2.6.0": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AuthenticateViaPackage"
+     ]
+    },
+    "clientId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientSecret": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "isTeams": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "options": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "cloud"
+     ]
+    },
+    "siteName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "CTS_Sales_Political",
+      "PAR-HR-SAPOnboardingDocs",
+      "PAR-MTS-ParamountRPA",
+      "PAR-MTS-RPA-AI"
+     ]
+    },
+    "subdomain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Viacom",
+      "viacom"
+     ]
+    },
+    "tenantId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 10,
+   "ocorrencias": 36,
+   "botsDistintos": 25,
+   "exemplo": {
+    "uid": "bed6d077-0d4c-42ce-8f0a-7094ecfb00e4",
+    "commandName": "Authentication",
+    "packageName": "SharePoint",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "AuthenticateViaPackage"
+      }
+     },
+     {
+      "name": "clientId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "CTSSalesPoliticalSharePointOAuthLogin",
+        "lockerName": "MicrosoftLogin",
+        "attributeName": "ClientID"
+       }
+      }
+     },
+     {
+      "name": "clientSecret",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "CTSSalesPoliticalSharePointOAuthLogin",
+        "lockerName": "MicrosoftLogin",
+        "attributeName": "ClientSecret"
+       }
+      }
+     },
+     {
+      "name": "tenantId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "SharePointTenantID",
+        "lockerName": "MicrosoftLogin",
+        "attributeName": "Tenant ID"
+       }
+      }
+     },
+     {
+      "name": "options",
+      "value": {
+       "type": "STRING",
+       "string": "cloud"
+      }
+     },
+     {
+      "name": "subdomain",
+      "value": {
+       "type": "STRING",
+       "string": "viacom"
+      }
+     },
+     {
+      "name": "siteName",
+      "value": {
+       "type": "STRING",
+       "string": "CTS_Sales_Political"
+      }
+     },
+     {
+      "name": "isTeams",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "InvoicesUpload"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "SharePoint/2.6.0/Authentication.json"
+  },
+  "2.9.6": {
+   "atributos": {
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "connection": {
+     "tipos": [
+      "OAUTHCONNECTION"
+     ],
+     "payload": [
+      "oauthConnection"
+     ]
+    },
+    "isTeams": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "options": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "cloud"
+     ]
+    },
+    "siteName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "subdomain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "9e38af9b-14ea-41e0-8e2e-48a6990cc122",
+    "commandName": "Authentication",
+    "packageName": "SharePoint",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "AuthenticateViaControlRoom"
+      }
+     },
+     {
+      "name": "connection",
+      "value": {
+       "type": "OAUTHCONNECTION",
+       "oauthConnection": {
+        "connectionName": "ParamountRPASharePoint",
+        "isShared": false
+       }
+      }
+     },
+     {
+      "name": "options",
+      "value": {
+       "type": "STRING",
+       "string": "cloud"
+      }
+     },
+     {
+      "name": "subdomain",
+      "value": {
+       "type": "STRING",
+       "string": "https://viacom.sharepoint.com"
+      }
+     },
+     {
+      "name": "siteName",
+      "value": {
+       "type": "STRING",
+       "string": "https://viacom.sharepoint.com/sites/CTS_Sales_Political/Shared%20Documents/COMPETITIVE/2025/zz_OrderNotification"
+      }
+     },
+     {
+      "name": "isTeams",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "PoliticalSharePoint"
+    }
+   },
+   "exemploArquivo": "SharePoint/2.9.6/Authentication.20261105-145743-477.json"
+  },
+  "2.13.2": {
+   "atributos": {
+    "api": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "microsoftGraphAPI",
+      "sharePointAPI"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AuthenticateViaPackage"
+     ]
+    },
+    "clientId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientSecret": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "connection": {
+     "tipos": [
+      "OAUTHCONNECTION"
+     ],
+     "payload": [
+      "oauthConnection"
+     ]
+    },
+    "isTeams": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "options": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "cloud"
+     ]
+    },
+    "siteName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "PAR-HR-LinkedInMessages",
+      "PAR-HR-SAPOnboardingDocs",
+      "PAR-MTS-ParamountRPA",
+      "PAR-MTS-RPA-AI"
+     ]
+    },
+    "subdomain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Viacom",
+      "viacom"
+     ]
+    },
+    "tenantId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 13,
+   "ocorrencias": 86,
+   "botsDistintos": 55,
+   "exemplo": {
+    "uid": "71971649-4ae6-49ee-8cba-5b990afebfd8",
+    "commandName": "Authentication",
+    "packageName": "SharePoint",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "AuthenticateViaControlRoom"
+      }
+     },
+     {
+      "name": "connection",
+      "value": {
+       "type": "OAUTHCONNECTION",
+       "oauthConnection": {
+        "connectionName": "SharePoint-Prd-AIHyperAutomation",
+        "isShared": true
+       }
+      }
+     },
+     {
+      "name": "api",
+      "value": {
+       "type": "STRING",
+       "string": "microsoftGraphAPI"
+      }
+     },
+     {
+      "name": "options",
+      "value": {
+       "type": "STRING",
+       "string": "cloud"
+      }
+     },
+     {
+      "name": "subdomain",
+      "value": {
+       "type": "STRING",
+       "string": "viacom"
+      }
+     },
+     {
+      "name": "siteName",
+      "value": {
+       "type": "STRING",
+       "string": "STG-PAR-Finance-CHARM/home"
+      }
+     },
+     {
+      "name": "isTeams",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "SharePoint/2.13.2/Authentication.json"
+  },
+  "2.14.0": {
+   "atributos": {
+    "api": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "microsoftGraphAPI"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "connection": {
+     "tipos": [
+      "OAUTHCONNECTION"
+     ],
+     "payload": [
+      "oauthConnection"
+     ]
+    },
+    "isTeams": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "options": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "cloud"
+     ]
+    },
+    "siteName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "PAR-Finance-MDGTeam",
+      "PAR-MTS-RPA-AI"
+     ]
+    },
+    "subdomain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "viacom"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 21,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "55ded596-bdd5-4012-8d2b-5e21b23bdaaf",
+    "commandName": "Authentication",
+    "packageName": "SharePoint",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "AuthenticateViaControlRoom"
+      }
+     },
+     {
+      "name": "connection",
+      "value": {
+       "type": "OAUTHCONNECTION",
+       "oauthConnection": {
+        "connectionName": "SharePoint-Prd-AIHyperAutomation",
+        "isShared": true
+       }
+      }
+     },
+     {
+      "name": "api",
+      "value": {
+       "type": "STRING",
+       "string": "microsoftGraphAPI"
+      }
+     },
+     {
+      "name": "options",
+      "value": {
+       "type": "STRING",
+       "string": "cloud"
+      }
+     },
+     {
+      "name": "subdomain",
+      "value": {
+       "type": "STRING",
+       "string": "viacom"
+      }
+     },
+     {
+      "name": "siteName",
+      "value": {
+       "type": "STRING",
+       "string": "PAR-Finance-MDGTeam"
+      }
+     },
+     {
+      "name": "isTeams",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "UploadSession"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "SharePoint/2.14.0/Authentication.20261105-155042-592.json"
+  },
+  "2.15.1": {
+   "atributos": {
+    "api": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "sharePointAPI"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AuthenticateViaPackage"
+     ]
+    },
+    "clientId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "clientSecret": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "isTeams": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "options": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "cloud"
+     ]
+    },
+    "siteName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PAR-MTS-RPA-AI"
+     ]
+    },
+    "subdomain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "viacom"
+     ]
+    },
+    "tenantId": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "32cb822d-5202-434b-aac6-c91dc136ed17",
+    "commandName": "Authentication",
+    "packageName": "SharePoint",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "authType",
+      "value": {
+       "type": "STRING",
+       "string": "AuthenticateViaPackage"
+      }
+     },
+     {
+      "name": "clientId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "RPAAISharePointOAuthLogin",
+        "lockerName": "AIApplications",
+        "attributeName": "ClientID"
+       }
+      }
+     },
+     {
+      "name": "clientSecret",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "RPAAISharePointOAuthLogin",
+        "lockerName": "AIApplications",
+        "attributeName": "ClientSecret"
+       }
+      }
+     },
+     {
+      "name": "tenantId",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "SharePointTenantID",
+        "lockerName": "MicrosoftLogin",
+        "attributeName": "Tenant ID"
+       }
+      }
+     },
+     {
+      "name": "options",
+      "value": {
+       "type": "STRING",
+       "string": "cloud"
+      }
+     },
+     {
+      "name": "subdomain",
+      "value": {
+       "type": "STRING",
+       "string": "viacom"
+      }
+     },
+     {
+      "name": "siteName",
+      "value": {
+       "type": "STRING",
+       "string": "PAR-MTS-RPA-AI"
+      }
+     },
+     {
+      "name": "isTeams",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "SharePoint/2.15.1/Authentication.20261105-154854-196.json"
+  },
+  "2.16.1": {
+   "atributos": {
+    "api": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "microsoftGraphAPI"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "connection": {
+     "tipos": [
+      "OAUTHCONNECTION"
+     ],
+     "payload": [
+      "oauthConnection"
+     ]
+    },
+    "isTeams": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "options": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "cloud"
+     ]
+    },
+    "siteName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "subdomain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "86918e22-72f4-4b54-8a04-dd2299e4f3aa",
+    "commandName": "Authentication",
+    "packageName": "SharePoint",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "authType",
+      "value": {
+       "string": "AuthenticateViaControlRoom",
+       "type": "STRING"
+      }
+     },
+     {
+      "name": "connection",
+      "value": {
+       "type": "OAUTHCONNECTION",
+       "oauthConnection": {
+        "connectionName": "SharePoint-Prd-AIHyperAutomation",
+        "isShared": true
+       }
+      }
+     },
+     {
+      "name": "api",
+      "value": {
+       "type": "STRING",
+       "string": "microsoftGraphAPI"
+      }
+     },
+     {
+      "name": "options",
+      "value": {
+       "type": "STRING",
+       "string": "cloud"
+      }
+     },
+     {
+      "name": "subdomain",
+      "value": {
+       "type": "STRING",
+       "expression": "$SP_Subdomain$"
+      }
+     },
+     {
+      "name": "siteName",
+      "value": {
+       "type": "STRING",
+       "expression": "$SP_SiteName$"
+      }
+     },
+     {
+      "name": "isTeams",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "SharePoint/2.16.1/Authentication.20261105-154905-121.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.1.2",
+   "para": "2.6.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "connection"
+   ],
+   "valoresNovos": [
+    "siteName +['CTS_Sales_Political', 'PAR-HR-SAPOnboardingDocs', 'PAR-MTS-ParamountRPA', 'PAR-MTS-RPA-AI']",
+    "subdomain +['Viacom', 'viacom']"
+   ]
+  },
+  {
+   "de": "2.6.0",
+   "para": "2.9.6",
+   "atributosNovos": [
+    "connection"
+   ],
+   "atributosAusentes": [
+    "clientId",
+    "clientSecret",
+    "tenantId"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "2.9.6",
+   "para": "2.13.2",
+   "atributosNovos": [
+    "api",
+    "clientId",
+    "clientSecret",
+    "tenantId"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "authType +['AuthenticateViaPackage']",
+    "siteName +['PAR-HR-LinkedInMessages', 'PAR-HR-SAPOnboardingDocs', 'PAR-MTS-ParamountRPA', 'PAR-MTS-RPA-AI']",
+    "subdomain +['Viacom', 'viacom']"
+   ]
+  },
+  {
+   "de": "2.13.2",
+   "para": "2.14.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "clientId",
+    "clientSecret",
+    "tenantId"
+   ],
+   "valoresNovos": [
+    "siteName +['PAR-Finance-MDGTeam']"
+   ]
+  },
+  {
+   "de": "2.14.0",
+   "para": "2.15.1",
+   "atributosNovos": [
+    "clientId",
+    "clientSecret",
+    "tenantId"
+   ],
+   "atributosAusentes": [
+    "connection"
+   ],
+   "valoresNovos": [
+    "api +['sharePointAPI']",
+    "authType +['AuthenticateViaPackage']"
+   ]
+  },
+  {
+   "de": "2.15.1",
+   "para": "2.16.1",
+   "atributosNovos": [
+    "connection"
+   ],
+   "atributosAusentes": [
+    "clientId",
+    "clientSecret",
+    "tenantId"
+   ],
+   "valoresNovos": [
+    "api +['microsoftGraphAPI']"
+   ]
+  }
+ ]
+}

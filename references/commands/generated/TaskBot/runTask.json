@@ -1,0 +1,1956 @@
+{
+ "package": "TaskBot",
+ "command": "runTask",
+ "versoes": [
+  "2.0.1-20201023-202703",
+  "2.0.1-20201208-065519",
+  "2.0.1-20210128-041521",
+  "2.0.1-20210210-232054",
+  "2.0.1-20210503-140009",
+  "2.1.0-20210716-100552",
+  "2.2.0-20211016-070434",
+  "2.3.0-20220127-064009",
+  "2.4.0-20220509-182249",
+  "2.4.0-20220628-195240",
+  "2.5.0-20221020-114450",
+  "2.7.1-20230106-103206",
+  "2.7.2-20230316-160508",
+  "2.8.0-20230530-152744",
+  "2.10.0-20241119-100739"
+ ],
+ "versaoMaisRecente": "2.10.0-20241119-100739",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.0.1-20201023-202703": {
+   "atributos": {
+    "continueOnError": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delayMinutes": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "delayNextRepetition": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delaySeconds": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "repeatOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DO_NOT_REPEAT"
+     ]
+    },
+    "taskbot": {
+     "tipos": [
+      "TASKBOT"
+     ],
+     "payload": [
+      "taskbotFile",
+      "taskbotInput"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 741,
+   "botsDistintos": 62,
+   "exemplo": {
+    "uid": "cf91a892-d64d-4c8b-8467-4ce013c92e0b",
+    "commandName": "runTask",
+    "packageName": "TaskBot",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "taskbot",
+      "value": {
+       "type": "TASKBOT",
+       "taskbotInput": {
+        "type": "DICTIONARY",
+        "dictionary": [
+         {
+          "key": "v_firm_name1",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "key": "v_firm_name2",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         }
+        ]
+       },
+       "taskbotFile": {
+        "type": "FILE",
+        "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/CBS/Legal/Ascent/task%204.1%20Derive%20Firm%20names"
+       }
+      }
+     },
+     {
+      "name": "repeatOption",
+      "value": {
+       "type": "STRING",
+       "string": "DO_NOT_REPEAT"
+      }
+     },
+     {
+      "name": "delayNextRepetition",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "continueOnError",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "DICTIONARY",
+     "dictionary": [
+      {
+       "key": "v_ascent_firm_name1",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "v_firm_name1"
+       }
+      },
+      {
+       "key": "v_ascent_firm_name2",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "v_firm_name2"
+       }
+      }
+     ]
+    }
+   },
+   "exemploArquivo": "TaskBot/2.0.1-20201023-202703/runTask.json"
+  },
+  "2.0.1-20201208-065519": {
+   "atributos": {
+    "continueOnError": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delayNextRepetition": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "repeatOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DO_NOT_REPEAT"
+     ]
+    },
+    "taskbot": {
+     "tipos": [
+      "TASKBOT"
+     ],
+     "payload": [
+      "taskbotFile",
+      "taskbotInput"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 672,
+   "botsDistintos": 163,
+   "exemplo": {
+    "uid": "7b3fa9a8-7142-459f-b127-ca3457c84b33",
+    "commandName": "runTask",
+    "packageName": "TaskBot",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "taskbot",
+      "value": {
+       "type": "TASKBOT",
+       "taskbotInput": {
+        "type": "DICTIONARY",
+        "dictionary": [
+         {
+          "key": "v_download_folder",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         }
+        ]
+       },
+       "taskbotFile": {
+        "type": "FILE",
+        "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/CBS/Human%20Resources/Benefits/AETNA/CBS%20AETNA%20Browser%20update"
+       }
+      }
+     },
+     {
+      "name": "repeatOption",
+      "value": {
+       "type": "STRING",
+       "string": "DO_NOT_REPEAT"
+      }
+     },
+     {
+      "name": "delayNextRepetition",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "continueOnError",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "TaskBot/2.0.1-20201208-065519/runTask.json"
+  },
+  "2.0.1-20210128-041521": {
+   "atributos": {
+    "continueOnError": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delayNextRepetition": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "repeatOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DO_NOT_REPEAT"
+     ]
+    },
+    "taskbot": {
+     "tipos": [
+      "TASKBOT"
+     ],
+     "payload": [
+      "taskbotFile",
+      "taskbotInput"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 685,
+   "botsDistintos": 79,
+   "exemplo": {
+    "uid": "252e1dd8-71f1-4179-8c7a-77081b118dbf",
+    "commandName": "runTask",
+    "packageName": "TaskBot",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "taskbot",
+      "value": {
+       "type": "TASKBOT",
+       "taskbotInput": {
+        "type": "DICTIONARY",
+        "dictionary": []
+       },
+       "taskbotFile": {
+        "type": "FILE",
+        "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/CBS/Legal/Ascent/TASK%204.0%20Capture%20Matter%20in%20Sharepoint"
+       }
+      }
+     },
+     {
+      "name": "repeatOption",
+      "value": {
+       "type": "STRING",
+       "string": "DO_NOT_REPEAT"
+      }
+     },
+     {
+      "name": "delayNextRepetition",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "continueOnError",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "DICTIONARY",
+     "dictionary": [
+      {
+       "key": "v_general_counsel",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "V_COUNSEL"
+       }
+      }
+     ]
+    }
+   },
+   "exemploArquivo": "TaskBot/2.0.1-20210128-041521/runTask.json"
+  },
+  "2.0.1-20210210-232054": {
+   "atributos": {
+    "continueOnError": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delayNextRepetition": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "repeatOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DO_NOT_REPEAT"
+     ]
+    },
+    "taskbot": {
+     "tipos": [
+      "TASKBOT"
+     ],
+     "payload": [
+      "taskbotFile",
+      "taskbotInput"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 194,
+   "botsDistintos": 91,
+   "exemplo": {
+    "uid": "04c0914f-c739-4706-9907-f118f256cf3d",
+    "commandName": "runTask",
+    "packageName": "TaskBot",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "taskbot",
+      "value": {
+       "type": "TASKBOT",
+       "taskbotInput": {
+        "type": "DICTIONARY",
+        "dictionary": [
+         {
+          "key": "TaskBotName",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         }
+        ]
+       },
+       "taskbotFile": {
+        "type": "FILE",
+        "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/General/Get%20TaskBot%20Name"
+       }
+      }
+     },
+     {
+      "name": "repeatOption",
+      "value": {
+       "type": "STRING",
+       "string": "DO_NOT_REPEAT"
+      }
+     },
+     {
+      "name": "delayNextRepetition",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "continueOnError",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "DICTIONARY",
+     "dictionary": [
+      {
+       "key": "TaskBotName",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "OTaskName"
+       }
+      }
+     ]
+    }
+   },
+   "exemploArquivo": "TaskBot/2.0.1-20210210-232054/runTask.json"
+  },
+  "2.0.1-20210503-140009": {
+   "atributos": {
+    "continueOnError": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delayMinutes": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "delayNextRepetition": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delaySeconds": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "repeatOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DO_NOT_REPEAT"
+     ]
+    },
+    "taskbot": {
+     "tipos": [
+      "TASKBOT"
+     ],
+     "payload": [
+      "taskbotFile",
+      "taskbotInput"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 1736,
+   "botsDistintos": 192,
+   "exemplo": {
+    "uid": "1344cefe-67f7-4045-ae12-b32f4b887f3a",
+    "commandName": "runTask",
+    "packageName": "TaskBot",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "taskbot",
+      "value": {
+       "type": "TASKBOT",
+       "taskbotInput": {
+        "type": "DICTIONARY",
+        "dictionary": [
+         {
+          "key": "hyperionQAUrl",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "key": "User_Name",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "key": "l_cnt_chr",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         },
+         {
+          "key": "input_file_path",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         }
+        ]
+       },
+       "taskbotFile": {
+        "type": "FILE",
+        "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/ViaParCBS/Tech/EAC-01%20-%20User%20off%20boarding/EAC-01-%20Launch%20Hyperion"
+       }
+      }
+     },
+     {
+      "name": "repeatOption",
+      "value": {
+       "type": "STRING",
+       "string": "DO_NOT_REPEAT"
+      }
+     },
+     {
+      "name": "delayNextRepetition",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "continueOnError",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "DICTIONARY",
+     "dictionary": [
+      {
+       "key": "return_code",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "hyperion_return_code"
+       }
+      },
+      {
+       "key": "return_msg",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "hyperion_return_msg"
+       }
+      }
+     ]
+    }
+   },
+   "exemploArquivo": "TaskBot/2.0.1-20210503-140009/runTask.json"
+  },
+  "2.1.0-20210716-100552": {
+   "atributos": {
+    "continueOnError": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delayNextRepetition": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "repeatOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DO_NOT_REPEAT"
+     ]
+    },
+    "taskbot": {
+     "tipos": [
+      "TASKBOT"
+     ],
+     "payload": [
+      "taskbotFile",
+      "taskbotInput"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 1047,
+   "botsDistintos": 119,
+   "exemplo": {
+    "uid": "d8c49473-69f8-4e52-80d3-08f2325f4e28",
+    "commandName": "runTask",
+    "packageName": "TaskBot",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "taskbot",
+      "value": {
+       "type": "TASKBOT",
+       "taskbotInput": {
+        "type": "DICTIONARY",
+        "dictionary": [
+         {
+          "key": "inExcelInputFolderFile",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "key": "inExcelOutputFolderFile",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "key": "inTemporaryWorkingFolder",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "key": "inExcelConfigFileFolderFile",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         },
+         {
+          "key": "inExcelMarketOutputFolderFile",
+          "value": {
+           "type": "...",
+           "string": "..."
+          }
+         }
+        ]
+       },
+       "taskbotFile": {
+        "type": "FILE",
+        "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Viacom/Finance/Record%20To%20Report/RTR-01%20Programming%20and%20FA%20Asset%20Setup/Sub%20-%20Transform%20Input%20Excel"
+       }
+      }
+     },
+     {
+      "name": "repeatOption",
+      "value": {
+       "type": "STRING",
+       "string": "DO_NOT_REPEAT"
+      }
+     },
+     {
+      "name": "delayNextRepetition",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "continueOnError",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "DICTIONARY",
+     "dictionary": [
+      {
+       "key": "oResult",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "oResult"
+       }
+      },
+      {
+       "key": "oStrerrorMessage",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "oStrerrorMessage"
+       }
+      }
+     ]
+    }
+   },
+   "exemploArquivo": "TaskBot/2.1.0-20210716-100552/runTask.json"
+  },
+  "2.2.0-20211016-070434": {
+   "atributos": {
+    "continueOnError": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delayNextRepetition": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "repeatOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DO_NOT_REPEAT"
+     ]
+    },
+    "taskbot": {
+     "tipos": [
+      "TASKBOT"
+     ],
+     "payload": [
+      "taskbotFile",
+      "taskbotInput"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 347,
+   "botsDistintos": 100,
+   "exemplo": {
+    "uid": "befd785c-aa41-4f8f-943d-96e243a8fc91",
+    "commandName": "runTask",
+    "packageName": "TaskBot",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "taskbot",
+      "value": {
+       "type": "TASKBOT",
+       "taskbotInput": {
+        "type": "DICTIONARY",
+        "dictionary": [
+         {
+          "key": "TaskBotName",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         }
+        ]
+       },
+       "taskbotFile": {
+        "type": "FILE",
+        "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/General/Get%20TaskBot%20Name"
+       }
+      }
+     },
+     {
+      "name": "repeatOption",
+      "value": {
+       "type": "STRING",
+       "string": "DO_NOT_REPEAT"
+      }
+     },
+     {
+      "name": "delayNextRepetition",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "continueOnError",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "DICTIONARY",
+     "dictionary": [
+      {
+       "key": "TaskBotName",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "vStrTaskBotName"
+       }
+      }
+     ]
+    }
+   },
+   "exemploArquivo": "TaskBot/2.2.0-20211016-070434/runTask.json"
+  },
+  "2.3.0-20220127-064009": {
+   "atributos": {
+    "continueOnError": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delayNextRepetition": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "repeatOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DO_NOT_REPEAT"
+     ]
+    },
+    "taskbot": {
+     "tipos": [
+      "TASKBOT"
+     ],
+     "payload": [
+      "taskbotFile",
+      "taskbotInput"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 150,
+   "botsDistintos": 34,
+   "exemplo": {
+    "uid": "2e0bd4e1-edf1-4791-a8be-5bb4f9c57085",
+    "commandName": "runTask",
+    "packageName": "TaskBot",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "taskbot",
+      "value": {
+       "type": "TASKBOT",
+       "taskbotInput": {
+        "type": "DICTIONARY",
+        "dictionary": [
+         {
+          "key": "TaskBotName",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         }
+        ]
+       },
+       "taskbotFile": {
+        "type": "FILE",
+        "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/General/Get%20TaskBot%20Name"
+       }
+      }
+     },
+     {
+      "name": "repeatOption",
+      "value": {
+       "type": "STRING",
+       "string": "DO_NOT_REPEAT"
+      }
+     },
+     {
+      "name": "delayNextRepetition",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "continueOnError",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "DICTIONARY",
+     "dictionary": [
+      {
+       "key": "TaskBotName",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "vStrTaskName"
+       }
+      }
+     ]
+    }
+   },
+   "exemploArquivo": "TaskBot/2.3.0-20220127-064009/runTask.json"
+  },
+  "2.4.0-20220509-182249": {
+   "atributos": {
+    "continueOnError": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delayNextRepetition": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "repeatOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DO_NOT_REPEAT"
+     ]
+    },
+    "taskbot": {
+     "tipos": [
+      "TASKBOT"
+     ],
+     "payload": [
+      "taskbotFile",
+      "taskbotInput"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 307,
+   "botsDistintos": 55,
+   "exemplo": {
+    "uid": "3716625d-e6c6-4976-8239-3b5575d6ec48",
+    "commandName": "runTask",
+    "packageName": "TaskBot",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "taskbot",
+      "value": {
+       "type": "TASKBOT",
+       "taskbotInput": {
+        "type": "DICTIONARY",
+        "dictionary": [
+         {
+          "key": "TaskBotName",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         }
+        ]
+       },
+       "taskbotFile": {
+        "type": "FILE",
+        "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/General/Get%20TaskBot%20Name"
+       }
+      }
+     },
+     {
+      "name": "repeatOption",
+      "value": {
+       "type": "STRING",
+       "string": "DO_NOT_REPEAT"
+      }
+     },
+     {
+      "name": "delayNextRepetition",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "continueOnError",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "DICTIONARY",
+     "dictionary": [
+      {
+       "key": "TaskBotName",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "OTaskName"
+       }
+      }
+     ]
+    }
+   },
+   "exemploArquivo": "TaskBot/2.4.0-20220509-182249/runTask.json"
+  },
+  "2.4.0-20220628-195240": {
+   "atributos": {
+    "continueOnError": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delayMinutes": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "delayNextRepetition": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delaySeconds": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "repeatOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DO_NOT_REPEAT"
+     ]
+    },
+    "taskbot": {
+     "tipos": [
+      "TASKBOT"
+     ],
+     "payload": [
+      "taskbotFile",
+      "taskbotInput"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 597,
+   "botsDistintos": 74,
+   "exemplo": {
+    "uid": "c9efe15d-aecc-476d-852f-8c8763786f09",
+    "commandName": "runTask",
+    "packageName": "TaskBot",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "taskbot",
+      "value": {
+       "type": "TASKBOT",
+       "taskbotInput": {
+        "type": "DICTIONARY",
+        "dictionary": [
+         {
+          "key": "TaskBotName",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         }
+        ]
+       },
+       "taskbotFile": {
+        "type": "FILE",
+        "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/General/Get%20TaskBot%20Name"
+       }
+      }
+     },
+     {
+      "name": "repeatOption",
+      "value": {
+       "type": "STRING",
+       "string": "DO_NOT_REPEAT"
+      }
+     },
+     {
+      "name": "delayNextRepetition",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "continueOnError",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "DICTIONARY",
+     "dictionary": [
+      {
+       "key": "TaskBotName",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "TaskBotName"
+       }
+      }
+     ]
+    }
+   },
+   "exemploArquivo": "TaskBot/2.4.0-20220628-195240/runTask.json"
+  },
+  "2.5.0-20221020-114450": {
+   "atributos": {
+    "continueOnError": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delayMinutes": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "delayNextRepetition": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delaySeconds": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "repeatOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DO_NOT_REPEAT"
+     ]
+    },
+    "taskbot": {
+     "tipos": [
+      "TASKBOT"
+     ],
+     "payload": [
+      "taskbotFile",
+      "taskbotInput"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 488,
+   "botsDistintos": 99,
+   "exemplo": {
+    "uid": "7acab4a4-8edf-4be1-a960-039d803a4943",
+    "commandName": "runTask",
+    "packageName": "TaskBot",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "taskbot",
+      "value": {
+       "type": "TASKBOT",
+       "taskbotInput": {
+        "type": "DICTIONARY",
+        "dictionary": []
+       },
+       "taskbotFile": {
+        "type": "FILE",
+        "string": "repository:///Automation%20Anywhere/Bots/Sandbox/Asoksakthi/Broadcastseason_Sheet"
+       }
+      }
+     },
+     {
+      "name": "repeatOption",
+      "value": {
+       "type": "STRING",
+       "string": "DO_NOT_REPEAT"
+      }
+     },
+     {
+      "name": "delayNextRepetition",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "continueOnError",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "TaskBot/2.5.0-20221020-114450/runTask.json"
+  },
+  "2.7.1-20230106-103206": {
+   "atributos": {
+    "continueOnError": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delayNextRepetition": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "repeatOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DO_NOT_REPEAT"
+     ]
+    },
+    "taskbot": {
+     "tipos": [
+      "TASKBOT"
+     ],
+     "payload": [
+      "taskbotFile",
+      "taskbotInput"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 202,
+   "botsDistintos": 21,
+   "exemplo": {
+    "uid": "2e0d773c-6402-4c8e-b0e5-4d153126baf5",
+    "commandName": "runTask",
+    "packageName": "TaskBot",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "taskbot",
+      "value": {
+       "type": "TASKBOT",
+       "taskbotInput": {
+        "type": "DICTIONARY",
+        "dictionary": []
+       },
+       "taskbotFile": {
+        "type": "FILE",
+        "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/Google/Chrome/Close%20-%20Google%20Chome"
+       }
+      }
+     },
+     {
+      "name": "repeatOption",
+      "value": {
+       "type": "STRING",
+       "string": "DO_NOT_REPEAT"
+      }
+     },
+     {
+      "name": "delayNextRepetition",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "continueOnError",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "TaskBot/2.7.1-20230106-103206/runTask.20261105-154159-935.json"
+  },
+  "2.7.2-20230316-160508": {
+   "atributos": {
+    "continueOnError": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delayMinutes": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "delayNextRepetition": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delaySeconds": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "repeatOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DO_NOT_REPEAT"
+     ]
+    },
+    "taskbot": {
+     "tipos": [
+      "TASKBOT"
+     ],
+     "payload": [
+      "taskbotFile",
+      "taskbotInput"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 266,
+   "botsDistintos": 44,
+   "exemplo": {
+    "uid": "ce1db21a-220e-4ec8-ae67-986e0b5c010f",
+    "commandName": "runTask",
+    "packageName": "TaskBot",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "taskbot",
+      "value": {
+       "type": "TASKBOT",
+       "taskbotInput": {
+        "type": "DICTIONARY",
+        "dictionary": [
+         {
+          "key": "TaskBotName",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         }
+        ]
+       },
+       "taskbotFile": {
+        "type": "FILE",
+        "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/General/Get%20TaskBot%20Name"
+       }
+      }
+     },
+     {
+      "name": "repeatOption",
+      "value": {
+       "type": "STRING",
+       "string": "DO_NOT_REPEAT"
+      }
+     },
+     {
+      "name": "delayNextRepetition",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "continueOnError",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "DICTIONARY",
+     "dictionary": [
+      {
+       "key": "TaskBotName",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "TaskBotName"
+       }
+      }
+     ]
+    }
+   },
+   "exemploArquivo": "TaskBot/2.7.2-20230316-160508/runTask.json"
+  },
+  "2.8.0-20230530-152744": {
+   "atributos": {
+    "continueOnError": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delayMinutes": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "delayNextRepetition": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delaySeconds": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "numberOfRepetitions": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "repeatOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DO_NOT_REPEAT",
+      "REPEAT_N_TIMES"
+     ]
+    },
+    "taskbot": {
+     "tipos": [
+      "TASKBOT"
+     ],
+     "payload": [
+      "taskbotFile",
+      "taskbotInput"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 4077,
+   "botsDistintos": 591,
+   "exemplo": {
+    "uid": "f3b9a375-98d8-405d-98da-0bbf24fbef72",
+    "commandName": "runTask",
+    "packageName": "TaskBot",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "taskbot",
+      "value": {
+       "type": "TASKBOT",
+       "taskbotInput": {
+        "type": "DICTIONARY",
+        "dictionary": [
+         {
+          "key": "inProcessID",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         }
+        ]
+       },
+       "taskbotFile": {
+        "type": "FILE",
+        "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/General/Kill%20Process%20-%20Using%20Process%20IDs"
+       }
+      }
+     },
+     {
+      "name": "repeatOption",
+      "value": {
+       "type": "STRING",
+       "string": "DO_NOT_REPEAT"
+      }
+     },
+     {
+      "name": "delayNextRepetition",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "continueOnError",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "TaskBot/2.8.0-20230530-152744/runTask.json"
+  },
+  "2.10.0-20241119-100739": {
+   "atributos": {
+    "continueOnError": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delayMinutes": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "delayNextRepetition": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delaySeconds": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "repeatOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DO_NOT_REPEAT"
+     ]
+    },
+    "taskbot": {
+     "tipos": [
+      "TASKBOT"
+     ],
+     "payload": [
+      "taskbotFile",
+      "taskbotInput"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 2034,
+   "botsDistintos": 324,
+   "exemplo": {
+    "uid": "470e8112-a588-41aa-8bea-c7faeafc8645",
+    "commandName": "runTask",
+    "packageName": "TaskBot",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "taskbot",
+      "value": {
+       "type": "TASKBOT",
+       "taskbotInput": {
+        "type": "DICTIONARY",
+        "dictionary": [
+         {
+          "key": "TaskBotName",
+          "value": {
+           "type": "...",
+           "expression": "..."
+          }
+         }
+        ]
+       },
+       "taskbotFile": {
+        "type": "FILE",
+        "string": "repository:///Automation%20Anywhere/Bots/ViacomCBS/Library/General/Get%20TaskBot%20Name"
+       }
+      }
+     },
+     {
+      "name": "repeatOption",
+      "value": {
+       "type": "STRING",
+       "string": "DO_NOT_REPEAT"
+      }
+     },
+     {
+      "name": "delayNextRepetition",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "continueOnError",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "DICTIONARY",
+     "dictionary": [
+      {
+       "key": "TaskBotName",
+       "value": {
+        "type": "VARIABLE",
+        "variableName": "TaskBotName"
+       }
+      }
+     ]
+    }
+   },
+   "exemploArquivo": "TaskBot/2.10.0-20241119-100739/runTask.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.0.1-20201023-202703",
+   "para": "2.0.1-20201208-065519",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "delayMinutes",
+    "delaySeconds"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "2.0.1-20210210-232054",
+   "para": "2.0.1-20210503-140009",
+   "atributosNovos": [
+    "delayMinutes",
+    "delaySeconds"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "2.0.1-20210503-140009",
+   "para": "2.1.0-20210716-100552",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "delayMinutes",
+    "delaySeconds"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "2.4.0-20220509-182249",
+   "para": "2.4.0-20220628-195240",
+   "atributosNovos": [
+    "delayMinutes",
+    "delaySeconds"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "2.5.0-20221020-114450",
+   "para": "2.7.1-20230106-103206",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "delayMinutes",
+    "delaySeconds"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "2.7.1-20230106-103206",
+   "para": "2.7.2-20230316-160508",
+   "atributosNovos": [
+    "delayMinutes",
+    "delaySeconds"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "2.7.2-20230316-160508",
+   "para": "2.8.0-20230530-152744",
+   "atributosNovos": [
+    "numberOfRepetitions"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "repeatOption +['REPEAT_N_TIMES']"
+   ]
+  },
+  {
+   "de": "2.8.0-20230530-152744",
+   "para": "2.10.0-20241119-100739",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "numberOfRepetitions"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

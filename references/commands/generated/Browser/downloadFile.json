@@ -1,0 +1,257 @@
+{
+ "package": "Browser",
+ "command": "downloadFile",
+ "versoes": [
+  "3.10.1",
+  "3.10.2",
+  "3.13.1"
+ ],
+ "versaoMaisRecente": "3.13.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.10.1": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b920855c-7722-4cfe-96b4-9ba6f17b7750",
+    "commandName": "downloadFile",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "expression": "$DownloadURI$"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$AttachmentPath$/$FileName$.pdf"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.10.1/downloadFile.20261105-154445-078.json"
+  },
+  "3.10.2": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "c2db299b-8c87-4acb-81da-4317fd8e1f6c",
+    "commandName": "downloadFile",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "expression": "$reportUrl$"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$reportPath$$reportName$"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.10.2/downloadFile.json"
+  },
+  "3.13.1": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "overwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 46,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "ba040d4c-3d3d-4166-8063-80aab0a712b5",
+    "commandName": "downloadFile",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "expression": "$DownloadURL$"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$DownloadPath$"
+      }
+     },
+     {
+      "name": "overwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.13.1/downloadFile.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

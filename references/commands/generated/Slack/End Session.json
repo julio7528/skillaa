@@ -1,0 +1,52 @@
+{
+ "package": "Slack",
+ "command": "End Session",
+ "versoes": [
+  "1.0.0-20210824-093750"
+ ],
+ "versaoMaisRecente": "1.0.0-20210824-093750",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.0-20210824-093750": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AskingQuestion",
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 16,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "39f9c452-18a8-4698-9485-f4c198901892",
+    "commandName": "End Session",
+    "packageName": "Slack",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "AskingQuestion"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Slack/1.0.0-20210824-093750/End Session.20261105-154851-810.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,66 @@
+{
+ "package": "Ftp",
+ "command": "deleteFiles",
+ "versoes": [
+  "2.13.0"
+ ],
+ "versaoMaisRecente": "2.13.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.13.0": {
+   "atributos": {
+    "remoteFiles": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "8ea1d8c1-99a4-497a-8cf8-2e811aa6f07a",
+    "commandName": "deleteFiles",
+    "packageName": "Ftp",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "FtpSession"
+       }
+      }
+     },
+     {
+      "name": "remoteFiles",
+      "value": {
+       "type": "STRING",
+       "expression": "$strRemoteFileDir$$strInFileRootName$.$strInFileExtension$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Ftp/2.13.0/deleteFiles.20261105-155005-863.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

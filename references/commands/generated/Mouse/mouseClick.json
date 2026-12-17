@@ -1,0 +1,1359 @@
+{
+ "package": "Mouse",
+ "command": "mouseClick",
+ "versoes": [
+  "2.2.0-20210118-185327",
+  "2.3.0-20210427-194655",
+  "2.4.0-20210722-144341",
+  "2.9.1-20220428-010139",
+  "2.12.0-20220509-224023",
+  "2.12.4-20221021-043050",
+  "2.14.0",
+  "2.15.0",
+  "2.16.1",
+  "2.17.1",
+  "2.19.4",
+  "2.20.0"
+ ],
+ "versaoMaisRecente": "2.20.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20210118-185327": {
+   "atributos": {
+    "coordinateTo": {
+     "tipos": [
+      "COORDINATE"
+     ],
+     "payload": [
+      "coordinate"
+     ]
+    },
+    "event": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SINGLE_CLICK"
+     ]
+    },
+    "mouseButton": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "LEFT_BUTTON"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "504cb26e-3742-46e9-8664-12830701187c",
+    "commandName": "mouseClick",
+    "packageName": "Mouse",
+    "attributes": [
+     {
+      "name": "mouseButton",
+      "value": {
+       "type": "STRING",
+       "string": "LEFT_BUTTON"
+      }
+     },
+     {
+      "name": "event",
+      "value": {
+       "type": "STRING",
+       "string": "SINGLE_CLICK"
+      }
+     },
+     {
+      "name": "coordinateTo",
+      "value": {
+       "type": "COORDINATE",
+       "coordinate": {
+        "x": {
+         "type": "NUMBER",
+         "number": "815"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "684"
+        }
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Mouse/2.2.0-20210118-185327/mouseClick.json"
+  },
+  "2.3.0-20210427-194655": {
+   "atributos": {
+    "coordinateTo": {
+     "tipos": [
+      "COORDINATE"
+     ],
+     "payload": [
+      "coordinate"
+     ]
+    },
+    "event": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DOUBLE_CLICK",
+      "SINGLE_CLICK"
+     ]
+    },
+    "mouseButton": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "LEFT_BUTTON"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 16,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "5dd1b4ea-51c5-4f8a-8993-4c31ce092fa9",
+    "commandName": "mouseClick",
+    "packageName": "Mouse",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "coordinateTo",
+      "value": {
+       "type": "COORDINATE",
+       "coordinate": {
+        "x": {
+         "type": "NUMBER",
+         "number": "383"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "35"
+        },
+        "capture": {
+         "thumbnailMetadataPath": "48f2e6ae-9292-47ce-bd88-e94b6ef30993.png",
+         "screenshotMetadataPath": "cf6ac45e-cad0-4d51-b9a5-658731729272.png",
+         "screenshotPoint": {
+          "x": 383,
+          "y": 35
+         },
+         "screenshotX": 0,
+         "screenshotY": 0,
+         "screenshotWidth": 0,
+         "screenshotHeight": 0,
+         "securelyRecorded": false
+        }
+       }
+      }
+     },
+     {
+      "name": "mouseButton",
+      "value": {
+       "type": "STRING",
+       "string": "LEFT_BUTTON"
+      }
+     },
+     {
+      "name": "event",
+      "value": {
+       "type": "STRING",
+       "string": "SINGLE_CLICK"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Mouse/2.3.0-20210427-194655/mouseClick.20261105-155101-846.json"
+  },
+  "2.4.0-20210722-144341": {
+   "atributos": {
+    "coordinateTo": {
+     "tipos": [
+      "COORDINATE"
+     ],
+     "payload": [
+      "coordinate"
+     ]
+    },
+    "event": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SINGLE_CLICK"
+     ]
+    },
+    "mouseButton": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "LEFT_BUTTON"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "545db32a-d1ce-4df6-873b-a875ffd8ec33",
+    "commandName": "mouseClick",
+    "packageName": "Mouse",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-1$"
+      }
+     },
+     {
+      "name": "coordinateTo",
+      "value": {
+       "type": "COORDINATE",
+       "coordinate": {
+        "x": {
+         "type": "NUMBER",
+         "number": "294"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "334"
+        },
+        "capture": {
+         "thumbnailMetadataPath": "0050e604-cb5f-42be-b49a-e7303042bf14.png",
+         "screenshotMetadataPath": "0b530355-c2be-4700-b191-a9e8c554af8a.png",
+         "screenshotPoint": {
+          "x": 294,
+          "y": 334
+         },
+         "screenshotX": 0,
+         "screenshotY": 0,
+         "screenshotWidth": 0,
+         "screenshotHeight": 0,
+         "securelyRecorded": false
+        }
+       }
+      }
+     },
+     {
+      "name": "mouseButton",
+      "value": {
+       "type": "STRING",
+       "string": "LEFT_BUTTON"
+      }
+     },
+     {
+      "name": "event",
+      "value": {
+       "type": "STRING",
+       "string": "SINGLE_CLICK"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Mouse/2.4.0-20210722-144341/mouseClick.20261105-155335-101.json"
+  },
+  "2.9.1-20220428-010139": {
+   "atributos": {
+    "coordinateTo": {
+     "tipos": [
+      "COORDINATE"
+     ],
+     "payload": [
+      "coordinate"
+     ]
+    },
+    "event": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SINGLE_CLICK"
+     ]
+    },
+    "mouseButton": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "LEFT_BUTTON"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression",
+      "windowResize"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "35471509-2150-4bdf-9145-19069c61e3f7",
+    "commandName": "mouseClick",
+    "packageName": "Mouse",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-1$",
+       "windowResize": {
+        "width": {
+         "type": "NUMBER",
+         "number": "1382"
+        },
+        "height": {
+         "type": "NUMBER",
+         "number": "744"
+        }
+       }
+      }
+     },
+     {
+      "name": "coordinateTo",
+      "value": {
+       "type": "COORDINATE",
+       "coordinate": {
+        "x": {
+         "type": "NUMBER",
+         "number": "1223"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "642"
+        }
+       }
+      }
+     },
+     {
+      "name": "mouseButton",
+      "value": {
+       "type": "STRING",
+       "string": "LEFT_BUTTON"
+      }
+     },
+     {
+      "name": "event",
+      "value": {
+       "type": "STRING",
+       "string": "SINGLE_CLICK"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Mouse/2.9.1-20220428-010139/mouseClick.20261105-155148-197.json"
+  },
+  "2.12.0-20220509-224023": {
+   "atributos": {
+    "coordinateTo": {
+     "tipos": [
+      "COORDINATE"
+     ],
+     "payload": [
+      "coordinate"
+     ]
+    },
+    "event": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DOUBLE_CLICK",
+      "SINGLE_CLICK"
+     ]
+    },
+    "mouseButton": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "LEFT_BUTTON"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 12,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "9bcf749c-c492-4ccf-b1b7-132f0847accb",
+    "commandName": "mouseClick",
+    "packageName": "Mouse",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window1$"
+      }
+     },
+     {
+      "name": "coordinateTo",
+      "value": {
+       "type": "COORDINATE",
+       "coordinate": {
+        "x": {
+         "type": "NUMBER",
+         "number": "1115"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "302"
+        },
+        "capture": {
+         "thumbnailMetadataPath": "0e9240e6-3b2a-4436-9922-c10dcc0ab4d1.png",
+         "screenshotMetadataPath": "69ccd719-33b9-4ad4-9109-ce947e479f95.png",
+         "screenshotPoint": {
+          "x": 1115,
+          "y": 302
+         },
+         "screenshotX": 0,
+         "screenshotY": 0,
+         "screenshotWidth": 0,
+         "screenshotHeight": 0,
+         "securelyRecorded": false
+        }
+       }
+      }
+     },
+     {
+      "name": "mouseButton",
+      "value": {
+       "type": "STRING",
+       "string": "LEFT_BUTTON"
+      }
+     },
+     {
+      "name": "event",
+      "value": {
+       "type": "STRING",
+       "string": "SINGLE_CLICK"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Mouse/2.12.0-20220509-224023/mouseClick.json"
+  },
+  "2.12.4-20221021-043050": {
+   "atributos": {
+    "coordinateTo": {
+     "tipos": [
+      "COORDINATE"
+     ],
+     "payload": [
+      "coordinate"
+     ]
+    },
+    "event": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SINGLE_CLICK"
+     ]
+    },
+    "mouseButton": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "LEFT_BUTTON"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 14,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "1972f8df-87ca-4bc3-804a-2b10d2b2da61",
+    "commandName": "mouseClick",
+    "packageName": "Mouse",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window2$"
+      }
+     },
+     {
+      "name": "coordinateTo",
+      "value": {
+       "type": "COORDINATE",
+       "coordinate": {
+        "x": {
+         "type": "NUMBER",
+         "number": "615"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "489"
+        },
+        "capture": {
+         "thumbnailMetadataPath": "0b77d234-a7f6-4b5f-88fe-b62335fc3861.png",
+         "screenshotMetadataPath": "a77d4af2-6677-4dc5-89a8-e835bdf1f5fb.png",
+         "screenshotPoint": {
+          "x": 615,
+          "y": 489
+         },
+         "screenshotX": 0,
+         "screenshotY": 0,
+         "screenshotWidth": 0,
+         "screenshotHeight": 0,
+         "securelyRecorded": false
+        }
+       }
+      }
+     },
+     {
+      "name": "mouseButton",
+      "value": {
+       "type": "STRING",
+       "string": "LEFT_BUTTON"
+      }
+     },
+     {
+      "name": "event",
+      "value": {
+       "type": "STRING",
+       "string": "SINGLE_CLICK"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Mouse/2.12.4-20221021-043050/mouseClick.json"
+  },
+  "2.14.0": {
+   "atributos": {
+    "coordinateTo": {
+     "tipos": [
+      "COORDINATE"
+     ],
+     "payload": [
+      "coordinate"
+     ]
+    },
+    "event": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SINGLE_CLICK"
+     ]
+    },
+    "mouseButton": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "LEFT_BUTTON"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "2a98dbc0-c35d-497f-aed5-51f1582695eb",
+    "commandName": "mouseClick",
+    "packageName": "Mouse",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window9$"
+      }
+     },
+     {
+      "name": "coordinateTo",
+      "value": {
+       "type": "COORDINATE",
+       "coordinate": {
+        "x": {
+         "type": "NUMBER",
+         "number": "962"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "116"
+        },
+        "capture": {
+         "thumbnailMetadataPath": "8ae9d555-7a90-4537-b2f1-42025dd3191a.png",
+         "screenshotMetadataPath": "c2ab8833-357d-42cd-9878-0439ad8836bf.png",
+         "screenshotPoint": {
+          "x": 962,
+          "y": 116
+         },
+         "screenshotX": 0,
+         "screenshotY": 0,
+         "screenshotWidth": 0,
+         "screenshotHeight": 0,
+         "securelyRecorded": false
+        }
+       }
+      }
+     },
+     {
+      "name": "mouseButton",
+      "value": {
+       "type": "STRING",
+       "string": "LEFT_BUTTON"
+      }
+     },
+     {
+      "name": "event",
+      "value": {
+       "type": "STRING",
+       "string": "SINGLE_CLICK"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Mouse/2.14.0/mouseClick.20261105-154803-315-1.json"
+  },
+  "2.15.0": {
+   "atributos": {
+    "coordinateTo": {
+     "tipos": [
+      "COORDINATE"
+     ],
+     "payload": [
+      "coordinate"
+     ]
+    },
+    "event": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DOUBLE_CLICK",
+      "SINGLE_CLICK"
+     ]
+    },
+    "mouseButton": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "LEFT_BUTTON",
+      "RIGHT_BUTTON"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 20,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "4648b883-508d-40e8-a091-fa3a6b15fba8",
+    "commandName": "mouseClick",
+    "packageName": "Mouse",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window1$"
+      }
+     },
+     {
+      "name": "coordinateTo",
+      "value": {
+       "type": "COORDINATE",
+       "coordinate": {
+        "x": {
+         "type": "NUMBER",
+         "number": "666"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "419"
+        },
+        "capture": {
+         "thumbnailMetadataPath": "870e010a-b5ed-49f9-8ab7-083ba1f9066e.png",
+         "screenshotMetadataPath": "f23f4e79-2dd6-468a-8dd4-6774dd11c44e.png",
+         "screenshotPoint": {
+          "x": 666,
+          "y": 419
+         },
+         "screenshotX": 0,
+         "screenshotY": 0,
+         "screenshotWidth": 0,
+         "screenshotHeight": 0,
+         "securelyRecorded": false
+        }
+       }
+      }
+     },
+     {
+      "name": "mouseButton",
+      "value": {
+       "type": "STRING",
+       "string": "LEFT_BUTTON"
+      }
+     },
+     {
+      "name": "event",
+      "value": {
+       "type": "STRING",
+       "string": "SINGLE_CLICK"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Mouse/2.15.0/mouseClick.json"
+  },
+  "2.16.1": {
+   "atributos": {
+    "coordinateTo": {
+     "tipos": [
+      "COORDINATE"
+     ],
+     "payload": [
+      "coordinate"
+     ]
+    },
+    "event": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DOUBLE_CLICK",
+      "SINGLE_CLICK"
+     ]
+    },
+    "mouseButton": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "LEFT_BUTTON"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "0dec5606-8548-4818-b756-4db4e09e4ffa",
+    "commandName": "mouseClick",
+    "packageName": "Mouse",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Browser3$"
+      }
+     },
+     {
+      "name": "coordinateTo",
+      "value": {
+       "type": "COORDINATE",
+       "coordinate": {
+        "x": {
+         "type": "NUMBER",
+         "number": "1268"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "239"
+        },
+        "capture": {
+         "thumbnailMetadataPath": "11b66b60-09dc-449f-82fa-e47ddf21a9ba.png",
+         "screenshotMetadataPath": "705e0b57-adee-451c-bd8f-aa0e2dabb35a.png",
+         "screenshotPoint": {
+          "x": 1268,
+          "y": 239
+         },
+         "screenshotX": 0,
+         "screenshotY": 0,
+         "screenshotWidth": 0,
+         "screenshotHeight": 0,
+         "securelyRecorded": false
+        }
+       }
+      }
+     },
+     {
+      "name": "mouseButton",
+      "value": {
+       "type": "STRING",
+       "string": "LEFT_BUTTON"
+      }
+     },
+     {
+      "name": "event",
+      "value": {
+       "type": "STRING",
+       "string": "SINGLE_CLICK"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Mouse/2.16.1/mouseClick.20261105-154232-748-1.json"
+  },
+  "2.17.1": {
+   "atributos": {
+    "coordinateTo": {
+     "tipos": [
+      "COORDINATE"
+     ],
+     "payload": [
+      "coordinate"
+     ]
+    },
+    "event": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BUTTON_DOWN",
+      "BUTTON_UP",
+      "DOUBLE_CLICK",
+      "SINGLE_CLICK"
+     ]
+    },
+    "mouseButton": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "LEFT_BUTTON",
+      "MIDDLE_BUTTON",
+      "RIGHT_BUTTON"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 11,
+   "ocorrencias": 61,
+   "botsDistintos": 22,
+   "exemplo": {
+    "uid": "f4958720-fd25-4e60-a4bd-694a68039ce8",
+    "commandName": "mouseClick",
+    "packageName": "Mouse",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window1$"
+      }
+     },
+     {
+      "name": "coordinateTo",
+      "value": {
+       "type": "COORDINATE",
+       "coordinate": {
+        "x": {
+         "type": "NUMBER",
+         "number": "395"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "427"
+        },
+        "capture": {
+         "thumbnailMetadataPath": "80d96ac4-9ecb-4704-94d3-09d7f0eb0e52.png",
+         "screenshotMetadataPath": "aa31bdfa-cde5-4ecb-938e-0ca1ff0eaf43.png",
+         "screenshotPoint": {
+          "x": 395,
+          "y": 427
+         },
+         "screenshotX": 0,
+         "screenshotY": 0,
+         "screenshotWidth": 0,
+         "screenshotHeight": 0,
+         "securelyRecorded": false
+        }
+       }
+      }
+     },
+     {
+      "name": "mouseButton",
+      "value": {
+       "type": "STRING",
+       "string": "LEFT_BUTTON"
+      }
+     },
+     {
+      "name": "event",
+      "value": {
+       "type": "STRING",
+       "string": "SINGLE_CLICK"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Mouse/2.17.1/mouseClick.json"
+  },
+  "2.19.4": {
+   "atributos": {
+    "coordinateTo": {
+     "tipos": [
+      "COORDINATE"
+     ],
+     "payload": [
+      "coordinate"
+     ]
+    },
+    "event": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BUTTON_DOWN",
+      "BUTTON_UP",
+      "DOUBLE_CLICK",
+      "SINGLE_CLICK"
+     ]
+    },
+    "mouseButton": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "LEFT_BUTTON"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 10,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "4ff28d3c-be1b-4858-8eb4-d4eb946e8b05",
+    "commandName": "mouseClick",
+    "packageName": "Mouse",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window4$"
+      }
+     },
+     {
+      "name": "coordinateTo",
+      "value": {
+       "type": "COORDINATE",
+       "coordinate": {
+        "x": {
+         "type": "NUMBER",
+         "number": "340"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "108"
+        },
+        "capture": {
+         "thumbnailMetadataPath": "2cd1c3ae-4cc3-4371-abc6-39504656c983.png",
+         "screenshotMetadataPath": "dd9805d0-d7a3-4ebe-907c-82d81224bfe5.png",
+         "screenshotPoint": {
+          "x": 340,
+          "y": 108
+         },
+         "screenshotX": 0,
+         "screenshotY": 0,
+         "screenshotWidth": 0,
+         "screenshotHeight": 0,
+         "securelyRecorded": false
+        }
+       }
+      }
+     },
+     {
+      "name": "mouseButton",
+      "value": {
+       "type": "STRING",
+       "string": "LEFT_BUTTON"
+      }
+     },
+     {
+      "name": "event",
+      "value": {
+       "type": "STRING",
+       "string": "SINGLE_CLICK"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Mouse/2.19.4/mouseClick.20261105-154007-070.json"
+  },
+  "2.20.0": {
+   "atributos": {
+    "coordinateTo": {
+     "tipos": [
+      "COORDINATE"
+     ],
+     "payload": [
+      "coordinate"
+     ]
+    },
+    "event": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BUTTON_DOWN",
+      "BUTTON_UP",
+      "SINGLE_CLICK"
+     ]
+    },
+    "mouseButton": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "LEFT_BUTTON",
+      "RIGHT_BUTTON"
+     ]
+    },
+    "windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 9,
+   "ocorrencias": 46,
+   "botsDistintos": 17,
+   "exemplo": {
+    "uid": "3ea9910e-dbc3-4467-8e10-6b8728285cac",
+    "commandName": "mouseClick",
+    "packageName": "Mouse",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowTitle",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Window1$"
+      }
+     },
+     {
+      "name": "coordinateTo",
+      "value": {
+       "type": "COORDINATE",
+       "coordinate": {
+        "x": {
+         "type": "NUMBER",
+         "number": "710"
+        },
+        "y": {
+         "type": "NUMBER",
+         "number": "399"
+        },
+        "capture": {
+         "thumbnailMetadataPath": "b98e7c6d-352a-43e6-99ef-4106816f256b.png",
+         "screenshotMetadataPath": "f25efa10-6b7a-44a0-b4ce-d5f605b2a60b.png",
+         "screenshotPoint": {
+          "x": 710,
+          "y": 399
+         },
+         "screenshotX": 0,
+         "screenshotY": 0,
+         "screenshotWidth": 0,
+         "screenshotHeight": 0,
+         "securelyRecorded": false
+        }
+       }
+      }
+     },
+     {
+      "name": "mouseButton",
+      "value": {
+       "type": "STRING",
+       "string": "LEFT_BUTTON"
+      }
+     },
+     {
+      "name": "event",
+      "value": {
+       "type": "STRING",
+       "string": "SINGLE_CLICK"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Mouse/2.20.0/mouseClick.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.2.0-20210118-185327",
+   "para": "2.3.0-20210427-194655",
+   "atributosNovos": [
+    "windowTitle"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "event +['DOUBLE_CLICK']"
+   ]
+  },
+  {
+   "de": "2.9.1-20220428-010139",
+   "para": "2.12.0-20220509-224023",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "event +['DOUBLE_CLICK']"
+   ]
+  },
+  {
+   "de": "2.14.0",
+   "para": "2.15.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "event +['DOUBLE_CLICK']",
+    "mouseButton +['RIGHT_BUTTON']"
+   ]
+  },
+  {
+   "de": "2.16.1",
+   "para": "2.17.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "event +['BUTTON_DOWN', 'BUTTON_UP']",
+    "mouseButton +['MIDDLE_BUTTON', 'RIGHT_BUTTON']"
+   ]
+  },
+  {
+   "de": "2.19.4",
+   "para": "2.20.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "mouseButton +['RIGHT_BUTTON']"
+   ]
+  }
+ ]
+}

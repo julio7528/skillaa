@@ -1,0 +1,303 @@
+{
+ "package": "List",
+ "command": "listSet",
+ "versoes": [
+  "2.3.0-20210504-152938",
+  "2.13.0",
+  "2.15.0",
+  "2.16.2"
+ ],
+ "versaoMaisRecente": "2.16.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.3.0-20210504-152938": {
+   "atributos": {
+    "itemPositionNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "replaceWith": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "d5ad1051-5fa3-4ac0-89f8-55a38b83662c",
+    "commandName": "listSet",
+    "packageName": "List",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "temp_ParameterBundleForJavaScript"
+      }
+     },
+     {
+      "name": "itemPositionNumber",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "replaceWith",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "temp_FieldCleaned"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "temp_ParameterBundleForJavaScript"
+    }
+   },
+   "exemploArquivo": "List/2.3.0-20210504-152938/listSet.20261105-155137-609.json"
+  },
+  "2.13.0": {
+   "atributos": {
+    "itemPositionNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "replaceWith": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 66,
+   "botsDistintos": 66,
+   "exemplo": {
+    "uid": "0000520f-efc6-474e-b540-7112677bc4d5",
+    "commandName": "listSet",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "EnvPair"
+      }
+     },
+     {
+      "name": "itemPositionNumber",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "replaceWith",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "EnvPairCust"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "EnvPairCust"
+    }
+   },
+   "exemploArquivo": "List/2.13.0/listSet.json"
+  },
+  "2.15.0": {
+   "atributos": {
+    "itemPositionNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "replaceWith": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 5,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "dd3c0bb2-ce89-46c4-9416-b5618cc4fb5a",
+    "commandName": "listSet",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "NamingList"
+      }
+     },
+     {
+      "name": "itemPositionNumber",
+      "value": {
+       "type": "NUMBER",
+       "number": "3"
+      }
+     },
+     {
+      "name": "replaceWith",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "TempAdm"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "FlushVariable"
+    }
+   },
+   "exemploArquivo": "List/2.15.0/listSet.json"
+  },
+  "2.16.2": {
+   "atributos": {
+    "itemPositionNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "replaceWith": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "sourceList": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "048ae17e-ec05-4d4a-9785-cc39f7ad3fea",
+    "commandName": "listSet",
+    "packageName": "List",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceList",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "File_Argments"
+      }
+     },
+     {
+      "name": "itemPositionNumber",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "replaceWith",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "JsonFilepath"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SampleString"
+    }
+   },
+   "exemploArquivo": "List/2.16.2/listSet.20261105-154823-951.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

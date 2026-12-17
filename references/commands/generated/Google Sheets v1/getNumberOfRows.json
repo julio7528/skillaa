@@ -1,0 +1,75 @@
+{
+ "package": "Google Sheets v1",
+ "command": "getNumberOfRows",
+ "versoes": [
+  "2.18.1"
+ ],
+ "versaoMaisRecente": "2.18.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.18.1": {
+   "atributos": {
+    "fetchRowsType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "TOTALROWS"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "05a7e4f6-93ec-4b35-9970-2f42919bd420",
+    "commandName": "getNumberOfRows",
+    "packageName": "Google Sheets v1",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "fetchRowsType",
+      "value": {
+       "type": "STRING",
+       "string": "TOTALROWS"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "numCounter"
+    }
+   },
+   "exemploArquivo": "Google Sheets v1/2.18.1/getNumberOfRows.20261105-154215-116.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

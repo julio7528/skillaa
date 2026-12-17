@@ -1,0 +1,2335 @@
+{
+ "package": "Wait",
+ "command": "waitForCondition",
+ "versoes": [
+  "3.1.0-20201014-043117",
+  "3.1.0-20201126-165922",
+  "3.1.0-20210118-185841",
+  "3.1.0-20210227-030057",
+  "4.0.0-20210504-153512",
+  "4.1.0-20210722-144829",
+  "4.2.0-20211011-142218",
+  "4.4.0-20220118-134951",
+  "4.5.0-20220416-235041",
+  "4.7.0-20221003-160840",
+  "4.8.1-20230105-092655",
+  "4.9.0",
+  "4.10.1",
+  "4.11.0",
+  "4.15.0"
+ ],
+ "versaoMaisRecente": "4.15.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.1.0-20201014-043117": {
+   "atributos": {
+    "conditionPredicate": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Recorder:capture"
+     ]
+    },
+    "conditionPredicate.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "conditionPredicate.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 12,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "6718a5d6-a2ef-4869-9c57-79cb038df48e",
+    "commandName": "waitForCondition",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "conditionPredicate",
+      "attributes": [
+       {
+        "name": "uiObject",
+        "value": {
+         "type": "UIOBJECT",
+         "uiObject": {
+          "controlType": "TEXTBOX",
+          "technologyType": "SAP",
+          "browserType": null,
+          "criteria": [
+           "ConnectionId",
+           "Height",
+           "IsContainerType",
+           "Left",
+           "Name",
+           "Object Id",
+           "Role",
+           "SessionId",
+           "Top",
+           "Width"
+          ]
+         },
+         "uiObjectWindow": {
+          "type": "WINDOW",
+          "expression": "$window-1$"
+         }
+        }
+       },
+       {
+        "name": "wait",
+        "value": {
+         "type": "NUMBER",
+         "number": "15"
+        }
+       }
+      ],
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "capture",
+       "packageName": "Recorder"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/3.1.0-20201014-043117/waitForCondition.20261105-154145-651.json"
+  },
+  "3.1.0-20201126-165922": {
+   "atributos": {
+    "conditionPredicate": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Recorder:capture",
+      "conditionalName=Window:windowExists"
+     ]
+    },
+    "conditionPredicate.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "conditionPredicate.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 64,
+   "botsDistintos": 40,
+   "exemplo": {
+    "uid": "2dd43686-a87d-4680-802c-c9473bbfb464",
+    "commandName": "waitForCondition",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "conditionPredicate",
+      "attributes": [
+       {
+        "name": "window",
+        "value": {
+         "type": "WINDOW",
+         "expression": "$window-1$"
+        }
+       },
+       {
+        "name": "waitTimeout",
+        "value": {
+         "type": "NUMBER",
+         "number": "120"
+        }
+       }
+      ],
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "windowExists",
+       "packageName": "Window"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/3.1.0-20201126-165922/waitForCondition.json"
+  },
+  "3.1.0-20210118-185841": {
+   "atributos": {
+    "conditionPredicate": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Recorder:capture"
+     ]
+    },
+    "conditionPredicate.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "conditionPredicate.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 11,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "7828acec-7a14-4870-8059-d550c3faad84",
+    "commandName": "waitForCondition",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "conditionPredicate",
+      "attributes": [
+       {
+        "name": "uiObject",
+        "value": {
+         "type": "UIOBJECT",
+         "uiObject": {
+          "controlType": "LABEL",
+          "technologyType": "MS_ACTIVE_ACCESSIBILITY",
+          "browserType": null,
+          "criteria": [
+           "Class Name",
+           "Default Action",
+           "Description",
+           "Height",
+           "ID",
+           "Index",
+           "ItemName",
+           "ItemValue",
+           "Left",
+           "Name",
+           "Parent",
+           "Path"
+          ]
+         },
+         "uiObjectWindow": {
+          "type": "WINDOW",
+          "expression": "$window-7$"
+         }
+        }
+       },
+       {
+        "name": "wait",
+        "value": {
+         "type": "NUMBER",
+         "number": "15"
+        }
+       }
+      ],
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "capture",
+       "packageName": "Recorder"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/3.1.0-20210118-185841/waitForCondition.json"
+  },
+  "3.1.0-20210227-030057": {
+   "atributos": {
+    "conditionPredicate": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Datetime:dateVariable",
+      "conditionalName=ImageRecognition:windowImageExistInWindowImage",
+      "conditionalName=Recorder:capture",
+      "conditionalName=Window:windowNotExists"
+     ]
+    },
+    "conditionPredicate.compareMode": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.destDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "conditionPredicate.destDateTime": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "packageName",
+      "variableName"
+     ]
+    },
+    "conditionPredicate.hasClickOption": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "conditionPredicate.hasRepeatOptionSet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "conditionPredicate.isMigratedBot": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "conditionPredicate.matchPercentage": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.occurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "LT"
+     ]
+    },
+    "conditionPredicate.repeatTimes": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.selectClickOrOffsetMatch": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ClickMatch"
+     ]
+    },
+    "conditionPredicate.sourceDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "conditionPredicate.sourceDateTime": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "conditionPredicate.sourceWindowArea": {
+     "tipos": [
+      "REGION"
+     ],
+     "payload": [
+      "region"
+     ]
+    },
+    "conditionPredicate.targetImage": {
+     "tipos": [
+      "IMAGE"
+     ],
+     "payload": [
+      "screenshotMetadataPath",
+      "thumbnailMetadataPath",
+      "window"
+     ]
+    },
+    "conditionPredicate.threshold": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.tolerance": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "conditionPredicate.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "conditionPredicate.waitBeforeCapture": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.waitBetweenRepeats": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "conditionPredicate.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "conditionPredicate.windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 61,
+   "botsDistintos": 30,
+   "exemplo": {
+    "uid": "6eeab18a-3b5e-4db4-b8aa-59b35b41478b",
+    "commandName": "waitForCondition",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "conditionPredicate",
+      "attributes": [
+       {
+        "name": "uiObject",
+        "value": {
+         "type": "UIOBJECT",
+         "uiObject": {
+          "controlType": "CLIENT",
+          "technologyType": "HTML",
+          "browserType": null,
+          "criteria": [
+           "Class",
+           "DOMXPath",
+           "DefaultAction",
+           "Description",
+           "HTML Alt",
+           "HTML Class",
+           "HTML ClassId",
+           "HTML FrameName",
+           "HTML FramePath",
+           "HTML FrameSrc",
+           "HTML HasFrame",
+           "HTML Height"
+          ]
+         },
+         "uiObjectWindow": {
+          "type": "WINDOW",
+          "expression": "$window-1$"
+         }
+        }
+       },
+       {
+        "name": "wait",
+        "value": {
+         "type": "NUMBER",
+         "expression": "$IWaitTime$"
+        }
+       }
+      ],
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "capture",
+       "packageName": "Recorder"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/3.1.0-20210227-030057/waitForCondition.json"
+  },
+  "4.0.0-20210504-153512": {
+   "atributos": {
+    "conditionPredicate": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Application:applicationDoesNotRunning",
+      "conditionalName=Application:applicationRunningExists",
+      "conditionalName=File:fileExists",
+      "conditionalName=ImageRecognition:windowImageExistInWindowImage",
+      "conditionalName=Recorder:capture"
+     ]
+    },
+    "conditionPredicate.applicationPath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "conditionPredicate.compareMode": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.hasClickOption": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "conditionPredicate.hasRepeatOptionSet": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "conditionPredicate.isMigratedBot": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "conditionPredicate.matchPercentage": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.occurrence": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.repeatTimes": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.selectClickOrOffsetMatch": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ClickMatch"
+     ]
+    },
+    "conditionPredicate.sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "conditionPredicate.sourceWindowArea": {
+     "tipos": [
+      "REGION"
+     ],
+     "payload": [
+      "region"
+     ]
+    },
+    "conditionPredicate.targetImage": {
+     "tipos": [
+      "IMAGE"
+     ],
+     "payload": [
+      "screenshotMetadataPath",
+      "thumbnailMetadataPath",
+      "window"
+     ]
+    },
+    "conditionPredicate.threshold": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.tolerance": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "conditionPredicate.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "conditionPredicate.waitBeforeCapture": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.waitBetweenRepeats": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.windowTitle": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 34,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "be30e02b-9455-4168-962b-1680e87fcc5f",
+    "commandName": "waitForCondition",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "conditionPredicate",
+      "attributes": [
+       {
+        "name": "uiObject",
+        "value": {
+         "type": "UIOBJECT",
+         "uiObject": {
+          "controlType": "PAGETABITEM",
+          "technologyType": "SAP",
+          "browserType": "UNKNOWN_BROWSER",
+          "criteria": [
+           "AccLabelCollection",
+           "AccText",
+           "AccTextOnRequest",
+           "AccTooltip",
+           "Changeable",
+           "Children",
+           "ConnectionId",
+           "ContainerType",
+           "DefaultTooltip",
+           "Height",
+           "IconName",
+           "IsSymbolFont"
+          ]
+         },
+         "uiObjectWindow": {
+          "type": "WINDOW",
+          "expression": "$window-1$"
+         }
+        }
+       },
+       {
+        "name": "wait",
+        "value": {
+         "type": "NUMBER",
+         "expression": "$IWaitTime$"
+        }
+       }
+      ],
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "capture",
+       "packageName": "Recorder"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.0.0-20210504-153512/waitForCondition.20261105-153948-287.json"
+  },
+  "4.1.0-20210722-144829": {
+   "atributos": {
+    "conditionPredicate": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Datetime:dateVariable"
+     ]
+    },
+    "conditionPredicate.destDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "conditionPredicate.destDateTime": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "packageName",
+      "variableName"
+     ]
+    },
+    "conditionPredicate.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "LTE"
+     ]
+    },
+    "conditionPredicate.sourceDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "conditionPredicate.sourceDateTime": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "60d0ffd4-0ad8-49ff-8116-01947506d480",
+    "commandName": "waitForCondition",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "conditionPredicate",
+      "attributes": [
+       {
+        "name": "sourceDateOption",
+        "value": {
+         "type": "STRING",
+         "string": "DATETIME"
+        }
+       },
+       {
+        "name": "sourceDateTime",
+        "value": {
+         "type": "VARIABLE",
+         "variableName": "WaitForOutlookDate"
+        }
+       },
+       {
+        "name": "operator",
+        "value": {
+         "type": "STRING",
+         "string": "LTE"
+        }
+       },
+       {
+        "name": "destDateOption",
+        "value": {
+         "type": "STRING",
+         "string": "DATETIME"
+        }
+       },
+       {
+        "name": "destDateTime",
+        "value": {
+         "type": "VARIABLE",
+         "packageName": "System",
+         "variableName": "Date"
+        }
+       }
+      ],
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "dateVariable",
+       "packageName": "Datetime"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.1.0-20210722-144829/waitForCondition.20261105-155134-150.json"
+  },
+  "4.2.0-20211011-142218": {
+   "atributos": {
+    "conditionPredicate": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Recorder:capture"
+     ]
+    },
+    "conditionPredicate.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "conditionPredicate.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 19,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "faeac069-652d-42ab-b697-a811361a514f",
+    "commandName": "waitForCondition",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "conditionPredicate",
+      "attributes": [
+       {
+        "name": "uiObject",
+        "value": {
+         "type": "UIOBJECT",
+         "uiObject": {
+          "controlType": "LABEL",
+          "technologyType": "HTML",
+          "browserType": "CHROME",
+          "criteria": [
+           "Class",
+           "DOMXPath",
+           "DefaultAction",
+           "Description",
+           "FrameDOMXPath",
+           "HTML Alt",
+           "HTML Class",
+           "HTML ClassId",
+           "HTML FrameName",
+           "HTML FramePath",
+           "HTML FrameSrc",
+           "HTML HasFrame"
+          ]
+         },
+         "uiObjectWindow": {
+          "type": "WINDOW",
+          "expression": "$window-4$"
+         }
+        }
+       },
+       {
+        "name": "wait",
+        "value": {
+         "type": "NUMBER",
+         "number": "15"
+        }
+       }
+      ],
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "capture",
+       "packageName": "Recorder"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.2.0-20211011-142218/waitForCondition.20261105-155156-324.json"
+  },
+  "4.4.0-20220118-134951": {
+   "atributos": {
+    "conditionPredicate": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Recorder:capture"
+     ]
+    },
+    "conditionPredicate.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "conditionPredicate.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "32c8df9f-8f60-431b-82ad-be30f57e239c",
+    "commandName": "waitForCondition",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "conditionPredicate",
+      "attributes": [
+       {
+        "name": "uiObject",
+        "value": {
+         "type": "UIOBJECT",
+         "uiObject": {
+          "controlType": "TEXTBOX",
+          "technologyType": "SAP",
+          "browserType": null,
+          "criteria": [
+           "ConnectionId",
+           "Height",
+           "IsContainerType",
+           "Left",
+           "Name",
+           "Object Id",
+           "Role",
+           "SessionId",
+           "Top",
+           "Width"
+          ]
+         },
+         "uiObjectWindow": {
+          "type": "WINDOW",
+          "expression": "$window-1$"
+         }
+        }
+       },
+       {
+        "name": "wait",
+        "value": {
+         "type": "NUMBER",
+         "expression": "$IWaitTime$"
+        }
+       }
+      ],
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "capture",
+       "packageName": "Recorder"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.4.0-20220118-134951/waitForCondition.20261105-153931-148.json"
+  },
+  "4.5.0-20220416-235041": {
+   "atributos": {
+    "conditionPredicate": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Application:applicationDoesNotRunning",
+      "conditionalName=Application:applicationRunningExists",
+      "conditionalName=Recorder:capture"
+     ]
+    },
+    "conditionPredicate.applicationPath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "conditionPredicate.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "conditionPredicate.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 55,
+   "botsDistintos": 26,
+   "exemplo": {
+    "uid": "2fc9da75-3c53-47df-bc77-57ee2b622885",
+    "commandName": "waitForCondition",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "conditionPredicate",
+      "attributes": [
+       {
+        "name": "applicationPath",
+        "value": {
+         "type": "FILE",
+         "string": "file://outlook"
+        }
+       },
+       {
+        "name": "waitTimeout",
+        "value": {
+         "type": "NUMBER",
+         "number": "0"
+        }
+       }
+      ],
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "applicationDoesNotRunning",
+       "packageName": "Application"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.5.0-20220416-235041/waitForCondition.20261105-155104-653.json"
+  },
+  "4.7.0-20221003-160840": {
+   "atributos": {
+    "conditionPredicate": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Recorder:capture"
+     ]
+    },
+    "conditionPredicate.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "conditionPredicate.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 5,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "55ed2e22-4e18-4d17-b4b7-fc628dba254e",
+    "commandName": "waitForCondition",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "attributes": [
+       {
+        "name": "uiObject",
+        "value": {
+         "type": "UIOBJECT",
+         "uiObject": {
+          "controlType": "TEXTBOX",
+          "technologyType": "HTML",
+          "browserType": "CHROME",
+          "criteria": [
+           "Class",
+           "DOMXPath",
+           "DefaultAction",
+           "Description",
+           "FrameDOMXPath",
+           "HTML Alt",
+           "HTML Class",
+           "HTML ClassId",
+           "HTML FrameName",
+           "HTML FramePath",
+           "HTML FrameSrc",
+           "HTML HasFrame"
+          ]
+         },
+         "uiObjectWindow": {
+          "type": "WINDOW",
+          "expression": "$AribaSpendManagement$"
+         }
+        }
+       },
+       {
+        "name": "wait",
+        "value": {
+         "type": "NUMBER",
+         "number": "30"
+        }
+       }
+      ],
+      "name": "conditionPredicate",
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "capture",
+       "packageName": "Recorder"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.7.0-20221003-160840/waitForCondition.20261105-145905-884.json"
+  },
+  "4.8.1-20230105-092655": {
+   "atributos": {
+    "conditionPredicate": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=File:fileExists",
+      "conditionalName=Recorder:capture",
+      "conditionalName=String:stringVariable"
+     ]
+    },
+    "conditionPredicate.isIgnoreCarriage": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "conditionPredicate.matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "conditionPredicate.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "INCLUDE"
+     ]
+    },
+    "conditionPredicate.sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "conditionPredicate.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "conditionPredicate.value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "conditionPredicate.variable": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "conditionPredicate.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 31,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "f6abe3a4-70bf-45f8-93dc-9da35dd125c1",
+    "commandName": "waitForCondition",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "attributes": [
+       {
+        "name": "uiObject",
+        "value": {
+         "type": "UIOBJECT",
+         "uiObject": {
+          "controlType": "BUTTON",
+          "technologyType": "MS_ACTIVE_ACCESSIBILITY",
+          "browserType": "UNKNOWN_BROWSER",
+          "criteria": [
+           "Class Name",
+           "Default Action",
+           "Description",
+           "Height",
+           "ID",
+           "Index",
+           "ItemName",
+           "ItemValue",
+           "Left",
+           "Name",
+           "Parent",
+           "Path"
+          ]
+         },
+         "uiObjectWindow": {
+          "type": "WINDOW",
+          "expression": "$Window2$"
+         }
+        }
+       },
+       {
+        "name": "wait",
+        "value": {
+         "type": "NUMBER",
+         "number": "120"
+        }
+       }
+      ],
+      "name": "conditionPredicate",
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "capture",
+       "packageName": "Recorder"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.8.1-20230105-092655/waitForCondition.json"
+  },
+  "4.9.0": {
+   "atributos": {
+    "conditionPredicate": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=File:fileExists",
+      "conditionalName=Recorder:capture"
+     ]
+    },
+    "conditionPredicate.advancedWait": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BASIC"
+     ]
+    },
+    "conditionPredicate.sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "conditionPredicate.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "conditionPredicate.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "conditionPredicate.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 32,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "e0a09ceb-483a-475b-9a06-e32a6551b447",
+    "commandName": "waitForCondition",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "attributes": [
+       {
+        "name": "uiObject",
+        "value": {
+         "type": "UIOBJECT",
+         "uiObject": {
+          "controlType": "LINK",
+          "technologyType": "HTML",
+          "browserType": "CHROME",
+          "criteria": [
+           "Class",
+           "DOMXPath",
+           "DefaultAction",
+           "Description",
+           "FrameDOMXPath",
+           "HTML Alt",
+           "HTML Class",
+           "HTML ClassId",
+           "HTML FrameName",
+           "HTML FramePath",
+           "HTML FrameSrc",
+           "HTML HasFrame"
+          ]
+         },
+         "uiObjectWindow": {
+          "type": "WINDOW",
+          "expression": "$Browser1$"
+         }
+        }
+       },
+       {
+        "name": "wait",
+        "value": {
+         "type": "NUMBER",
+         "number": "120"
+        }
+       },
+       {
+        "name": "advancedWait",
+        "value": {
+         "string": "BASIC",
+         "type": "STRING"
+        }
+       }
+      ],
+      "name": "conditionPredicate",
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "capture",
+       "packageName": "Recorder"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.9.0/waitForCondition.json"
+  },
+  "4.10.1": {
+   "atributos": {
+    "conditionPredicate": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=File:fileExists",
+      "conditionalName=Recorder:capture",
+      "conditionalName=TaskBot:Success",
+      "conditionalName=Window:windowExists"
+     ]
+    },
+    "conditionPredicate.advancedWait": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BASIC"
+     ]
+    },
+    "conditionPredicate.sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "conditionPredicate.taskbot": {
+     "tipos": [
+      "TASKBOT"
+     ],
+     "payload": [
+      "taskbotFile",
+      "taskbotInput"
+     ]
+    },
+    "conditionPredicate.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "conditionPredicate.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 82,
+   "botsDistintos": 42,
+   "exemplo": {
+    "uid": "e13664b8-ace1-4996-8f30-cb7b14210a40",
+    "commandName": "waitForCondition",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "attributes": [
+       {
+        "name": "uiObject",
+        "value": {
+         "type": "UIOBJECT",
+         "uiObject": {
+          "controlType": "BUTTON",
+          "technologyType": "HTML",
+          "browserType": "CHROME",
+          "criteria": [
+           "Class",
+           "DOMXPath",
+           "DefaultAction",
+           "Description",
+           "FrameDOMXPath",
+           "HTML Alt",
+           "HTML Class",
+           "HTML ClassId",
+           "HTML FrameName",
+           "HTML FramePath",
+           "HTML FrameSrc",
+           "HTML HasFrame"
+          ]
+         },
+         "uiObjectWindow": {
+          "type": "WINDOW",
+          "expression": "$Browser4$"
+         }
+        }
+       },
+       {
+        "name": "advancedWait",
+        "value": {
+         "type": "STRING",
+         "string": "BASIC"
+        }
+       },
+       {
+        "name": "wait",
+        "value": {
+         "type": "NUMBER",
+         "number": "240"
+        }
+       }
+      ],
+      "name": "conditionPredicate",
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "capture",
+       "packageName": "Recorder"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.10.1/waitForCondition.json"
+  },
+  "4.11.0": {
+   "atributos": {
+    "conditionPredicate": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=Datetime:dateVariable",
+      "conditionalName=File:fileExists",
+      "conditionalName=Recorder:capture",
+      "conditionalName=Window:windowExists",
+      "conditionalName=Window:windowNotExists",
+      "conditionalName=Window:windowTitleDoesNotExists"
+     ]
+    },
+    "conditionPredicate.advancedWait": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BASIC"
+     ]
+    },
+    "conditionPredicate.destDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "conditionPredicate.destDateTime": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "conditionPredicate.operator": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "GTE"
+     ]
+    },
+    "conditionPredicate.sourceDateOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DATETIME"
+     ]
+    },
+    "conditionPredicate.sourceDateTime": {
+     "tipos": [
+      "DATETIME"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "conditionPredicate.sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "conditionPredicate.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "conditionPredicate.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "conditionPredicate.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 192,
+   "botsDistintos": 44,
+   "exemplo": {
+    "uid": "bcfdc40b-9f82-42b0-a61b-7f1d9b720da4",
+    "commandName": "waitForCondition",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "attributes": [
+       {
+        "name": "uiObject",
+        "value": {
+         "type": "UIOBJECT",
+         "uiObject": {
+          "controlType": "BUTTON",
+          "technologyType": "HTML",
+          "browserType": "CHROME",
+          "criteria": [
+           "CSS Selector",
+           "Class",
+           "DOMXPath",
+           "DefaultAction",
+           "Description",
+           "FrameDOMXPath",
+           "HTML Alt",
+           "HTML Class",
+           "HTML ClassId",
+           "HTML FrameName",
+           "HTML FramePath",
+           "HTML FrameSrc"
+          ]
+         },
+         "uiObjectWindow": {
+          "type": "WINDOW",
+          "expression": "$Window1$"
+         }
+        }
+       },
+       {
+        "name": "advancedWait",
+        "value": {
+         "type": "STRING",
+         "string": "BASIC"
+        }
+       },
+       {
+        "name": "wait",
+        "value": {
+         "type": "NUMBER",
+         "number": "15"
+        }
+       }
+      ],
+      "name": "conditionPredicate",
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "capture",
+       "packageName": "Recorder"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.11.0/waitForCondition.json"
+  },
+  "4.15.0": {
+   "atributos": {
+    "conditionPredicate": {
+     "tipos": [
+      "CONDITIONAL"
+     ],
+     "payload": [
+      "conditionalName",
+      "packageName"
+     ],
+     "aninhado": [
+      "conditionalName=File:fileExists",
+      "conditionalName=Recorder:capture",
+      "conditionalName=Recorder:captureObjectNotExist",
+      "conditionalName=Window:windowTitleDoesNotExists",
+      "conditionalName=Window:windowTitleExists"
+     ]
+    },
+    "conditionPredicate.advancedWait": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BASIC"
+     ]
+    },
+    "conditionPredicate.sourceFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "conditionPredicate.uiObject": {
+     "tipos": [
+      "UIOBJECT"
+     ],
+     "payload": [
+      "uiObject",
+      "uiObjectWindow"
+     ]
+    },
+    "conditionPredicate.wait": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.waitTimeout": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "conditionPredicate.window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression",
+      "window"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 634,
+   "botsDistintos": 76,
+   "exemplo": {
+    "uid": "39cfc35f-adb6-4982-81da-b18ef3bb0679",
+    "commandName": "waitForCondition",
+    "packageName": "Wait",
+    "disabled": false,
+    "attributes": [
+     {
+      "attributes": [
+       {
+        "name": "uiObject",
+        "value": {
+         "type": "UIOBJECT",
+         "uiObject": {
+          "controlType": "LINK",
+          "technologyType": "HTML",
+          "browserType": "CHROME",
+          "criteria": [
+           "CSS Selector",
+           "Class",
+           "ClickX",
+           "ClickY",
+           "DOMXPath",
+           "DefaultAction",
+           "Description",
+           "HTML Alt",
+           "HTML Class",
+           "HTML ClassId",
+           "HTML FrameName",
+           "HTML FramePath"
+          ]
+         },
+         "uiObjectWindow": {
+          "type": "WINDOW",
+          "expression": "$SAC_app$"
+         }
+        }
+       },
+       {
+        "name": "advancedWait",
+        "value": {
+         "type": "STRING",
+         "string": "BASIC"
+        }
+       },
+       {
+        "name": "wait",
+        "value": {
+         "type": "NUMBER",
+         "number": "15"
+        }
+       }
+      ],
+      "name": "conditionPredicate",
+      "value": {
+       "type": "CONDITIONAL",
+       "conditionalName": "capture",
+       "packageName": "Recorder"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Wait/4.15.0/waitForCondition.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.1.0-20201014-043117",
+   "para": "3.1.0-20201126-165922",
+   "atributosNovos": [
+    "conditionPredicate.waitTimeout",
+    "conditionPredicate.window"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.1.0-20201126-165922",
+   "para": "3.1.0-20210118-185841",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "conditionPredicate.waitTimeout",
+    "conditionPredicate.window"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.1.0-20210118-185841",
+   "para": "3.1.0-20210227-030057",
+   "atributosNovos": [
+    "conditionPredicate.compareMode",
+    "conditionPredicate.destDateOption",
+    "conditionPredicate.destDateTime",
+    "conditionPredicate.hasClickOption",
+    "conditionPredicate.hasRepeatOptionSet",
+    "conditionPredicate.isMigratedBot",
+    "conditionPredicate.matchPercentage",
+    "conditionPredicate.occurrence",
+    "conditionPredicate.operator",
+    "conditionPredicate.repeatTimes",
+    "conditionPredicate.selectClickOrOffsetMatch",
+    "conditionPredicate.sourceDateOption",
+    "conditionPredicate.sourceDateTime",
+    "conditionPredicate.sourceWindowArea",
+    "conditionPredicate.targetImage",
+    "conditionPredicate.threshold",
+    "conditionPredicate.tolerance",
+    "conditionPredicate.waitBeforeCapture",
+    "conditionPredicate.waitBetweenRepeats",
+    "conditionPredicate.waitTimeout",
+    "conditionPredicate.window",
+    "conditionPredicate.windowTitle"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.1.0-20210227-030057",
+   "para": "4.0.0-20210504-153512",
+   "atributosNovos": [
+    "conditionPredicate.applicationPath",
+    "conditionPredicate.sourceFilePath"
+   ],
+   "atributosAusentes": [
+    "conditionPredicate.destDateOption",
+    "conditionPredicate.destDateTime",
+    "conditionPredicate.operator",
+    "conditionPredicate.sourceDateOption",
+    "conditionPredicate.sourceDateTime",
+    "conditionPredicate.window"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "4.0.0-20210504-153512",
+   "para": "4.1.0-20210722-144829",
+   "atributosNovos": [
+    "conditionPredicate.destDateOption",
+    "conditionPredicate.destDateTime",
+    "conditionPredicate.operator",
+    "conditionPredicate.sourceDateOption",
+    "conditionPredicate.sourceDateTime"
+   ],
+   "atributosAusentes": [
+    "conditionPredicate.applicationPath",
+    "conditionPredicate.compareMode",
+    "conditionPredicate.hasClickOption",
+    "conditionPredicate.hasRepeatOptionSet",
+    "conditionPredicate.isMigratedBot",
+    "conditionPredicate.matchPercentage",
+    "conditionPredicate.occurrence",
+    "conditionPredicate.repeatTimes",
+    "conditionPredicate.selectClickOrOffsetMatch",
+    "conditionPredicate.sourceFilePath",
+    "conditionPredicate.sourceWindowArea",
+    "conditionPredicate.targetImage",
+    "conditionPredicate.threshold",
+    "conditionPredicate.tolerance",
+    "conditionPredicate.uiObject",
+    "conditionPredicate.wait",
+    "conditionPredicate.waitBeforeCapture",
+    "conditionPredicate.waitBetweenRepeats",
+    "conditionPredicate.waitTimeout",
+    "conditionPredicate.windowTitle"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "4.1.0-20210722-144829",
+   "para": "4.2.0-20211011-142218",
+   "atributosNovos": [
+    "conditionPredicate.uiObject",
+    "conditionPredicate.wait"
+   ],
+   "atributosAusentes": [
+    "conditionPredicate.destDateOption",
+    "conditionPredicate.destDateTime",
+    "conditionPredicate.operator",
+    "conditionPredicate.sourceDateOption",
+    "conditionPredicate.sourceDateTime"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "4.4.0-20220118-134951",
+   "para": "4.5.0-20220416-235041",
+   "atributosNovos": [
+    "conditionPredicate.applicationPath",
+    "conditionPredicate.waitTimeout"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "4.5.0-20220416-235041",
+   "para": "4.7.0-20221003-160840",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "conditionPredicate.applicationPath",
+    "conditionPredicate.waitTimeout"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "4.7.0-20221003-160840",
+   "para": "4.8.1-20230105-092655",
+   "atributosNovos": [
+    "conditionPredicate.isIgnoreCarriage",
+    "conditionPredicate.matchCase",
+    "conditionPredicate.operator",
+    "conditionPredicate.sourceFilePath",
+    "conditionPredicate.value",
+    "conditionPredicate.variable",
+    "conditionPredicate.waitTimeout"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "4.8.1-20230105-092655",
+   "para": "4.9.0",
+   "atributosNovos": [
+    "conditionPredicate.advancedWait"
+   ],
+   "atributosAusentes": [
+    "conditionPredicate.isIgnoreCarriage",
+    "conditionPredicate.matchCase",
+    "conditionPredicate.operator",
+    "conditionPredicate.value",
+    "conditionPredicate.variable"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "4.9.0",
+   "para": "4.10.1",
+   "atributosNovos": [
+    "conditionPredicate.taskbot",
+    "conditionPredicate.window"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "4.10.1",
+   "para": "4.11.0",
+   "atributosNovos": [
+    "conditionPredicate.destDateOption",
+    "conditionPredicate.destDateTime",
+    "conditionPredicate.operator",
+    "conditionPredicate.sourceDateOption",
+    "conditionPredicate.sourceDateTime"
+   ],
+   "atributosAusentes": [
+    "conditionPredicate.taskbot"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "4.11.0",
+   "para": "4.15.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "conditionPredicate.destDateOption",
+    "conditionPredicate.destDateTime",
+    "conditionPredicate.operator",
+    "conditionPredicate.sourceDateOption",
+    "conditionPredicate.sourceDateTime"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

@@ -1,0 +1,3962 @@
+{
+ "package": "Email",
+ "command": "sendMail",
+ "versoes": [
+  "3.1.0-20201104-062204",
+  "3.2.0-20201120-062604",
+  "3.3.0-20210109-150633",
+  "3.4.0-20210316-122358",
+  "3.6.0-20210504-084515",
+  "3.7.1-20210831-091101",
+  "3.8.0-20211122-062547",
+  "3.10.1-20220206-024553",
+  "3.10.2-20220406-191511",
+  "3.12.3-20220516-114854",
+  "3.14.3-20220923-220748",
+  "3.15.2-20221006-075826",
+  "3.21.1",
+  "3.22.1",
+  "3.23.2",
+  "3.28.0",
+  "3.29.0"
+ ],
+ "versaoMaisRecente": "3.29.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.1.0-20201104-062204": {
+   "atributos": {
+    "attachmentsFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic"
+     ]
+    },
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML",
+      "PLAINTEXT"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "emailServerHost": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "smtp.office365.com"
+     ]
+    },
+    "emailServerPort": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "ewsSecuredPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "ewsUsername": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010"
+     ]
+    },
+    "fromAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "requiresAuthentication": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean",
+      "expression"
+     ]
+    },
+    "securedPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential",
+      "expression"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMAIL_SERVER",
+      "EWS"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "toAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "useSecureConnection": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean",
+      "expression"
+     ]
+    },
+    "username": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential",
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 12,
+   "ocorrencias": 40,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "d9da3167-8a68-40d2-b35c-a21e158d60db",
+    "commandName": "sendMail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "toAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "$vEmailTo$"
+      }
+     },
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "expression": "$vEmailSubject$$vBotStatus$"
+      }
+     },
+     {
+      "name": "attachmentsFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vScreenshotPath$/Error-$vBotRunID$.png%3B$vTransLogPath$"
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "PLAINTEXT"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "$vEmailBody$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.1.0-20201104-062204/sendMail.json"
+  },
+  "3.2.0-20201120-062604": {
+   "atributos": {
+    "attachmentsFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML",
+      "PLAINTEXT"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "emailServerHost": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "emailServerPort": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fromAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "requiresAuthentication": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "securedPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMAIL_SERVER",
+      "OUTLOOK"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "toAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "useSecureConnection": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "username": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 5,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "3ab30401-4e96-4602-8bf0-cf2b4f79b16c",
+    "commandName": "sendMail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "toAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "$ConfigData{\"IC Rev- Email Address\"}$"
+      }
+     },
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "expression": "AA Bot Report FR-02 $CurrentMonth$-$CurrentYear$ -- Completed"
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "PLAINTEXT"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "Hi All,\n\n Bot completed generating FR-02 IC Revenue Report. Please find attached for the same.\nPlease find the report in the share path as below:\n\n$CurrentMonthICRevFolderPath$$CurrentMonthICRevFileName$\n\nThank you.\n\nBest Regards,\nFR-02 (AA BOT).\n\n***** This mail is generated by AA bot. Please do no...(332 bytes)"
+      }
+     },
+     {
+      "name": "goGreen",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.2.0-20201120-062604/sendMail.20261105-155259-796.json"
+  },
+  "3.3.0-20210109-150633": {
+   "atributos": {
+    "attachmentsFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML",
+      "PLAINTEXT"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "emailServerHost": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "emailServerPort": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "fromAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "requiresAuthentication": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean",
+      "expression"
+     ]
+    },
+    "securedPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMAIL_SERVER",
+      "OUTLOOK"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "toAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "useSecureConnection": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean",
+      "expression"
+     ]
+    },
+    "username": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 26,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "7401178f-058e-41e4-a9f8-47af671a50db",
+    "commandName": "sendMail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "toAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "$vEmailTo$"
+      }
+     },
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "expression": "$vEmailSubject$$vBotStatus$"
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "HTML"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "Hi All,<BR><BR>\n$vLogMessage$<BR><BR>Regards,<BR>$m-string-1$<BR><BR><BR><BR>"
+      }
+     },
+     {
+      "name": "goGreen",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.3.0-20210109-150633/sendMail.json"
+  },
+  "3.4.0-20210316-122358": {
+   "atributos": {
+    "attachmentsFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic"
+     ]
+    },
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML",
+      "PLAINTEXT"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "outlook.office365.com"
+     ]
+    },
+    "emailServerHost": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "smtp.office365.com"
+     ]
+    },
+    "emailServerPort": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "ewsSecuredPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "ewsUsername": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010"
+     ]
+    },
+    "fromAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "requiresAuthentication": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "securedPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EMAIL_SERVER",
+      "EWS",
+      "OUTLOOK"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "toAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "useSecureConnection": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "username": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 10,
+   "ocorrencias": 28,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "fa425da4-60ca-45e2-b98c-23cf379b7fed",
+    "commandName": "sendMail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "toAddress",
+      "value": {
+       "type": "STRING",
+       "string": "abhijeet.borah@viacomcbs.com"
+      }
+     },
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "string": "Residuals 500 Report Processing has Started"
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "PLAINTEXT"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "string": "Residuals 500 Report Processing has Started"
+      }
+     },
+     {
+      "name": "goGreen",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.4.0-20210316-122358/sendMail.json"
+  },
+  "3.6.0-20210504-084515": {
+   "atributos": {
+    "attachmentsFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic"
+     ]
+    },
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML",
+      "PLAINTEXT"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "outlook.office365.com"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "ewsSecuredPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "ewsUsername": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "expression"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS",
+      "OUTLOOK"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "toAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 10,
+   "ocorrencias": 36,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "b2908a9c-5280-4816-8f48-628531066f93",
+    "commandName": "sendMail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "toAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "$inToAddress$"
+      }
+     },
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrCCAddress$"
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "expression": "$inCustomizeEmailSubject$"
+      }
+     },
+     {
+      "name": "attachmentsFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$ReportFullFileName$.csv"
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "HTML"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "$inCustomizeEmailBody$\n\n"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.6.0-20210504-084515/sendMail.json"
+  },
+  "3.7.1-20210831-091101": {
+   "atributos": {
+    "attachmentsFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic"
+     ]
+    },
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML",
+      "PLAINTEXT"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "outlook.office365.com"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "ewsSecuredPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "ewsUsername": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Test"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS",
+      "OUTLOOK"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Test"
+     ]
+    },
+    "toAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 15,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "fc2bd3b2-5f8e-4e67-b9c6-20a7f17d4dd2",
+    "commandName": "sendMail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "toAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "$IEmailTo$"
+      }
+     },
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "string": "Test Email - Please Ignore"
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "PLAINTEXT"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "Check Folder Exists Flag : ###$DoesFolderExist.Boolean:toString$###\nOutlook Profile Name : ###$IProfileName$###\n****This is test email , please ignore.****"
+      }
+     },
+     {
+      "name": "goGreen",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.7.1-20210831-091101/sendMail.20261105-155211-657.json"
+  },
+  "3.8.0-20211122-062547": {
+   "atributos": {
+    "attachmentsFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic"
+     ]
+    },
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML",
+      "PLAINTEXT"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "ewsSecuredPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "ewsUsername": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Test"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS",
+      "OUTLOOK"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "toAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 10,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "feb21b67-62d6-4b41-86e2-d723302a1dd6",
+    "commandName": "sendMail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "toAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "$vConfigData{\"Global - MDG Vendor Setup – Viacom International - Error Email Address\"}$"
+      }
+     },
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "expression": "$vConfigData{\"Global - MDG Vendor Setup – Viacom International - Error EmailCC\"}$"
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "expression": "$vConfigData{\"Global - MDG Vendor Setup – Viacom International - Error Email Subject\"}$"
+      }
+     },
+     {
+      "name": "attachmentsFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vAttachmentPath$%2C$vScreenshotPath$"
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "PLAINTEXT"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "$vSystemExceptionEmailBody$\n$String:Enter$\n$String:Enter$\n$vEmailWatermark$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.8.0-20211122-062547/sendMail.20261105-155159-974-1.json"
+  },
+  "3.10.1-20220206-024553": {
+   "atributos": {
+    "attachmentsFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic"
+     ]
+    },
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PLAINTEXT"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "ewsSecuredPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "ewsUsername": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "toAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 8,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "2728f876-c609-43e9-91f2-cb9d229bb491",
+    "commandName": "sendMail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "toAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "$dicEmailData{emailFrom}$"
+      }
+     },
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "expression": "$vErrorEmailCC$"
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "expression": "$vEmailSubject$"
+      }
+     },
+     {
+      "name": "attachmentsFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vAttachmentPath$"
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "PLAINTEXT"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "$vEmailMessage$\n<br/>\n$vEmailWatermark$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.10.1-20220206-024553/sendMail.20261105-155201-678.json"
+  },
+  "3.10.2-20220406-191511": {
+   "atributos": {
+    "attachmentsFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic"
+     ]
+    },
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PLAINTEXT"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "ewsSecuredPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "ewsUsername": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "toAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "4e34a679-02fb-40a4-ab11-d2c6053ecb8a",
+    "commandName": "sendMail",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "toAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "$vEmailAddressTo$"
+      }
+     },
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "expression": "$vEmailAddressCC$"
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "expression": "$vBusinessExceptionEmailSubject$"
+      }
+     },
+     {
+      "name": "attachmentsFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vEmailAttachmentPath$%2C$vScreenshotPath$"
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "PLAINTEXT"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "$vBusinessExceptionEmailBody$\n<br/>\nRegards<br/>\n$vUsername$\n<br/>\nMachine Name - $System:Machine$<br/>\n$vWaterMark$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.10.2-20220406-191511/sendMail.20261105-155158-085.json"
+  },
+  "3.12.3-20220516-114854": {
+   "atributos": {
+    "attachmentsFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PLAINTEXT"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "OUTLOOK"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "toAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "ffc57bbf-4f99-4d77-8bc4-98d0ae5ab919",
+    "commandName": "sendMail",
+    "packageName": "Email",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "toAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrEmailTo$"
+      }
+     },
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrEmailCC$"
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrEmailSubject$"
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "PLAINTEXT"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrEmailBody$"
+      }
+     },
+     {
+      "name": "goGreen",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.12.3-20220516-114854/sendMail.20261105-155257-632-1.json"
+  },
+  "3.14.3-20220923-220748": {
+   "atributos": {
+    "attachmentsFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic"
+     ]
+    },
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "outlook.office365.com"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "ewsSecuredPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "ewsUsername": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "expression"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010",
+      "Exchange2013"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "toAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 20,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "6458b6df-b22d-4d00-b8c9-3957947dfc95",
+    "commandName": "sendMail",
+    "packageName": "Email",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "toAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "$vConfigDictionery{\"Global System Exception\"}$"
+      }
+     },
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "expression": "$vConfigDictionery{\"PQStartNotificationSubject\"}$"
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "HTML"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrStartEmailBody$"
+      }
+     },
+     {
+      "name": "goGreen",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.14.3-20220923-220748/sendMail.20261105-155239-560.json"
+  },
+  "3.15.2-20221006-075826": {
+   "atributos": {
+    "attachmentsFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic"
+     ]
+    },
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML",
+      "PLAINTEXT"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Outlook.Office365.com",
+      "Outlook.office365.com",
+      "outlook.office365.com"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "ewsSecuredPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "ewsUsername": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "expression"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010",
+      "Exchange2013"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS",
+      "OUTLOOK"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "toAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 20,
+   "ocorrencias": 90,
+   "botsDistintos": 32,
+   "exemplo": {
+    "uid": "b2908a9c-5280-4816-8f48-628531066f93",
+    "commandName": "sendMail",
+    "packageName": "Email",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "toAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "$inToAddress$"
+      }
+     },
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrCCAddress$"
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "expression": "$inCustomizeEmailSubject$"
+      }
+     },
+     {
+      "name": "attachmentsFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$ReportFullFileName$.csv"
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "HTML"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "$inCustomizeEmailBody$\n\n"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.15.2-20221006-075826/sendMail.json"
+  },
+  "3.21.1": {
+   "atributos": {
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML",
+      "PLAINTEXT"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "OUTLOOK"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "toAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 7,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "856be507-6815-4d0e-9bcd-3f6af6a2f2ce",
+    "commandName": "sendMail",
+    "packageName": "Email",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "toAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "$vConfigDictionery{\"Global - PtP - Payment Proposal - Alert Email\"}$"
+      }
+     },
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "expression": "$vConfigDictionery{\"Global - PtP - Payment Proposal - Alert Email CC\"}$"
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "expression": "$vProcessName$ Started"
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "HTML"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "Hi,<br><br>\n\n$vProcessName$ has started successfully in $System:Machine$.<br><br>\n\nFor more information / any queries please reach to rpa_support@paramount.com; requests.rpasupport@viacom.com.<br><br>\n\nBest Regards,<br>\n$vLoggedinUserName$,<br>\nAutomation A360 Bot.<br><br>\n\n*** THIS IS A ROBOT GENER...(337 bytes)"
+      }
+     },
+     {
+      "name": "goGreen",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.21.1/sendMail.20261105-154118-497.json"
+  },
+  "3.22.1": {
+   "atributos": {
+    "attachmentsFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic"
+     ]
+    },
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "ewsSecuredPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "ewsUsername": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "toAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "43b303bd-5aea-4ff6-82d4-3b7c6e87834a",
+    "commandName": "sendMail",
+    "packageName": "Email",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "toAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "$vEmailTo$"
+      }
+     },
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "expression": "$vEmailSubject$"
+      }
+     },
+     {
+      "name": "attachmentsFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vScreenshotPath$"
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "HTML"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "$vEmailBody$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.22.1/sendMail.20261105-154545-383-1.json"
+  },
+  "3.23.2": {
+   "atributos": {
+    "attachmentsFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic"
+     ]
+    },
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "outlook.office365.com"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "ewsSecuredPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "ewsUsername": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS",
+      "OUTLOOK"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "toAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 17,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "fe4d0f05-d7c1-4b6c-ac5b-87d3526d2c04",
+    "commandName": "sendMail",
+    "packageName": "Email",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "toAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "$vConfigData{\"Global - RtR - PO Creation - Success Email Address\"}$"
+      }
+     },
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "expression": "$vConfigData{\"Global - RtR - PO Creation - RPA Support Email Address\"}$"
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "expression": "RTR-01 - Market PO - BRE- $pStrPendingTableRow[1]$"
+      }
+     },
+     {
+      "name": "attachmentsFilePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vStrLocalFolder$/MarketUploadInput/$pStrPendingTableRow[1]$_POUploadError.png"
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "HTML"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "Hello,<br/><br/>\nRTR-01 - Project Status for the following record has a Business Exception<br/>\nInternal Request ID: $pStrPendingTableRow[1]$ <br/>\nProject ID: $pStrProjectID$<br/>\nRequest No: $vStrRequestNo$<br/>\nMarket PO Result: $pPOStatusResult$(Screenshot Attached)<br/>\nInternal Request  Map Sh...(628 bytes)"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.23.2/sendMail.20261105-155335-205.json"
+  },
+  "3.28.0": {
+   "atributos": {
+    "attachmentsFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic"
+     ]
+    },
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "outlook.office365.com"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "ewsSecuredPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "ewsUsername": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS",
+      "OUTLOOK"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "toAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 11,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "149a7605-9ed2-4dd5-8142-de47f4c304d2",
+    "commandName": "sendMail",
+    "packageName": "Email",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "toAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "$vConfigData_Dic{\"Global-OTC08-Alert Email\"}$"
+      }
+     },
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "expression": "$vConfigData_Dic{\"Global-OTC08-CompletedAlertEmail\"}$"
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "string": "OTC-08 Statement Of Accounts PQ Completed"
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "HTML"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "Hi,<br><br>\n\nOTC-08 Statement Of Accounts PQ completed in $System:Machine$. <br><br>\nFor more information / any queries please reach to rpa_support@paramount.com; requests.rpasupport@viacom.com.<br><br>\n\nBest Regards, <br>\n$vUsername$, <br>\nAutomation A360 Bot. <br><br>\n\n*** THIS IS A BOT GENERATED ...(333 bytes)"
+      }
+     },
+     {
+      "name": "goGreen",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.28.0/sendMail.20261105-155102-901.json"
+  },
+  "3.29.0": {
+   "atributos": {
+    "attachmentsFilePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "authType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic"
+     ]
+    },
+    "bcc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "bodyFormat": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "HTML"
+     ]
+    },
+    "cc": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "domain": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "ensureAttachmentsExist": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "ewsCloud": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "com"
+     ]
+    },
+    "ewsSecuredPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "ewsUsername": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "exchangeService": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exchange2010"
+     ]
+    },
+    "goGreen": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "message": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "serverType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EWS"
+     ]
+    },
+    "subject": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "toAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "3782e6ed-82f3-4916-aae9-74882491952f",
+    "commandName": "sendMail",
+    "packageName": "Email",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "toAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "$IStrMailTo$"
+      }
+     },
+     {
+      "name": "cc",
+      "value": {
+       "type": "STRING",
+       "expression": "$IStrMailCC$"
+      }
+     },
+     {
+      "name": "bcc",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "subject",
+      "value": {
+       "type": "STRING",
+       "expression": "$IStrSubject$"
+      }
+     },
+     {
+      "name": "ensureAttachmentsExist",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "bodyFormat",
+      "value": {
+       "type": "STRING",
+       "string": "HTML"
+      }
+     },
+     {
+      "name": "message",
+      "value": {
+       "type": "STRING",
+       "expression": "$IStrMailBody$"
+      }
+     },
+     {
+      "name": "goGreen",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.29.0/sendMail.20261105-154127-563-1.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.1.0-20201104-062204",
+   "para": "3.2.0-20201120-062604",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "authType",
+    "domain",
+    "ewsSecuredPassword",
+    "ewsUsername",
+    "exchangeService"
+   ],
+   "valoresNovos": [
+    "serverType +['OUTLOOK']"
+   ]
+  },
+  {
+   "de": "3.3.0-20210109-150633",
+   "para": "3.4.0-20210316-122358",
+   "atributosNovos": [
+    "authType",
+    "domain",
+    "ewsSecuredPassword",
+    "ewsUsername",
+    "exchangeService"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "emailServerHost +['smtp.office365.com']",
+    "serverType +['EWS']"
+   ]
+  },
+  {
+   "de": "3.4.0-20210316-122358",
+   "para": "3.6.0-20210504-084515",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "emailServerHost",
+    "emailServerPort",
+    "fromAddress",
+    "requiresAuthentication",
+    "securedPassword",
+    "useSecureConnection",
+    "username"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.6.0-20210504-084515",
+   "para": "3.7.1-20210831-091101",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "message +['Test']",
+    "subject +['Test']"
+   ]
+  },
+  {
+   "de": "3.8.0-20211122-062547",
+   "para": "3.10.1-20220206-024553",
+   "atributosNovos": [
+    "ewsCloud"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.10.2-20220406-191511",
+   "para": "3.12.3-20220516-114854",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "authType",
+    "domain",
+    "ewsCloud",
+    "ewsSecuredPassword",
+    "ewsUsername",
+    "exchangeService"
+   ],
+   "valoresNovos": [
+    "serverType +['OUTLOOK']"
+   ]
+  },
+  {
+   "de": "3.12.3-20220516-114854",
+   "para": "3.14.3-20220923-220748",
+   "atributosNovos": [
+    "authType",
+    "domain",
+    "ewsCloud",
+    "ewsSecuredPassword",
+    "ewsUsername",
+    "exchangeService"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "bodyFormat +['HTML']",
+    "serverType +['EWS']"
+   ]
+  },
+  {
+   "de": "3.14.3-20220923-220748",
+   "para": "3.15.2-20221006-075826",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "bodyFormat +['PLAINTEXT']",
+    "domain +['Outlook.Office365.com', 'Outlook.office365.com']",
+    "serverType +['OUTLOOK']"
+   ]
+  },
+  {
+   "de": "3.15.2-20221006-075826",
+   "para": "3.21.1",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "attachmentsFilePath",
+    "authType",
+    "domain",
+    "ewsCloud",
+    "ewsSecuredPassword",
+    "ewsUsername",
+    "exchangeService"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.21.1",
+   "para": "3.22.1",
+   "atributosNovos": [
+    "attachmentsFilePath",
+    "authType",
+    "domain",
+    "ewsCloud",
+    "ewsSecuredPassword",
+    "ewsUsername",
+    "exchangeService"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "serverType +['EWS']"
+   ]
+  },
+  {
+   "de": "3.22.1",
+   "para": "3.23.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "domain +['outlook.office365.com']",
+    "serverType +['OUTLOOK']"
+   ]
+  }
+ ]
+}

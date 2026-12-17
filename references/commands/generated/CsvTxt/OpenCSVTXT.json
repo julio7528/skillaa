@@ -1,0 +1,1985 @@
+{
+ "package": "CsvTxt",
+ "command": "OpenCSVTXT",
+ "versoes": [
+  "2.3.0-20200825-071131",
+  "2.3.0-20210118-185008",
+  "2.4.0-20210227-025429",
+  "2.4.0-20210504-152806",
+  "2.5.0-20210722-143746",
+  "2.6.0-20211011-141644",
+  "2.8.0-20220118-153627",
+  "2.9.0-20220419-061754",
+  "2.10.2-20221025-092104",
+  "2.11.1-20221229-045349",
+  "2.12.0",
+  "2.13.0",
+  "2.15.1"
+ ],
+ "versaoMaisRecente": "2.15.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.3.0-20200825-071131": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delimeter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "comma"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UTF-8"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Bonus",
+      "Peer",
+      "Salary",
+      "ltip"
+     ]
+    },
+    "trimLeadingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimTrailingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "4fef7627-cf37-4198-9ced-1d8ab99fdaba",
+    "commandName": "OpenCSVTXT",
+    "packageName": "CsvTxt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "ltip"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$l_st_op_hist_file$"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "delimeter",
+      "value": {
+       "type": "STRING",
+       "string": "comma"
+      }
+     },
+     {
+      "name": "trimLeadingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "trimTrailingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "UTF-8"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "CsvTxt/2.3.0-20200825-071131/OpenCSVTXT.2.json"
+  },
+  "2.3.0-20210118-185008": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delimeter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "comma",
+      "newLine",
+      "other"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UTF-8",
+      "ansi"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "ExpenseTypeRead",
+      "TXT",
+      "Table",
+      "Upd"
+     ]
+    },
+    "specificDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "trimLeadingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimTrailingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 8,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "b68dc1b5-bb63-4bb6-a46b-caaaa5c2d672",
+    "commandName": "OpenCSVTXT",
+    "packageName": "CsvTxt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "expression": "$l_response_files{name}$"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file:///C:/Email/Response/$l_response_files{name}$.csv"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "delimeter",
+      "value": {
+       "type": "STRING",
+       "string": "comma"
+      }
+     },
+     {
+      "name": "trimLeadingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "trimTrailingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "UTF-8"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "CsvTxt/2.3.0-20210118-185008/OpenCSVTXT.json"
+  },
+  "2.4.0-20210227-025429": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delimeter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "comma",
+      "other"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UTF-8"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "Head"
+     ]
+    },
+    "specificDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "trimLeadingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimTrailingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 6,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "2d1d73b8-c660-4ca0-8380-d163a7e32fa1",
+    "commandName": "OpenCSVTXT",
+    "packageName": "CsvTxt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$l_extract_path$$FilesInFolder{name}$.txt"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "delimeter",
+      "value": {
+       "type": "STRING",
+       "string": "other"
+      }
+     },
+     {
+      "name": "specificDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "|"
+      }
+     },
+     {
+      "name": "trimLeadingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "trimTrailingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "UTF-8"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "CsvTxt/2.4.0-20210227-025429/OpenCSVTXT.json"
+  },
+  "2.4.0-20210504-152806": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delimeter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "comma",
+      "newLine",
+      "other",
+      "tab"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UTF-8",
+      "unicode"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CSVRead",
+      "CheckState",
+      "ConfigCSV",
+      "Default"
+     ]
+    },
+    "specificDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "trimLeadingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimTrailingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 9,
+   "ocorrencias": 16,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "ec2ff893-3963-4377-b13d-b7ceab662a38",
+    "commandName": "OpenCSVTXT",
+    "packageName": "CsvTxt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "ConfigCSV"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///D:/ViaParCBS/Tech/Tech-01%20CoE%20Utilities/QueueGenerateReport/Config%20-%20QueueGenerateReport.csv"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "delimeter",
+      "value": {
+       "type": "STRING",
+       "string": "comma"
+      }
+     },
+     {
+      "name": "trimLeadingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "trimTrailingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "UTF-8"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "CsvTxt/2.4.0-20210504-152806/OpenCSVTXT.json"
+  },
+  "2.5.0-20210722-143746": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delimeter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "comma",
+      "newLine",
+      "other"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UTF-8",
+      "unicode"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "Default123",
+      "File",
+      "FileFolderList",
+      "OutputFileProcessing"
+     ]
+    },
+    "specificDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "trimLeadingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimTrailingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 5,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "baf729ea-3911-4be4-9627-73c47623d14b",
+    "commandName": "OpenCSVTXT",
+    "packageName": "CsvTxt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "FileFolderList"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vStrLocalFolder$/Temp/DLLOutput.txt"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "delimeter",
+      "value": {
+       "type": "STRING",
+       "string": "comma"
+      }
+     },
+     {
+      "name": "trimLeadingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "trimTrailingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "UTF-8"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "CsvTxt/2.5.0-20210722-143746/OpenCSVTXT.20261105-154436-779.json"
+  },
+  "2.6.0-20211011-141644": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delimeter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "comma"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UTF-8"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "trimLeadingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimTrailingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "90bbf205-f7e2-4dc2-b994-8c232387225c",
+    "commandName": "OpenCSVTXT",
+    "packageName": "CsvTxt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$Drive$/$CurrentDate$/$ContendCountry$.txt"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "delimeter",
+      "value": {
+       "type": "STRING",
+       "string": "comma"
+      }
+     },
+     {
+      "name": "trimLeadingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "trimTrailingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "UTF-8"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "CsvTxt/2.6.0-20211011-141644/OpenCSVTXT.json"
+  },
+  "2.8.0-20220118-153627": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delimeter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "comma"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UTF-8"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "Freewheel"
+     ]
+    },
+    "trimLeadingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimTrailingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 12,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "7e869f37-5a81-41ea-9f27-e331dccdcdd1",
+    "commandName": "OpenCSVTXT",
+    "packageName": "CsvTxt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Freewheel"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vStrFreeWheelCacheFilePathwithoutFax$"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "delimeter",
+      "value": {
+       "type": "STRING",
+       "string": "comma"
+      }
+     },
+     {
+      "name": "trimLeadingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "trimTrailingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "UTF-8"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "CsvTxt/2.8.0-20220118-153627/OpenCSVTXT.json"
+  },
+  "2.9.0-20220419-061754": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delimeter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "comma"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UTF-8",
+      "ansi"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CSVSession",
+      "ConfigCSV",
+      "Default"
+     ]
+    },
+    "trimLeadingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimTrailingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 6,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "eb38b14d-2ee3-427e-9c92-501a9458a3e4",
+    "commandName": "OpenCSVTXT",
+    "packageName": "CsvTxt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$LogParam{LogFilePath}$/Email%20Log.csv"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "delimeter",
+      "value": {
+       "type": "STRING",
+       "string": "comma"
+      }
+     },
+     {
+      "name": "trimLeadingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "trimTrailingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "ansi"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "CsvTxt/2.9.0-20220419-061754/OpenCSVTXT.2.json"
+  },
+  "2.10.2-20221025-092104": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delimeter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "comma"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UTF-8"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "trimLeadingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimTrailingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "d07e3233-3cb7-4ca4-aa0e-1ebf01ba71b3",
+    "commandName": "OpenCSVTXT",
+    "packageName": "CsvTxt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$Attachment_MatterListPath$"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "delimeter",
+      "value": {
+       "type": "STRING",
+       "string": "comma"
+      }
+     },
+     {
+      "name": "trimLeadingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "trimTrailingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "UTF-8"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "CsvTxt/2.10.2-20221025-092104/OpenCSVTXT.20261105-154221-074.json"
+  },
+  "2.11.1-20221229-045349": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delimeter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "comma"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UTF-8"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "BrokenLinkReport",
+      "Default"
+     ]
+    },
+    "trimLeadingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimTrailingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 6,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "6d872691-8a38-41da-874d-cdd21c37d884",
+    "commandName": "OpenCSVTXT",
+    "packageName": "CsvTxt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file:///D:/LEG-08%20-%20Law%20Department%20Broken%20Links%20Sweep/ExtractedUrlCsv/$ExtractedUrlCsvFilenam$.csv"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "delimeter",
+      "value": {
+       "type": "STRING",
+       "string": "comma"
+      }
+     },
+     {
+      "name": "trimLeadingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "trimTrailingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "UTF-8"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "CsvTxt/2.11.1-20221229-045349/OpenCSVTXT.json"
+  },
+  "2.12.0": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delimeter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "comma",
+      "newLine"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UTF-8"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "trimLeadingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimTrailingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 8,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "ee62e9c1-3773-4fd7-a306-55de8109aa65",
+    "commandName": "OpenCSVTXT",
+    "packageName": "CsvTxt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$reportPath$$reportName$"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "delimeter",
+      "value": {
+       "type": "STRING",
+       "string": "comma"
+      }
+     },
+     {
+      "name": "trimLeadingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "trimTrailingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "UTF-8"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "CsvTxt/2.12.0/OpenCSVTXT.json"
+  },
+  "2.13.0": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delimeter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "comma",
+      "newLine",
+      "regionallistseparator"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UTF-8",
+      "ansi"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "ConfigCSV",
+      "CopyCsv",
+      "Default",
+      "csvread"
+     ]
+    },
+    "trimLeadingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimTrailingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 9,
+   "ocorrencias": 37,
+   "botsDistintos": 24,
+   "exemplo": {
+    "uid": "670f077a-b61d-4dca-88e3-0412486ad6e3",
+    "commandName": "OpenCSVTXT",
+    "packageName": "CsvTxt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///R:/RPA/WideOrbitReports/FootballTentpoles/TEST%20Report.txt"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "delimeter",
+      "value": {
+       "type": "STRING",
+       "string": "comma"
+      }
+     },
+     {
+      "name": "trimLeadingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "trimTrailingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "UTF-8"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "CsvTxt/2.13.0/OpenCSVTXT.json"
+  },
+  "2.15.1": {
+   "atributos": {
+    "containsHeader": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "delimeter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "comma",
+      "newLine",
+      "tab"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UTF-8"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AggregateFile",
+      "CSV_Input",
+      "Default",
+      "GetFailedPatchQueueData",
+      "LLMPromptSession",
+      "MappingCSV",
+      "WOCOrderInfoExtract",
+      "csv"
+     ]
+    },
+    "trimLeadingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "trimTrailingSpace": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 11,
+   "ocorrencias": 34,
+   "botsDistintos": 27,
+   "exemplo": {
+    "uid": "fe88cc70-730c-4592-a938-2c2c90445a05",
+    "commandName": "OpenCSVTXT",
+    "packageName": "CsvTxt",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$LocalDrive$/MP3/Resource%20Folder/$ProcessName$/$strEnvironment$/SharePoint-SitePath-List-$strEnvironment$.csv"
+      }
+     },
+     {
+      "name": "containsHeader",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "delimeter",
+      "value": {
+       "type": "STRING",
+       "string": "comma"
+      }
+     },
+     {
+      "name": "trimLeadingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "trimTrailingSpace",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "UTF-8"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "CsvTxt/2.15.1/OpenCSVTXT.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.3.0-20200825-071131",
+   "para": "2.3.0-20210118-185008",
+   "atributosNovos": [
+    "specificDelimiter"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "delimeter +['newLine', 'other']",
+    "encoding +['ansi']",
+    "session +['Default', 'ExpenseTypeRead', 'TXT', 'Table', 'Upd']"
+   ]
+  },
+  {
+   "de": "2.3.0-20210118-185008",
+   "para": "2.4.0-20210227-025429",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['Head']"
+   ]
+  },
+  {
+   "de": "2.4.0-20210227-025429",
+   "para": "2.4.0-20210504-152806",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "delimeter +['newLine', 'tab']",
+    "encoding +['unicode']",
+    "session +['CSVRead', 'CheckState', 'ConfigCSV']"
+   ]
+  },
+  {
+   "de": "2.4.0-20210504-152806",
+   "para": "2.5.0-20210722-143746",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['Default123', 'File', 'FileFolderList', 'OutputFileProcessing']"
+   ]
+  },
+  {
+   "de": "2.5.0-20210722-143746",
+   "para": "2.6.0-20211011-141644",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "specificDelimiter"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "2.6.0-20211011-141644",
+   "para": "2.8.0-20220118-153627",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['Freewheel']"
+   ]
+  },
+  {
+   "de": "2.8.0-20220118-153627",
+   "para": "2.9.0-20220419-061754",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "encoding +['ansi']",
+    "session +['CSVSession', 'ConfigCSV']"
+   ]
+  },
+  {
+   "de": "2.10.2-20221025-092104",
+   "para": "2.11.1-20221229-045349",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['BrokenLinkReport']"
+   ]
+  },
+  {
+   "de": "2.11.1-20221229-045349",
+   "para": "2.12.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "delimeter +['newLine']"
+   ]
+  },
+  {
+   "de": "2.12.0",
+   "para": "2.13.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "delimeter +['regionallistseparator']",
+    "encoding +['ansi']",
+    "session +['ConfigCSV', 'CopyCsv', 'csvread']"
+   ]
+  },
+  {
+   "de": "2.13.0",
+   "para": "2.15.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "delimeter +['tab']",
+    "session +['AggregateFile', 'CSV_Input', 'GetFailedPatchQueueData', 'LLMPromptSession', 'MappingCSV', 'WOCOrderInfoExtract', 'csv']"
+   ]
+  }
+ ]
+}

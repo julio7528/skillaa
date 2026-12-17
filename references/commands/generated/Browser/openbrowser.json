@@ -1,0 +1,2157 @@
+{
+ "package": "Browser",
+ "command": "openbrowser",
+ "versoes": [
+  "2.3.0-20201211-222811",
+  "2.4.0-20210501-010310",
+  "3.0.0-20210505-201256",
+  "3.1.0-20210831-092657",
+  "3.2.0-20211116-194358",
+  "3.3.1-20220504-194358",
+  "3.4.4-20220429-102050",
+  "3.5.1-20220527-172031",
+  "3.6.1-20220802-062805",
+  "3.7.5-20221104-153650",
+  "3.8.4-20230118-065250",
+  "3.10.1",
+  "3.10.2",
+  "3.11.0",
+  "3.13.1",
+  "4.2.0",
+  "4.3.0",
+  "4.4.1",
+  "4.4.2",
+  "4.4.4"
+ ],
+ "versaoMaisRecente": "4.4.4",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.3.0-20201211-222811": {
+   "atributos": {
+    "browser": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CHROME",
+      "DEFAULT"
+     ]
+    },
+    "openOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_WIN"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "lobby.cbs.com"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 23,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "3c768bb1-07a0-4f9a-9233-af140d0c32b3",
+    "commandName": "openbrowser",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "openOption",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_WIN"
+      }
+     },
+     {
+      "name": "browser",
+      "value": {
+       "type": "STRING",
+       "string": "CHROME"
+      }
+     },
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "expression": "$sp_url$"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/2.3.0-20201211-222811/openbrowser.json"
+  },
+  "2.4.0-20210501-010310": {
+   "atributos": {
+    "browser": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CHROME"
+     ]
+    },
+    "openOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_WIN"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "google.com"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 7,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "6c74be9f-3b59-4b82-be9c-924c9cc9beb1",
+    "commandName": "openbrowser",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "openOption",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_WIN"
+      }
+     },
+     {
+      "name": "browser",
+      "value": {
+       "type": "STRING",
+       "string": "CHROME"
+      }
+     },
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "expression": "$sp_url$"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/2.4.0-20210501-010310/openbrowser.json"
+  },
+  "3.0.0-20210505-201256": {
+   "atributos": {
+    "browser": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CHROME",
+      "DEFAULT",
+      "FIREFOX"
+     ]
+    },
+    "existingWinTab": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "openOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_TAB",
+      "NEW_WIN"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 12,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "ad56a99f-1b32-40a4-808e-b5210d3949e4",
+    "commandName": "openbrowser",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "openOption",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_WIN"
+      }
+     },
+     {
+      "name": "browser",
+      "value": {
+       "type": "STRING",
+       "string": "CHROME"
+      }
+     },
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "string": "https://accounts.google.com/signin/v2/identifier?hl=en&passive=true&continue=https%3A%2F%2Fwww.google.com%2F&ec=GAZAmgQ&flowName=GlifWebSignIn&flowEntry=ServiceLogin"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.0.0-20210505-201256/openbrowser.json"
+  },
+  "3.1.0-20210831-092657": {
+   "atributos": {
+    "browser": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CHROME"
+     ]
+    },
+    "openOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_WIN"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "5bd8b223-c1b8-4678-b458-9ae6ace086dc",
+    "commandName": "openbrowser",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "openOption",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_WIN"
+      }
+     },
+     {
+      "name": "browser",
+      "value": {
+       "type": "STRING",
+       "string": "CHROME"
+      }
+     },
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "string": "https://viacom.cadency.trintech.com/Certification/Reconciliation/dueReconciliations.aspx"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.1.0-20210831-092657/openbrowser.20261105-155337-115.json"
+  },
+  "3.2.0-20211116-194358": {
+   "atributos": {
+    "browser": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CHROME"
+     ]
+    },
+    "openOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_WIN"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "01662562-ce40-4f03-88f3-9a43748c4d33",
+    "commandName": "openbrowser",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "openOption",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_WIN"
+      }
+     },
+     {
+      "name": "browser",
+      "value": {
+       "type": "STRING",
+       "string": "CHROME"
+      }
+     },
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "expression": "$vSapNwbcUrl$"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.2.0-20211116-194358/openbrowser.20261105-155159-831.json"
+  },
+  "3.3.1-20220504-194358": {
+   "atributos": {
+    "browser": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CHROME"
+     ]
+    },
+    "openOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_WIN"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "a0c57e10-4f22-44e5-b9ca-4e766e1b0e33",
+    "commandName": "openbrowser",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "openOption",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_WIN"
+      }
+     },
+     {
+      "name": "browser",
+      "value": {
+       "type": "STRING",
+       "string": "CHROME"
+      }
+     },
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "string": "https://mrm.freewheel.tv/app/520310/system_admin/users_permissions/users"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.3.1-20220504-194358/openbrowser.json"
+  },
+  "3.4.4-20220429-102050": {
+   "atributos": {
+    "browser": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CHROME"
+     ]
+    },
+    "openOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_WIN"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 26,
+   "botsDistintos": 16,
+   "exemplo": {
+    "uid": "15edb6c2-d6d5-4b0d-a108-6b3bd4b9d0ee",
+    "commandName": "openbrowser",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "openOption",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_WIN"
+      }
+     },
+     {
+      "name": "browser",
+      "value": {
+       "type": "STRING",
+       "string": "CHROME"
+      }
+     },
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrFreeWheelURL$/$DataTableLoaded[0][0]$/edit"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$vNumURLTimeOut$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.4.4-20220429-102050/openbrowser.json"
+  },
+  "3.5.1-20220527-172031": {
+   "atributos": {
+    "browser": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CHROME"
+     ]
+    },
+    "openOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_WIN"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 17,
+   "botsDistintos": 17,
+   "exemplo": {
+    "uid": "55070f81-d9a4-4da8-808f-3c1eb4bb4344",
+    "commandName": "openbrowser",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "openOption",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_WIN"
+      }
+     },
+     {
+      "name": "browser",
+      "value": {
+       "type": "STRING",
+       "string": "CHROME"
+      }
+     },
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "expression": "$Url$"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$TimeoutSeconds$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.5.1-20220527-172031/openbrowser.20261105-154217-980.json"
+  },
+  "3.6.1-20220802-062805": {
+   "atributos": {
+    "browser": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CHROME"
+     ]
+    },
+    "openOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_WIN"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "2dd37afb-42fb-45b2-a310-c815b44cbcc8",
+    "commandName": "openbrowser",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "openOption",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_WIN"
+      }
+     },
+     {
+      "name": "browser",
+      "value": {
+       "type": "STRING",
+       "string": "CHROME"
+      }
+     },
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "expression": "$PeopleSoftApplicationURL$"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.6.1-20220802-062805/openbrowser.20261105-154136-840.json"
+  },
+  "3.7.5-20221104-153650": {
+   "atributos": {
+    "browser": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CHROME",
+      "DEFAULT"
+     ]
+    },
+    "openOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_WIN"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 10,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "825aec6d-39d9-41eb-8f4e-903e074606db",
+    "commandName": "openbrowser",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "openOption",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_WIN"
+      }
+     },
+     {
+      "name": "browser",
+      "value": {
+       "type": "STRING",
+       "string": "DEFAULT"
+      }
+     },
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "string": "http://mssqld2019uw319/Reports/browse/PARISDEV_04/CHARM-Residuals"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.7.5-20221104-153650/openbrowser.json"
+  },
+  "3.8.4-20230118-065250": {
+   "atributos": {
+    "browser": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CHROME",
+      "DEFAULT"
+     ]
+    },
+    "openOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_WIN"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 22,
+   "botsDistintos": 15,
+   "exemplo": {
+    "uid": "4bea30c2-597c-4c2b-961e-7b02a9e7fd29",
+    "commandName": "openbrowser",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "openOption",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_WIN"
+      }
+     },
+     {
+      "name": "browser",
+      "value": {
+       "type": "STRING",
+       "string": "CHROME"
+      }
+     },
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "string": "https://admanager.google.com/8264#admin/user/list"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.8.4-20230118-065250/openbrowser.json"
+  },
+  "3.10.1": {
+   "atributos": {
+    "browser": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CHROME",
+      "DEFAULT",
+      "EDGE"
+     ]
+    },
+    "existingWin": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "openOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EXISTING_TAB",
+      "NEW_WIN"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 46,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "6939b4ad-097b-4293-959d-f355534797c7",
+    "commandName": "openbrowser",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "openOption",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_WIN"
+      }
+     },
+     {
+      "name": "browser",
+      "value": {
+       "type": "STRING",
+       "string": "CHROME"
+      }
+     },
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "string": "https://support.zoom.us/hc/en-us/sections/360008531132-Zoom-Releases-by-Date"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.10.1/openbrowser.json"
+  },
+  "3.10.2": {
+   "atributos": {
+    "browser": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CHROME",
+      "DEFAULT",
+      "EDGE"
+     ]
+    },
+    "existingWinTab": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "window"
+     ]
+    },
+    "openOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_TAB",
+      "NEW_WIN"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "CARTSTG2.PARAMOUNT.COM"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 9,
+   "ocorrencias": 51,
+   "botsDistintos": 32,
+   "exemplo": {
+    "uid": "518a4075-698c-4ef8-9e07-5aa5c731b54f",
+    "commandName": "openbrowser",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "openOption",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_WIN"
+      }
+     },
+     {
+      "name": "browser",
+      "value": {
+       "type": "STRING",
+       "string": "CHROME"
+      }
+     },
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "string": "https://cbs-dvr.cbs.com/Admin/Workflow/WorkflowList"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.10.2/openbrowser.json"
+  },
+  "3.11.0": {
+   "atributos": {
+    "browser": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CHROME",
+      "DEFAULT",
+      "EDGE"
+     ]
+    },
+    "existingWinTab": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "window"
+     ]
+    },
+    "openOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_TAB",
+      "NEW_WIN"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 42,
+   "botsDistintos": 36,
+   "exemplo": {
+    "uid": "79f464db-820d-451b-9377-82dd692961b9",
+    "commandName": "openbrowser",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "openOption",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_WIN"
+      }
+     },
+     {
+      "name": "browser",
+      "value": {
+       "type": "STRING",
+       "string": "CHROME"
+      }
+     },
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "string": "https://stage-cognos.internal.paramount.com/ibmcognos11stg/bi/?perspective=home"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.11.0/openbrowser.json"
+  },
+  "3.13.1": {
+   "atributos": {
+    "browser": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CHROME",
+      "DEFAULT"
+     ]
+    },
+    "existingWinTab": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "window"
+     ]
+    },
+    "openOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_TAB",
+      "NEW_WIN"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 90,
+   "botsDistintos": 27,
+   "exemplo": {
+    "uid": "9b53af33-dde6-4b0f-bc33-bc7a0786f9da",
+    "commandName": "openbrowser",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "openOption",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_WIN"
+      }
+     },
+     {
+      "name": "browser",
+      "value": {
+       "type": "STRING",
+       "string": "CHROME"
+      }
+     },
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "string": "https://giacloud.premiumdata360.com/"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.13.1/openbrowser.json"
+  },
+  "4.2.0": {
+   "atributos": {
+    "browser": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CHROME",
+      "DEFAULT"
+     ]
+    },
+    "existingWinTab": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "openOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_TAB",
+      "NEW_WIN"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 8,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "1385c388-a9e9-43c9-b7ca-1b14f898892b",
+    "commandName": "openbrowser",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "openOption",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_TAB"
+      }
+     },
+     {
+      "name": "existingWinTab",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Browser3$"
+      }
+     },
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "expression": "$vURL$"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/4.2.0/openbrowser.20261105-154855-868.json"
+  },
+  "4.3.0": {
+   "atributos": {
+    "browser": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CHROME",
+      "DEFAULT"
+     ]
+    },
+    "existingWin": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "openOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "EXISTING_TAB",
+      "NEW_WIN"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 28,
+   "botsDistintos": 23,
+   "exemplo": {
+    "uid": "def76737-87d6-4bab-ae99-feb629e72a03",
+    "commandName": "openbrowser",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "openOption",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_WIN"
+      }
+     },
+     {
+      "name": "browser",
+      "value": {
+       "type": "STRING",
+       "string": "CHROME"
+      }
+     },
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "string": "https://accounts.google.com/o/oauth2/auth?client_id=YOUR_GOOGLE_CLIENT_ID&redirect_uri=https://viacomcbs-dev.my.automationanywhere.digital/v2/credentialvault/oauth/client/callback&scope=https://www.googleapis.com/auth/drive&response_type=code&access...(394 bytes)"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/4.3.0/openbrowser.json"
+  },
+  "4.4.1": {
+   "atributos": {
+    "browser": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CHROME",
+      "DEFAULT"
+     ]
+    },
+    "existingWinTab": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "openOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_TAB",
+      "NEW_WIN"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 17,
+   "botsDistintos": 15,
+   "exemplo": {
+    "uid": "1385c388-a9e9-43c9-b7ca-1b14f898892b",
+    "commandName": "openbrowser",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "openOption",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_TAB"
+      }
+     },
+     {
+      "name": "existingWinTab",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$wDashboardWindow$"
+      }
+     },
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "expression": "$CoralMSP_Remittance_url$"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/4.4.1/openbrowser.20261105-154925-202.json"
+  },
+  "4.4.2": {
+   "atributos": {
+    "browser": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CHROME"
+     ]
+    },
+    "existingWinTab": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "openOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_TAB",
+      "NEW_WIN"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 6,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "5a086a7c-6963-4e1e-95fb-bb507f2de2f9",
+    "commandName": "openbrowser",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "openOption",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_TAB"
+      }
+     },
+     {
+      "name": "existingWinTab",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Browser1$"
+      }
+     },
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "expression": "$Config{SendPendingURL}$"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/4.4.2/openbrowser.json"
+  },
+  "4.4.4": {
+   "atributos": {
+    "browser": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CHROME",
+      "DEFAULT"
+     ]
+    },
+    "openOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_WIN"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "url": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "dsadasd"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 8,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "baee41bc-4fb3-4997-9c87-38cc48bd6c16",
+    "commandName": "openbrowser",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "openOption",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_WIN"
+      }
+     },
+     {
+      "name": "browser",
+      "value": {
+       "type": "STRING",
+       "string": "CHROME"
+      }
+     },
+     {
+      "name": "url",
+      "value": {
+       "type": "STRING",
+       "expression": "$URL_finance$"
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/4.4.4/openbrowser.20261105-154132-496.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.3.0-20201211-222811",
+   "para": "2.4.0-20210501-010310",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "url +['google.com']"
+   ]
+  },
+  {
+   "de": "2.4.0-20210501-010310",
+   "para": "3.0.0-20210505-201256",
+   "atributosNovos": [
+    "existingWinTab"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "browser +['DEFAULT', 'FIREFOX']",
+    "openOption +['NEW_TAB']"
+   ]
+  },
+  {
+   "de": "3.0.0-20210505-201256",
+   "para": "3.1.0-20210831-092657",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "existingWinTab"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.6.1-20220802-062805",
+   "para": "3.7.5-20221104-153650",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "browser +['DEFAULT']"
+   ]
+  },
+  {
+   "de": "3.7.5-20221104-153650",
+   "para": "3.8.4-20230118-065250",
+   "atributosNovos": [
+    "version"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.8.4-20230118-065250",
+   "para": "3.10.1",
+   "atributosNovos": [
+    "existingWin"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "browser +['EDGE']",
+    "openOption +['EXISTING_TAB']"
+   ]
+  },
+  {
+   "de": "3.10.1",
+   "para": "3.10.2",
+   "atributosNovos": [
+    "existingWinTab"
+   ],
+   "atributosAusentes": [
+    "existingWin"
+   ],
+   "valoresNovos": [
+    "openOption +['NEW_TAB']",
+    "url +['CARTSTG2.PARAMOUNT.COM']"
+   ]
+  },
+  {
+   "de": "4.2.0",
+   "para": "4.3.0",
+   "atributosNovos": [
+    "existingWin"
+   ],
+   "atributosAusentes": [
+    "existingWinTab"
+   ],
+   "valoresNovos": [
+    "openOption +['EXISTING_TAB']"
+   ]
+  },
+  {
+   "de": "4.3.0",
+   "para": "4.4.1",
+   "atributosNovos": [
+    "existingWinTab"
+   ],
+   "atributosAusentes": [
+    "existingWin"
+   ],
+   "valoresNovos": [
+    "openOption +['NEW_TAB']"
+   ]
+  },
+  {
+   "de": "4.4.2",
+   "para": "4.4.4",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "existingWinTab"
+   ],
+   "valoresNovos": [
+    "browser +['DEFAULT']",
+    "url +['dsadasd']"
+   ]
+  }
+ ]
+}

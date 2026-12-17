@@ -1,0 +1,449 @@
+{
+ "package": "Json",
+ "command": "GetNodeList",
+ "versoes": [
+  "1.4.1",
+  "1.6.0",
+  "1.8.0",
+  "1.9.1",
+  "1.10.2",
+  "1.11.0"
+ ],
+ "versaoMaisRecente": "1.11.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.4.1": {
+   "atributos": {
+    "nodePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "titles"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "59274ed4-f524-464c-b0de-9d9925634b9b",
+    "commandName": "GetNodeList",
+    "packageName": "Json",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "nodePath",
+      "value": {
+       "type": "STRING",
+       "string": "titles"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "titles"
+    }
+   },
+   "exemploArquivo": "Json/1.4.1/GetNodeList.20261105-150054-529.json"
+  },
+  "1.6.0": {
+   "atributos": {
+    "nodePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "d.results",
+      "data",
+      "issues",
+      "newUsers",
+      "records",
+      "result"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 9,
+   "ocorrencias": 21,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "82752542-dbed-4eb0-81a8-e439e43c47e7",
+    "commandName": "GetNodeList",
+    "packageName": "Json",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "nodePath",
+      "value": {
+       "type": "STRING",
+       "string": "result"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "snowlist"
+    }
+   },
+   "exemploArquivo": "Json/1.6.0/GetNodeList.json"
+  },
+  "1.8.0": {
+   "atributos": {
+    "nodePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "content",
+      "custom_fields",
+      "data",
+      "data.custom_fields",
+      "issues"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 57,
+   "botsDistintos": 15,
+   "exemplo": {
+    "uid": "fa885c7b-ae64-4cd6-894b-2028cd9df058",
+    "commandName": "GetNodeList",
+    "packageName": "Json",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "nodePath",
+      "value": {
+       "type": "STRING",
+       "string": "data"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "GetGidTaskName"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "lGidTaskNameList"
+    }
+   },
+   "exemploArquivo": "Json/1.8.0/GetNodeList.json"
+  },
+  "1.9.1": {
+   "atributos": {
+    "nodePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "LineItems",
+      "custom_fields",
+      "data",
+      "records",
+      "result"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 48,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "0388b52c-aac2-4011-a839-d9b12c75ad0b",
+    "commandName": "GetNodeList",
+    "packageName": "Json",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "nodePath",
+      "value": {
+       "type": "STRING",
+       "string": "data"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "GetSection"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "lSectionList"
+    }
+   },
+   "exemploArquivo": "Json/1.9.1/GetNodeList.json"
+  },
+  "1.10.2": {
+   "atributos": {
+    "nodePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "data",
+      "result"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 6,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "134a7eda-4c81-4bd9-809f-0213d97c538a",
+    "commandName": "GetNodeList",
+    "packageName": "Json",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "nodePath",
+      "value": {
+       "type": "STRING",
+       "string": "result"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SnowResultList"
+    }
+   },
+   "exemploArquivo": "Json/1.10.2/GetNodeList.json"
+  },
+  "1.11.0": {
+   "atributos": {
+    "nodePath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "data.enum_options",
+      "newUsers",
+      "result",
+      "value"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 9,
+   "ocorrencias": 41,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "4455aa95-650b-4428-9c54-e32cc3662535",
+    "commandName": "GetNodeList",
+    "packageName": "Json",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     },
+     {
+      "name": "nodePath",
+      "value": {
+       "type": "STRING",
+       "string": "result"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "listJsonNodes"
+    }
+   },
+   "exemploArquivo": "Json/1.11.0/GetNodeList.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "1.4.1",
+   "para": "1.6.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "nodePath +['d.results', 'data', 'issues', 'newUsers', 'records', 'result']"
+   ]
+  },
+  {
+   "de": "1.6.0",
+   "para": "1.8.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "nodePath +['content', 'custom_fields', 'data.custom_fields']"
+   ]
+  },
+  {
+   "de": "1.8.0",
+   "para": "1.9.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "nodePath +['LineItems', 'records', 'result']"
+   ]
+  },
+  {
+   "de": "1.10.2",
+   "para": "1.11.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "nodePath +['data.enum_options', 'newUsers', 'value']"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,971 @@
+{
+ "package": "VBScript",
+ "command": "vbscript.commands.executeFunction",
+ "versoes": [
+  "2.3.0-20201105-205228",
+  "2.5.0-20210128-041527",
+  "2.6.0-20210227-030054",
+  "2.7.0-20210504-153509",
+  "2.9.0-20210722-144827",
+  "2.9.0-20211013-090620",
+  "2.13.1-20220207-165826",
+  "2.16.0-20220628-195244",
+  "2.16.2-20221020-051711",
+  "2.20.0",
+  "2.21.1"
+ ],
+ "versaoMaisRecente": "2.21.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.3.0-20201105-205228": {
+   "atributos": {
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "getUserName"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UserName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "fcf8d707-1756-4c3f-a096-c724644c75eb",
+    "commandName": "vbscript.commands.executeFunction",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "UserName"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "getUserName"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vUserName"
+    }
+   },
+   "exemploArquivo": "VBScript/2.3.0-20201105-205228/vbscript.commands.executeFunction.20261105-154157-011.json"
+  },
+  "2.5.0-20210128-041527": {
+   "atributos": {
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ReadJson"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "c6777225-4ca3-48ca-a572-25ce4f4f30f4",
+    "commandName": "vbscript.commands.executeFunction",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "ReadJson"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "jsonString"
+    }
+   },
+   "exemploArquivo": "VBScript/2.5.0-20210128-041527/vbscript.commands.executeFunction.20261105-155139-103.json"
+  },
+  "2.6.0-20210227-030054": {
+   "atributos": {
+    "arguments": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AddTotalFormulasDetails",
+      "AddTotalFormulasSummary",
+      "CatchExcel",
+      "DocToPdf",
+      "ExcelToPdf",
+      "FormatDateFun",
+      "FormatDates",
+      "FormatTotalRowsOfDetails",
+      "FormatTotalRowsOfSummary",
+      "RoundDecimal",
+      "ValidateDate",
+      "ValidateNumber",
+      "getUsername"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default",
+      "ExcelToPDF",
+      "FormatDate",
+      "ValidateDate",
+      "WordToPDF"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 15,
+   "ocorrencias": 65,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "4e590918-13dc-459d-a14b-1365d4d22d8f",
+    "commandName": "vbscript.commands.executeFunction",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Valid Number"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "ValidateNumber"
+      }
+     },
+     {
+      "name": "arguments",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTempStringNumber"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vIsNumber"
+    }
+   },
+   "exemploArquivo": "VBScript/2.6.0-20210227-030054/vbscript.commands.executeFunction.20261105-155210-716.json"
+  },
+  "2.7.0-20210504-153509": {
+   "atributos": {
+    "arguments": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AutoFit",
+      "Billing",
+      "CSVToExcel",
+      "Ceil",
+      "ExcelToPDF",
+      "FormatDates",
+      "Numberformat",
+      "UploadFile",
+      "ValidateNumber",
+      "formatExcel"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AribaReport",
+      "Default",
+      "FormatDate",
+      "IT2Report",
+      "Roundup",
+      "ValidateNumber"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 16,
+   "ocorrencias": 23,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "36f97a93-531c-412f-a45d-c947420fb6f1",
+    "commandName": "vbscript.commands.executeFunction",
+    "packageName": "VBScript",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "Numberformat"
+      }
+     },
+     {
+      "name": "arguments",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vStrExcelFile_Sheet"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "prompt-assignment"
+    }
+   },
+   "exemploArquivo": "VBScript/2.7.0-20210504-153509/vbscript.commands.executeFunction.json"
+  },
+  "2.9.0-20210722-144827": {
+   "atributos": {
+    "arguments": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AdditionalTab",
+      "Category",
+      "Control",
+      "DeliveryPlant",
+      "Error",
+      "GeneralTab",
+      "Identification",
+      "TaxTab"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 11,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "0f283492-1d1c-4dff-a59f-6fbeaa5ed88d",
+    "commandName": "vbscript.commands.executeFunction",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "AdditionalTab"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.9.0-20210722-144827/vbscript.commands.executeFunction.20261105-155130-247.json"
+  },
+  "2.9.0-20211013-090620": {
+   "atributos": {
+    "arguments": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Add"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 42,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "1bfa923f-7e3b-486a-accf-62d135bc8aca",
+    "commandName": "vbscript.commands.executeFunction",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "Add"
+      }
+     },
+     {
+      "name": "arguments",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vListOpenAmount"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vAnyOpenAmount"
+    }
+   },
+   "exemploArquivo": "VBScript/2.9.0-20211013-090620/vbscript.commands.executeFunction.20261105-155100-465.json"
+  },
+  "2.13.1-20220207-165826": {
+   "atributos": {
+    "arguments": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Add"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 56,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "1bfa923f-7e3b-486a-accf-62d135bc8aca",
+    "commandName": "vbscript.commands.executeFunction",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "Add"
+      }
+     },
+     {
+      "name": "arguments",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vListOpenAmount"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vAnyOpenAmount"
+    }
+   },
+   "exemploArquivo": "VBScript/2.13.1-20220207-165826/vbscript.commands.executeFunction.20261105-155105-136.json"
+  },
+  "2.16.0-20220628-195244": {
+   "atributos": {
+    "arguments": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Add"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 14,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "1bfa923f-7e3b-486a-accf-62d135bc8aca",
+    "commandName": "vbscript.commands.executeFunction",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "Add"
+      }
+     },
+     {
+      "name": "arguments",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vListOpenAmount"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vAnyOpenAmount"
+    }
+   },
+   "exemploArquivo": "VBScript/2.16.0-20220628-195244/vbscript.commands.executeFunction.20261105-155107-734.json"
+  },
+  "2.16.2-20221020-051711": {
+   "atributos": {
+    "arguments": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SentenceToTitleCase"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "91edb4b1-7972-495b-8023-c2f09d577804",
+    "commandName": "vbscript.commands.executeFunction",
+    "packageName": "VBScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": "SentenceToTitleCase"
+      }
+     },
+     {
+      "name": "arguments",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vInputString"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vVBSOutput"
+    }
+   },
+   "exemploArquivo": "VBScript/2.16.2-20221020-051711/vbscript.commands.executeFunction.20261105-150047-652.json"
+  },
+  "2.20.0": {
+   "atributos": {
+    "arguments": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Add",
+      "CMonth",
+      "ChangeColor",
+      "ConverToNumber",
+      "DocToPdf",
+      "ExtractDefectCode",
+      "FormatColumnsAsText",
+      "FormatText",
+      "Formula",
+      "HighlightTextInExcel",
+      "KDateFormat",
+      "LDateFormat",
+      "NMonth",
+      "PMonth",
+      "UnhideAllSheets",
+      "UnixDateToYMD",
+      "UnixTime",
+      "UpdateCellValue",
+      "XDateFormat",
+      "XDateSubtract",
+      "YDateAdd",
+      "YDateFormat",
+      "calculateDateDiff",
+      "countText"
+     ],
+     "valoresObservadosTruncados": 27
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "CSNumber",
+      "DateAdd",
+      "DateDiff",
+      "DateSubtract",
+      "Default",
+      "Default8",
+      "GetCurrentMonth",
+      "GetNextMonth",
+      "GetPreviousMonth",
+      "KDateFormat",
+      "LDateFormat",
+      "XDateFormat",
+      "YDateFormat"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 41,
+   "ocorrencias": 223,
+   "botsDistintos": 38,
+   "exemplo": {
+    "uid": "ec04a852-4735-41e0-a9fd-24c844dee675",
+    "commandName": "vbscript.commands.executeFunction",
+    "packageName": "VBScript",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.20.0/vbscript.commands.executeFunction.json"
+  },
+  "2.21.1": {
+   "atributos": {
+    "arguments": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "functionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ContainsNumber",
+      "ConvertEpochToDMY_String",
+      "HighlightTextInExcel",
+      "SelectSAPRow",
+      "TextToColumn"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 14,
+   "ocorrencias": 73,
+   "botsDistintos": 31,
+   "exemplo": {
+    "uid": "257cf201-def0-4819-857a-f5715c23dcf2",
+    "commandName": "vbscript.commands.executeFunction",
+    "packageName": "VBScript",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "functionName",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "arguments",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "CombinedFilePaths"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "VBScript/2.21.1/vbscript.commands.executeFunction.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.3.0-20201105-205228",
+   "para": "2.5.0-20210128-041527",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "functionName +['ReadJson']",
+    "session +['Default']"
+   ]
+  },
+  {
+   "de": "2.5.0-20210128-041527",
+   "para": "2.6.0-20210227-030054",
+   "atributosNovos": [
+    "arguments"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "functionName +['AddTotalFormulasDetails', 'AddTotalFormulasSummary', 'CatchExcel', 'DocToPdf', 'ExcelToPdf', 'FormatDateFun', 'FormatDates', 'FormatTotalRowsOfDetails', 'FormatTotalRowsOfSummary', 'RoundDecimal', 'ValidateDate', 'ValidateNumber', 'getUsername']",
+    "session +['ExcelToPDF', 'FormatDate', 'ValidateDate', 'WordToPDF']"
+   ]
+  },
+  {
+   "de": "2.6.0-20210227-030054",
+   "para": "2.7.0-20210504-153509",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "functionName +['AutoFit', 'Billing', 'CSVToExcel', 'Ceil', 'ExcelToPDF', 'Numberformat', 'UploadFile', 'formatExcel']",
+    "session +['AribaReport', 'IT2Report', 'Roundup', 'ValidateNumber']"
+   ]
+  },
+  {
+   "de": "2.7.0-20210504-153509",
+   "para": "2.9.0-20210722-144827",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "functionName +['AdditionalTab', 'Category', 'Control', 'DeliveryPlant', 'Error', 'GeneralTab', 'Identification', 'TaxTab']"
+   ]
+  },
+  {
+   "de": "2.9.0-20210722-144827",
+   "para": "2.9.0-20211013-090620",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "functionName +['Add']"
+   ]
+  },
+  {
+   "de": "2.16.0-20220628-195244",
+   "para": "2.16.2-20221020-051711",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "functionName +['SentenceToTitleCase']"
+   ]
+  },
+  {
+   "de": "2.16.2-20221020-051711",
+   "para": "2.20.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "functionName +['Add', 'CMonth', 'ChangeColor', 'ConverToNumber', 'DocToPdf', 'ExtractDefectCode', 'FormatColumnsAsText', 'FormatText', 'Formula', 'HighlightTextInExcel', 'KDateFormat', 'LDateFormat', 'NMonth', 'PMonth', 'UnhideAllSheets', 'UnixDateToYMD', 'UnixTime', 'UpdateCellValue', 'XDateFormat', 'XDateSubtract', 'YDateAdd', 'YDateFormat', 'calculateDateDiff', 'countText']",
+    "session +['CSNumber', 'DateAdd', 'DateDiff', 'DateSubtract', 'Default8', 'GetCurrentMonth', 'GetNextMonth', 'GetPreviousMonth', 'KDateFormat', 'LDateFormat', 'XDateFormat', 'YDateFormat']"
+   ]
+  },
+  {
+   "de": "2.20.0",
+   "para": "2.21.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "functionName +['ContainsNumber', 'ConvertEpochToDMY_String', 'SelectSAPRow', 'TextToColumn']"
+   ]
+  }
+ ]
+}

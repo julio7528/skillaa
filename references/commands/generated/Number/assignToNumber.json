@@ -1,0 +1,747 @@
+{
+ "package": "Number",
+ "command": "assignToNumber",
+ "versoes": [
+  "2.1.0-20200831-031551",
+  "2.1.0-20201014-042823",
+  "2.1.0-20201126-165444",
+  "2.3.0-20210118-185335",
+  "2.3.0-20210227-025737",
+  "3.0.0-20210504-153002",
+  "3.1.1-20210821-042642",
+  "3.2.0-20211011-141826",
+  "3.4.0-20220118-133837",
+  "3.5.0-20220416-233938",
+  "3.6.0-20220928-104414",
+  "3.7.1-20230105-092807",
+  "3.8.0",
+  "3.9.1",
+  "3.10.0",
+  "3.11.3",
+  "3.11.5"
+ ],
+ "versaoMaisRecente": "3.11.5",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0-20200831-031551": {
+   "atributos": {
+    "input": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 10,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "0de2280f-6738-497c-a55b-72130176bf27",
+    "commandName": "assignToNumber",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "input",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "l_mst_row_cnt"
+    }
+   },
+   "exemploArquivo": "Number/2.1.0-20200831-031551/assignToNumber.json"
+  },
+  "2.1.0-20201014-042823": {
+   "atributos": {
+    "input": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 21,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "3292e71a-66eb-487f-9845-5be91c424373",
+    "commandName": "assignToNumber",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "input",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "v_Error_Count"
+    }
+   },
+   "exemploArquivo": "Number/2.1.0-20201014-042823/assignToNumber.json"
+  },
+  "2.1.0-20201126-165444": {
+   "atributos": {
+    "input": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 66,
+   "botsDistintos": 31,
+   "exemplo": {
+    "uid": "88cbf2c2-e5de-4313-8520-ec7d9a0181d6",
+    "commandName": "assignToNumber",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "input",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "v_Error_Count"
+    }
+   },
+   "exemploArquivo": "Number/2.1.0-20201126-165444/assignToNumber.json"
+  },
+  "2.3.0-20210118-185335": {
+   "atributos": {
+    "input": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 36,
+   "botsDistintos": 16,
+   "exemplo": {
+    "uid": "df1c1fae-f008-43bc-99f2-e3470773df72",
+    "commandName": "assignToNumber",
+    "packageName": "Number",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "input",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$l_tot_itd$-$l_current_res$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "l_prev"
+    }
+   },
+   "exemploArquivo": "Number/2.3.0-20210118-185335/assignToNumber.json"
+  },
+  "2.3.0-20210227-025737": {
+   "atributos": {
+    "input": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 81,
+   "botsDistintos": 25,
+   "exemplo": {
+    "uid": "636452f9-e730-4bf1-9614-f13192445603",
+    "commandName": "assignToNumber",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "input",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "v_exl_cnt"
+    }
+   },
+   "exemploArquivo": "Number/2.3.0-20210227-025737/assignToNumber.json"
+  },
+  "3.0.0-20210504-153002": {
+   "atributos": {
+    "input": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 352,
+   "botsDistintos": 76,
+   "exemplo": {
+    "uid": "7a130d1b-2b07-4040-80ad-541e559f9d6e",
+    "commandName": "assignToNumber",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "input",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "hyp_cnt"
+    }
+   },
+   "exemploArquivo": "Number/3.0.0-20210504-153002/assignToNumber.json"
+  },
+  "3.1.1-20210821-042642": {
+   "atributos": {
+    "input": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 23,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "ad277f83-b6b7-4c64-891d-92a870ca7384",
+    "commandName": "assignToNumber",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "input",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$vShipToTextCounter$+1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vShipToTextCounter"
+    }
+   },
+   "exemploArquivo": "Number/3.1.1-20210821-042642/assignToNumber.20261105-150013-477.json"
+  },
+  "3.2.0-20211011-141826": {
+   "atributos": {
+    "input": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 255,
+   "botsDistintos": 33,
+   "exemplo": {
+    "uid": "f374be79-c4a9-4369-9ed1-b925f9d574b8",
+    "commandName": "assignToNumber",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "input",
+      "value": {
+       "type": "NUMBER",
+       "number": "2"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Counter"
+    }
+   },
+   "exemploArquivo": "Number/3.2.0-20211011-141826/assignToNumber.json"
+  },
+  "3.4.0-20220118-133837": {
+   "atributos": {
+    "input": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 40,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "dd80fc04-286f-440d-8e50-ab1b2211cf4a",
+    "commandName": "assignToNumber",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "input",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$CurrentPage$+1"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "NextPage"
+    }
+   },
+   "exemploArquivo": "Number/3.4.0-20220118-133837/assignToNumber.json"
+  },
+  "3.5.0-20220416-233938": {
+   "atributos": {
+    "input": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 252,
+   "botsDistintos": 60,
+   "exemplo": {
+    "uid": "097f5f0c-4846-433d-946b-9c6f1449f09b",
+    "commandName": "assignToNumber",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "input",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$vTotalEmailCount$+$iAdditionalCount$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vTotalEmailCount"
+    }
+   },
+   "exemploArquivo": "Number/3.5.0-20220416-233938/assignToNumber.json"
+  },
+  "3.6.0-20220928-104414": {
+   "atributos": {
+    "input": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 89,
+   "botsDistintos": 32,
+   "exemplo": {
+    "uid": "19955033-f96d-437b-b4da-13f4219d9ad5",
+    "commandName": "assignToNumber",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "input",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "row_cunter"
+    }
+   },
+   "exemploArquivo": "Number/3.6.0-20220928-104414/assignToNumber.json"
+  },
+  "3.7.1-20230105-092807": {
+   "atributos": {
+    "input": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 19,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "8ee12af4-0737-4310-8981-c303f9b43db2",
+    "commandName": "assignToNumber",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "input",
+      "value": {
+       "type": "NUMBER",
+       "number": "2"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SampleNumber"
+    }
+   },
+   "exemploArquivo": "Number/3.7.1-20230105-092807/assignToNumber.json"
+  },
+  "3.8.0": {
+   "atributos": {
+    "input": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 161,
+   "botsDistintos": 40,
+   "exemplo": {
+    "uid": "bac5ab3c-ddc0-4354-a1d0-54f4901ad59b",
+    "commandName": "assignToNumber",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "input",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "AgreeCount"
+    }
+   },
+   "exemploArquivo": "Number/3.8.0/assignToNumber.json"
+  },
+  "3.9.1": {
+   "atributos": {
+    "input": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 1085,
+   "botsDistintos": 204,
+   "exemplo": {
+    "uid": "84f7b39d-1778-4bf5-abee-28c95b3fb236",
+    "commandName": "assignToNumber",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "input",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "intOffsetValue"
+    }
+   },
+   "exemploArquivo": "Number/3.9.1/assignToNumber.json"
+  },
+  "3.10.0": {
+   "atributos": {
+    "input": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 375,
+   "botsDistintos": 103,
+   "exemplo": {
+    "uid": "8ebf7d70-dca0-4aeb-94e1-afa66cf2170f",
+    "commandName": "assignToNumber",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "input",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "nTempLen"
+    }
+   },
+   "exemploArquivo": "Number/3.10.0/assignToNumber.json"
+  },
+  "3.11.3": {
+   "atributos": {
+    "input": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 67,
+   "botsDistintos": 23,
+   "exemplo": {
+    "uid": "3f90d3a6-9c7a-4411-9d73-a7ae261ce96c",
+    "commandName": "assignToNumber",
+    "packageName": "Number",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "input",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "PageNavCounter"
+    }
+   },
+   "exemploArquivo": "Number/3.11.3/assignToNumber.json"
+  },
+  "3.11.5": {
+   "atributos": {
+    "input": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 24,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "c99d975b-78ae-444b-ab9a-2d039dd6b792",
+    "commandName": "assignToNumber",
+    "packageName": "Number",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "input",
+      "value": {
+       "type": "NUMBER",
+       "expression": "5-3"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "sub"
+    }
+   },
+   "exemploArquivo": "Number/3.11.5/assignToNumber.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

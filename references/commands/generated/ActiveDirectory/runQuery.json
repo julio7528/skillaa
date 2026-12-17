@@ -1,0 +1,90 @@
+{
+ "package": "ActiveDirectory",
+ "command": "runQuery",
+ "versoes": [
+  "3.9.0"
+ ],
+ "versaoMaisRecente": "3.9.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.9.0": {
+   "atributos": {
+    "adReturnObjectType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "LDAP_PATH"
+     ]
+    },
+    "query": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "mtvn"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "be8ec898-6f5d-4cdc-a3d0-52e8d1e8bfa5",
+    "commandName": "runQuery",
+    "packageName": "ActiveDirectory",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "mtvn"
+      }
+     },
+     {
+      "name": "query",
+      "value": {
+       "type": "STRING",
+       "string": "(&(objectCategory=person)(objectClass=user)(cn=TestIntern01))"
+      }
+     },
+     {
+      "name": "adReturnObjectType",
+      "value": {
+       "type": "STRING",
+       "string": "LDAP_PATH"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "aduserslist"
+    }
+   },
+   "exemploArquivo": "ActiveDirectory/3.9.0/runQuery.20261105-145933-709.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

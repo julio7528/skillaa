@@ -1,0 +1,1059 @@
+{
+ "package": "DataTable",
+ "command": "insertColumn",
+ "versoes": [
+  "2.5.0-20201201-130615",
+  "2.8.0-20210504-153459",
+  "4.5.1-20220509-073253",
+  "4.8.0",
+  "4.11.0",
+  "4.14.0",
+  "4.15.2",
+  "4.18.0"
+ ],
+ "versaoMaisRecente": "4.18.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.5.0-20201201-130615": {
+   "atributos": {
+    "fromColumnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "fromTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "positionSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "firstPosition"
+     ]
+    },
+    "selectFromColumn": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "index"
+     ]
+    },
+    "toTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "16af8e36-ea88-47f8-8609-b97d9d3fac34",
+    "commandName": "insertColumn",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "toTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "DT_Temp"
+      }
+     },
+     {
+      "name": "positionSelected",
+      "value": {
+       "type": "STRING",
+       "string": "firstPosition"
+      }
+     },
+     {
+      "name": "fromTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "DT_BWCognosDiffData"
+      }
+     },
+     {
+      "name": "selectFromColumn",
+      "value": {
+       "type": "STRING",
+       "string": "index"
+      }
+     },
+     {
+      "name": "fromColumnIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/2.5.0-20201201-130615/insertColumn.20261105-155258-773.json"
+  },
+  "2.8.0-20210504-153459": {
+   "atributos": {
+    "fromColumnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Unique"
+     ]
+    },
+    "fromTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "positionSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "lastPosition"
+     ]
+    },
+    "selectFromColumn": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "name"
+     ]
+    },
+    "toTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "b649c236-c716-46a1-a9f7-3393542223e3",
+    "commandName": "insertColumn",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "toTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "OSpecialistCollection"
+      }
+     },
+     {
+      "name": "positionSelected",
+      "value": {
+       "type": "STRING",
+       "string": "lastPosition"
+      }
+     },
+     {
+      "name": "fromTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTempTable"
+      }
+     },
+     {
+      "name": "selectFromColumn",
+      "value": {
+       "type": "STRING",
+       "string": "name"
+      }
+     },
+     {
+      "name": "fromColumnName",
+      "value": {
+       "type": "STRING",
+       "string": "Unique"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/2.8.0-20210504-153459/insertColumn.20261105-155130-584.json"
+  },
+  "4.5.1-20220509-073253": {
+   "atributos": {
+    "fromColumnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "fromTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "positionSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "lastPosition"
+     ]
+    },
+    "selectFromColumn": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "name"
+     ]
+    },
+    "toTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "e4ece238-1525-4df2-af3c-5c39159f48bc",
+    "commandName": "insertColumn",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "toTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "SuccessFactorsData"
+      }
+     },
+     {
+      "name": "positionSelected",
+      "value": {
+       "type": "STRING",
+       "string": "lastPosition"
+      }
+     },
+     {
+      "name": "fromTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "DummyAdditionalColumns"
+      }
+     },
+     {
+      "name": "selectFromColumn",
+      "value": {
+       "type": "STRING",
+       "string": "name"
+      }
+     },
+     {
+      "name": "fromColumnName",
+      "value": {
+       "type": "STRING",
+       "string": "Tech Manager"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.5.1-20220509-073253/insertColumn.20261105-154620-036.json"
+  },
+  "4.8.0": {
+   "atributos": {
+    "columnType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "String"
+     ]
+    },
+    "customColumnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NewDocumentNumber"
+     ]
+    },
+    "defaultValueString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "insertColumnSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "custom"
+     ]
+    },
+    "positionSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "lastPosition"
+     ]
+    },
+    "toTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "48e46321-096a-49dd-b907-3a3553f6c494",
+    "commandName": "insertColumn",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "toTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "FactoringToDoTable"
+      }
+     },
+     {
+      "name": "positionSelected",
+      "value": {
+       "type": "STRING",
+       "string": "lastPosition"
+      }
+     },
+     {
+      "name": "insertColumnSelection",
+      "value": {
+       "type": "STRING",
+       "string": "custom"
+      }
+     },
+     {
+      "name": "customColumnName",
+      "value": {
+       "type": "STRING",
+       "string": "NewDocumentNumber"
+      }
+     },
+     {
+      "name": "columnType",
+      "value": {
+       "type": "STRING",
+       "string": "String"
+      }
+     },
+     {
+      "name": "defaultValueString",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.8.0/insertColumn.20261105-150143-432.json"
+  },
+  "4.11.0": {
+   "atributos": {
+    "fromColumnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "fromColumnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Unique"
+     ]
+    },
+    "fromTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "insertColumnSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "source"
+     ]
+    },
+    "positionSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "lastPosition",
+      "specificPosition"
+     ]
+    },
+    "selectFromColumn": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "index",
+      "name"
+     ]
+    },
+    "specificColumnNumber": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "toTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 10,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "65e379f9-ea1d-47c7-af53-ad16a77c5b20",
+    "commandName": "insertColumn",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "toTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "Out_Actual_Company_Frequency"
+      }
+     },
+     {
+      "name": "positionSelected",
+      "value": {
+       "type": "STRING",
+       "string": "specificPosition"
+      }
+     },
+     {
+      "name": "specificColumnNumber",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "fromTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vActual_Company_Freq_Dummy"
+      }
+     },
+     {
+      "name": "selectFromColumn",
+      "value": {
+       "type": "STRING",
+       "string": "index"
+      }
+     },
+     {
+      "name": "fromColumnIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "4"
+      }
+     },
+     {
+      "name": "insertColumnSelection",
+      "value": {
+       "string": "source",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.11.0/insertColumn.20261105-155341-591.json"
+  },
+  "4.14.0": {
+   "atributos": {
+    "columnType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "String"
+     ]
+    },
+    "customColumnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Dimension"
+     ]
+    },
+    "defaultValueString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "insertColumnSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "custom"
+     ]
+    },
+    "positionSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "firstPosition"
+     ]
+    },
+    "toTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "cdb986c6-af63-4eb0-b892-bd208d14db3c",
+    "commandName": "insertColumn",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "toTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "TempExportTable"
+      }
+     },
+     {
+      "name": "positionSelected",
+      "value": {
+       "type": "STRING",
+       "string": "firstPosition"
+      }
+     },
+     {
+      "name": "insertColumnSelection",
+      "value": {
+       "type": "STRING",
+       "string": "custom"
+      }
+     },
+     {
+      "name": "customColumnName",
+      "value": {
+       "type": "STRING",
+       "string": "Dimension"
+      }
+     },
+     {
+      "name": "columnType",
+      "value": {
+       "type": "STRING",
+       "string": "String"
+      }
+     },
+     {
+      "name": "defaultValueString",
+      "value": {
+       "type": "STRING",
+       "expression": "$ExportName$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.14.0/insertColumn.20261105-155040-850.json"
+  },
+  "4.15.2": {
+   "atributos": {
+    "columnType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "String"
+     ]
+    },
+    "customColumnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "RowMatchingStatus"
+     ]
+    },
+    "defaultValueString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "insertColumnSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "custom"
+     ]
+    },
+    "positionSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "lastPosition"
+     ]
+    },
+    "toTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "5d342239-6725-41e5-9c33-b09491edbabd",
+    "commandName": "insertColumn",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "toTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "AIExtractedData"
+      }
+     },
+     {
+      "name": "positionSelected",
+      "value": {
+       "type": "STRING",
+       "string": "lastPosition"
+      }
+     },
+     {
+      "name": "insertColumnSelection",
+      "value": {
+       "type": "STRING",
+       "string": "custom"
+      }
+     },
+     {
+      "name": "customColumnName",
+      "value": {
+       "type": "STRING",
+       "string": "Product ID"
+      }
+     },
+     {
+      "name": "columnType",
+      "value": {
+       "type": "STRING",
+       "string": "String"
+      }
+     },
+     {
+      "name": "defaultValueString",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.15.2/insertColumn.20261105-154855-517.json"
+  },
+  "4.18.0": {
+   "atributos": {
+    "columnType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "String"
+     ]
+    },
+    "customColumnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Source"
+     ]
+    },
+    "defaultValueString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "insertColumnSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "custom"
+     ]
+    },
+    "positionSelected": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "firstPosition"
+     ]
+    },
+    "toTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "9b19dd91-62e5-44fc-85d9-60d29ab506ed",
+    "commandName": "insertColumn",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "toTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ExcelSheetData"
+      }
+     },
+     {
+      "name": "positionSelected",
+      "value": {
+       "type": "STRING",
+       "string": "firstPosition"
+      }
+     },
+     {
+      "name": "insertColumnSelection",
+      "value": {
+       "type": "STRING",
+       "string": "custom"
+      }
+     },
+     {
+      "name": "customColumnName",
+      "value": {
+       "type": "STRING",
+       "string": "Source"
+      }
+     },
+     {
+      "name": "columnType",
+      "value": {
+       "type": "STRING",
+       "string": "String"
+      }
+     },
+     {
+      "name": "defaultValueString",
+      "value": {
+       "type": "STRING",
+       "expression": "$InputFiles{name}$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.18.0/insertColumn.20261105-154920-465.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.5.0-20201201-130615",
+   "para": "2.8.0-20210504-153459",
+   "atributosNovos": [
+    "fromColumnName"
+   ],
+   "atributosAusentes": [
+    "fromColumnIndex"
+   ],
+   "valoresNovos": [
+    "positionSelected +['lastPosition']",
+    "selectFromColumn +['name']"
+   ]
+  },
+  {
+   "de": "4.5.1-20220509-073253",
+   "para": "4.8.0",
+   "atributosNovos": [
+    "columnType",
+    "customColumnName",
+    "defaultValueString",
+    "insertColumnSelection"
+   ],
+   "atributosAusentes": [
+    "fromColumnName",
+    "fromTable",
+    "selectFromColumn"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "4.8.0",
+   "para": "4.11.0",
+   "atributosNovos": [
+    "fromColumnIndex",
+    "fromColumnName",
+    "fromTable",
+    "selectFromColumn",
+    "specificColumnNumber"
+   ],
+   "atributosAusentes": [
+    "columnType",
+    "customColumnName",
+    "defaultValueString"
+   ],
+   "valoresNovos": [
+    "insertColumnSelection +['source']",
+    "positionSelected +['specificPosition']"
+   ]
+  },
+  {
+   "de": "4.11.0",
+   "para": "4.14.0",
+   "atributosNovos": [
+    "columnType",
+    "customColumnName",
+    "defaultValueString"
+   ],
+   "atributosAusentes": [
+    "fromColumnIndex",
+    "fromColumnName",
+    "fromTable",
+    "selectFromColumn",
+    "specificColumnNumber"
+   ],
+   "valoresNovos": [
+    "insertColumnSelection +['custom']",
+    "positionSelected +['firstPosition']"
+   ]
+  },
+  {
+   "de": "4.14.0",
+   "para": "4.15.2",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "customColumnName +['RowMatchingStatus']",
+    "positionSelected +['lastPosition']"
+   ]
+  },
+  {
+   "de": "4.15.2",
+   "para": "4.18.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "customColumnName +['Source']",
+    "positionSelected +['firstPosition']"
+   ]
+  }
+ ]
+}

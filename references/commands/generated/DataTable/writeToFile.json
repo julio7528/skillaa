@@ -1,0 +1,2061 @@
+{
+ "package": "DataTable",
+ "command": "writeToFile",
+ "versoes": [
+  "2.6.0-20210118-185831",
+  "2.7.0-20210227-030044",
+  "2.8.0-20210504-153459",
+  "4.5.1-20220509-073253",
+  "4.6.0-20220920-155212",
+  "4.7.2-20230106-071425",
+  "4.8.0",
+  "4.10.0",
+  "4.11.0",
+  "4.12.1",
+  "4.14.0",
+  "4.15.2",
+  "4.18.0",
+  "4.18.1"
+ ],
+ "versaoMaisRecente": "4.18.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.6.0-20210118-185831": {
+   "atributos": {
+    "appendToExistingFile": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "append"
+     ]
+    },
+    "columnDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "COMMA"
+     ]
+    },
+    "createDirectories": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UTF-8"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "rowDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_LINE"
+     ]
+    },
+    "sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "c56f3bf4-2a1d-46ff-9385-63fb81997065",
+    "commandName": "writeToFile",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "TableVariable"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vAAAplicationPath$$vInputFolder$/EntityDataTable.csv"
+      }
+     },
+     {
+      "name": "createDirectories",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "appendToExistingFile",
+      "value": {
+       "type": "STRING",
+       "string": "append"
+      }
+     },
+     {
+      "name": "rowDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_LINE"
+      }
+     },
+     {
+      "name": "columnDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "COMMA"
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "UTF-8"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/2.6.0-20210118-185831/writeToFile.json"
+  },
+  "2.7.0-20210227-030044": {
+   "atributos": {
+    "appendToExistingFile": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "append"
+     ]
+    },
+    "columnDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "COMMA"
+     ]
+    },
+    "createDirectories": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ansi"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "rowDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_LINE"
+     ]
+    },
+    "sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "ff986b97-0b79-472f-871a-9bc90c9930d0",
+    "commandName": "writeToFile",
+    "packageName": "DataTable",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vFinalListExcelWorksheetData"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///C:/Users/ravia/Documents/SAP/SAP%20GUI/athi.csv"
+      }
+     },
+     {
+      "name": "createDirectories",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "appendToExistingFile",
+      "value": {
+       "type": "STRING",
+       "string": "append"
+      }
+     },
+     {
+      "name": "rowDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_LINE"
+      }
+     },
+     {
+      "name": "columnDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "COMMA"
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "ansi"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/2.7.0-20210227-030044/writeToFile.20261105-155301-941.json"
+  },
+  "2.8.0-20210504-153459": {
+   "atributos": {
+    "appendToExistingFile": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "overwrite"
+     ]
+    },
+    "columnDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "COMMA",
+      "OTHER"
+     ]
+    },
+    "createDirectories": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ansi",
+      "unicode"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "otherColumnDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "rowDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_LINE"
+     ]
+    },
+    "sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "03836983-8db7-479f-b77f-1aaeedc68cbb",
+    "commandName": "writeToFile",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vConfigData-Table"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///F:/New%20FolderMDG/MDG_Freeze%20dates.csv"
+      }
+     },
+     {
+      "name": "createDirectories",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "appendToExistingFile",
+      "value": {
+       "type": "STRING",
+       "string": "overwrite"
+      }
+     },
+     {
+      "name": "rowDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_LINE"
+      }
+     },
+     {
+      "name": "columnDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "COMMA"
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "ansi"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/2.8.0-20210504-153459/writeToFile.20261105-154013-723.json"
+  },
+  "4.5.1-20220509-073253": {
+   "atributos": {
+    "appendToExistingFile": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "overwrite"
+     ]
+    },
+    "columnDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "COMMA"
+     ]
+    },
+    "createDirectories": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ansi"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "rowDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_LINE"
+     ]
+    },
+    "sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "d164e819-a4c9-42b8-855a-75ecc7481eaf",
+    "commandName": "writeToFile",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vResponseinTB"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$IStrInputFIlePath$"
+      }
+     },
+     {
+      "name": "createDirectories",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "appendToExistingFile",
+      "value": {
+       "type": "STRING",
+       "string": "overwrite"
+      }
+     },
+     {
+      "name": "rowDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_LINE"
+      }
+     },
+     {
+      "name": "columnDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "COMMA"
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "ansi"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.5.1-20220509-073253/writeToFile.json"
+  },
+  "4.6.0-20220920-155212": {
+   "atributos": {
+    "appendToExistingFile": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "append",
+      "overwrite"
+     ]
+    },
+    "columnDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "COMMA"
+     ]
+    },
+    "createDirectories": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ansi"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "rowDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_LINE"
+     ]
+    },
+    "sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 8,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "36139c27-198b-4436-ae57-523c35529ef7",
+    "commandName": "writeToFile",
+    "packageName": "DataTable",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "Contact_table"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$finalfilepath$"
+      }
+     },
+     {
+      "name": "createDirectories",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "appendToExistingFile",
+      "value": {
+       "type": "STRING",
+       "string": "overwrite"
+      }
+     },
+     {
+      "name": "rowDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_LINE"
+      }
+     },
+     {
+      "name": "columnDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "COMMA"
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "ansi"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.6.0-20220920-155212/writeToFile.json"
+  },
+  "4.7.2-20230106-071425": {
+   "atributos": {
+    "appendToExistingFile": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "append",
+      "overwrite"
+     ]
+    },
+    "columnDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "COMMA"
+     ]
+    },
+    "createDirectories": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UTF-8-WITHOUT-BOM",
+      "ansi"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "rowDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_LINE"
+     ]
+    },
+    "sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 10,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "e1b8ca1e-5007-48b9-a03e-7085c54b6502",
+    "commandName": "writeToFile",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ExtractedUrl"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file:///D:/LEG-08%20-%20Law%20Department%20Broken%20Links%20Sweep/ExtractedUrlDuplicationRemoved/$ExtractedUrlCsvFilenam$.csv"
+      }
+     },
+     {
+      "name": "createDirectories",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "appendToExistingFile",
+      "value": {
+       "type": "STRING",
+       "string": "overwrite"
+      }
+     },
+     {
+      "name": "rowDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_LINE"
+      }
+     },
+     {
+      "name": "columnDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "COMMA"
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "ansi"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.7.2-20230106-071425/writeToFile.json"
+  },
+  "4.8.0": {
+   "atributos": {
+    "appendToExistingFile": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "append",
+      "overwrite"
+     ]
+    },
+    "columnDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "COMMA",
+      "TAB"
+     ]
+    },
+    "createDirectories": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UTF-8-WITHOUT-BOM",
+      "ansi"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "rowDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_LINE"
+     ]
+    },
+    "sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 6,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "deeac254-c109-4cc8-85b5-d1c70543d822",
+    "commandName": "writeToFile",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "FactoringToDoTable"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$ErrorLogPath$/UpdatedFactoringTable-$CurrentDayString$.csv"
+      }
+     },
+     {
+      "name": "createDirectories",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "appendToExistingFile",
+      "value": {
+       "type": "STRING",
+       "string": "append"
+      }
+     },
+     {
+      "name": "rowDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_LINE"
+      }
+     },
+     {
+      "name": "columnDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "COMMA"
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "ansi"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.8.0/writeToFile.20261105-154430-967.json"
+  },
+  "4.10.0": {
+   "atributos": {
+    "appendToExistingFile": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "append",
+      "overwrite"
+     ]
+    },
+    "columnDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "COMMA",
+      "TAB"
+     ]
+    },
+    "createDirectories": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "UTF-8",
+      "ansi"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "rowDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_LINE"
+     ]
+    },
+    "sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 9,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "f758fb35-48af-47b1-a6f3-3b88519c73e5",
+    "commandName": "writeToFile",
+    "packageName": "DataTable",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "SlackMessages"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///C:/01_Files/RPA/Slack%20AI/messages4.csv"
+      }
+     },
+     {
+      "name": "createDirectories",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "appendToExistingFile",
+      "value": {
+       "type": "STRING",
+       "string": "overwrite"
+      }
+     },
+     {
+      "name": "rowDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_LINE"
+      }
+     },
+     {
+      "name": "columnDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "COMMA"
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "ansi"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.10.0/writeToFile.20261105-154851-608.json"
+  },
+  "4.11.0": {
+   "atributos": {
+    "appendToExistingFile": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "append",
+      "overwrite"
+     ]
+    },
+    "columnDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "COMMA",
+      "TAB"
+     ]
+    },
+    "createDirectories": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ansi"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "rowDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_LINE"
+     ]
+    },
+    "sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 15,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "034dee84-752b-4ea4-926e-c23ce1686c72",
+    "commandName": "writeToFile",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "SearchEmailResults"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///D:/ViaParCBS/Human%20Resources/HR-07%20New%20Hire%20Orientation%20Assistant/Temp/ExportedTable%20Hiring%20Manager.csv"
+      }
+     },
+     {
+      "name": "createDirectories",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "appendToExistingFile",
+      "value": {
+       "type": "STRING",
+       "string": "append"
+      }
+     },
+     {
+      "name": "rowDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_LINE"
+      }
+     },
+     {
+      "name": "columnDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "COMMA"
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "ansi"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.11.0/writeToFile.20261105-154626-772.json"
+  },
+  "4.12.1": {
+   "atributos": {
+    "appendToExistingFile": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "overwrite"
+     ]
+    },
+    "columnDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "COMMA"
+     ]
+    },
+    "createDirectories": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ansi"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "rowDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_LINE"
+     ]
+    },
+    "sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "3974dbfe-b8c7-4d08-b390-ff178f993efe",
+    "commandName": "writeToFile",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "WOMSStationList"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///C:/RPABOT/Shared%20Files/WOMSList.csv"
+      }
+     },
+     {
+      "name": "createDirectories",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "appendToExistingFile",
+      "value": {
+       "type": "STRING",
+       "string": "overwrite"
+      }
+     },
+     {
+      "name": "rowDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_LINE"
+      }
+     },
+     {
+      "name": "columnDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "COMMA"
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "ansi"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.12.1/writeToFile.json"
+  },
+  "4.14.0": {
+   "atributos": {
+    "appendToExistingFile": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "overwrite"
+     ]
+    },
+    "columnDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "COMMA"
+     ]
+    },
+    "createDirectories": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ansi"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "rowDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_LINE"
+     ]
+    },
+    "sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "14181039-0d83-4fa9-bacf-d001236407b9",
+    "commandName": "writeToFile",
+    "packageName": "DataTable",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "IrisData"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///D:/Temp/SummitRecords.csv"
+      }
+     },
+     {
+      "name": "createDirectories",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "appendToExistingFile",
+      "value": {
+       "type": "STRING",
+       "string": "overwrite"
+      }
+     },
+     {
+      "name": "rowDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_LINE"
+      }
+     },
+     {
+      "name": "columnDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "COMMA"
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "ansi"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.14.0/writeToFile.20261105-154853-901.json"
+  },
+  "4.15.2": {
+   "atributos": {
+    "appendToExistingFile": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "overwrite"
+     ]
+    },
+    "columnDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "COMMA"
+     ]
+    },
+    "createDirectories": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ansi"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "rowDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_LINE"
+     ]
+    },
+    "sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 5,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "2a7e259b-1a75-4a48-aea9-5ecf8574e304",
+    "commandName": "writeToFile",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "TableFromCSV"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$Exports_FolderPath$/$RenameAs$"
+      }
+     },
+     {
+      "name": "createDirectories",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "appendToExistingFile",
+      "value": {
+       "type": "STRING",
+       "string": "overwrite"
+      }
+     },
+     {
+      "name": "rowDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_LINE"
+      }
+     },
+     {
+      "name": "columnDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "COMMA"
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "ansi"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.15.2/writeToFile.json"
+  },
+  "4.18.0": {
+   "atributos": {
+    "appendToExistingFile": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "append",
+      "overwrite"
+     ]
+    },
+    "columnDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "COMMA"
+     ]
+    },
+    "createDirectories": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ansi"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "rowDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_LINE"
+     ]
+    },
+    "sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "84d1efe7-4926-4360-af19-4bf103422766",
+    "commandName": "writeToFile",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "tblFailedPatchQueueData"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$dictPathOfFolders{\"FailedPatchQueueFilePath\"}$"
+      }
+     },
+     {
+      "name": "createDirectories",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "appendToExistingFile",
+      "value": {
+       "type": "STRING",
+       "string": "append"
+      }
+     },
+     {
+      "name": "rowDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_LINE"
+      }
+     },
+     {
+      "name": "columnDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "COMMA"
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "ansi"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.18.0/writeToFile.20261105-154232-072.json"
+  },
+  "4.18.1": {
+   "atributos": {
+    "appendToExistingFile": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "overwrite"
+     ]
+    },
+    "columnDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "COMMA"
+     ]
+    },
+    "createDirectories": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encoding": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ansi"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "rowDelimiter": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NEW_LINE"
+     ]
+    },
+    "sourceTable": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "08ac5c1a-2076-4832-9d0d-90e0a250aa30",
+    "commandName": "writeToFile",
+    "packageName": "DataTable",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sourceTable",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "PendingRowsTable"
+      }
+     },
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///C:/ERMS4501/PendingRows.csv"
+      }
+     },
+     {
+      "name": "createDirectories",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "appendToExistingFile",
+      "value": {
+       "type": "STRING",
+       "string": "overwrite"
+      }
+     },
+     {
+      "name": "rowDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "NEW_LINE"
+      }
+     },
+     {
+      "name": "columnDelimiter",
+      "value": {
+       "type": "STRING",
+       "string": "COMMA"
+      }
+     },
+     {
+      "name": "encoding",
+      "value": {
+       "type": "STRING",
+       "string": "ansi"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.18.1/writeToFile.20261105-154903-345.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.6.0-20210118-185831",
+   "para": "2.7.0-20210227-030044",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "encoding +['ansi']"
+   ]
+  },
+  {
+   "de": "2.7.0-20210227-030044",
+   "para": "2.8.0-20210504-153459",
+   "atributosNovos": [
+    "otherColumnDelimiter"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "appendToExistingFile +['overwrite']",
+    "columnDelimiter +['OTHER']",
+    "encoding +['unicode']"
+   ]
+  },
+  {
+   "de": "2.8.0-20210504-153459",
+   "para": "4.5.1-20220509-073253",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "otherColumnDelimiter"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "4.5.1-20220509-073253",
+   "para": "4.6.0-20220920-155212",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "appendToExistingFile +['append']"
+   ]
+  },
+  {
+   "de": "4.6.0-20220920-155212",
+   "para": "4.7.2-20230106-071425",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "encoding +['UTF-8-WITHOUT-BOM']"
+   ]
+  },
+  {
+   "de": "4.7.2-20230106-071425",
+   "para": "4.8.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "columnDelimiter +['TAB']"
+   ]
+  },
+  {
+   "de": "4.8.0",
+   "para": "4.10.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "encoding +['UTF-8']"
+   ]
+  },
+  {
+   "de": "4.15.2",
+   "para": "4.18.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "appendToExistingFile +['append']"
+   ]
+  }
+ ]
+}

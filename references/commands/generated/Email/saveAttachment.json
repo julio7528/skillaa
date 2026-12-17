@@ -1,0 +1,1105 @@
+{
+ "package": "Email",
+ "command": "saveAttachment",
+ "versoes": [
+  "3.2.0-20201120-062604",
+  "3.3.0-20210109-150633",
+  "3.6.0-20210504-084515",
+  "3.8.0-20211122-062547",
+  "3.10.1-20220206-024553",
+  "3.10.2-20220406-191511",
+  "3.13.1-20220713-173156",
+  "3.15.2-20221006-075826",
+  "3.16.2-20230106-082520",
+  "3.17.6",
+  "3.18.2",
+  "3.21.1",
+  "3.22.1",
+  "3.23.2",
+  "3.24.2",
+  "3.27.2",
+  "3.28.0",
+  "3.31.0",
+  "3.31.1",
+  "3.33.5",
+  "3.33.8"
+ ],
+ "versaoMaisRecente": "3.33.8",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.2.0-20201120-062604": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "4f903a08-6be4-45e0-b53b-8db1de6397fd",
+    "commandName": "saveAttachment",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$CurrentMonthICRevFolderPath$"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.2.0-20201120-062604/saveAttachment.20261105-155259-791.json"
+  },
+  "3.3.0-20210109-150633": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "beddc2b9-17a1-4c47-a3e7-b8cfef540280",
+    "commandName": "saveAttachment",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vPDFAttachmentPath$"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.3.0-20210109-150633/saveAttachment.20261105-155350-914.json"
+  },
+  "3.6.0-20210504-084515": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "8b953232-5afc-425f-badd-95d5c43f4d90",
+    "commandName": "saveAttachment",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vTempZipFilesLocation$"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.6.0-20210504-084515/saveAttachment.20261105-154553-582.json"
+  },
+  "3.8.0-20211122-062547": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b500e9cc-dd8b-4417-a6a0-13afeb14d073",
+    "commandName": "saveAttachment",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$ITemporaryFolderPath$"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.8.0-20211122-062547/saveAttachment.20261105-155130-888.json"
+  },
+  "3.10.1-20220206-024553": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "1b590625-1279-4f46-9396-92e6fb4678f0",
+    "commandName": "saveAttachment",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vAttachPath2$"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.10.1-20220206-024553/saveAttachment.20261105-155201-660.json"
+  },
+  "3.10.2-20220406-191511": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "38dc1bd8-07c1-4bb5-b8a0-2d9345fd3c6b",
+    "commandName": "saveAttachment",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vAttachPath2$"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.10.2-20220406-191511/saveAttachment.20261105-155155-734.json"
+  },
+  "3.13.1-20220713-173156": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 5,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "7b13ecb3-0e64-4d38-af00-77749459aa7d",
+    "commandName": "saveAttachment",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "\\\\MSBDSABYAPPDV01\\Document Storage\\Input\\Invoice"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.13.1-20220713-173156/saveAttachment.json"
+  },
+  "3.15.2-20221006-075826": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "22020c12-44b8-4a8b-a57a-6fc5b7aa1f78",
+    "commandName": "saveAttachment",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$TempAttachmentFolder$"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.15.2-20221006-075826/saveAttachment.20261105-154223-370.json"
+  },
+  "3.16.2-20230106-082520": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "313fb88e-5946-41f6-b35e-b4a416bb7a57",
+    "commandName": "saveAttachment",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "string": "D:\\ViaParCBS\\Tech\\EAC-02 Offboard Users OperativeOne and Freewheel\\Phase2\\Temp"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.16.2-20230106-082520/saveAttachment.20261105-154757-589.json"
+  },
+  "3.17.6": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "5f49eaf1-4e7d-4762-a569-670a0eede9be",
+    "commandName": "saveAttachment",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$LocalFolder$\\Temp"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.17.6/saveAttachment.20261105-154451-851.json"
+  },
+  "3.18.2": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "a8ba8263-93b8-40bc-95d6-fe281af882c1",
+    "commandName": "saveAttachment",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrLocalFolder$\\Temp"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.18.2/saveAttachment.20261105-150208-424.json"
+  },
+  "3.21.1": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "22afe678-098d-4e12-a67e-53de839cafc7",
+    "commandName": "saveAttachment",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$LocalFolder$\\Temp"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.21.1/saveAttachment.20261105-154626-819.json"
+  },
+  "3.22.1": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "854635be-a53e-42c4-8c67-f3208e8977f5",
+    "commandName": "saveAttachment",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$TempFolder_Path$"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.22.1/saveAttachment.20261105-145857-769.json"
+  },
+  "3.23.2": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "d92e740c-a281-42fa-b17f-b6483f263802",
+    "commandName": "saveAttachment",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$LocalFolder$\\Temp\\EmailAttachments"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.23.2/saveAttachment.20261105-154632-539.json"
+  },
+  "3.24.2": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "6b35ecda-cb61-4737-83dc-1102b409de5b",
+    "commandName": "saveAttachment",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$Configuration{\"Global - PTP-MIE - Invoice DownloadPath\"}$\\$RunID$"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.24.2/saveAttachment.20261105-145756-248.json"
+  },
+  "3.27.2": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "e5cc5134-6d5f-46b6-a48e-3abb43679988",
+    "commandName": "saveAttachment",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$TempFolder_Path$"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.27.2/saveAttachment.20261105-154441-699.json"
+  },
+  "3.28.0": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 7,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "805d1e94-f4b9-45da-b459-744d3a2ec8a4",
+    "commandName": "saveAttachment",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$DocuSign-OutputFullFolder$"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.28.0/saveAttachment.20261105-154227-475.json"
+  },
+  "3.31.0": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "1605b3a9-1d30-49b8-8572-46050b9756f6",
+    "commandName": "saveAttachment",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$Attachment_FolderPath$"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.31.0/saveAttachment.20261105-150206-420.json"
+  },
+  "3.31.1": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "d175b2fe-1d83-4297-b93a-0bccabdca232",
+    "commandName": "saveAttachment",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$strAttachment_FolderPath$"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.31.1/saveAttachment.20261105-154314-006.json"
+  },
+  "3.33.5": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "ebd5cc49-2567-46e2-8795-dbefacfa7917",
+    "commandName": "saveAttachment",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$LocalFolder$\\Input"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.33.5/saveAttachment.20261105-154617-715.json"
+  },
+  "3.33.8": {
+   "atributos": {
+    "checkOverrwrite": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "folderPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "4a05a945-7cde-4301-984f-197d181d1578",
+    "commandName": "saveAttachment",
+    "packageName": "Email",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "folderPath",
+      "value": {
+       "type": "STRING",
+       "expression": "$ProcessFolder$\\Temp\\$TempFrom$"
+      }
+     },
+     {
+      "name": "checkOverrwrite",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Email/3.33.8/saveAttachment.20261105-154905-079.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

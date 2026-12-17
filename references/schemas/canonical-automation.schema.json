@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Internal canonical automation model (NOT AA export JSON)",
+  "description": "Illustrative internal representation for planning/compiler stages. Must be mapped by a versioned serializer before import into Automation Anywhere.",
+  "type": "object",
+  "properties": {
+    "modelVersion": {
+      "type": "string"
+    },
+    "platform": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "const": "AutomationAnywhere"
+        },
+        "product": {
+          "const": "Automation360"
+        },
+        "botCodeVersion": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "product"
+      ]
+    },
+    "metadata": {
+      "type": "object"
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "package": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "package",
+          "version"
+        ]
+      }
+    },
+    "variables": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "input": {
+            "type": "boolean"
+          },
+          "output": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "name",
+          "type"
+        ]
+      }
+    },
+    "flow": {
+      "$ref": "#/$defs/sequence"
+    },
+    "properties": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "modelVersion",
+    "platform",
+    "flow"
+  ],
+  "additionalProperties": true,
+  "$defs": {
+    "sequence": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "const": "SEQUENCE"
+        },
+        "nodes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/flowNode"
+          }
+        }
+      },
+      "required": [
+        "type",
+        "nodes"
+      ],
+      "additionalProperties": true
+    },
+    "flowNode": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "ACTION",
+            "CONDITION",
+            "LOOP",
+            "TRY",
+            "OTHER"
+          ]
+        },
+        "package": {
+          "type": "string"
+        },
+        "command": {
+          "type": "string"
+        },
+        "inputs": {
+          "type": "object"
+        },
+        "outputs": {
+          "type": "object"
+        },
+        "condition": {
+          "type": "object"
+        },
+        "then": {
+          "$ref": "#/$defs/sequence"
+        },
+        "else": {
+          "$ref": "#/$defs/sequence"
+        },
+        "body": {
+          "$ref": "#/$defs/sequence"
+        }
+      },
+      "required": [
+        "id",
+        "type"
+      ],
+      "additionalProperties": true
+    }
+  }
+}

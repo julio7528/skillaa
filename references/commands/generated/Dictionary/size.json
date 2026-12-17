@@ -1,0 +1,54 @@
+{
+ "package": "Dictionary",
+ "command": "size",
+ "versoes": [
+  "3.2.0-20210118-185020"
+ ],
+ "versaoMaisRecente": "3.2.0-20210118-185020",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.2.0-20210118-185020": {
+   "atributos": {
+    "sourceMap": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "a263acde-f76f-44df-9395-5faaf02ab170",
+    "commandName": "size",
+    "packageName": "Dictionary",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceMap",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "O_Mapping"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "temp_LengthOfOutput"
+    }
+   },
+   "exemploArquivo": "Dictionary/3.2.0-20210118-185020/size.20261105-155138-453.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

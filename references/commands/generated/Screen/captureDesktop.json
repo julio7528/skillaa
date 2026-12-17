@@ -1,0 +1,585 @@
+{
+ "package": "Screen",
+ "command": "captureDesktop",
+ "versoes": [
+  "2.1.0-20201014-043037",
+  "2.2.0-20210118-185815",
+  "2.2.0-20210227-030026",
+  "2.2.0-20210504-153440",
+  "2.4.0-20211011-142133",
+  "2.8.0-20220426-033753",
+  "2.9.2",
+  "2.10.0",
+  "2.11.0",
+  "2.12.0",
+  "2.13.1"
+ ],
+ "versaoMaisRecente": "2.13.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0-20201014-043037": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 62,
+   "botsDistintos": 16,
+   "exemplo": {
+    "uid": "bc07beb5-0bb9-44d9-a16f-ba095312dbd0",
+    "commandName": "captureDesktop",
+    "packageName": "Screen",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vScreenshotPath$/Error-$vBotRunID$-$System:Hour.Number:toString$$System:Minute.Number:toString$$System:Second.Number:toString$$System:Millisecond.Number:toString$.png"
+      }
+     },
+     {
+      "name": "isOverwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Screen/2.1.0-20201014-043037/captureDesktop.json"
+  },
+  "2.2.0-20210118-185815": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 113,
+   "botsDistintos": 59,
+   "exemplo": {
+    "uid": "535851c4-9801-432a-8feb-79480f2eb598",
+    "commandName": "captureDesktop",
+    "packageName": "Screen",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$sSnapshotsFolder$/$sCurrentDate$_$sBotName$.jpg"
+      }
+     },
+     {
+      "name": "isOverwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Screen/2.2.0-20210118-185815/captureDesktop.json"
+  },
+  "2.2.0-20210227-030026": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 16,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "c71ad8df-7ff5-41ec-9b98-4d54354ee2da",
+    "commandName": "captureDesktop",
+    "packageName": "Screen",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vScreenshotPath$/Error-$vBotRunID$-$System:Hour.Number:toString$$System:Minute.Number:toString$$System:Second.Number:toString$$System:Millisecond.Number:toString$.png"
+      }
+     },
+     {
+      "name": "isOverwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Screen/2.2.0-20210227-030026/captureDesktop.json"
+  },
+  "2.2.0-20210504-153440": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "isOverwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 11,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "e0069f8b-3422-486d-8f6f-e0be83bdb6f9",
+    "commandName": "captureDesktop",
+    "packageName": "Screen",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///D:/EAC01/Hyperion/Error/Hyperion%20Error.bmp"
+      }
+     },
+     {
+      "name": "isOverwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Screen/2.2.0-20210504-153440/captureDesktop.20261105-154754-636.json"
+  },
+  "2.4.0-20211011-142133": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 32,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "b5cb2017-2b8d-4bb3-931d-588d5472a75c",
+    "commandName": "captureDesktop",
+    "packageName": "Screen",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vConfig_Screenshot_Path$/WorkStep3-SE-$vRun-ID$-$vItem-Key$-$vCurrent_Country$.png"
+      }
+     },
+     {
+      "name": "isOverwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Screen/2.4.0-20211011-142133/captureDesktop.20261105-154006-384.json"
+  },
+  "2.8.0-20220426-033753": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 96,
+   "botsDistintos": 43,
+   "exemplo": {
+    "uid": "039a5fc3-c0a5-4bcd-957b-38348f07ece3",
+    "commandName": "captureDesktop",
+    "packageName": "Screen",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$ScreenshotPath$/PTP_15_$LogCurrentDateTime$.png"
+      }
+     },
+     {
+      "name": "isOverwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Screen/2.8.0-20220426-033753/captureDesktop.json"
+  },
+  "2.9.2": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 26,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "6d397d0a-18de-4fa9-9577-fd7c88021d89",
+    "commandName": "captureDesktop",
+    "packageName": "Screen",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$ErrorScreenshotPath$"
+      }
+     },
+     {
+      "name": "isOverwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Screen/2.9.2/captureDesktop.json"
+  },
+  "2.10.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "isOverwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 40,
+   "botsDistintos": 14,
+   "exemplo": {
+    "uid": "98f0758d-b788-4c31-b79c-7c9707f44610",
+    "commandName": "captureDesktop",
+    "packageName": "Screen",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///C:/Graphite-DailyOpenTasks/Screenshots/MDG-IntError-ReportParameters-Today.PNG"
+      }
+     },
+     {
+      "name": "isOverwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Screen/2.10.0/captureDesktop.json"
+  },
+  "2.11.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 22,
+   "botsDistintos": 19,
+   "exemplo": {
+    "uid": "7bb65f71-0da1-4efd-af02-fa27787c9230",
+    "commandName": "captureDesktop",
+    "packageName": "Screen",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$ScreenShotName$"
+      }
+     },
+     {
+      "name": "isOverwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Screen/2.11.0/captureDesktop.json"
+  },
+  "2.12.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 146,
+   "botsDistintos": 110,
+   "exemplo": {
+    "uid": "19930b2e-5ace-4439-bb9f-0f41153dd087",
+    "commandName": "captureDesktop",
+    "packageName": "Screen",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$SharePointFolder$/Screenshot/Error_$CurrentDate$.jpg"
+      }
+     },
+     {
+      "name": "isOverwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Screen/2.12.0/captureDesktop.json"
+  },
+  "2.13.1": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isOverwriteFile": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 201,
+   "botsDistintos": 79,
+   "exemplo": {
+    "uid": "1d83372c-7c8f-4f48-ac06-f469fbdddab0",
+    "commandName": "captureDesktop",
+    "packageName": "Screen",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$Error_Screenshot_Path$"
+      }
+     },
+     {
+      "name": "isOverwriteFile",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Screen/2.13.1/captureDesktop.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

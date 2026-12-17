@@ -1,0 +1,73 @@
+{
+ "package": "PDFUtils",
+ "command": "readform",
+ "versoes": [
+  "2.0.3-20200726-133905"
+ ],
+ "versaoMaisRecente": "2.0.3-20200726-133905",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.0.3-20200726-133905": {
+   "atributos": {
+    "file": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "password": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "8dcead53-cad4-4e94-8a0d-b7cad03a458e",
+    "commandName": "readform",
+    "packageName": "PDFUtils",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "file",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vPdfFilePath$"
+      }
+     },
+     {
+      "name": "password",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "",
+        "lockerName": "",
+        "attributeName": ""
+       }
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vPdfFormData"
+    }
+   },
+   "exemploArquivo": "PDFUtils/2.0.3-20200726-133905/readform.20261105-155159-567.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

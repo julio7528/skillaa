@@ -1,0 +1,1030 @@
+{
+ "package": "Rest",
+ "command": "restDelete",
+ "versoes": [
+  "3.15.0",
+  "3.18.3",
+  "3.22.3",
+  "3.24.1",
+  "3.25.0"
+ ],
+ "versaoMaisRecente": "3.25.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.15.0": {
+   "atributos": {
+    "allowInsecureConnection": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "authenticationMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NoAuthentication"
+     ]
+    },
+    "captureFailureResponse": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "customHeaders": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "headerContentType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "None"
+     ]
+    },
+    "proxyType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SYSTEM"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "uri": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "uriOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b9f22331-470a-4ece-92e6-b70204b5693f",
+    "commandName": "restDelete",
+    "packageName": "Rest",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "uriOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "uri",
+      "value": {
+       "type": "STRING",
+       "expression": "https://app.asana.com/api/1.0/stories/$StoryRow{\"data.gid\"}$"
+      }
+     },
+     {
+      "name": "proxyType",
+      "value": {
+       "type": "STRING",
+       "string": "SYSTEM"
+      }
+     },
+     {
+      "name": "authenticationMode",
+      "value": {
+       "type": "STRING",
+       "string": "NoAuthentication"
+      }
+     },
+     {
+      "name": "customHeaders",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "headerContentType",
+      "value": {
+       "type": "STRING",
+       "string": "None"
+      }
+     },
+     {
+      "name": "captureFailureResponse",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "allowInsecureConnection",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Dict"
+    }
+   },
+   "exemploArquivo": "Rest/3.15.0/restDelete.20261105-154819-173.json"
+  },
+  "3.18.3": {
+   "atributos": {
+    "acceptCookies": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "allowInsecureConnection": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "authenticationMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NoAuthentication"
+     ]
+    },
+    "captureFailureResponse": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "customHeaders": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "headerContentType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "jsonPostParameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "parameterOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "proxyType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SYSTEM"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "uri": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "uriOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b6088248-22a2-4f83-9bb5-01d6004fa3bc",
+    "commandName": "restDelete",
+    "packageName": "Rest",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "uriOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "uri",
+      "value": {
+       "type": "STRING",
+       "expression": "https://app.asana.com/api/1.0/tasks/$asanaTaskGid$"
+      }
+     },
+     {
+      "name": "proxyType",
+      "value": {
+       "type": "STRING",
+       "string": "SYSTEM"
+      }
+     },
+     {
+      "name": "authenticationMode",
+      "value": {
+       "type": "STRING",
+       "string": "NoAuthentication"
+      }
+     },
+     {
+      "name": "customHeaders",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "headerContentType",
+      "value": {
+       "type": "STRING",
+       "string": "application/json"
+      }
+     },
+     {
+      "name": "parameterOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "jsonPostParameters",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "asanaAPIResponse"
+    }
+   },
+   "exemploArquivo": "Rest/3.18.3/restDelete.20261105-145845-714.json"
+  },
+  "3.22.3": {
+   "atributos": {
+    "acceptCookies": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "allowInsecureConnection": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "authenticationMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NoAuthentication"
+     ]
+    },
+    "captureFailureResponse": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "customHeaders": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "headerContentType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "None"
+     ]
+    },
+    "proxyType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SYSTEM"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "uri": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "uriOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "ed56754c-92bd-41a6-b3bf-0a7ec6aec935",
+    "commandName": "restDelete",
+    "packageName": "Rest",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "uriOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "uri",
+      "value": {
+       "type": "STRING",
+       "expression": "$APIEndpoint$/openai/vector_stores/$1stAPI_VectorStore_id$?api-version=2025-04-01-preview"
+      }
+     },
+     {
+      "name": "proxyType",
+      "value": {
+       "type": "STRING",
+       "string": "SYSTEM"
+      }
+     },
+     {
+      "name": "authenticationMode",
+      "value": {
+       "type": "STRING",
+       "string": "NoAuthentication"
+      }
+     },
+     {
+      "name": "customHeaders",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "headerContentType",
+      "value": {
+       "type": "STRING",
+       "string": "None"
+      }
+     },
+     {
+      "name": "captureFailureResponse",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "allowInsecureConnection",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "APIResponse6"
+    }
+   },
+   "exemploArquivo": "Rest/3.22.3/restDelete.20261105-145911-663.json"
+  },
+  "3.24.1": {
+   "atributos": {
+    "acceptCookies": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "allowInsecureConnection": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "authenticationMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NoAuthentication"
+     ]
+    },
+    "captureFailureResponse": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "customHeaders": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "headerContentType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "None"
+     ]
+    },
+    "proxyType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SYSTEM"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "uri": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "uriOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 7,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "d8a924d1-7540-4936-903c-f573641f7d2a",
+    "commandName": "restDelete",
+    "packageName": "Rest",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "uriOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "uri",
+      "value": {
+       "type": "STRING",
+       "expression": "$sDeleteVectorAPIEndPoint$"
+      }
+     },
+     {
+      "name": "proxyType",
+      "value": {
+       "type": "STRING",
+       "string": "SYSTEM"
+      }
+     },
+     {
+      "name": "authenticationMode",
+      "value": {
+       "type": "STRING",
+       "string": "NoAuthentication"
+      }
+     },
+     {
+      "name": "customHeaders",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "headerContentType",
+      "value": {
+       "type": "STRING",
+       "string": "None"
+      }
+     },
+     {
+      "name": "captureFailureResponse",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "allowInsecureConnection",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "dDeleteVectorResponse"
+    }
+   },
+   "exemploArquivo": "Rest/3.24.1/restDelete.json"
+  },
+  "3.25.0": {
+   "atributos": {
+    "acceptCookies": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "allowInsecureConnection": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "authenticationMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NoAuthentication"
+     ]
+    },
+    "captureFailureResponse": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "customHeaders": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "headerContentType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "None"
+     ]
+    },
+    "proxyType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SYSTEM"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "uri": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "uriOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "766d3602-fbe1-4dc8-bc71-4aafcd292852",
+    "commandName": "restDelete",
+    "packageName": "Rest",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "uriOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "uri",
+      "value": {
+       "type": "STRING",
+       "expression": "https://api.chatgpt.com/v1/manage/workspaces/5dbd71c8-e7fe-4b7a-9e6d-88596e8f49dd/users/user-$EmployeeUserID$"
+      }
+     },
+     {
+      "name": "proxyType",
+      "value": {
+       "type": "STRING",
+       "string": "SYSTEM"
+      }
+     },
+     {
+      "name": "authenticationMode",
+      "value": {
+       "type": "STRING",
+       "string": "NoAuthentication"
+      }
+     },
+     {
+      "name": "customHeaders",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "headerContentType",
+      "value": {
+       "type": "STRING",
+       "string": "None"
+      }
+     },
+     {
+      "name": "captureFailureResponse",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "allowInsecureConnection",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ResponseAPI"
+    }
+   },
+   "exemploArquivo": "Rest/3.25.0/restDelete.20261105-154927-224.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.15.0",
+   "para": "3.18.3",
+   "atributosNovos": [
+    "acceptCookies",
+    "jsonPostParameters",
+    "parameterOption"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.18.3",
+   "para": "3.22.3",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "jsonPostParameters",
+    "parameterOption"
+   ],
+   "valoresNovos": [
+    "headerContentType +['None']"
+   ]
+  }
+ ]
+}

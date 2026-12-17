@@ -1,0 +1,1947 @@
+{
+ "package": "Rest",
+ "command": "restPatch",
+ "versoes": [
+  "3.4.0-20210504-153429",
+  "3.14.0",
+  "3.18.3",
+  "3.21.3",
+  "3.22.3",
+  "3.23.0",
+  "3.24.1",
+  "3.25.0"
+ ],
+ "versaoMaisRecente": "3.25.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.4.0-20210504-153429": {
+   "atributos": {
+    "authenticationMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic"
+     ]
+    },
+    "basicPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "basicUserName": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "captureFailureResponse": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "headerContentType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "jsonPostParameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "parameterOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "uri": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "uriOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "ddd80d37-a5be-4356-aafb-17c54abb6cfb",
+    "commandName": "restPatch",
+    "packageName": "Rest",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "uriOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "uri",
+      "value": {
+       "type": "STRING",
+       "expression": "$task_id$"
+      }
+     },
+     {
+      "name": "authenticationMode",
+      "value": {
+       "type": "STRING",
+       "string": "Basic"
+      }
+     },
+     {
+      "name": "basicUserName",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "ServiceNowAPI",
+        "lockerName": "ServiceNowAPI",
+        "attributeName": "UserName"
+       }
+      }
+     },
+     {
+      "name": "basicPassword",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "ServiceNowAPI",
+        "lockerName": "ServiceNowAPI",
+        "attributeName": "Password"
+       }
+      }
+     },
+     {
+      "name": "headerContentType",
+      "value": {
+       "type": "STRING",
+       "string": "application/json"
+      }
+     },
+     {
+      "name": "parameterOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "jsonPostParameters",
+      "value": {
+       "type": "STRING",
+       "expression": "{\n    \"work_notes\": \"$msg_out$\"\n}"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "patch_response"
+    }
+   },
+   "exemploArquivo": "Rest/3.4.0-20210504-153429/restPatch.20261105-154753-782.json"
+  },
+  "3.14.0": {
+   "atributos": {
+    "allowInsecureConnection": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "authenticationMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NoAuthentication"
+     ]
+    },
+    "captureFailureResponse": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "customHeaders": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "headerContentType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "jsonPostParameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "parameterOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "proxyType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SYSTEM"
+     ]
+    },
+    "stringSubstitution": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "textPlainPostParameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "uri": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "uriOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 5,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "adb2a3ac-756e-4d26-a155-8660e5a40ccc",
+    "commandName": "restPatch",
+    "packageName": "Rest",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "uriOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "uri",
+      "value": {
+       "type": "STRING",
+       "expression": "$Configuration{\"Update Status URI\"}$"
+      }
+     },
+     {
+      "name": "proxyType",
+      "value": {
+       "type": "STRING",
+       "string": "SYSTEM"
+      }
+     },
+     {
+      "name": "authenticationMode",
+      "value": {
+       "type": "STRING",
+       "string": "NoAuthentication"
+      }
+     },
+     {
+      "name": "customHeaders",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "headerContentType",
+      "value": {
+       "type": "STRING",
+       "string": "application/json"
+      }
+     },
+     {
+      "name": "parameterOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "jsonPostParameters",
+      "value": {
+       "type": "STRING",
+       "expression": "{\n\"invoiceNumber\":\"$PIRWorkitem{ProformaID}$\",\n\"postingStatus\":\"posted\",\n\"postingStatusMessage\":\"$RequestID$ created\"\n}\n"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Token_Dct"
+    }
+   },
+   "exemploArquivo": "Rest/3.14.0/restPatch.20261105-145942-242.json"
+  },
+  "3.18.3": {
+   "atributos": {
+    "acceptCookies": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "allowInsecureConnection": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "authenticationMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic",
+      "NoAuthentication"
+     ]
+    },
+    "basicPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "basicUserName": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "captureFailureResponse": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "customHeaders": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "headerContentType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "jsonPostParameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "parameterOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "proxyType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SYSTEM"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "uri": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "uriOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    }
+   },
+   "returnTo": [
+    "DICTIONARY",
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 20,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "d93d6b22-4ff2-4131-b745-673a8025f0cd",
+    "commandName": "restPatch",
+    "packageName": "Rest",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "uriOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "uri",
+      "value": {
+       "type": "STRING",
+       "string": "https://feedbackportal--dev.sandbox.my.salesforce.com/services/data/v59.0/sobjects/Concern__c/a01WD00000eSjwCYAS"
+      }
+     },
+     {
+      "name": "proxyType",
+      "value": {
+       "type": "STRING",
+       "string": "SYSTEM"
+      }
+     },
+     {
+      "name": "authenticationMode",
+      "value": {
+       "type": "STRING",
+       "string": "NoAuthentication"
+      }
+     },
+     {
+      "name": "customHeaders",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "headerContentType",
+      "value": {
+       "type": "STRING",
+       "string": "application/json"
+      }
+     },
+     {
+      "name": "parameterOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "jsonPostParameters",
+      "value": {
+       "type": "STRING",
+       "expression": "{\n  \"AI_Summary__c\": \"$strAzureOpenAiResponse$\"\n}\n\n"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "dSFResponse"
+    }
+   },
+   "exemploArquivo": "Rest/3.18.3/restPatch.json"
+  },
+  "3.21.3": {
+   "atributos": {
+    "acceptCookies": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "allowInsecureConnection": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "authenticationMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic"
+     ]
+    },
+    "basicPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "basicUserName": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "captureFailureResponse": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "customHeaders": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "headerContentType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "jsonPostParameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "parameterOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "proxyType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SYSTEM"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "uri": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "uriOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 11,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "09ba5275-f402-4c3e-9c9c-10805ec7f190",
+    "commandName": "restPatch",
+    "packageName": "Rest",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "uriOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "uri",
+      "value": {
+       "type": "STRING",
+       "expression": "https://viacomcbstest.service-now.com/api/now/table/sys_user/$UserSysID$"
+      }
+     },
+     {
+      "name": "proxyType",
+      "value": {
+       "type": "STRING",
+       "string": "SYSTEM"
+      }
+     },
+     {
+      "name": "authenticationMode",
+      "value": {
+       "type": "STRING",
+       "string": "Basic"
+      }
+     },
+     {
+      "name": "basicUserName",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "ServiceNowAPI",
+        "lockerName": "ServiceNowAPI",
+        "attributeName": "UserName"
+       }
+      }
+     },
+     {
+      "name": "basicPassword",
+      "value": {
+       "type": "CREDENTIAL",
+       "credential": {
+        "name": "ServiceNowAPI",
+        "lockerName": "ServiceNowAPI",
+        "attributeName": "Password"
+       }
+      }
+     },
+     {
+      "name": "customHeaders",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "headerContentType",
+      "value": {
+       "type": "STRING",
+       "string": "application/json"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "dPatchResponse"
+    }
+   },
+   "exemploArquivo": "Rest/3.21.3/restPatch.json"
+  },
+  "3.22.3": {
+   "atributos": {
+    "acceptCookies": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "allowInsecureConnection": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "authenticationMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic",
+      "NoAuthentication"
+     ]
+    },
+    "basicPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "basicUserName": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "captureFailureResponse": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "customHeaders": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "headerContentType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "jsonPostParameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "parameterOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "proxyType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SYSTEM"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "uri": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "uriOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 15,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "b625f043-53d8-489e-ae2d-d75908eaa418",
+    "commandName": "restPatch",
+    "packageName": "Rest",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "uriOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "uri",
+      "value": {
+       "type": "STRING",
+       "expression": "$sSalesforceBaseAPI$/services/data/v64.0/sobjects/Asana_Staging__c/$sIndividualRowID$"
+      }
+     },
+     {
+      "name": "proxyType",
+      "value": {
+       "type": "STRING",
+       "string": "SYSTEM"
+      }
+     },
+     {
+      "name": "authenticationMode",
+      "value": {
+       "type": "STRING",
+       "string": "NoAuthentication"
+      }
+     },
+     {
+      "name": "customHeaders",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "headerContentType",
+      "value": {
+       "type": "STRING",
+       "string": "application/json"
+      }
+     },
+     {
+      "name": "parameterOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "jsonPostParameters",
+      "value": {
+       "type": "STRING",
+       "expression": "{\n   \"RPA_Stamp__c\": \"$sSFRPA_Stamp__c$\",\n   \"Asana_Task_ID__c\": \"$strAsanaTaskID$\",\n   \"Record_State__c\": \"Processed\"\n}"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "dPatchJsonOutput"
+    }
+   },
+   "exemploArquivo": "Rest/3.22.3/restPatch.20261105-154805-915.json"
+  },
+  "3.23.0": {
+   "atributos": {
+    "acceptCookies": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "allowInsecureConnection": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "authenticationMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic",
+      "NoAuthentication"
+     ]
+    },
+    "basicPassword": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "basicUserName": {
+     "tipos": [
+      "CREDENTIAL"
+     ],
+     "payload": [
+      "credential"
+     ]
+    },
+    "captureFailureResponse": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "customHeaders": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "headerContentType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "jsonPostParameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "parameterOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "proxyType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SYSTEM"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "uri": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "uriOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 44,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "833b3759-cdf0-4c49-91ea-bda562abc1ec",
+    "commandName": "restPatch",
+    "packageName": "Rest",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "uriOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "uri",
+      "value": {
+       "type": "STRING",
+       "string": "https://feedbackportal--dev.sandbox.my.salesforce.com/services/data/v59.0/sobjects/Concern__c/a01WD00000eSjwCYAS"
+      }
+     },
+     {
+      "name": "proxyType",
+      "value": {
+       "type": "STRING",
+       "string": "SYSTEM"
+      }
+     },
+     {
+      "name": "authenticationMode",
+      "value": {
+       "type": "STRING",
+       "string": "NoAuthentication"
+      }
+     },
+     {
+      "name": "customHeaders",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "headerContentType",
+      "value": {
+       "type": "STRING",
+       "string": "application/json"
+      }
+     },
+     {
+      "name": "parameterOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "jsonPostParameters",
+      "value": {
+       "type": "STRING",
+       "expression": "$strSFPatchValue$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "dSFResponse"
+    }
+   },
+   "exemploArquivo": "Rest/3.23.0/restPatch.json"
+  },
+  "3.24.1": {
+   "atributos": {
+    "acceptCookies": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "allowInsecureConnection": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "authenticationMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic",
+      "NoAuthentication"
+     ]
+    },
+    "basicPassword": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "basicUserName": {
+     "tipos": [
+      "CREDENTIAL",
+      "STRING"
+     ],
+     "payload": [
+      "credential",
+      "string"
+     ]
+    },
+    "binaryFile": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "captureFailureResponse": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "customHeaders": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "headerContentType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Binary"
+     ]
+    },
+    "jsonPostParameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "parameterOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "proxyType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SYSTEM"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "uri": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "uriOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 24,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "0ccd236c-9fa3-4b79-af7c-a3d9c8c88544",
+    "commandName": "restPatch",
+    "packageName": "Rest",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "uriOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "uri",
+      "value": {
+       "type": "STRING",
+       "expression": "https://www.googleapis.com/drive/v3/files/$sGoogleDriveFileID$"
+      }
+     },
+     {
+      "name": "proxyType",
+      "value": {
+       "type": "STRING",
+       "string": "SYSTEM"
+      }
+     },
+     {
+      "name": "authenticationMode",
+      "value": {
+       "type": "STRING",
+       "string": "NoAuthentication"
+      }
+     },
+     {
+      "name": "customHeaders",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        },
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "headerContentType",
+      "value": {
+       "type": "STRING",
+       "string": "application/json"
+      }
+     },
+     {
+      "name": "parameterOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "jsonPostParameters",
+      "value": {
+       "type": "STRING",
+       "string": "{\n  \"name\": \"LocalHelper (pt2).xlsx\"\n}"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "dRenameFileJson"
+    }
+   },
+   "exemploArquivo": "Rest/3.24.1/restPatch.json"
+  },
+  "3.25.0": {
+   "atributos": {
+    "acceptCookies": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "allowInsecureConnection": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "authenticationMode": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Basic",
+      "NoAuthentication"
+     ]
+    },
+    "basicPassword": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "basicUserName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "captureFailureResponse": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "customHeaders": {
+     "tipos": [
+      "LIST"
+     ],
+     "payload": [
+      "list"
+     ]
+    },
+    "headerContentType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "jsonPostParameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "parameterOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    },
+    "proxyType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SYSTEM"
+     ]
+    },
+    "timeOut": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "uri": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "uriOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "text"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 5,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "a3143346-afaa-4142-9e40-d6989815aef1",
+    "commandName": "restPatch",
+    "packageName": "Rest",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "uriOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "uri",
+      "value": {
+       "type": "STRING",
+       "expression": "$IrisURL$/api/v1/vendorOperations/translation?vendorCode=9cf7aa24"
+      }
+     },
+     {
+      "name": "proxyType",
+      "value": {
+       "type": "STRING",
+       "string": "SYSTEM"
+      }
+     },
+     {
+      "name": "authenticationMode",
+      "value": {
+       "type": "STRING",
+       "string": "NoAuthentication"
+      }
+     },
+     {
+      "name": "customHeaders",
+      "value": {
+       "type": "LIST",
+       "list": [
+        {
+         "type": "DICTIONARY",
+         "dictionary": [
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          },
+          {
+           "key": "...",
+           "value": "..."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": "headerContentType",
+      "value": {
+       "type": "STRING",
+       "string": "application/json"
+      }
+     },
+     {
+      "name": "parameterOption",
+      "value": {
+       "type": "STRING",
+       "string": "text"
+      }
+     },
+     {
+      "name": "jsonPostParameters",
+      "value": {
+       "type": "STRING",
+       "expression": "[\n    {\n        \"contentId\": \"$TableRow{\"_embedded.sportsEvents.contentId\"}$\",\n        \"description\": [\n            {\n                \"locale\": \"en-us\",\n                \"value\": \"$AIEnglishEventDescription$\"\n            } \n        ]\n    }\n]"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "APIResponse"
+    }
+   },
+   "exemploArquivo": "Rest/3.25.0/restPatch.20261105-154854-185.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.4.0-20210504-153429",
+   "para": "3.14.0",
+   "atributosNovos": [
+    "allowInsecureConnection",
+    "customHeaders",
+    "proxyType",
+    "stringSubstitution",
+    "textPlainPostParameters",
+    "timeOut"
+   ],
+   "atributosAusentes": [
+    "basicPassword",
+    "basicUserName"
+   ],
+   "valoresNovos": [
+    "authenticationMode +['NoAuthentication']"
+   ]
+  },
+  {
+   "de": "3.14.0",
+   "para": "3.18.3",
+   "atributosNovos": [
+    "acceptCookies",
+    "basicPassword",
+    "basicUserName"
+   ],
+   "atributosAusentes": [
+    "stringSubstitution",
+    "textPlainPostParameters"
+   ],
+   "valoresNovos": [
+    "authenticationMode +['Basic']"
+   ]
+  },
+  {
+   "de": "3.21.3",
+   "para": "3.22.3",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "authenticationMode +['NoAuthentication']"
+   ]
+  },
+  {
+   "de": "3.23.0",
+   "para": "3.24.1",
+   "atributosNovos": [
+    "binaryFile"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "headerContentType +['Binary']"
+   ]
+  },
+  {
+   "de": "3.24.1",
+   "para": "3.25.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "binaryFile"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

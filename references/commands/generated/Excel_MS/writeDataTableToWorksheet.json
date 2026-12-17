@@ -1,0 +1,2531 @@
+{
+ "package": "Excel_MS",
+ "command": "writeDataTableToWorksheet",
+ "versoes": [
+  "5.3.0-20201208-090251",
+  "5.5.1-20210421-144038",
+  "5.7.0-20210419-191213",
+  "6.3.0-20211028-055115",
+  "6.8.0-20220409-020138",
+  "6.10.4-20220714-144826",
+  "6.11.0-20220919-135308",
+  "6.14.0-20221221-171419",
+  "6.15.1",
+  "6.16.4",
+  "6.17.0",
+  "6.19.1",
+  "6.20.0",
+  "6.21.7",
+  "6.23.0",
+  "6.23.1",
+  "6.23.2",
+  "6.23.7",
+  "6.23.14",
+  "6.23.16",
+  "6.23.20"
+ ],
+ "versaoMaisRecente": "6.23.20",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "5.3.0-20201208-090251": {
+   "atributos": {
+    "firstCellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SpecificSheet"
+     ]
+    },
+    "tableObj": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "fd7c5d2f-c0af-46e3-b71c-e13d25b80eb6",
+    "commandName": "writeDataTableToWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableObj",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "DT_Temp"
+      }
+     },
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "SpecificSheet"
+      }
+     },
+     {
+      "name": "fromSpecificSheet",
+      "value": {
+       "type": "STRING",
+       "expression": "$ICRevenueSheetName$"
+      }
+     },
+     {
+      "name": "firstCellAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "A$TPCodeRow$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ICRevReportSession$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.3.0-20201208-090251/writeDataTableToWorksheet.20261105-155258-842.json"
+  },
+  "5.5.1-20210421-144038": {
+   "atributos": {
+    "firstCellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "B6"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Summary"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SpecificSheet"
+     ]
+    },
+    "tableObj": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 4,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "0640a6d1-5937-4f90-9332-0e6be722611b",
+    "commandName": "writeDataTableToWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableObj",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "statement_SummarySheetCurrs"
+      }
+     },
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "SpecificSheet"
+      }
+     },
+     {
+      "name": "fromSpecificSheet",
+      "value": {
+       "type": "STRING",
+       "string": "Summary"
+      }
+     },
+     {
+      "name": "firstCellAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "B$statement_SummaryTotal_StartRow_String$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.5.1-20210421-144038/writeDataTableToWorksheet.20261105-155141-880-1.json"
+  },
+  "5.7.0-20210419-191213": {
+   "atributos": {
+    "firstCellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A1",
+      "B1"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Summary"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    },
+    "tableObj": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 9,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "489a0c4f-8903-4861-b4a3-56fede5c12c7",
+    "commandName": "writeDataTableToWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableObj",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTableQueryDataOutput"
+      }
+     },
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "SpecificSheet"
+      }
+     },
+     {
+      "name": "fromSpecificSheet",
+      "value": {
+       "type": "STRING",
+       "string": "Queue Report"
+      }
+     },
+     {
+      "name": "firstCellAddress",
+      "value": {
+       "type": "STRING",
+       "string": "A1"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "ExcelReport"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/5.7.0-20210419-191213/writeDataTableToWorksheet.json"
+  },
+  "6.3.0-20211028-055115": {
+   "atributos": {
+    "firstCellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A1",
+      "B5"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "DetailedQueueReport",
+      "QueueReport-OTC-11",
+      "QueueReport-OTC07",
+      "QueueReport-OTC10"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    },
+    "tableObj": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 23,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "bdf8cea6-e8a7-4c83-a979-6dc1c7cc53df",
+    "commandName": "writeDataTableToWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableObj",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "TableQueueReport-OTC12Digital"
+      }
+     },
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "SpecificSheet"
+      }
+     },
+     {
+      "name": "fromSpecificSheet",
+      "value": {
+       "type": "STRING",
+       "string": "QueueReport-OTC12.1Digital"
+      }
+     },
+     {
+      "name": "firstCellAddress",
+      "value": {
+       "type": "STRING",
+       "string": "A1"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "QueueReport"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.3.0-20211028-055115/writeDataTableToWorksheet.20261105-155112-434.json"
+  },
+  "6.8.0-20220409-020138": {
+   "atributos": {
+    "firstCellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A1",
+      "B5"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Summary",
+      "Temp"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    },
+    "tableObj": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 18,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "ff34dfaa-44d0-4cee-9a25-3f8bc50d1a8f",
+    "commandName": "writeDataTableToWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableObj",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTbl_DivisionRecords"
+      }
+     },
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "SpecificSheet"
+      }
+     },
+     {
+      "name": "fromSpecificSheet",
+      "value": {
+       "type": "STRING",
+       "expression": "$vDivisionRecord{Division}$"
+      }
+     },
+     {
+      "name": "firstCellAddress",
+      "value": {
+       "type": "STRING",
+       "string": "A1"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "expression": "$VRegional_Record{Region}$"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.8.0-20220409-020138/writeDataTableToWorksheet.json"
+  },
+  "6.10.4-20220714-144826": {
+   "atributos": {
+    "firstCellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A1",
+      "A2",
+      "B5"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Archive",
+      "DetailedQueueReport",
+      "Report"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    },
+    "tableObj": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 10,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "107baf95-01f8-47ea-acbf-6113bc350514",
+    "commandName": "writeDataTableToWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableObj",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTableANCData"
+      }
+     },
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ActiveWorksheet"
+      }
+     },
+     {
+      "name": "firstCellAddress",
+      "value": {
+       "type": "STRING",
+       "string": "B5"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "S1"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.10.4-20220714-144826/writeDataTableToWorksheet.20261105-155107-725.json"
+  },
+  "6.11.0-20220919-135308": {
+   "atributos": {
+    "firstCellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A1",
+      "A2"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Contact",
+      "DetailedQueueReport",
+      "QueueReport-OTC09",
+      "QueueReport-OTC10ANC",
+      "Sheet1",
+      "Sheet2",
+      "Summary"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    },
+    "tableObj": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 16,
+   "ocorrencias": 46,
+   "botsDistintos": 21,
+   "exemplo": {
+    "uid": "adab5a38-4294-43ce-9df4-e5019ee4a441",
+    "commandName": "writeDataTableToWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableObj",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "Contact_table"
+      }
+     },
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "SpecificSheet"
+      }
+     },
+     {
+      "name": "fromSpecificSheet",
+      "value": {
+       "type": "STRING",
+       "string": "Sheet1"
+      }
+     },
+     {
+      "name": "firstCellAddress",
+      "value": {
+       "type": "STRING",
+       "string": "A1"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "S1"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.11.0-20220919-135308/writeDataTableToWorksheet.json"
+  },
+  "6.14.0-20221221-171419": {
+   "atributos": {
+    "firstCellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A1"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Shows",
+      "Tab1",
+      "Tab2"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    },
+    "tableObj": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 11,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "e45b7427-b321-4aaf-bdc2-0f2bd086eff7",
+    "commandName": "writeDataTableToWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableObj",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "Show_Table"
+      }
+     },
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ActiveWorksheet"
+      }
+     },
+     {
+      "name": "firstCellAddress",
+      "value": {
+       "type": "STRING",
+       "string": "A1"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.14.0-20221221-171419/writeDataTableToWorksheet.20261105-154623-567.json"
+  },
+  "6.15.1": {
+   "atributos": {
+    "firstCellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet"
+     ]
+    },
+    "tableObj": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "09da54f7-3b53-4ba6-bc7b-b480c4d0c423",
+    "commandName": "writeDataTableToWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableObj",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "TempChildQueueItemData"
+      }
+     },
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ActiveWorksheet"
+      }
+     },
+     {
+      "name": "firstCellAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "A$TempNumber.Number:toString$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.15.1/writeDataTableToWorksheet.20261105-154600-089.json"
+  },
+  "6.16.4": {
+   "atributos": {
+    "firstCellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A1",
+      "A2",
+      "B1"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Exception",
+      "Log",
+      "Sheet1",
+      "Success"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    },
+    "tableObj": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 9,
+   "ocorrencias": 16,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "e534b483-ed43-42e1-a0ca-7cb1b476b2e1",
+    "commandName": "writeDataTableToWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableObj",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "seriesSeasonEpisodeTable"
+      }
+     },
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ActiveWorksheet"
+      }
+     },
+     {
+      "name": "firstCellAddress",
+      "value": {
+       "type": "STRING",
+       "string": "A1"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.16.4/writeDataTableToWorksheet.json"
+  },
+  "6.17.0": {
+   "atributos": {
+    "firstCellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet"
+     ]
+    },
+    "tableObj": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "2a4cf856-38e2-4d20-8b22-0a745f791e91",
+    "commandName": "writeDataTableToWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableObj",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "SecondRowData"
+      }
+     },
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ActiveWorksheet"
+      }
+     },
+     {
+      "name": "firstCellAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "A$CurrentExcelRowNum$"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.17.0/writeDataTableToWorksheet.20261105-153927-925.json"
+  },
+  "6.19.1": {
+   "atributos": {
+    "firstCellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A1",
+      "A2",
+      "E1"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "AddressExport",
+      "AllTasks",
+      "CurrentYear",
+      "Data",
+      "Errors",
+      "PreviousYear",
+      "Sheet1",
+      "Sheet3",
+      "SummaryData"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    },
+    "tableObj": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 24,
+   "ocorrencias": 72,
+   "botsDistintos": 29,
+   "exemplo": {
+    "uid": "d51ceea0-10af-4042-8706-16676bd62454",
+    "commandName": "writeDataTableToWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableObj",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "OrdersDetails"
+      }
+     },
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ActiveWorksheet"
+      }
+     },
+     {
+      "name": "firstCellAddress",
+      "value": {
+       "type": "STRING",
+       "string": "A1"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "ProdOutput"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.19.1/writeDataTableToWorksheet.json"
+  },
+  "6.20.0": {
+   "atributos": {
+    "firstCellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A1",
+      "A2",
+      "A3",
+      "A6"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Bundle",
+      "DataExport",
+      "DownloadedReport",
+      "Master",
+      "Results",
+      "Single"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    },
+    "tableObj": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 15,
+   "ocorrencias": 29,
+   "botsDistintos": 21,
+   "exemplo": {
+    "uid": "cb2299d7-1312-402a-a1f5-df0cbe2bd327",
+    "commandName": "writeDataTableToWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableObj",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ExcelWOTentpoleData"
+      }
+     },
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "SpecificSheet"
+      }
+     },
+     {
+      "name": "fromSpecificSheet",
+      "value": {
+       "type": "STRING",
+       "expression": "$ExcelMasterTab$"
+      }
+     },
+     {
+      "name": "firstCellAddress",
+      "value": {
+       "type": "STRING",
+       "string": "A2"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$ExcelPivotAppend$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.20.0/writeDataTableToWorksheet.json"
+  },
+  "6.21.7": {
+   "atributos": {
+    "firstCellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A1",
+      "B5"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "QueueFile"
+     ]
+    },
+    "isRetainCellFormat": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    },
+    "tableObj": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 13,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "dc948d59-7d30-4938-a133-ca58b9cb10ee",
+    "commandName": "writeDataTableToWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableObj",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "OrdersDetails"
+      }
+     },
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ActiveWorksheet"
+      }
+     },
+     {
+      "name": "firstCellAddress",
+      "value": {
+       "type": "STRING",
+       "string": "A1"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "ProdOutput"
+       }
+      }
+     },
+     {
+      "name": "isRetainCellFormat",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.21.7/writeDataTableToWorksheet.json"
+  },
+  "6.23.0": {
+   "atributos": {
+    "firstCellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A1",
+      "B5"
+     ]
+    },
+    "isRetainCellFormat": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet"
+     ]
+    },
+    "tableObj": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 13,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "8f04e2bd-29c8-490d-bb07-443c4bb7a012",
+    "commandName": "writeDataTableToWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableObj",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTableDigitalData"
+      }
+     },
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ActiveWorksheet"
+      }
+     },
+     {
+      "name": "firstCellAddress",
+      "value": {
+       "type": "STRING",
+       "string": "B5"
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "S1"
+       }
+      }
+     },
+     {
+      "name": "isRetainCellFormat",
+      "value": {
+       "boolean": false,
+       "type": "BOOLEAN"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.0/writeDataTableToWorksheet.20261105-155112-678.json"
+  },
+  "6.23.1": {
+   "atributos": {
+    "firstCellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A1",
+      "A2",
+      "A7"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Sheet1"
+     ]
+    },
+    "isRetainCellFormat": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    },
+    "tableObj": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 20,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "56b723a8-ad7d-4891-ab2d-a04667bf30ce",
+    "commandName": "writeDataTableToWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableObj",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "OutputTable"
+      }
+     },
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ActiveWorksheet"
+      }
+     },
+     {
+      "name": "firstCellAddress",
+      "value": {
+       "type": "STRING",
+       "string": "A1"
+      }
+     },
+     {
+      "name": "isRetainCellFormat",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.1/writeDataTableToWorksheet.json"
+  },
+  "6.23.2": {
+   "atributos": {
+    "firstCellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "isRetainCellFormat": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet"
+     ]
+    },
+    "tableObj": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "430161a7-8de8-496d-bd25-f46e6735b170",
+    "commandName": "writeDataTableToWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "tableObj",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "SSREExcelSheetData"
+      }
+     },
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ActiveWorksheet"
+      }
+     },
+     {
+      "name": "firstCellAddress",
+      "value": {
+       "type": "STRING",
+       "expression": "$strStatusReportCell$"
+      }
+     },
+     {
+      "name": "isRetainCellFormat",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "expression": "$StatusBot1Session$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.2/writeDataTableToWorksheet.20261105-154956-722.json"
+  },
+  "6.23.7": {
+   "atributos": {
+    "firstCellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A1"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "isRetainCellFormat": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    },
+    "tableObj": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 7,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "3eb21f15-2585-4c34-8de5-2a8615da8b53",
+    "commandName": "writeDataTableToWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "tableObj",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "tblSFResponse"
+      }
+     },
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ActiveWorksheet"
+      }
+     },
+     {
+      "name": "firstCellAddress",
+      "value": {
+       "type": "STRING",
+       "string": "A1"
+      }
+     },
+     {
+      "name": "isRetainCellFormat",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.7/writeDataTableToWorksheet.json"
+  },
+  "6.23.14": {
+   "atributos": {
+    "firstCellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A1"
+     ]
+    },
+    "isRetainCellFormat": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet"
+     ]
+    },
+    "tableObj": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "52b4cc7b-3e90-48c3-8b8e-dd2d40013cd5",
+    "commandName": "writeDataTableToWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableObj",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "tblSFResponse"
+      }
+     },
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ActiveWorksheet"
+      }
+     },
+     {
+      "name": "firstCellAddress",
+      "value": {
+       "type": "STRING",
+       "string": "A1"
+      }
+     },
+     {
+      "name": "isRetainCellFormat",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.14/writeDataTableToWorksheet.20261105-150022-874.json"
+  },
+  "6.23.16": {
+   "atributos": {
+    "firstCellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "A1",
+      "A3"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SDI",
+      "Sheet1"
+     ]
+    },
+    "isRetainCellFormat": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ActiveWorksheet",
+      "SpecificSheet"
+     ]
+    },
+    "tableObj": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 8,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "cec00171-45bc-427b-927c-ba19850562d9",
+    "commandName": "writeDataTableToWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableObj",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "tblRecordData"
+      }
+     },
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "ActiveWorksheet"
+      }
+     },
+     {
+      "name": "firstCellAddress",
+      "value": {
+       "type": "STRING",
+       "string": "A1"
+      }
+     },
+     {
+      "name": "isRetainCellFormat",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "Default"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.16/writeDataTableToWorksheet.json"
+  },
+  "6.23.20": {
+   "atributos": {
+    "firstCellAddress": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "A1"
+     ]
+    },
+    "fromSpecificSheet": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "QueueFile"
+     ]
+    },
+    "isRetainCellFormat": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "sheetSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SpecificSheet"
+     ]
+    },
+    "tableObj": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "950d32c9-fea7-4e0d-82e0-2aee6bf861f2",
+    "commandName": "writeDataTableToWorksheet",
+    "packageName": "Excel_MS",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "tableObj",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "QueueFileReport"
+      }
+     },
+     {
+      "name": "sheetSelection",
+      "value": {
+       "type": "STRING",
+       "string": "SpecificSheet"
+      }
+     },
+     {
+      "name": "fromSpecificSheet",
+      "value": {
+       "type": "STRING",
+       "string": "QueueFile"
+      }
+     },
+     {
+      "name": "firstCellAddress",
+      "value": {
+       "type": "STRING",
+       "string": "A1"
+      }
+     },
+     {
+      "name": "isRetainCellFormat",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "MetricsQueue"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Excel_MS/6.23.20/writeDataTableToWorksheet.20261105-154442-728.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "5.3.0-20201208-090251",
+   "para": "5.5.1-20210421-144038",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "firstCellAddress +['B6']",
+    "fromSpecificSheet +['Summary']"
+   ]
+  },
+  {
+   "de": "5.5.1-20210421-144038",
+   "para": "5.7.0-20210419-191213",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "firstCellAddress +['A1', 'B1']",
+    "sheetSelection +['ActiveWorksheet']"
+   ]
+  },
+  {
+   "de": "5.7.0-20210419-191213",
+   "para": "6.3.0-20211028-055115",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "firstCellAddress +['B5']",
+    "fromSpecificSheet +['DetailedQueueReport', 'QueueReport-OTC-11', 'QueueReport-OTC07', 'QueueReport-OTC10']"
+   ]
+  },
+  {
+   "de": "6.3.0-20211028-055115",
+   "para": "6.8.0-20220409-020138",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "fromSpecificSheet +['Summary', 'Temp']"
+   ]
+  },
+  {
+   "de": "6.8.0-20220409-020138",
+   "para": "6.10.4-20220714-144826",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "firstCellAddress +['A2']",
+    "fromSpecificSheet +['Archive', 'DetailedQueueReport', 'Report']"
+   ]
+  },
+  {
+   "de": "6.10.4-20220714-144826",
+   "para": "6.11.0-20220919-135308",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "fromSpecificSheet +['Contact', 'QueueReport-OTC09', 'QueueReport-OTC10ANC', 'Sheet1', 'Sheet2', 'Summary']"
+   ]
+  },
+  {
+   "de": "6.11.0-20220919-135308",
+   "para": "6.14.0-20221221-171419",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "fromSpecificSheet +['Shows', 'Tab1', 'Tab2']"
+   ]
+  },
+  {
+   "de": "6.14.0-20221221-171419",
+   "para": "6.15.1",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "fromSpecificSheet"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.15.1",
+   "para": "6.16.4",
+   "atributosNovos": [
+    "fromSpecificSheet"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "firstCellAddress +['A1', 'A2', 'B1']",
+    "sheetSelection +['SpecificSheet']"
+   ]
+  },
+  {
+   "de": "6.16.4",
+   "para": "6.17.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "fromSpecificSheet"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.17.0",
+   "para": "6.19.1",
+   "atributosNovos": [
+    "fromSpecificSheet"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "firstCellAddress +['A1', 'A2', 'E1']",
+    "sheetSelection +['SpecificSheet']"
+   ]
+  },
+  {
+   "de": "6.19.1",
+   "para": "6.20.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "firstCellAddress +['A3', 'A6']",
+    "fromSpecificSheet +['Bundle', 'DataExport', 'DownloadedReport', 'Master', 'Results', 'Single']"
+   ]
+  },
+  {
+   "de": "6.20.0",
+   "para": "6.21.7",
+   "atributosNovos": [
+    "isRetainCellFormat"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "firstCellAddress +['B5']",
+    "fromSpecificSheet +['QueueFile']"
+   ]
+  },
+  {
+   "de": "6.21.7",
+   "para": "6.23.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "fromSpecificSheet"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.23.0",
+   "para": "6.23.1",
+   "atributosNovos": [
+    "fromSpecificSheet"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "firstCellAddress +['A2', 'A7']",
+    "sheetSelection +['SpecificSheet']"
+   ]
+  },
+  {
+   "de": "6.23.1",
+   "para": "6.23.2",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "fromSpecificSheet"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.23.2",
+   "para": "6.23.7",
+   "atributosNovos": [
+    "fromSpecificSheet"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "firstCellAddress +['A1']",
+    "sheetSelection +['SpecificSheet']"
+   ]
+  },
+  {
+   "de": "6.23.7",
+   "para": "6.23.14",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "fromSpecificSheet"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "6.23.14",
+   "para": "6.23.16",
+   "atributosNovos": [
+    "fromSpecificSheet"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "firstCellAddress +['A3']",
+    "sheetSelection +['SpecificSheet']"
+   ]
+  },
+  {
+   "de": "6.23.16",
+   "para": "6.23.20",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "fromSpecificSheet +['QueueFile']"
+   ]
+  }
+ ]
+}

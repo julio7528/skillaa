@@ -1,0 +1,313 @@
+{
+ "package": "XML",
+ "command": "getMultipleNodeV2",
+ "versoes": [
+  "3.2.0-20211011-142223",
+  "3.4.0-20220118-154804",
+  "3.6.0-20220530-054638",
+  "3.15.0"
+ ],
+ "versaoMaisRecente": "3.15.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.2.0-20211011-142223": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "typeToReturn": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "xPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "73b5722f-80f3-42c0-8089-9d53e6d4884e",
+    "commandName": "getMultipleNodeV2",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "xPath",
+      "value": {
+       "type": "STRING",
+       "string": "/UserCollection/user"
+      }
+     },
+     {
+      "name": "typeToReturn",
+      "value": {
+       "type": "STRING",
+       "string": "xpath expression"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "XML/3.2.0-20211011-142223/getMultipleNodeV2.20261105-150052-375.json"
+  },
+  "3.4.0-20220118-154804": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "XML"
+     ]
+    },
+    "typeToReturn": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "xPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "37e2c1a4-fcf1-439e-9e04-83a6f25b7eea",
+    "commandName": "getMultipleNodeV2",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "XML"
+      }
+     },
+     {
+      "name": "xPath",
+      "value": {
+       "type": "STRING",
+       "string": "/UserCollection/user"
+      }
+     },
+     {
+      "name": "typeToReturn",
+      "value": {
+       "type": "STRING",
+       "string": "xpath expression"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "XML/3.4.0-20220118-154804/getMultipleNodeV2.20261105-154756-109.json"
+  },
+  "3.6.0-20220530-054638": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "typeToReturn": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "xPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 10,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "aee77f01-1157-4f44-bfac-ba8c57d226fe",
+    "commandName": "getMultipleNodeV2",
+    "packageName": "XML",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "expression": "$vXMLSession$"
+      }
+     },
+     {
+      "name": "xPath",
+      "value": {
+       "type": "STRING",
+       "string": "//entry/content/m:properties/d:Request_x0020_Number"
+      }
+     },
+     {
+      "name": "typeToReturn",
+      "value": {
+       "type": "STRING",
+       "string": "text value"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "XML/3.6.0-20220530-054638/getMultipleNodeV2.20261105-155304-617.json"
+  },
+  "3.15.0": {
+   "atributos": {
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    },
+    "typeToReturn": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "xPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "a8cef132-4ba6-49b5-95a2-946a6df732b6",
+    "commandName": "getMultipleNodeV2",
+    "packageName": "XML",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "xPath",
+      "value": {
+       "type": "STRING",
+       "string": "//value/item[1]/fields/Title"
+      }
+     },
+     {
+      "name": "typeToReturn",
+      "value": {
+       "type": "STRING",
+       "string": "text value"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "TableXMLNodes"
+    }
+   },
+   "exemploArquivo": "XML/3.15.0/getMultipleNodeV2.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.2.0-20211011-142223",
+   "para": "3.4.0-20220118-154804",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['XML']"
+   ]
+  },
+  {
+   "de": "3.6.0-20220530-054638",
+   "para": "3.15.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "sessionName +['Default']"
+   ]
+  }
+ ]
+}

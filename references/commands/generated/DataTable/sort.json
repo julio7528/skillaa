@@ -1,0 +1,973 @@
+{
+ "package": "DataTable",
+ "command": "sort",
+ "versoes": [
+  "2.7.0-20210227-030044",
+  "4.0.0-20211011-142205",
+  "4.5.1-20220509-073253",
+  "4.7.2-20230106-071425",
+  "4.8.0",
+  "4.10.0",
+  "4.11.0",
+  "4.12.1",
+  "4.18.0"
+ ],
+ "versaoMaisRecente": "4.18.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.7.0-20210227-030044": {
+   "atributos": {
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "sortOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NAME"
+     ]
+    },
+    "sortType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ASCENDING"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "eefd0e8e-e9e3-41ad-b854-ac46725b0f15",
+    "commandName": "sort",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vDCRCleansing"
+      }
+     },
+     {
+      "name": "sortOptions",
+      "value": {
+       "type": "STRING",
+       "string": "NAME"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "string": "DCR #"
+      }
+     },
+     {
+      "name": "sortType",
+      "value": {
+       "type": "STRING",
+       "string": "ASCENDING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/2.7.0-20210227-030044/sort.20261105-154116-748.json"
+  },
+  "4.0.0-20211011-142205": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Advertiser",
+      "Currency"
+     ]
+    },
+    "sortOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "INDEX",
+      "NAME"
+     ]
+    },
+    "sortType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ASCENDING",
+      "DESCENDING"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 23,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "09090b5e-acd9-4bc0-9795-0b2edbc30c89",
+    "commandName": "sort",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTableLinearData"
+      }
+     },
+     {
+      "name": "sortOptions",
+      "value": {
+       "type": "STRING",
+       "string": "INDEX"
+      }
+     },
+     {
+      "name": "columnIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "12"
+      }
+     },
+     {
+      "name": "sortType",
+      "value": {
+       "type": "STRING",
+       "string": "ASCENDING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.0.0-20211011-142205/sort.20261105-155100-413.json"
+  },
+  "4.5.1-20220509-073253": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Crcy",
+      "Currency"
+     ]
+    },
+    "sortOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "INDEX",
+      "NAME"
+     ]
+    },
+    "sortType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ASCENDING"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 20,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "36354dcd-0e10-4261-9c22-9e577f4c27e3",
+    "commandName": "sort",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTableInputData"
+      }
+     },
+     {
+      "name": "sortOptions",
+      "value": {
+       "type": "STRING",
+       "string": "NAME"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "string": "Crcy"
+      }
+     },
+     {
+      "name": "sortType",
+      "value": {
+       "type": "STRING",
+       "string": "ASCENDING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.5.1-20220509-073253/sort.20261105-155106-808.json"
+  },
+  "4.7.2-20230106-071425": {
+   "atributos": {
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SitePageName"
+     ]
+    },
+    "sortOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "NAME"
+     ]
+    },
+    "sortType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ASCENDING"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "ba0ba21c-f539-47ad-b0e4-e70db0949d4b",
+    "commandName": "sort",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "SitePageNameTable"
+      }
+     },
+     {
+      "name": "sortOptions",
+      "value": {
+       "type": "STRING",
+       "string": "NAME"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "string": "SitePageName"
+      }
+     },
+     {
+      "name": "sortType",
+      "value": {
+       "type": "STRING",
+       "string": "ASCENDING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.7.2-20230106-071425/sort.20261105-154249-303.json"
+  },
+  "4.8.0": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "inFileDateTime"
+     ]
+    },
+    "sortOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "INDEX",
+      "NAME"
+     ]
+    },
+    "sortType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ASCENDING",
+      "DESCENDING"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 5,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "aba3e29c-e2f5-4520-accc-e802dc39074a",
+    "commandName": "sort",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "AribaMyToDoItems"
+      }
+     },
+     {
+      "name": "sortOptions",
+      "value": {
+       "type": "STRING",
+       "string": "INDEX"
+      }
+     },
+     {
+      "name": "columnIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "2"
+      }
+     },
+     {
+      "name": "sortType",
+      "value": {
+       "type": "STRING",
+       "string": "ASCENDING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.8.0/sort.20261105-154510-583.json"
+  },
+  "4.10.0": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "TOTAL",
+      "messages.ts",
+      "result.due_date"
+     ]
+    },
+    "sortOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "INDEX",
+      "NAME"
+     ]
+    },
+    "sortType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ASCENDING",
+      "DESCENDING"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 11,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "bbc2f6bd-009e-4220-ad9e-03a520e007bb",
+    "commandName": "sort",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "CY_Nick_Studios_Items"
+      }
+     },
+     {
+      "name": "sortOptions",
+      "value": {
+       "type": "STRING",
+       "string": "INDEX"
+      }
+     },
+     {
+      "name": "columnIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "sortType",
+      "value": {
+       "type": "STRING",
+       "string": "DESCENDING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.10.0/sort.json"
+  },
+  "4.11.0": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Amount",
+      "Percentage",
+      "Value"
+     ]
+    },
+    "sortOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "INDEX",
+      "NAME"
+     ]
+    },
+    "sortType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ASCENDING",
+      "DESCENDING"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 23,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "5593f732-0f12-4234-ae77-05552870731e",
+    "commandName": "sort",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "CY_Nick_Studios_Items"
+      }
+     },
+     {
+      "name": "sortOptions",
+      "value": {
+       "type": "STRING",
+       "string": "INDEX"
+      }
+     },
+     {
+      "name": "columnIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "sortType",
+      "value": {
+       "type": "STRING",
+       "string": "DESCENDING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.11.0/sort.json"
+  },
+  "4.12.1": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Advertiser",
+      "Agency"
+     ]
+    },
+    "sortOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "INDEX",
+      "NAME"
+     ]
+    },
+    "sortType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ASCENDING",
+      "DESCENDING"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 6,
+   "ocorrencias": 39,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "4f07af54-c0db-4a48-b5ea-ca42e3845762",
+    "commandName": "sort",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "TableFromCSV"
+      }
+     },
+     {
+      "name": "sortOptions",
+      "value": {
+       "type": "STRING",
+       "string": "INDEX"
+      }
+     },
+     {
+      "name": "columnIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "sortType",
+      "value": {
+       "type": "STRING",
+       "string": "DESCENDING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.12.1/sort.json"
+  },
+  "4.18.0": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "sortOptions": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "INDEX"
+     ]
+    },
+    "sortType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ASCENDING"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "9f255eea-c40c-444a-b8c0-7ec83ce5bc41",
+    "commandName": "sort",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "dtCollectorEmailAddresses"
+      }
+     },
+     {
+      "name": "sortOptions",
+      "value": {
+       "type": "STRING",
+       "string": "INDEX"
+      }
+     },
+     {
+      "name": "columnIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "sortType",
+      "value": {
+       "type": "STRING",
+       "string": "ASCENDING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.18.0/sort.20261105-155120-718.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.7.0-20210227-030044",
+   "para": "4.0.0-20211011-142205",
+   "atributosNovos": [
+    "columnIndex"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "columnName +['Advertiser', 'Currency']",
+    "sortOptions +['INDEX']",
+    "sortType +['DESCENDING']"
+   ]
+  },
+  {
+   "de": "4.0.0-20211011-142205",
+   "para": "4.5.1-20220509-073253",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "columnName +['Crcy']"
+   ]
+  },
+  {
+   "de": "4.5.1-20220509-073253",
+   "para": "4.7.2-20230106-071425",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "columnIndex"
+   ],
+   "valoresNovos": [
+    "columnName +['SitePageName']"
+   ]
+  },
+  {
+   "de": "4.7.2-20230106-071425",
+   "para": "4.8.0",
+   "atributosNovos": [
+    "columnIndex"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "columnName +['inFileDateTime']",
+    "sortOptions +['INDEX']",
+    "sortType +['DESCENDING']"
+   ]
+  },
+  {
+   "de": "4.8.0",
+   "para": "4.10.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "columnName +['TOTAL', 'messages.ts', 'result.due_date']"
+   ]
+  },
+  {
+   "de": "4.10.0",
+   "para": "4.11.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "columnName +['Amount', 'Percentage', 'Value']"
+   ]
+  },
+  {
+   "de": "4.11.0",
+   "para": "4.12.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "columnName +['Advertiser', 'Agency']"
+   ]
+  },
+  {
+   "de": "4.12.1",
+   "para": "4.18.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "columnName"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

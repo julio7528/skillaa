@@ -1,0 +1,192 @@
+{
+ "package": "LogToFile",
+ "command": "logVariablesToFile",
+ "versoes": [
+  "3.8.0",
+  "3.10.0"
+ ],
+ "versaoMaisRecente": "3.10.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.8.0": {
+   "atributos": {
+    "appendTimestamp": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "logOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "APPEND_FILE",
+      "OVERWRITE_FILE"
+     ]
+    },
+    "variables": {
+     "tipos": [
+      "VARIABLEMAP"
+     ],
+     "payload": [
+      "variableMapFilter",
+      "variableMapNames"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 15,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "137a7477-7591-46c6-a199-e3eb0e88fb0e",
+    "commandName": "logVariablesToFile",
+    "packageName": "LogToFile",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///C:/Users/kintalip/Desktop/AC-DL-LOG.txt"
+      }
+     },
+     {
+      "name": "logOption",
+      "value": {
+       "type": "STRING",
+       "string": "APPEND_FILE"
+      }
+     },
+     {
+      "name": "appendTimestamp",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "variables",
+      "value": {
+       "type": "VARIABLEMAP",
+       "variableMapNames": [
+        "domain",
+        "groupname",
+        "ldappath",
+        "username"
+       ]
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "LogToFile/3.8.0/logVariablesToFile.json"
+  },
+  "3.10.0": {
+   "atributos": {
+    "appendTimestamp": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "logOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "APPEND_FILE"
+     ]
+    },
+    "variables": {
+     "tipos": [
+      "VARIABLEMAP"
+     ],
+     "payload": [
+      "variableMapNames"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "1dddaa3d-f613-469d-bfbb-746532f803b2",
+    "commandName": "logVariablesToFile",
+    "packageName": "LogToFile",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$IndividualPDFSplitPath$/$splitfilename$.txt"
+      }
+     },
+     {
+      "name": "logOption",
+      "value": {
+       "type": "STRING",
+       "string": "APPEND_FILE"
+      }
+     },
+     {
+      "name": "appendTimestamp",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "variables",
+      "value": {
+       "type": "VARIABLEMAP",
+       "variableMapNames": [
+        "ocrtext"
+       ]
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "LogToFile/3.10.0/logVariablesToFile.20261105-150010-993.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

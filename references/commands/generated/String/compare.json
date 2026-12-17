@@ -1,0 +1,250 @@
+{
+ "package": "String",
+ "command": "compare",
+ "versoes": [
+  "3.1.0-20201014-043052",
+  "3.1.0-20201126-165909",
+  "5.11.3"
+ ],
+ "versaoMaisRecente": "5.11.3",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.1.0-20201014-043052": {
+   "atributos": {
+    "matchCase": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "true"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "stringToCompare": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "999c367f-3747-4f6d-8255-81d14e2d1c60",
+    "commandName": "compare",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$vCompanyRegistrationNo$"
+      }
+     },
+     {
+      "name": "stringToCompare",
+      "value": {
+       "type": "STRING",
+       "expression": "$vExtractedCompanyRegNo$"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vCompanyRegMatch"
+    }
+   },
+   "exemploArquivo": "String/3.1.0-20201014-043052/compare.20261105-155201-760.json"
+  },
+  "3.1.0-20201126-165909": {
+   "atributos": {
+    "matchCase": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "stringToCompare": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "8fb00a6f-6424-4868-a397-50ed70f89ce3",
+    "commandName": "compare",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$v_spreadsheet_div_trim$"
+      }
+     },
+     {
+      "name": "stringToCompare",
+      "value": {
+       "type": "STRING",
+       "expression": "$v_division$"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "v_field1"
+    }
+   },
+   "exemploArquivo": "String/3.1.0-20201126-165909/compare.json"
+  },
+  "5.11.3": {
+   "atributos": {
+    "matchCase": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    },
+    "sourceString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "stringToCompare": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "d7c22846-fcdd-40e3-8a7a-779071cb5540",
+    "commandName": "compare",
+    "packageName": "String",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sourceString",
+      "value": {
+       "type": "STRING",
+       "expression": "$strAPPropertyCode$"
+      }
+     },
+     {
+      "name": "stringToCompare",
+      "value": {
+       "type": "STRING",
+       "expression": "$strSKUPropertyIDAEClmn$"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "boolPropertyMatched"
+    }
+   },
+   "exemploArquivo": "String/5.11.3/compare.20261105-154957-101.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.1.0-20201014-043052",
+   "para": "3.1.0-20201126-165909",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "matchCase +['false']"
+   ]
+  }
+ ]
+}

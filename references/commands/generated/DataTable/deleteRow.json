@@ -1,0 +1,690 @@
+{
+ "package": "DataTable",
+ "command": "deleteRow",
+ "versoes": [
+  "2.7.0-20210227-030044",
+  "2.8.0-20210504-153459",
+  "4.0.0-20211011-142205",
+  "4.5.1-20220509-073253",
+  "4.6.0-20220920-155212",
+  "4.7.2-20230106-071425",
+  "4.8.0",
+  "4.10.0",
+  "4.11.0",
+  "4.12.1",
+  "4.14.0",
+  "4.15.2",
+  "4.18.0"
+ ],
+ "versaoMaisRecente": "4.18.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.7.0-20210227-030044": {
+   "atributos": {
+    "inputPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 16,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "cfd98554-2abf-40cc-b251-52fb53382a14",
+    "commandName": "deleteRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "OLineItemTable"
+      }
+     },
+     {
+      "name": "inputPosition",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$VRowCount$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/2.7.0-20210227-030044/deleteRow.20261105-154116-528.json"
+  },
+  "2.8.0-20210504-153459": {
+   "atributos": {
+    "inputPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 32,
+   "botsDistintos": 17,
+   "exemplo": {
+    "uid": "d451d377-73cc-44f4-9896-0007d3795e38",
+    "commandName": "deleteRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vCPFormsTable"
+      }
+     },
+     {
+      "name": "inputPosition",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/2.8.0-20210504-153459/deleteRow.json"
+  },
+  "4.0.0-20211011-142205": {
+   "atributos": {
+    "inputPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 12,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "08a9775d-0ac1-4fde-9d3c-c2bc75efcf12",
+    "commandName": "deleteRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTableLinearData"
+      }
+     },
+     {
+      "name": "inputPosition",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$vNumTempRowIndex$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.0.0-20211011-142205/deleteRow.20261105-155100-386.json"
+  },
+  "4.5.1-20220509-073253": {
+   "atributos": {
+    "inputPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 17,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "eba92884-c4cc-48ad-a743-75fd4398ef95",
+    "commandName": "deleteRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "SuccessFactorsData"
+      }
+     },
+     {
+      "name": "inputPosition",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$DataTableCurrentRowNumber$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.5.1-20220509-073253/deleteRow.20261105-154620-031.json"
+  },
+  "4.6.0-20220920-155212": {
+   "atributos": {
+    "inputPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 43,
+   "botsDistintos": 17,
+   "exemplo": {
+    "uid": "951ba383-12d3-43eb-8691-a8d3b477c6e3",
+    "commandName": "deleteRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "BroadcastSeson_Table"
+      }
+     },
+     {
+      "name": "inputPosition",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$Num_row$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.6.0-20220920-155212/deleteRow.json"
+  },
+  "4.7.2-20230106-071425": {
+   "atributos": {
+    "inputPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "fd3e9ac2-735a-4e52-992d-c15bc5e6365f",
+    "commandName": "deleteRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "TempChildQueueItemData"
+      }
+     },
+     {
+      "name": "inputPosition",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.7.2-20230106-071425/deleteRow.20261105-154446-784.json"
+  },
+  "4.8.0": {
+   "atributos": {
+    "inputPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 7,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "95b6f59d-cc15-4fa0-9067-a0d6198f561e",
+    "commandName": "deleteRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "TableInvoiceStatus"
+      }
+     },
+     {
+      "name": "inputPosition",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$Counter$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.8.0/deleteRow.20261105-154029-744.json"
+  },
+  "4.10.0": {
+   "atributos": {
+    "inputPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "214685b3-4783-45dd-baa2-dcd9d510937b",
+    "commandName": "deleteRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "VendorDetails"
+      }
+     },
+     {
+      "name": "inputPosition",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$ResultCount.String:toNumber$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.10.0/deleteRow.20261105-154439-937.json"
+  },
+  "4.11.0": {
+   "atributos": {
+    "inputPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 8,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "27941290-1bdc-4cee-9743-8430a4eab4f6",
+    "commandName": "deleteRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "PubTypeTable"
+      }
+     },
+     {
+      "name": "inputPosition",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.11.0/deleteRow.20261105-155335-342.json"
+  },
+  "4.12.1": {
+   "atributos": {
+    "inputPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 43,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "428ef7ff-7b04-444d-820e-62d8fefaf09d",
+    "commandName": "deleteRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ExcelPromoReportCopy"
+      }
+     },
+     {
+      "name": "inputPosition",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.12.1/deleteRow.json"
+  },
+  "4.14.0": {
+   "atributos": {
+    "inputPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "c88aa199-f5ae-43f2-a8be-582f9f4ac3bd",
+    "commandName": "deleteRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "FinalDataTable1"
+      }
+     },
+     {
+      "name": "inputPosition",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.14.0/deleteRow.20261105-145752-235.json"
+  },
+  "4.15.2": {
+   "atributos": {
+    "inputPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "7d3f9483-441a-49d9-a6eb-9e0f1965f754",
+    "commandName": "deleteRow",
+    "packageName": "DataTable",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "TempLineItemsTableData"
+      }
+     },
+     {
+      "name": "inputPosition",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.15.2/deleteRow.20261105-153947-854.json"
+  },
+  "4.18.0": {
+   "atributos": {
+    "inputPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "1752fcd4-f01d-4418-b186-600d2ced740e",
+    "commandName": "deleteRow",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "tblFailedPatchQueueData"
+      }
+     },
+     {
+      "name": "inputPosition",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$listOfClearedAirtableIDAddress[0].String:toNumber$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.18.0/deleteRow.20261105-154232-056.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,31 @@
+{
+ "package": "HTMLParser",
+ "command": "htmltoxml",
+ "versoes": [
+  "1.0.3-20200730-170850"
+ ],
+ "versaoMaisRecente": "1.0.3-20200730-170850",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.3-20200730-170850": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b76ad57c-f8da-462e-a7c5-2105977b29b8",
+    "commandName": "htmltoxml",
+    "packageName": "HTMLParser",
+    "disabled": true,
+    "attributes": []
+   },
+   "exemploArquivo": "HTMLParser/1.0.3-20200730-170850/htmltoxml.20261105-150051-952.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

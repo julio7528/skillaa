@@ -1,0 +1,741 @@
+{
+ "package": "JavaScript",
+ "command": "javascript.commands.openScript",
+ "versoes": [
+  "2.5.0-20210118-185244",
+  "2.6.0-20210227-025705",
+  "2.7.0-20210504-152923",
+  "2.8.0-20210722-144315",
+  "2.11.0-20220120-073751",
+  "2.13.0-20220620-094839",
+  "2.14.1-20221229-051614",
+  "2.15.0",
+  "2.16.0",
+  "2.18.2"
+ ],
+ "versaoMaisRecente": "2.18.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.5.0-20210118-185244": {
+   "atributos": {
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SCRIPT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "f1748d14-e506-437f-9dc6-11ed94fa75e9",
+    "commandName": "javascript.commands.openScript",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "function alphaNumerize(textToClean) {\n    return textToClean.replace(/[^0-9a-z]/gi, '');\n}"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "JavaScript/2.5.0-20210118-185244/javascript.commands.openScript.20261105-155138-334.json"
+  },
+  "2.6.0-20210227-025705": {
+   "atributos": {
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SCRIPT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "47d1b216-311a-4ce1-96ca-85a3b05908de",
+    "commandName": "javascript.commands.openScript",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "function uniqueListString(originalString) {\n  \n  var stringToProcess = \"\";\n  stringToProcess = originalString;\n  var arr = stringToProcess.split(\";\");\n\n\n  var i;\n  for (i = 0; i < arr.length; i++) {\n    arr[i] = arr[i].trim();\n  }\n  \n  \n  arr.sort()\n  \n  \n  var uniqueListTrimmed = \"\";\n  var previous...(530 bytes)"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "JavaScript/2.6.0-20210227-025705/javascript.commands.openScript.20261105-155142-592.json"
+  },
+  "2.7.0-20210504-152923": {
+   "atributos": {
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SCRIPT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "3b13f3f3-81e0-46a8-8262-9372f1595710",
+    "commandName": "javascript.commands.openScript",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "function GetDay(dateString)\n{\n  var raw = dateString.match(/(^|\\s)(\\d\\d|\\d)\\//gi);\n  var final = raw[0].replace(/[^0-9]/gi, '');\n  return final\n}\n\nfunction GetMonth(dateString)\n{\n  var raw = dateString.match(/\\/(\\d\\d|\\d)\\//gi);\n  var final = raw[0].replace(/[^0-9]/gi, '');\n  return final\n}\n\nfunction...(876 bytes)"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "JavaScript/2.7.0-20210504-152923/javascript.commands.openScript.json"
+  },
+  "2.8.0-20210722-144315": {
+   "atributos": {
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SCRIPT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "abcb6ecf-f131-4454-9c5a-cbf65f717362",
+    "commandName": "javascript.commands.openScript",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "function GetDocNumber(params) {\n  \n  var emailbody = params[0]\n  var regex = params[1]\n  \n  var reg = new RegExp(regex, 'gi')\n  \n  array = reg.exec(emailbody)\n  \n  return array[0];\n}"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "JavaScript/2.8.0-20210722-144315/javascript.commands.openScript.20261105-155136-521.json"
+  },
+  "2.11.0-20220120-073751": {
+   "atributos": {
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SCRIPT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "8cd02032-6b55-4a6a-b9f8-5e78050fba83",
+    "commandName": "javascript.commands.openScript",
+    "packageName": "JavaScript",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "function test()\n{\n      var Excel = new ActiveXObject(\"Excel.Application\");\n      Excel.Visible = true;\n      Excel.Workbooks.Open(\"D:\\Tax 04 AA Format Check\\3353_Sample Output.xlsx\");\n      var excel_sheet = Excel.Worksheets(\"11600006\");  \n      excel_sheet.activate();\n}"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "JavaScript/2.11.0-20220120-073751/javascript.commands.openScript.20261105-150055-266.json"
+  },
+  "2.13.0-20220620-094839": {
+   "atributos": {
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SCRIPT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "c35632ec-9284-4a57-a0b7-8cac333b9c06",
+    "commandName": "javascript.commands.openScript",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "function SentenceToTitleCase(MyStr) {\n  return titleCase(MyStr)\n}\n\nfunction titleCase(str) {\nstr = str.toLowerCase();\nstr = str.split(' ');\n for (var i = 0; i < 1; i++) \n {\n str[i] = str[i].charAt(0).toUpperCase() + str[i].slice(1); \n }\n return str.join(' '); \n  \n}"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "JavaScript/2.13.0-20220620-094839/javascript.commands.openScript.20261105-150047-645.json"
+  },
+  "2.14.1-20221229-051614": {
+   "atributos": {
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SCRIPT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b7e68131-e22b-424b-96c4-3569256dd3f9",
+    "commandName": "javascript.commands.openScript",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "var btn = document.getElementById(\"__button526-img\");\nbtn.click();"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "JavaScript/2.14.1-20221229-051614/javascript.commands.openScript.20261105-145841-991.json"
+  },
+  "2.15.0": {
+   "atributos": {
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SCRIPT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "013102ad-8093-4741-a3bf-f3d7bc3e6859",
+    "commandName": "javascript.commands.openScript",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "function truncate(value)\n{ \n  return value.toFixed(2).toString();\n}\n"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "JavaScript/2.15.0/javascript.commands.openScript.20261105-155335-089.json"
+  },
+  "2.16.0": {
+   "atributos": {
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SCRIPT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "aeaf3f21-76ba-41dc-8ae4-e60fcce821a9",
+    "commandName": "javascript.commands.openScript",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "function dateConvert(v) {\n  var msec = Date.parse(v);\n  var formatedDate = new Date(msec);\n  var AirDate = formatedDate.toLocaleDateString();\n  \n  \n  return AirDate;\n}\n\nfunction fileDateConversion(d){\n  var dmsec = Date.parse(d);\n  var Date2 = new Date(dmsec);\n  var month = Date2.getMonth();\n  var m...(796 bytes)"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "JavaScript/2.16.0/javascript.commands.openScript.20261105-154700-487.json"
+  },
+  "2.18.2": {
+   "atributos": {
+    "script": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "scriptOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "SCRIPT"
+     ]
+    },
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "9356d9ef-2379-427b-b17f-cd7aca0f0d95",
+    "commandName": "javascript.commands.openScript",
+    "packageName": "JavaScript",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "scriptOption",
+      "value": {
+       "type": "STRING",
+       "string": "SCRIPT"
+      }
+     },
+     {
+      "name": "script",
+      "value": {
+       "type": "STRING",
+       "string": "function compareDueDate(dueDateStr) {\n  if (!dueDateStr || dueDateStr.trim() === '') return \"INVALID_DATE\";\n  \n  var today = new Date();\n  today.setHours(0, 0, 0, 0);\n\n  var parts = dueDateStr.trim().split('/');\n  if (parts.length !== 3) return \"INVALID_DATE\";\n\n  var month = parseInt(parts[0]);\n  va...(657 bytes)"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "JavaScript/2.18.2/javascript.commands.openScript.20261105-154533-826.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

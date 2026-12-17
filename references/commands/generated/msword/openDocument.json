@@ -1,0 +1,142 @@
+{
+ "package": "msword",
+ "command": "openDocument",
+ "versoes": [
+  "1.0.3",
+  "1.3.0"
+ ],
+ "versaoMaisRecente": "1.3.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.0.3": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "openIn": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Read-write"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "b02c47ae-f04a-4e0f-a123-9293e04c06af",
+    "commandName": "openDocument",
+    "packageName": "msword",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///D:/CBS/Archives/CBSN-01%20-%20Wolftech%20Regression%20Testing/Media/TestInfo.docx"
+      }
+     },
+     {
+      "name": "openIn",
+      "value": {
+       "type": "STRING",
+       "string": "Read-write"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "Default"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "msword/1.0.3/openDocument.json"
+  },
+  "1.3.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "openIn": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Read-write"
+     ]
+    }
+   },
+   "returnTo": [
+    "SESSION"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "9d71f619-ec1d-443a-aed2-d4573ced68c4",
+    "commandName": "openDocument",
+    "packageName": "msword",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$dictPathOfFolders{\"TempFolderPath\"}$/$strValidFileNameOfWordDoc$.docx"
+      }
+     },
+     {
+      "name": "openIn",
+      "value": {
+       "type": "STRING",
+       "string": "Read-write"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "SESSION",
+     "sessionName": {
+      "type": "STRING",
+      "string": "WriteWordDocSession"
+     },
+     "sessionTarget": "LOCAL"
+    }
+   },
+   "exemploArquivo": "msword/1.3.0/openDocument.20261105-145750-756.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

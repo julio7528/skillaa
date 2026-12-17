@@ -1,0 +1,407 @@
+{
+ "package": "Loop",
+ "command": "loop.commands.break",
+ "versoes": [
+  "2.1.0-20201014-042808",
+  "2.1.0-20201126-165429",
+  "2.1.0-20210118-185321",
+  "2.2.0-20210227-025721",
+  "3.0.0-20210504-152940",
+  "3.0.0-20210722-144335",
+  "3.1.0-20211011-141812",
+  "3.4.0-20220127-062837",
+  "3.5.0-20220416-233919",
+  "3.6.0-20220928-191723",
+  "3.7.4-20230214-021503",
+  "3.7.5-20230316-155504",
+  "3.8.1-20231117-175130",
+  "3.9.2-20241212-064706",
+  "3.10.0-20251030-061555"
+ ],
+ "versaoMaisRecente": "3.10.0-20251030-061555",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0-20201014-042808": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 26,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "a4f618e4-b6f4-49c4-b5d2-49314874ab29",
+    "commandName": "loop.commands.break",
+    "packageName": "Loop",
+    "disabled": false
+   },
+   "exemploArquivo": "Loop/2.1.0-20201014-042808/loop.commands.break.json"
+  },
+  "2.1.0-20201126-165429": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 53,
+   "botsDistintos": 15,
+   "exemplo": {
+    "uid": "0e15af2e-93a1-4541-a46d-9e57e2db9049",
+    "commandName": "loop.commands.break",
+    "packageName": "Loop",
+    "disabled": false
+   },
+   "exemploArquivo": "Loop/2.1.0-20201126-165429/loop.commands.break.json"
+  },
+  "2.1.0-20210118-185321": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 198,
+   "botsDistintos": 58,
+   "exemplo": {
+    "uid": "9fca98f8-5acc-41fe-a665-b756dc315bd8",
+    "commandName": "loop.commands.break",
+    "packageName": "Loop",
+    "disabled": false
+   },
+   "exemploArquivo": "Loop/2.1.0-20210118-185321/loop.commands.break.json"
+  },
+  "2.2.0-20210227-025721": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 79,
+   "botsDistintos": 18,
+   "exemplo": {
+    "uid": "7c0a1219-8219-40ea-ad1c-11ac5499febc",
+    "commandName": "loop.commands.break",
+    "packageName": "Loop",
+    "disabled": false
+   },
+   "exemploArquivo": "Loop/2.2.0-20210227-025721/loop.commands.break.json"
+  },
+  "3.0.0-20210504-152940": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 163,
+   "botsDistintos": 73,
+   "exemplo": {
+    "uid": "393c85f1-5ef1-4079-a3cf-8cfe73fc93b6",
+    "commandName": "loop.commands.break",
+    "packageName": "Loop",
+    "disabled": false
+   },
+   "exemploArquivo": "Loop/3.0.0-20210504-152940/loop.commands.break.json"
+  },
+  "3.0.0-20210722-144335": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 18,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "aee5c2d2-8698-4dbc-9d7b-15969369b576",
+    "commandName": "loop.commands.break",
+    "packageName": "Loop",
+    "disabled": false
+   },
+   "exemploArquivo": "Loop/3.0.0-20210722-144335/loop.commands.break.20261105-154003-225.json"
+  },
+  "3.1.0-20211011-141812": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 60,
+   "botsDistintos": 23,
+   "exemplo": {
+    "uid": "567e07a9-9761-4d58-a57c-3fb8e69a008d",
+    "commandName": "loop.commands.break",
+    "packageName": "Loop",
+    "disabled": false
+   },
+   "exemploArquivo": "Loop/3.1.0-20211011-141812/loop.commands.break.json"
+  },
+  "3.4.0-20220127-062837": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 59,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "2ca6a3f0-a0f4-4325-84d7-2a6baf29818f",
+    "commandName": "loop.commands.break",
+    "packageName": "Loop",
+    "disabled": false
+   },
+   "exemploArquivo": "Loop/3.4.0-20220127-062837/loop.commands.break.json"
+  },
+  "3.5.0-20220416-233919": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 142,
+   "botsDistintos": 52,
+   "exemplo": {
+    "uid": "38546220-ccd3-4575-b29e-aed0bbdd031b",
+    "commandName": "loop.commands.break",
+    "packageName": "Loop",
+    "disabled": false
+   },
+   "exemploArquivo": "Loop/3.5.0-20220416-233919/loop.commands.break.json"
+  },
+  "3.6.0-20220928-191723": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 149,
+   "botsDistintos": 42,
+   "exemplo": {
+    "uid": "548bca2b-5765-41bd-bd96-f5b6392e2885",
+    "commandName": "loop.commands.break",
+    "packageName": "Loop",
+    "disabled": false
+   },
+   "exemploArquivo": "Loop/3.6.0-20220928-191723/loop.commands.break.json"
+  },
+  "3.7.4-20230214-021503": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 39,
+   "botsDistintos": 21,
+   "exemplo": {
+    "uid": "aefe8c46-c91f-4d44-b77b-5f1cbd374509",
+    "commandName": "loop.commands.break",
+    "packageName": "Loop",
+    "disabled": false,
+    "attributes": []
+   },
+   "exemploArquivo": "Loop/3.7.4-20230214-021503/loop.commands.break.json"
+  },
+  "3.7.5-20230316-155504": {
+   "atributos": {
+    "anchor": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ImageLoop"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 78,
+   "botsDistintos": 42,
+   "exemplo": {
+    "uid": "698a9060-fe85-4371-98df-bbd538a46655",
+    "commandName": "loop.commands.break",
+    "packageName": "Loop",
+    "disabled": false
+   },
+   "exemploArquivo": "Loop/3.7.5-20230316-155504/loop.commands.break.json"
+  },
+  "3.8.1-20231117-175130": {
+   "atributos": {
+    "anchor": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Agreements",
+      "Attachments",
+      "AvailsTemplate",
+      "Events",
+      "Exclude",
+      "File",
+      "L1SnowAllRecords",
+      "METRICS",
+      "News",
+      "Notifications",
+      "Object",
+      "Retry",
+      "SaveExcel",
+      "TAX",
+      "Temp",
+      "iManageReportLoop"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 30,
+   "ocorrencias": 1016,
+   "botsDistintos": 285,
+   "exemplo": {
+    "uid": "c302b54b-cfdd-46fe-a711-d128cf576073",
+    "commandName": "loop.commands.break",
+    "packageName": "Loop",
+    "disabled": false,
+    "attributes": []
+   },
+   "exemploArquivo": "Loop/3.8.1-20231117-175130/loop.commands.break.json"
+  },
+  "3.9.2-20241212-064706": {
+   "atributos": {
+    "anchor": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "PPCMETRICS",
+      "ParamountMetrics",
+      "RetryLoop",
+      "ViacomMETRICS",
+      "offestflag"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 9,
+   "ocorrencias": 340,
+   "botsDistintos": 95,
+   "exemplo": {
+    "uid": "ad212de2-e700-447f-81fa-3b5c88077861",
+    "commandName": "loop.commands.break",
+    "packageName": "Loop",
+    "disabled": false,
+    "attributes": []
+   },
+   "exemploArquivo": "Loop/3.9.2-20241212-064706/loop.commands.break.json"
+  },
+  "3.10.0-20251030-061555": {
+   "atributos": {
+    "anchor": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Negative",
+      "RetryLoop",
+      "offestflag",
+      "positive"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 281,
+   "botsDistintos": 106,
+   "exemplo": {
+    "uid": "f195fc62-691f-4f4f-9623-c4df27f33b7d",
+    "commandName": "loop.commands.break",
+    "packageName": "Loop",
+    "disabled": false,
+    "attributes": []
+   },
+   "exemploArquivo": "Loop/3.10.0-20251030-061555/loop.commands.break.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.7.4-20230214-021503",
+   "para": "3.7.5-20230316-155504",
+   "atributosNovos": [
+    "anchor"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": []
+  },
+  {
+   "de": "3.7.5-20230316-155504",
+   "para": "3.8.1-20231117-175130",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "anchor +['Agreements', 'Attachments', 'AvailsTemplate', 'Events', 'Exclude', 'File', 'L1SnowAllRecords', 'METRICS', 'News', 'Notifications', 'Object', 'Retry', 'SaveExcel', 'TAX', 'Temp', 'iManageReportLoop']"
+   ]
+  },
+  {
+   "de": "3.8.1-20231117-175130",
+   "para": "3.9.2-20241212-064706",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "anchor +['PPCMETRICS', 'ParamountMetrics', 'RetryLoop', 'ViacomMETRICS', 'offestflag']"
+   ]
+  },
+  {
+   "de": "3.9.2-20241212-064706",
+   "para": "3.10.0-20251030-061555",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "anchor +['Negative', 'positive']"
+   ]
+  }
+ ]
+}

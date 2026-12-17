@@ -1,0 +1,1053 @@
+{
+ "package": "Boolean",
+ "command": "assign",
+ "versoes": [
+  "2.1.0-20201014-042509",
+  "2.1.0-20201126-165109",
+  "2.1.0-20210118-184958",
+  "2.1.0-20210227-025413",
+  "2.1.0-20210504-152757",
+  "2.1.0-20210722-143718",
+  "2.2.0-20211011-141617",
+  "2.5.0-20220118-153154",
+  "2.6.4-20220919-050851",
+  "2.7.0-20230104-120816",
+  "2.9.0",
+  "2.11.0",
+  "2.12.0",
+  "2.13.2",
+  "2.13.3"
+ ],
+ "versaoMaisRecente": "2.13.3",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0-20201014-042509": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant"
+     ]
+    },
+    "userDefined": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 22,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "30678c3f-4e39-4035-83b7-4654505f581a",
+    "commandName": "assign",
+    "packageName": "Boolean",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "userDefined",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "M-IsBotExecutedSuccessfully"
+    }
+   },
+   "exemploArquivo": "Boolean/2.1.0-20201014-042509/assign.json"
+  },
+  "2.1.0-20201126-165109": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant"
+     ]
+    },
+    "userDefined": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 8,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "12a0b31d-a244-48ab-a9b3-e554b282e8a0",
+    "commandName": "assign",
+    "packageName": "Boolean",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "userDefined",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "outInvoicePresentFlag"
+    }
+   },
+   "exemploArquivo": "Boolean/2.1.0-20201126-165109/assign.20261105-154204-736.json"
+  },
+  "2.1.0-20210118-184958": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant"
+     ]
+    },
+    "userDefined": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 57,
+   "botsDistintos": 27,
+   "exemplo": {
+    "uid": "75acaf54-9b97-401f-9502-39eefb988f0b",
+    "commandName": "assign",
+    "packageName": "Boolean",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "userDefined",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "M-IsBotExecutedSuccessfully"
+    }
+   },
+   "exemploArquivo": "Boolean/2.1.0-20210118-184958/assign.json"
+  },
+  "2.1.0-20210227-025413": {
+   "atributos": {
+    "boolVar": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant",
+      "variable"
+     ]
+    },
+    "userDefined": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 183,
+   "botsDistintos": 46,
+   "exemplo": {
+    "uid": "8411521c-085e-45a4-b2d4-fc6e4963be5c",
+    "commandName": "assign",
+    "packageName": "Boolean",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "userDefined",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "OShipToMatchFlag"
+    }
+   },
+   "exemploArquivo": "Boolean/2.1.0-20210227-025413/assign.json"
+  },
+  "2.1.0-20210504-152757": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant"
+     ]
+    },
+    "userDefined": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 285,
+   "botsDistintos": 71,
+   "exemplo": {
+    "uid": "06308e87-7072-4ce9-a55b-8150fc56743f",
+    "commandName": "assign",
+    "packageName": "Boolean",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "userDefined",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "OLoginSucessful"
+    }
+   },
+   "exemploArquivo": "Boolean/2.1.0-20210504-152757/assign.20261105-145838-901.json"
+  },
+  "2.1.0-20210722-143718": {
+   "atributos": {
+    "boolVar": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant",
+      "variable"
+     ]
+    },
+    "userDefined": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 61,
+   "botsDistintos": 17,
+   "exemplo": {
+    "uid": "71caa73c-a747-4c31-b8f8-26a1b5665720",
+    "commandName": "assign",
+    "packageName": "Boolean",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "userDefined",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "O_NotASsignedIsZero"
+    }
+   },
+   "exemploArquivo": "Boolean/2.1.0-20210722-143718/assign.20261105-153952-384.json"
+  },
+  "2.2.0-20211011-141617": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant"
+     ]
+    },
+    "userDefined": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 44,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "6a549160-a43d-4472-856d-83c3949c9e0b",
+    "commandName": "assign",
+    "packageName": "Boolean",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "userDefined",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vBoolMailFound"
+    }
+   },
+   "exemploArquivo": "Boolean/2.2.0-20211011-141617/assign.json"
+  },
+  "2.5.0-20220118-153154": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant"
+     ]
+    },
+    "userDefined": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 192,
+   "botsDistintos": 69,
+   "exemplo": {
+    "uid": "bc71fc06-6772-4e2c-a11e-c887ce678178",
+    "commandName": "assign",
+    "packageName": "Boolean",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "userDefined",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vBoolRerunStartIDFound"
+    }
+   },
+   "exemploArquivo": "Boolean/2.5.0-20220118-153154/assign.json"
+  },
+  "2.6.4-20220919-050851": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant"
+     ]
+    },
+    "userDefined": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 106,
+   "botsDistintos": 30,
+   "exemplo": {
+    "uid": "43441fbc-4159-4104-a829-c4890338155e",
+    "commandName": "assign",
+    "packageName": "Boolean",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "userDefined",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "oBool_BlankDivisionColumn"
+    }
+   },
+   "exemploArquivo": "Boolean/2.6.4-20220919-050851/assign.json"
+  },
+  "2.7.0-20230104-120816": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant"
+     ]
+    },
+    "userDefined": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 63,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "1a8fe721-fee1-4407-89b5-5bb7c5fcb0a5",
+    "commandName": "assign",
+    "packageName": "Boolean",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "userDefined",
+      "value": {
+       "type": "STRING",
+       "string": "false"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ValidDomainStatus"
+    }
+   },
+   "exemploArquivo": "Boolean/2.7.0-20230104-120816/assign.20261105-154249-411.json"
+  },
+  "2.9.0": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant"
+     ]
+    },
+    "userDefined": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 153,
+   "botsDistintos": 37,
+   "exemplo": {
+    "uid": "ab2346c2-f5da-4bab-838b-0bde34aa6a15",
+    "commandName": "assign",
+    "packageName": "Boolean",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "userDefined",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Lauch_Login"
+    }
+   },
+   "exemploArquivo": "Boolean/2.9.0/assign.json"
+  },
+  "2.11.0": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant"
+     ]
+    },
+    "userDefined": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 1320,
+   "botsDistintos": 234,
+   "exemplo": {
+    "uid": "515e3546-b95d-4e16-8544-b67125a75182",
+    "commandName": "assign",
+    "packageName": "Boolean",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "userDefined",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "EmailFound"
+    }
+   },
+   "exemploArquivo": "Boolean/2.11.0/assign.json"
+  },
+  "2.12.0": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant"
+     ]
+    },
+    "userDefined": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 578,
+   "botsDistintos": 100,
+   "exemplo": {
+    "uid": "cab711d4-ec50-49ec-a303-ef01f5be42e1",
+    "commandName": "assign",
+    "packageName": "Boolean",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "userDefined",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "SingleCustomerName"
+    }
+   },
+   "exemploArquivo": "Boolean/2.12.0/assign.json"
+  },
+  "2.13.2": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant"
+     ]
+    },
+    "userDefined": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 141,
+   "botsDistintos": 19,
+   "exemplo": {
+    "uid": "a8230e2e-7690-4d1b-a086-46e2153ba3f4",
+    "commandName": "assign",
+    "packageName": "Boolean",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "userDefined",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Processed"
+    }
+   },
+   "exemploArquivo": "Boolean/2.13.2/assign.json"
+  },
+  "2.13.3": {
+   "atributos": {
+    "source": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "constant"
+     ]
+    },
+    "userDefined": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "false",
+      "true"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 235,
+   "botsDistintos": 37,
+   "exemplo": {
+    "uid": "165e305a-a357-4fb5-abdb-5f8119623ba5",
+    "commandName": "assign",
+    "packageName": "Boolean",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "source",
+      "value": {
+       "type": "STRING",
+       "string": "constant"
+      }
+     },
+     {
+      "name": "userDefined",
+      "value": {
+       "type": "STRING",
+       "string": "true"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Filecheck"
+    }
+   },
+   "exemploArquivo": "Boolean/2.13.3/assign.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.1.0-20201014-042509",
+   "para": "2.1.0-20201126-165109",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "userDefined +['true']"
+   ]
+  },
+  {
+   "de": "2.1.0-20210118-184958",
+   "para": "2.1.0-20210227-025413",
+   "atributosNovos": [
+    "boolVar"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "source +['variable']"
+   ]
+  },
+  {
+   "de": "2.1.0-20210227-025413",
+   "para": "2.1.0-20210504-152757",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "boolVar"
+   ],
+   "valoresNovos": []
+  },
+  {
+   "de": "2.1.0-20210504-152757",
+   "para": "2.1.0-20210722-143718",
+   "atributosNovos": [
+    "boolVar"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "source +['variable']"
+   ]
+  },
+  {
+   "de": "2.1.0-20210722-143718",
+   "para": "2.2.0-20211011-141617",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "boolVar"
+   ],
+   "valoresNovos": []
+  }
+ ]
+}

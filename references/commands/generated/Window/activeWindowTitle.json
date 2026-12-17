@@ -1,0 +1,236 @@
+{
+ "package": "Window",
+ "command": "activeWindowTitle",
+ "versoes": [
+  "2.2.0-20201022-121649",
+  "2.3.0-20201123-093430",
+  "2.4.0-20210118-123115",
+  "3.0.0-20210504-085135",
+  "5.4.0-20220118-134952",
+  "5.5.0-20220416-235042",
+  "5.7.1-20220804-040754",
+  "5.11.0",
+  "5.14.1"
+ ],
+ "versaoMaisRecente": "5.14.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20201022-121649": {
+   "atributos": {},
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "77089ffd-c664-4bb7-a2c0-5c21a4d7cb35",
+    "commandName": "activeWindowTitle",
+    "packageName": "Window",
+    "disabled": false,
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vTemp"
+    }
+   },
+   "exemploArquivo": "Window/2.2.0-20201022-121649/activeWindowTitle.json"
+  },
+  "2.3.0-20201123-093430": {
+   "atributos": {},
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "fbcfd675-0db6-4d5f-b19e-d4c911f182fa",
+    "commandName": "activeWindowTitle",
+    "packageName": "Window",
+    "disabled": false,
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vActiveWindowTitle"
+    }
+   },
+   "exemploArquivo": "Window/2.3.0-20201123-093430/activeWindowTitle.20261105-155146-785.json"
+  },
+  "2.4.0-20210118-123115": {
+   "atributos": {},
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "10420ce4-7d1f-4f0e-a461-860956fe566a",
+    "commandName": "activeWindowTitle",
+    "packageName": "Window",
+    "disabled": false,
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vDocNum"
+    }
+   },
+   "exemploArquivo": "Window/2.4.0-20210118-123115/activeWindowTitle.json"
+  },
+  "3.0.0-20210504-085135": {
+   "atributos": {},
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "cb2da92f-d6cd-4d73-84ea-901e5656fcb2",
+    "commandName": "activeWindowTitle",
+    "packageName": "Window",
+    "disabled": false,
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vWindowTitle"
+    }
+   },
+   "exemploArquivo": "Window/3.0.0-20210504-085135/activeWindowTitle.20261105-153931-459.json"
+  },
+  "5.4.0-20220118-134952": {
+   "atributos": {},
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "1e42657d-37bc-493b-b7cd-5944a28959e3",
+    "commandName": "activeWindowTitle",
+    "packageName": "Window",
+    "disabled": false,
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vActiveWindowTitle"
+    }
+   },
+   "exemploArquivo": "Window/5.4.0-20220118-134952/activeWindowTitle.20261105-154124-809.json"
+  },
+  "5.5.0-20220416-235042": {
+   "atributos": {},
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "145b029a-90c8-4c8e-a3f1-bb8e8916634d",
+    "commandName": "activeWindowTitle",
+    "packageName": "Window",
+    "disabled": false,
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vActiveWindowTitle"
+    }
+   },
+   "exemploArquivo": "Window/5.5.0-20220416-235042/activeWindowTitle.20261105-155146-908.json"
+  },
+  "5.7.1-20220804-040754": {
+   "atributos": {},
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "24b5293d-0181-4996-883a-c952e6c38d10",
+    "commandName": "activeWindowTitle",
+    "packageName": "Window",
+    "disabled": false,
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vStrSAPWindowTitle"
+    }
+   },
+   "exemploArquivo": "Window/5.7.1-20220804-040754/activeWindowTitle.20261105-155149-654.json"
+  },
+  "5.11.0": {
+   "atributos": {},
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 23,
+   "botsDistintos": 19,
+   "exemplo": {
+    "uid": "ba0be467-31b9-47ca-9a2b-9931a2279252",
+    "commandName": "activeWindowTitle",
+    "packageName": "Window",
+    "disabled": true,
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "WOSecurityGroupValue"
+    }
+   },
+   "exemploArquivo": "Window/5.11.0/activeWindowTitle.json"
+  },
+  "5.14.1": {
+   "atributos": {},
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 58,
+   "botsDistintos": 54,
+   "exemplo": {
+    "uid": "92262cb5-abe0-499b-8625-dfee014408e0",
+    "commandName": "activeWindowTitle",
+    "packageName": "Window",
+    "disabled": false,
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Main_WindowTitle"
+    }
+   },
+   "exemploArquivo": "Window/5.14.1/activeWindowTitle.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

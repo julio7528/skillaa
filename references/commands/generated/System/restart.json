@@ -1,0 +1,49 @@
+{
+ "package": "System",
+ "command": "restart",
+ "versoes": [
+  "3.9.2-20220421-100102",
+  "3.14.0"
+ ],
+ "versaoMaisRecente": "3.14.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.9.2-20220421-100102": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "5b8f9fa3-8e44-4bce-ac22-68f78a26cb0d",
+    "commandName": "restart",
+    "packageName": "System",
+    "disabled": false
+   },
+   "exemploArquivo": "System/3.9.2-20220421-100102/restart.20261105-154801-322.json"
+  },
+  "3.14.0": {
+   "atributos": {},
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "3ef18582-3cb6-4d10-93eb-0ecb00cf0148",
+    "commandName": "restart",
+    "packageName": "System",
+    "disabled": false
+   },
+   "exemploArquivo": "System/3.14.0/restart.20261105-155335-296.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

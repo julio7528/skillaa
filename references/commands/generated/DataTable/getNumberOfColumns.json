@@ -1,0 +1,621 @@
+{
+ "package": "DataTable",
+ "command": "getNumberOfColumns",
+ "versoes": [
+  "2.8.0-20210504-153459",
+  "4.0.0-20211011-142205",
+  "4.5.1-20220509-073253",
+  "4.6.0-20220920-155212",
+  "4.8.0",
+  "4.10.0",
+  "4.12.1",
+  "4.14.0",
+  "4.15.2",
+  "4.18.0"
+ ],
+ "versaoMaisRecente": "4.18.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.8.0-20210504-153459": {
+   "atributos": {
+    "columnCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "totalColumnSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "daf72769-0254-4610-a866-0c71dfef844d",
+    "commandName": "getNumberOfColumns",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "Configuration_MAP_APPROVERMAIL"
+      }
+     },
+     {
+      "name": "columnCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "totalColumnSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "numberOfColumns"
+    }
+   },
+   "exemploArquivo": "DataTable/2.8.0-20210504-153459/getNumberOfColumns.20261105-155137-520.json"
+  },
+  "4.0.0-20211011-142205": {
+   "atributos": {
+    "columnCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "totalColumnSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "31dad8df-d7a9-4f5e-841b-d732f1b79f33",
+    "commandName": "getNumberOfColumns",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vProjectTable"
+      }
+     },
+     {
+      "name": "columnCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "totalColumnSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vProjectTableColumns"
+    }
+   },
+   "exemploArquivo": "DataTable/4.0.0-20211011-142205/getNumberOfColumns.20261105-154013-446.json"
+  },
+  "4.5.1-20220509-073253": {
+   "atributos": {
+    "columnCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "totalColumnSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 11,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "f8f820d2-3ef5-404c-87ac-aa62db67f43c",
+    "commandName": "getNumberOfColumns",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTbl_Excel"
+      }
+     },
+     {
+      "name": "columnCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "totalColumnSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vNumber_of_Columns"
+    }
+   },
+   "exemploArquivo": "DataTable/4.5.1-20220509-073253/getNumberOfColumns.20261105-154138-797.json"
+  },
+  "4.6.0-20220920-155212": {
+   "atributos": {
+    "columnCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "totalColumnSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 8,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "4bb81675-382b-49db-ae19-c39de5ab96e2",
+    "commandName": "getNumberOfColumns",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTableCustomers"
+      }
+     },
+     {
+      "name": "columnCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "totalColumnSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vNumColumnCount"
+    }
+   },
+   "exemploArquivo": "DataTable/4.6.0-20220920-155212/getNumberOfColumns.20261105-155100-152.json"
+  },
+  "4.8.0": {
+   "atributos": {
+    "columnCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "totalColumnSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "2adcc762-2e12-46a1-9e23-7f01cba73a8b",
+    "commandName": "getNumberOfColumns",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ExcelWorksheetMigration"
+      }
+     },
+     {
+      "name": "columnCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "totalColumnSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "WorksheetMigrationColumns"
+    }
+   },
+   "exemploArquivo": "DataTable/4.8.0/getNumberOfColumns.20261105-154703-225.json"
+  },
+  "4.10.0": {
+   "atributos": {
+    "columnCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "totalColumnSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "fdf51e90-d918-4f7c-af14-dcd0b1488b4e",
+    "commandName": "getNumberOfColumns",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ExcelWorksheetData"
+      }
+     },
+     {
+      "name": "columnCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "totalColumnSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "TotalColumns"
+    }
+   },
+   "exemploArquivo": "DataTable/4.10.0/getNumberOfColumns.20261105-154819-920.json"
+  },
+  "4.12.1": {
+   "atributos": {
+    "columnCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "totalColumnSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 6,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "86d72928-5970-4c4b-a1e7-a5833df1bcf1",
+    "commandName": "getNumberOfColumns",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ExcelSheetData"
+      }
+     },
+     {
+      "name": "columnCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "totalColumnSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "DescriptionTableSize"
+    }
+   },
+   "exemploArquivo": "DataTable/4.12.1/getNumberOfColumns.20261105-154108-924.json"
+  },
+  "4.14.0": {
+   "atributos": {
+    "columnCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "totalColumnSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "9ea3bf58-9f60-4b71-8716-61596f44ffa0",
+    "commandName": "getNumberOfColumns",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "WinopDataTable"
+      }
+     },
+     {
+      "name": "columnCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "totalColumnSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "NumOfColumns"
+    }
+   },
+   "exemploArquivo": "DataTable/4.14.0/getNumberOfColumns.20261105-154745-742.json"
+  },
+  "4.15.2": {
+   "atributos": {
+    "columnCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "totalColumnSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 7,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "5d590517-0502-425f-a387-976493ddb74d",
+    "commandName": "getNumberOfColumns",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "TblDataInput"
+      }
+     },
+     {
+      "name": "columnCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "totalColumnSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "NumberofColumns"
+    }
+   },
+   "exemploArquivo": "DataTable/4.15.2/getNumberOfColumns.20261105-150047-829-1.json"
+  },
+  "4.18.0": {
+   "atributos": {
+    "columnCountSelection": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "totalColumnSelection"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 7,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "627be935-1716-4959-ab5a-7f09785574a7",
+    "commandName": "getNumberOfColumns",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "tTitlesWorksheetTableExcel"
+      }
+     },
+     {
+      "name": "columnCountSelection",
+      "value": {
+       "type": "STRING",
+       "string": "totalColumnSelection"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "ColumnCount"
+    }
+   },
+   "exemploArquivo": "DataTable/4.18.0/getNumberOfColumns.20261105-155042-678.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

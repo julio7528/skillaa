@@ -1,0 +1,72 @@
+{
+ "package": "JSONHandler",
+ "command": "Initialize",
+ "versoes": [
+  "1.2-20200521-104916"
+ ],
+ "versaoMaisRecente": "1.2-20200521-104916",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "1.2-20200521-104916": {
+   "atributos": {
+    "jsonString": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "e69f6633-44ba-4e5e-b2b2-e0f6a088ea5f",
+    "commandName": "Initialize",
+    "packageName": "JSONHandler",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "STRING",
+       "string": "Default"
+      }
+     },
+     {
+      "name": "jsonString",
+      "value": {
+       "type": "STRING",
+       "expression": "$jsonString$"
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "message"
+    }
+   },
+   "exemploArquivo": "JSONHandler/1.2-20200521-104916/Initialize.20261105-155139-095.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

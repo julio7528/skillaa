@@ -1,0 +1,1039 @@
+{
+ "package": "Application",
+ "command": "runApp",
+ "versoes": [
+  "2.1.0-20200921-085720",
+  "2.1.0-20201112-223329",
+  "2.1.0-20210118-184957",
+  "2.1.0-20210227-025412",
+  "3.0.0-20210504-152755",
+  "3.1.0-20210722-143717",
+  "3.2.0-20211011-141616",
+  "3.4.0-20220118-133453",
+  "3.5.0-20220416-233350",
+  "3.6.1-20221014-042725",
+  "3.7.0-20221226-112745",
+  "3.8.0",
+  "3.9.0",
+  "3.11.0",
+  "3.11.2"
+ ],
+ "versaoMaisRecente": "3.11.2",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.1.0-20200921-085720": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "parameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "startInPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 31,
+   "botsDistintos": 22,
+   "exemplo": {
+    "uid": "2aaead80-b532-491b-8637-16b7794d28e1",
+    "commandName": "runApp",
+    "packageName": "Application",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vSAPPath$"
+      }
+     },
+     {
+      "name": "startInPath",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "parameters",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Application/2.1.0-20200921-085720/runApp.json"
+  },
+  "2.1.0-20201112-223329": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "parameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "startInPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 11,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "80fcc19b-41f5-4546-9923-4c3c5ce19a9f",
+    "commandName": "runApp",
+    "packageName": "Application",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file://Taskkill"
+      }
+     },
+     {
+      "name": "startInPath",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "parameters",
+      "value": {
+       "type": "STRING",
+       "string": "/im msedge.exe /f /t"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Application/2.1.0-20201112-223329/runApp.20261105-154200-247.json"
+  },
+  "2.1.0-20210118-184957": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "parameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "startInPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 172,
+   "botsDistintos": 20,
+   "exemplo": {
+    "uid": "8b760abf-d767-49da-9b88-2fa9d7cf4b8f",
+    "commandName": "runApp",
+    "packageName": "Application",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file://taskkill.exe"
+      }
+     },
+     {
+      "name": "startInPath",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "parameters",
+      "value": {
+       "type": "STRING",
+       "string": "/f /im excel.exe"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Application/2.1.0-20210118-184957/runApp.json"
+  },
+  "2.1.0-20210227-025412": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "parameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "startInPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "eb49f18a-7358-4c78-bc60-09558c7e6398",
+    "commandName": "runApp",
+    "packageName": "Application",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file://taskkill.exe"
+      }
+     },
+     {
+      "name": "startInPath",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "parameters",
+      "value": {
+       "type": "STRING",
+       "string": "/f /im chrome.exe"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Application/2.1.0-20210227-025412/runApp.json"
+  },
+  "3.0.0-20210504-152755": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "parameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "startInPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 80,
+   "botsDistintos": 27,
+   "exemplo": {
+    "uid": "ee303bff-93f9-42bb-aa28-63d88e1f5f51",
+    "commandName": "runApp",
+    "packageName": "Application",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file://taskkill.exe"
+      }
+     },
+     {
+      "name": "startInPath",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "parameters",
+      "value": {
+       "type": "STRING",
+       "string": "/f /im iwsingleton.exe"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Application/3.0.0-20210504-152755/runApp.json"
+  },
+  "3.1.0-20210722-143717": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "parameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "startInPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 16,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "2e56827d-9714-4f35-a0de-efec38daaa55",
+    "commandName": "runApp",
+    "packageName": "Application",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file://taskkill"
+      }
+     },
+     {
+      "name": "startInPath",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "parameters",
+      "value": {
+       "type": "STRING",
+       "string": "/F /T /IM outlook.exe"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Application/3.1.0-20210722-143717/runApp.20261105-155122-730.json"
+  },
+  "3.2.0-20211011-141616": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "parameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "startInPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 33,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "467677ad-4019-43d7-a3e6-4785be475c9d",
+    "commandName": "runApp",
+    "packageName": "Application",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file://taskkill"
+      }
+     },
+     {
+      "name": "startInPath",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "parameters",
+      "value": {
+       "type": "STRING",
+       "string": "/im iexplore.exe"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Application/3.2.0-20211011-141616/runApp.20261105-155154-296.json"
+  },
+  "3.4.0-20220118-133453": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "parameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "mlcfg32.cpl"
+     ]
+    },
+    "startInPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 12,
+   "botsDistintos": 9,
+   "exemplo": {
+    "uid": "7d0c695b-5c6e-43bb-b6b6-f22c76cebcea",
+    "commandName": "runApp",
+    "packageName": "Application",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$inSAPPath$"
+      }
+     },
+     {
+      "name": "startInPath",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "parameters",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Application/3.4.0-20220118-133453/runApp.json"
+  },
+  "3.5.0-20220416-233350": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "parameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "startInPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 22,
+   "botsDistintos": 16,
+   "exemplo": {
+    "uid": "66a9bf8f-f212-4c58-9717-1e4fa7162745",
+    "commandName": "runApp",
+    "packageName": "Application",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file://TASKKILL"
+      }
+     },
+     {
+      "name": "startInPath",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "parameters",
+      "value": {
+       "type": "STRING",
+       "expression": "/F /T /IM $ProcessName$.exe"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Application/3.5.0-20220416-233350/runApp.json"
+  },
+  "3.6.1-20221014-042725": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "parameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "startInPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "1dc936c4-5d66-4bb0-9417-dc540c424b7a",
+    "commandName": "runApp",
+    "packageName": "Application",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$iConfigData{\"Global - OutlookFilePath\"}$"
+      }
+     },
+     {
+      "name": "startInPath",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "parameters",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Application/3.6.1-20221014-042725/runApp.20261105-155100-329.json"
+  },
+  "3.7.0-20221226-112745": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "parameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "startInPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "38392566-6734-4e8a-a83d-1519f3637f26",
+    "commandName": "runApp",
+    "packageName": "Application",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file://TASKKILL"
+      }
+     },
+     {
+      "name": "startInPath",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "parameters",
+      "value": {
+       "type": "STRING",
+       "string": "/F /T /IM excel.exe"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Application/3.7.0-20221226-112745/runApp.20261105-154225-737.json"
+  },
+  "3.8.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "parameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "startInPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 10,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "58cea08d-43ea-4fc8-a2ae-17f1b49dce54",
+    "commandName": "runApp",
+    "packageName": "Application",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$WOTrafficAppPath$"
+      }
+     },
+     {
+      "name": "startInPath",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "parameters",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Application/3.8.0/runApp.json"
+  },
+  "3.9.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "parameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "startInPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 126,
+   "botsDistintos": 83,
+   "exemplo": {
+    "uid": "6bdfd41a-6621-4c70-8578-96eda4051f3a",
+    "commandName": "runApp",
+    "packageName": "Application",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///C:/Program%20Files/WOTraffic/PROD/WOTraffic.exe"
+      }
+     },
+     {
+      "name": "startInPath",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "parameters",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Application/3.9.0/runApp.json"
+  },
+  "3.11.0": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "parameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "startInPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 77,
+   "botsDistintos": 20,
+   "exemplo": {
+    "uid": "4d5414b7-a008-439c-ae0f-449bcfd5e884",
+    "commandName": "runApp",
+    "packageName": "Application",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file://taskkill"
+      }
+     },
+     {
+      "name": "startInPath",
+      "value": {
+       "type": "STRING",
+       "string": ""
+      }
+     },
+     {
+      "name": "parameters",
+      "value": {
+       "type": "STRING",
+       "string": "/im saplogon.exe"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Application/3.11.0/runApp.20261105-154127-352.json"
+  },
+  "3.11.2": {
+   "atributos": {
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "parameters": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "startInPath": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 46,
+   "botsDistintos": 40,
+   "exemplo": {
+    "uid": "413f4d37-24a3-47bd-a204-4fc402314714",
+    "commandName": "runApp",
+    "packageName": "Application",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe"
+      }
+     },
+     {
+      "name": "startInPath",
+      "value": {
+       "type": "STRING",
+       "string": "C:\\Users\\JadhavM0524\\Documents\\AI\\OneDrive_1_3-17-2026\\20 file test"
+      }
+     },
+     {
+      "name": "parameters",
+      "value": {
+       "type": "STRING",
+       "string": "python .\\v23_1_res_schedule_consolidation_hardened_with_instructions.py"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Application/3.11.2/runApp.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.2.0-20211011-141616",
+   "para": "3.4.0-20220118-133453",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "parameters +['mlcfg32.cpl']"
+   ]
+  }
+ ]
+}

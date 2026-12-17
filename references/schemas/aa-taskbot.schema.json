@@ -1,0 +1,209 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/automation-anywhere/a360/taskbot.schema.json",
+  "title": "Automation Anywhere A360 Task Bot export (starter schema)",
+  "description": "Conservative schema inferred from one supplied Task Bot export. Not vendor-certified. Unknown properties are preserved; confirm required fields with real exports.",
+  "type": "object",
+  "properties": {
+    "triggers": {
+      "type": "array",
+      "items": {}
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/node"
+      }
+    },
+    "variables": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/variable"
+      }
+    },
+    "packages": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/package"
+      }
+    },
+    "properties": {
+      "type": "object"
+    },
+    "workItemTemplateName": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "nodes"
+  ],
+  "additionalProperties": true,
+  "$defs": {
+    "node": {
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string"
+        },
+        "commandName": {
+          "type": "string"
+        },
+        "packageName": {
+          "type": "string"
+        },
+        "disabled": {
+          "type": "boolean"
+        },
+        "attributes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/attribute"
+          }
+        },
+        "children": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/node"
+          }
+        },
+        "branches": {
+          "type": "array",
+          "items": {}
+        },
+        "returnTo": {
+          "$ref": "#/$defs/typedValue"
+        }
+      },
+      "required": [
+        "commandName",
+        "packageName"
+      ],
+      "additionalProperties": true
+    },
+    "attribute": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "value": {
+          "$ref": "#/$defs/typedValue"
+        },
+        "attributes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/attribute"
+          }
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "additionalProperties": true
+    },
+    "typedValue": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string"
+        },
+        "string": {
+          "type": "string"
+        },
+        "number": {
+          "type": [
+            "string",
+            "number"
+          ]
+        },
+        "boolean": {
+          "type": "boolean"
+        },
+        "expression": {
+          "type": "string"
+        },
+        "variableName": {
+          "type": "string"
+        },
+        "taskbotInput": {
+          "type": "object"
+        },
+        "taskbotFile": {
+          "type": "object"
+        },
+        "uiObject": {
+          "type": "object"
+        },
+        "uiObjectWindow": {
+          "type": "object"
+        },
+        "conditionalName": {
+          "type": "string"
+        },
+        "packageName": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "type"
+      ],
+      "additionalProperties": true
+    },
+    "variable": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "subtype": {
+          "type": "string"
+        },
+        "readOnly": {
+          "type": "boolean"
+        },
+        "input": {
+          "type": "boolean"
+        },
+        "output": {
+          "type": "boolean"
+        },
+        "defaultValue": {
+          "$ref": "#/$defs/typedValue"
+        }
+      },
+      "required": [
+        "name",
+        "type"
+      ],
+      "additionalProperties": true
+    },
+    "package": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "settingsAttributes": {
+          "type": "array"
+        }
+      },
+      "required": [
+        "name",
+        "version"
+      ],
+      "additionalProperties": true
+    }
+  }
+}

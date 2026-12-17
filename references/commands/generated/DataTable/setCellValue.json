@@ -1,0 +1,2302 @@
+{
+ "package": "DataTable",
+ "command": "setCellValue",
+ "versoes": [
+  "2.5.0-20201201-130615",
+  "2.6.0-20210118-185831",
+  "2.7.0-20210227-030044",
+  "2.8.0-20210504-153459",
+  "3.0.0-20210722-144817",
+  "4.0.0-20211011-142205",
+  "4.5.1-20220509-073253",
+  "4.6.0-20220920-155212",
+  "4.7.2-20230106-071425",
+  "4.8.0",
+  "4.10.0",
+  "4.11.0",
+  "4.12.1",
+  "4.14.0",
+  "4.15.2",
+  "4.18.0"
+ ],
+ "versaoMaisRecente": "4.18.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.5.0-20201201-130615": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ID",
+      "Payable"
+     ]
+    },
+    "columnType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "colIndex",
+      "colName"
+     ]
+    },
+    "rowPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 13,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "551869fc-06d2-485c-8396-329f22a3a08e",
+    "commandName": "setCellValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vFinalWQInputTable"
+      }
+     },
+     {
+      "name": "rowPosition",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "columnType",
+      "value": {
+       "type": "STRING",
+       "string": "colName"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "string": "ID"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "STRING",
+       "expression": "$vCurrentRow0$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/2.5.0-20201201-130615/setCellValue.20261105-154125-929.json"
+  },
+  "2.6.0-20210118-185831": {
+   "atributos": {
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Amount",
+      "Lists-ProgramName",
+      "Lists-Variant",
+      "Payee",
+      "Program"
+     ]
+    },
+    "columnType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "colName"
+     ]
+    },
+    "rowPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "False",
+      "True"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 222,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "d3a58217-5079-443d-a124-b7ec5c8a9536",
+    "commandName": "setCellValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vFinal_DataTable"
+      }
+     },
+     {
+      "name": "rowPosition",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "columnType",
+      "value": {
+       "type": "STRING",
+       "string": "colName"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "string": "SAP - Latest Parameters Entered Flag"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "STRING",
+       "string": "False"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/2.6.0-20210118-185831/setCellValue.20261105-155231-875.json"
+  },
+  "2.7.0-20210227-030044": {
+   "atributos": {
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Amount",
+      "Country",
+      "CustomFreightAmount",
+      "CustomTaxAmount",
+      "CustomTaxRate",
+      "Description",
+      "Exception",
+      "ExceptionReason",
+      "Field",
+      "ID",
+      "Quantity",
+      "QuantityOrdered",
+      "SurchargeAmount",
+      "SurchargeVAT",
+      "TotalPrice",
+      "UnitPrice"
+     ]
+    },
+    "columnType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "colName"
+     ]
+    },
+    "rowPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 17,
+   "ocorrencias": 97,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "bb556769-e4c1-4b3b-b9d4-acfddb8ea9bb",
+    "commandName": "setCellValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vCurrentItemDataTable"
+      }
+     },
+     {
+      "name": "rowPosition",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "columnType",
+      "value": {
+       "type": "STRING",
+       "string": "colName"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "string": "Exception"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "STRING",
+       "string": "Business Referral Exception"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/2.7.0-20210227-030044/setCellValue.20261105-155239-341.json"
+  },
+  "2.8.0-20210504-153459": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Amount",
+      "Ancillary",
+      "Cell",
+      "ChileOrTelefe",
+      "Config_CollectorEmail",
+      "CustomFreightAmount",
+      "CustomTaxAmount",
+      "CustomTaxRate",
+      "Excel_AnalystName",
+      "Excel_Collector",
+      "Exception",
+      "ExceptionReason",
+      "Field",
+      "ID",
+      "Id",
+      "Outlook_AttachmentPath",
+      "Payable",
+      "Quantity",
+      "QuantityOrdered",
+      "Region",
+      "SurchargeAmount",
+      "SurchargeVAT",
+      "TDS_CustomerEmailAddress",
+      "TotalPrice"
+     ],
+     "valoresObservadosTruncados": 31
+    },
+    "columnType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "colIndex",
+      "colName"
+     ]
+    },
+    "rowPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "False",
+      "Rejected",
+      "True"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 38,
+   "ocorrencias": 299,
+   "botsDistintos": 26,
+   "exemplo": {
+    "uid": "e101fdd6-2f4b-4071-9252-9e56b7ce255b",
+    "commandName": "setCellValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vFinalDatatable"
+      }
+     },
+     {
+      "name": "rowPosition",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "columnType",
+      "value": {
+       "type": "STRING",
+       "string": "colName"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "string": "VIN"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "STRING",
+       "expression": "$vVINNumber$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/2.8.0-20210504-153459/setCellValue.20261105-155211-272.json"
+  },
+  "3.0.0-20210722-144817": {
+   "atributos": {
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Ledger",
+      "Name"
+     ]
+    },
+    "columnType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "colName"
+     ]
+    },
+    "rowPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 9,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "4099ed7e-bc66-4c94-954b-7dc2b5f62d45",
+    "commandName": "setCellValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vFinalWQInputTable"
+      }
+     },
+     {
+      "name": "rowPosition",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "columnType",
+      "value": {
+       "type": "STRING",
+       "string": "colName"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "string": "CO Code"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "STRING",
+       "expression": "$vRecordTempQueueData[2]$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/3.0.0-20210722-144817/setCellValue.20261105-155336-955.json"
+  },
+  "4.0.0-20211011-142205": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Advertiser",
+      "Agency",
+      "Channel",
+      "Curr",
+      "Currency",
+      "EmailSubject",
+      "InputFilePath",
+      "N10StatementFilePath",
+      "StatementFolderPath",
+      "Station",
+      "Type"
+     ]
+    },
+    "columnType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "colIndex",
+      "colName"
+     ]
+    },
+    "rowPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "COMPLETED",
+      "Default_Output_File_Path",
+      "UNAPPLIEDCASH"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 17,
+   "ocorrencias": 282,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "a090bc83-fb91-419e-846c-f6d68fddd611",
+    "commandName": "setCellValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vTableDetailedQueueReport"
+      }
+     },
+     {
+      "name": "rowPosition",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "columnType",
+      "value": {
+       "type": "STRING",
+       "string": "colIndex"
+      }
+     },
+     {
+      "name": "columnIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "STRING",
+       "expression": "$vTableBusinessItemData[0]{\"Company Code\"}$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.0.0-20211011-142205/setCellValue.json"
+  },
+  "4.5.1-20220509-073253": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Advertiser",
+      "Brand",
+      "Comments",
+      "Crcy",
+      "Ctr",
+      "Curr",
+      "Currency",
+      "Description",
+      "Division",
+      "DocumentNo",
+      "EmailSubject",
+      "Exception",
+      "ExceptionReason",
+      "ID",
+      "InputFilePath",
+      "OPA",
+      "OPI",
+      "PayT",
+      "Payable",
+      "Reference",
+      "StatementFilePath",
+      "StatementFolderPath",
+      "Status",
+      "Type"
+     ]
+    },
+    "columnType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "colIndex",
+      "colName"
+     ]
+    },
+    "rowPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "COMPLETED",
+      "Default_Output_File_Path",
+      "False",
+      "True"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 31,
+   "ocorrencias": 293,
+   "botsDistintos": 17,
+   "exemplo": {
+    "uid": "8388ca1f-4e9d-40cf-907a-b90ef22fee7f",
+    "commandName": "setCellValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vCurrentItemDataTable"
+      }
+     },
+     {
+      "name": "rowPosition",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "columnType",
+      "value": {
+       "type": "STRING",
+       "string": "colName"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "string": "ExceptionReason"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "STRING",
+       "expression": "$VExceptionMessage$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.5.1-20220509-073253/setCellValue.20261105-155239-552.json"
+  },
+  "4.6.0-20220920-155212": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Account",
+      "AccountAssignment",
+      "Active",
+      "Amount",
+      "AttachmentFile_Received",
+      "BirthDate",
+      "Brand",
+      "Category",
+      "Classification",
+      "CompanyCode",
+      "ContactID",
+      "CreditMemoDate",
+      "Currency",
+      "CurrencyName",
+      "EmailSubject",
+      "Ethnicity",
+      "EthnicityDetail",
+      "ExpenseDescription",
+      "FilePath",
+      "FirstName",
+      "From",
+      "Gender",
+      "Group",
+      "ID"
+     ],
+     "valoresObservadosTruncados": 59
+    },
+    "columnType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "colIndex",
+      "colName"
+     ]
+    },
+    "rowPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "COMPLETED",
+      "Default_Output_File_Path",
+      "Drama",
+      "New",
+      "True",
+      "Update"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 86,
+   "ocorrencias": 366,
+   "botsDistintos": 22,
+   "exemplo": {
+    "uid": "2970ab73-c900-44e8-b37d-40ac116e4212",
+    "commandName": "setCellValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "BroadcastSeson_Table"
+      }
+     },
+     {
+      "name": "rowPosition",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$Num_row$"
+      }
+     },
+     {
+      "name": "columnType",
+      "value": {
+       "type": "STRING",
+       "string": "colName"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "string": "Broadcast Show Id"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "STRING",
+       "expression": "$Broadcastshow_ID$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.6.0-20220920-155212/setCellValue.json"
+  },
+  "4.7.2-20230106-071425": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Active",
+      "AttachmentPath",
+      "Brand",
+      "Category",
+      "ID",
+      "ProductionCompany",
+      "ShowName",
+      "SitePageName",
+      "Status"
+     ]
+    },
+    "columnType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "colIndex",
+      "colName"
+     ]
+    },
+    "rowPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Drama",
+      "New",
+      "No",
+      "True",
+      "Update",
+      "Yes"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 16,
+   "ocorrencias": 74,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "a7048ad5-5eb4-4642-8813-b041936d7abe",
+    "commandName": "setCellValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "BrokenLinkFinalReport"
+      }
+     },
+     {
+      "name": "rowPosition",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "columnType",
+      "value": {
+       "type": "STRING",
+       "string": "colName"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "string": "Page Name"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "STRING",
+       "expression": "$BrokenLinkFinalReportRec{\"Page Name\"}$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.7.2-20230106-071425/setCellValue.json"
+  },
+  "4.8.0": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Account",
+      "ApprovalFlowType",
+      "AttachmentPath",
+      "BotCreatedInputFilePath",
+      "Comments",
+      "Count",
+      "Description",
+      "EmailCc",
+      "EmailFrom",
+      "EmailSender",
+      "EmailSentDateTime",
+      "EmailSubject",
+      "EmailTo",
+      "EmailUID",
+      "ID",
+      "InvSubmissionMethod",
+      "IsSaveEmail",
+      "Key",
+      "LineItemNumber",
+      "Name",
+      "NewDocumentNumber",
+      "OrderID",
+      "Price",
+      "Project"
+     ],
+     "valoresObservadosTruncados": 31
+    },
+    "columnType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "colIndex",
+      "colName"
+     ]
+    },
+    "rowPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "False",
+      "K",
+      "P",
+      "True"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 40,
+   "ocorrencias": 105,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "257c360c-fd3d-4478-bb47-3463631c4004",
+    "commandName": "setCellValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "FactoringToDoTable"
+      }
+     },
+     {
+      "name": "rowPosition",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$TableRowCount$"
+      }
+     },
+     {
+      "name": "columnType",
+      "value": {
+       "type": "STRING",
+       "string": "colName"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "string": "NewDocumentNumber"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "STRING",
+       "string": "Documemt date is in the future. Please review."
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.8.0/setCellValue.json"
+  },
+  "4.10.0": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "AccountAssignment",
+      "Assignment",
+      "AttachmentPath",
+      "Bureau",
+      "CRExcelPath",
+      "CellAddress",
+      "ColumnTitle",
+      "CompanyCode",
+      "Country",
+      "CurrencySymbol",
+      "Date",
+      "EmailAddress",
+      "Employee",
+      "FieldName",
+      "FileName",
+      "ID",
+      "IPSBatch",
+      "IPSBox",
+      "IPSDocumentID",
+      "IPSInvoiceID",
+      "IPSItemID",
+      "IPSQueueName",
+      "IPSRouted",
+      "IPSVIN"
+     ],
+     "valoresObservadosTruncados": 36
+    },
+    "columnType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "colIndex",
+      "colName"
+     ]
+    },
+    "rowPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "True"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 43,
+   "ocorrencias": 171,
+   "botsDistintos": 12,
+   "exemplo": {
+    "uid": "1f40015a-ed3d-461f-8181-767cd50ed63e",
+    "commandName": "setCellValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "FinalSalesforce_export"
+      }
+     },
+     {
+      "name": "rowPosition",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$Row_cout$"
+      }
+     },
+     {
+      "name": "columnType",
+      "value": {
+       "type": "STRING",
+       "string": "colName"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "string": "Employee Role"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "STRING",
+       "expression": "$ListItemSF{\"Employee_Role__c\"}$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.10.0/setCellValue.json"
+  },
+  "4.11.0": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Amount",
+      "Applicant",
+      "ApplicantEmail",
+      "Approver",
+      "Brand",
+      "CompanyCode",
+      "CostCenter",
+      "Currency",
+      "Description",
+      "EndDate",
+      "GLAccountNumber",
+      "InternalOrderNumber",
+      "InvoiceRequestID",
+      "Location",
+      "MIEType",
+      "Name",
+      "PNumber",
+      "Percentage",
+      "PersonResponsible",
+      "Program",
+      "ProjectName",
+      "ProjectType",
+      "Region",
+      "StartDate"
+     ],
+     "valoresObservadosTruncados": 32
+    },
+    "columnType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "colIndex",
+      "colName"
+     ]
+    },
+    "rowPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "False",
+      "Invoice",
+      "NA",
+      "True",
+      "non-PO"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 44,
+   "ocorrencias": 210,
+   "botsDistintos": 24,
+   "exemplo": {
+    "uid": "998e6fe9-745d-4b3a-b69f-70a7b45426c9",
+    "commandName": "setCellValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "CY_Nick_Studios_Items"
+      }
+     },
+     {
+      "name": "rowPosition",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "columnType",
+      "value": {
+       "type": "STRING",
+       "string": "colIndex"
+      }
+     },
+     {
+      "name": "columnIndex",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "STRING",
+       "expression": "$FieldName$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.11.0/setCellValue.json"
+  },
+  "4.12.1": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AccountNumber",
+      "Advertiser",
+      "Agency",
+      "Amount",
+      "AttachmentFullPath",
+      "AttachmentName",
+      "AttachmentsPath",
+      "AzureAccountNumber",
+      "AzureBankKey",
+      "AzureCurrency",
+      "AzureIBANNumber",
+      "AzureInvoiceDate",
+      "AzureInvoiceNumber",
+      "AzureTaxAmount",
+      "AzureTotalAmount",
+      "AzureVendorName",
+      "BankKey",
+      "CPR",
+      "Campaign",
+      "Comments",
+      "Cost",
+      "Curr",
+      "Currency",
+      "Description"
+     ],
+     "valoresObservadosTruncados": 60
+    },
+    "columnType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "colIndex",
+      "colName"
+     ]
+    },
+    "rowPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Available",
+      "Bundle",
+      "CAN",
+      "Default_Output_File_Path",
+      "Exists",
+      "Failed",
+      "Invalid",
+      "NotAvailable",
+      "Paramount",
+      "Single",
+      "Success",
+      "Thematic",
+      "USA",
+      "Valid"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 101,
+   "ocorrencias": 603,
+   "botsDistintos": 35,
+   "exemplo": {
+    "uid": "968b7273-87ad-4248-97ea-995a8fc4ebc7",
+    "commandName": "setCellValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vFinalWQInputTable"
+      }
+     },
+     {
+      "name": "rowPosition",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "columnType",
+      "value": {
+       "type": "STRING",
+       "string": "colName"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "string": "Owner Name"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "STRING",
+       "expression": "$vRecordTempQueueData[2]$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.12.1/setCellValue.json"
+  },
+  "4.14.0": {
+   "atributos": {
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Agency",
+      "BREStatus",
+      "CollectorEmailAddress",
+      "CustomerEmailAddress",
+      "CustomerName",
+      "EmailSubject",
+      "ExceptionDetails",
+      "HoldingCompanyName",
+      "InputFilePath",
+      "State",
+      "StatementFilePath",
+      "StatementFolderPath",
+      "Status",
+      "Type"
+     ]
+    },
+    "columnType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "colName"
+     ]
+    },
+    "rowPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Default_Output_File_Path",
+      "News",
+      "True"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 22,
+   "ocorrencias": 33,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "40f3177d-1ed4-45c5-8df5-93d4ad9e1ab8",
+    "commandName": "setCellValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ExistingCustomersList"
+      }
+     },
+     {
+      "name": "rowPosition",
+      "value": {
+       "type": "NUMBER",
+       "expression": "$TempRowIndex$"
+      }
+     },
+     {
+      "name": "columnType",
+      "value": {
+       "type": "STRING",
+       "string": "colName"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "string": "HoldingCompanyName"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "STRING",
+       "expression": "$HoldingCompanyName$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.14.0/setCellValue.json"
+  },
+  "4.15.2": {
+   "atributos": {
+    "columnIndex": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Agency",
+      "AgencyRollUp",
+      "BREStatus",
+      "Campaign",
+      "CollectorEmailAddress",
+      "CollectorName",
+      "Comments",
+      "CompanyCode-Master",
+      "Country-Pdf",
+      "Currency",
+      "CustomerEmailAddress",
+      "CustomerName",
+      "CustomerName-Pdf",
+      "DocumentType-Master",
+      "EmailSubject",
+      "ExceptionDetails",
+      "FTCYear-Master",
+      "FileName",
+      "FxRates-Master",
+      "GenAIResponses",
+      "HoldingCompanyName",
+      "InputFilePath",
+      "InvoiceReference-Pdf",
+      "LCAmount-Pdf"
+     ],
+     "valoresObservadosTruncados": 42
+    },
+    "columnType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "colIndex",
+      "colName"
+     ]
+    },
+    "rowPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "expression",
+      "number"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Available",
+      "Default_Output_File_Path",
+      "NA",
+      "True"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 48,
+   "ocorrencias": 271,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "4eac3de7-d249-4d56-9adf-33bcc28f453b",
+    "commandName": "setCellValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "DatatableQueueData"
+      }
+     },
+     {
+      "name": "rowPosition",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "columnType",
+      "value": {
+       "type": "STRING",
+       "string": "colName"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "string": "Agency"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "STRING",
+       "expression": "$Agency$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.15.2/setCellValue.20261105-155118-554.json"
+  },
+  "4.18.0": {
+   "atributos": {
+    "columnName": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Account",
+      "AgencyRollUp",
+      "BREStatus",
+      "CollectorEmailAddress",
+      "CollectorName",
+      "CustomerEmailAddress",
+      "CustomerName",
+      "EmailReceivedDate",
+      "EmailReceivedTime",
+      "EmailSubject",
+      "ExceptionDetails",
+      "FileCount",
+      "FirstName",
+      "FolderPath",
+      "From",
+      "Group",
+      "HoldingCompanyName",
+      "InputFilePath",
+      "JobTitle",
+      "LastName",
+      "ManagerEmail",
+      "RITMNumber",
+      "ScTaskNumber",
+      "ShortDesc"
+     ],
+     "valoresObservadosTruncados": 29
+    },
+    "columnType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "colName"
+     ]
+    },
+    "rowPosition": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Default_Output_File_Path",
+      "RPA"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 31,
+   "ocorrencias": 105,
+   "botsDistintos": 5,
+   "exemplo": {
+    "uid": "417125f5-33f3-415f-87ec-386bda762341",
+    "commandName": "setCellValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "DatatableQueueData"
+      }
+     },
+     {
+      "name": "rowPosition",
+      "value": {
+       "type": "NUMBER",
+       "number": "0"
+      }
+     },
+     {
+      "name": "columnType",
+      "value": {
+       "type": "STRING",
+       "string": "colName"
+      }
+     },
+     {
+      "name": "columnName",
+      "value": {
+       "type": "STRING",
+       "string": "CollectorName"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "STRING",
+       "expression": "$AgingCollectorName$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DataTable/4.18.0/setCellValue.20261105-155120-374.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.5.0-20201201-130615",
+   "para": "2.6.0-20210118-185831",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "columnIndex"
+   ],
+   "valoresNovos": [
+    "columnName +['Amount', 'Lists-ProgramName', 'Lists-Variant', 'Payee', 'Program']",
+    "value +['False', 'True']"
+   ]
+  },
+  {
+   "de": "2.6.0-20210118-185831",
+   "para": "2.7.0-20210227-030044",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "columnName +['Country', 'CustomFreightAmount', 'CustomTaxAmount', 'CustomTaxRate', 'Description', 'Exception', 'ExceptionReason', 'Field', 'ID', 'Quantity', 'QuantityOrdered', 'SurchargeAmount', 'SurchargeVAT', 'TotalPrice', 'UnitPrice']"
+   ]
+  },
+  {
+   "de": "2.7.0-20210227-030044",
+   "para": "2.8.0-20210504-153459",
+   "atributosNovos": [
+    "columnIndex"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "columnName +['Ancillary', 'Cell', 'ChileOrTelefe', 'Config_CollectorEmail', 'Excel_AnalystName', 'Excel_Collector', 'Id', 'Outlook_AttachmentPath', 'Payable', 'Region', 'TDS_CustomerEmailAddress']",
+    "columnType +['colIndex']",
+    "value +['False', 'Rejected', 'True']"
+   ]
+  },
+  {
+   "de": "2.8.0-20210504-153459",
+   "para": "3.0.0-20210722-144817",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "columnIndex"
+   ],
+   "valoresNovos": [
+    "columnName +['Ledger', 'Name']"
+   ]
+  },
+  {
+   "de": "3.0.0-20210722-144817",
+   "para": "4.0.0-20211011-142205",
+   "atributosNovos": [
+    "columnIndex"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "columnName +['Advertiser', 'Agency', 'Channel', 'Curr', 'Currency', 'EmailSubject', 'InputFilePath', 'N10StatementFilePath', 'StatementFolderPath', 'Station', 'Type']",
+    "columnType +['colIndex']",
+    "value +['COMPLETED', 'Default_Output_File_Path', 'UNAPPLIEDCASH']"
+   ]
+  },
+  {
+   "de": "4.0.0-20211011-142205",
+   "para": "4.5.1-20220509-073253",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "columnName +['Brand', 'Comments', 'Crcy', 'Ctr', 'Description', 'Division', 'DocumentNo', 'Exception', 'ExceptionReason', 'ID', 'OPA', 'OPI', 'PayT', 'Payable', 'Reference', 'StatementFilePath', 'Status']",
+    "value +['False', 'True']"
+   ]
+  },
+  {
+   "de": "4.5.1-20220509-073253",
+   "para": "4.6.0-20220920-155212",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "columnName +['Account', 'AccountAssignment', 'Active', 'Amount', 'AttachmentFile_Received', 'BirthDate', 'Category', 'Classification', 'CompanyCode', 'ContactID', 'CreditMemoDate', 'CurrencyName', 'Ethnicity', 'EthnicityDetail', 'ExpenseDescription', 'FilePath', 'FirstName', 'From', 'Gender', 'Group']",
+    "value +['Drama', 'New', 'Update']"
+   ]
+  },
+  {
+   "de": "4.6.0-20220920-155212",
+   "para": "4.7.2-20230106-071425",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "columnName +['AttachmentPath', 'ProductionCompany', 'ShowName', 'SitePageName', 'Status']",
+    "value +['No', 'Yes']"
+   ]
+  },
+  {
+   "de": "4.7.2-20230106-071425",
+   "para": "4.8.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "columnName +['Account', 'ApprovalFlowType', 'BotCreatedInputFilePath', 'Comments', 'Count', 'Description', 'EmailCc', 'EmailFrom', 'EmailSender', 'EmailSentDateTime', 'EmailSubject', 'EmailTo', 'EmailUID', 'InvSubmissionMethod', 'IsSaveEmail', 'Key', 'LineItemNumber', 'Name', 'NewDocumentNumber', 'OrderID', 'Price', 'Project']",
+    "value +['False', 'K', 'P']"
+   ]
+  },
+  {
+   "de": "4.8.0",
+   "para": "4.10.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "columnName +['AccountAssignment', 'Assignment', 'Bureau', 'CRExcelPath', 'CellAddress', 'ColumnTitle', 'CompanyCode', 'Country', 'CurrencySymbol', 'Date', 'EmailAddress', 'Employee', 'FieldName', 'FileName', 'IPSBatch', 'IPSBox', 'IPSDocumentID', 'IPSInvoiceID', 'IPSItemID', 'IPSQueueName', 'IPSRouted', 'IPSVIN']"
+   ]
+  },
+  {
+   "de": "4.10.0",
+   "para": "4.11.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "columnName +['Amount', 'Applicant', 'ApplicantEmail', 'Approver', 'Brand', 'CostCenter', 'Currency', 'Description', 'EndDate', 'GLAccountNumber', 'InternalOrderNumber', 'InvoiceRequestID', 'Location', 'MIEType', 'Name', 'PNumber', 'Percentage', 'PersonResponsible', 'Program', 'ProjectName', 'ProjectType', 'Region', 'StartDate']",
+    "value +['False', 'Invoice', 'NA', 'non-PO']"
+   ]
+  },
+  {
+   "de": "4.11.0",
+   "para": "4.12.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "columnName +['AccountNumber', 'Advertiser', 'Agency', 'AttachmentFullPath', 'AttachmentName', 'AttachmentsPath', 'AzureAccountNumber', 'AzureBankKey', 'AzureCurrency', 'AzureIBANNumber', 'AzureInvoiceDate', 'AzureInvoiceNumber', 'AzureTaxAmount', 'AzureTotalAmount', 'AzureVendorName', 'BankKey', 'CPR', 'Campaign', 'Comments', 'Cost', 'Curr']",
+    "value +['Available', 'Bundle', 'CAN', 'Default_Output_File_Path', 'Exists', 'Failed', 'Invalid', 'NotAvailable', 'Paramount', 'Single', 'Success', 'Thematic', 'USA', 'Valid']"
+   ]
+  },
+  {
+   "de": "4.12.1",
+   "para": "4.14.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "columnIndex"
+   ],
+   "valoresNovos": [
+    "columnName +['BREStatus', 'CollectorEmailAddress', 'CustomerEmailAddress', 'CustomerName', 'EmailSubject', 'ExceptionDetails', 'HoldingCompanyName', 'InputFilePath', 'State', 'StatementFilePath', 'StatementFolderPath', 'Status', 'Type']",
+    "value +['News', 'True']"
+   ]
+  },
+  {
+   "de": "4.14.0",
+   "para": "4.15.2",
+   "atributosNovos": [
+    "columnIndex"
+   ],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "columnName +['AgencyRollUp', 'Campaign', 'CollectorName', 'Comments', 'CompanyCode-Master', 'Country-Pdf', 'Currency', 'CustomerName-Pdf', 'DocumentType-Master', 'FTCYear-Master', 'FileName', 'FxRates-Master', 'GenAIResponses', 'InvoiceReference-Pdf', 'LCAmount-Pdf']",
+    "columnType +['colIndex']",
+    "value +['Available', 'NA']"
+   ]
+  },
+  {
+   "de": "4.15.2",
+   "para": "4.18.0",
+   "atributosNovos": [],
+   "atributosAusentes": [
+    "columnIndex"
+   ],
+   "valoresNovos": [
+    "columnName +['Account', 'EmailReceivedDate', 'EmailReceivedTime', 'FileCount', 'FirstName', 'FolderPath', 'From', 'Group', 'JobTitle', 'LastName', 'ManagerEmail', 'RITMNumber', 'ScTaskNumber', 'ShortDesc']",
+    "value +['RPA']"
+   ]
+  }
+ ]
+}

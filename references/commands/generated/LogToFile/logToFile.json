@@ -1,0 +1,1672 @@
+{
+ "package": "LogToFile",
+ "command": "logToFile",
+ "versoes": [
+  "2.2.0-20200831-031539",
+  "2.2.0-20201014-042806",
+  "2.2.0-20201126-165428",
+  "2.2.0-20210118-185320",
+  "2.2.0-20210227-025720",
+  "3.0.0-20210504-152939",
+  "3.1.0-20210722-144333",
+  "3.2.0-20211011-141811",
+  "3.4.0-20220118-133817",
+  "3.5.0-20220416-233918",
+  "3.6.0-20221223-065420",
+  "3.7.0",
+  "3.8.0",
+  "3.10.0",
+  "3.11.1"
+ ],
+ "versaoMaisRecente": "3.11.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.2.0-20200831-031539": {
+   "atributos": {
+    "appendTimestamp": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encodingValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANSI"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "logContent": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "logOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "APPEND_FILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 28,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "c308bfba-6a61-4028-9d2c-f7b782fc42f3",
+    "commandName": "logToFile",
+    "packageName": "LogToFile",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$l_error_log_file$"
+      }
+     },
+     {
+      "name": "logContent",
+      "value": {
+       "type": "STRING",
+       "string": "Error While Prforming Folder Operation"
+      }
+     },
+     {
+      "name": "appendTimestamp",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "logOption",
+      "value": {
+       "type": "STRING",
+       "string": "APPEND_FILE"
+      }
+     },
+     {
+      "name": "encodingValue",
+      "value": {
+       "type": "STRING",
+       "string": "ANSI"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "LogToFile/2.2.0-20200831-031539/logToFile.json"
+  },
+  "2.2.0-20201014-042806": {
+   "atributos": {
+    "appendTimestamp": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encodingValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANSI"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "logContent": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "logOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "APPEND_FILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 67,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "9a14b005-b6f4-42b7-9d82-db05fd353848",
+    "commandName": "logToFile",
+    "packageName": "LogToFile",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$v_inputFilePath$/Log/Log.txt"
+      }
+     },
+     {
+      "name": "logContent",
+      "value": {
+       "type": "STRING",
+       "expression": "Error While getting Config Details - Line 39$v_Error_Messgae$\nLine Number - $v_Error_LineNumStr$"
+      }
+     },
+     {
+      "name": "appendTimestamp",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "logOption",
+      "value": {
+       "type": "STRING",
+       "string": "APPEND_FILE"
+      }
+     },
+     {
+      "name": "encodingValue",
+      "value": {
+       "type": "STRING",
+       "string": "ANSI"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "LogToFile/2.2.0-20201014-042806/logToFile.json"
+  },
+  "2.2.0-20201126-165428": {
+   "atributos": {
+    "appendTimestamp": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encodingValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANSI"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "logContent": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "logOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "APPEND_FILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 18,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "c72c8a16-f17d-4d49-ba41-c717f62200cc",
+    "commandName": "logToFile",
+    "packageName": "LogToFile",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$v_FilePath$/Log/Log.txt"
+      }
+     },
+     {
+      "name": "logContent",
+      "value": {
+       "type": "STRING",
+       "string": "In CBS HR SP Login BOT"
+      }
+     },
+     {
+      "name": "appendTimestamp",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "logOption",
+      "value": {
+       "type": "STRING",
+       "string": "APPEND_FILE"
+      }
+     },
+     {
+      "name": "encodingValue",
+      "value": {
+       "type": "STRING",
+       "string": "ANSI"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "LogToFile/2.2.0-20201126-165428/logToFile.json"
+  },
+  "2.2.0-20210118-185320": {
+   "atributos": {
+    "appendTimestamp": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encodingValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANSI",
+      "UTF8"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "logContent": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "logOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "APPEND_FILE",
+      "OVERWRITE_FILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 55,
+   "botsDistintos": 35,
+   "exemplo": {
+    "uid": "f0fc8a70-1eca-48f7-b767-c636f9cdeaea",
+    "commandName": "logToFile",
+    "packageName": "LogToFile",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$sLogFolder$/$sCurrentDate$_$sBotName$.csv"
+      }
+     },
+     {
+      "name": "logContent",
+      "value": {
+       "type": "STRING",
+       "string": "Date,System,TaskName,ErrorLine,ErrorDescription"
+      }
+     },
+     {
+      "name": "appendTimestamp",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "logOption",
+      "value": {
+       "type": "STRING",
+       "string": "APPEND_FILE"
+      }
+     },
+     {
+      "name": "encodingValue",
+      "value": {
+       "type": "STRING",
+       "string": "ANSI"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "LogToFile/2.2.0-20210118-185320/logToFile.json"
+  },
+  "2.2.0-20210227-025720": {
+   "atributos": {
+    "appendTimestamp": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encodingValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANSI"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "logContent": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "logOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "APPEND_FILE",
+      "OVERWRITE_FILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 4,
+   "ocorrencias": 26,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "0b073fa5-e194-4328-bfd6-e2e9edc506ed",
+    "commandName": "logToFile",
+    "packageName": "LogToFile",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$I_StatementsFolder$/queue/$WorkItemToProcess{\"FileName\"}$.json"
+      }
+     },
+     {
+      "name": "logContent",
+      "value": {
+       "type": "STRING",
+       "expression": "$WorkItemToProcessJson$"
+      }
+     },
+     {
+      "name": "appendTimestamp",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "logOption",
+      "value": {
+       "type": "STRING",
+       "string": "OVERWRITE_FILE"
+      }
+     },
+     {
+      "name": "encodingValue",
+      "value": {
+       "type": "STRING",
+       "string": "ANSI"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "LogToFile/2.2.0-20210227-025720/logToFile.20261105-155140-223.json"
+  },
+  "3.0.0-20210504-152939": {
+   "atributos": {
+    "appendTimestamp": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encodingValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANSI",
+      "UNICODE"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "logContent": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "logOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "APPEND_FILE",
+      "OVERWRITE_FILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 267,
+   "botsDistintos": 25,
+   "exemplo": {
+    "uid": "b0a7b387-b99f-41c8-b938-09e0e51d15cf",
+    "commandName": "logToFile",
+    "packageName": "LogToFile",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$v_log_filepath$"
+      }
+     },
+     {
+      "name": "logContent",
+      "value": {
+       "type": "STRING",
+       "expression": "$v_datetime_str$,$v_run_id$,$environment_name$,Error,Hyp Call Error,Hyp Call Error-$hyperion_return_msg$-$ExcelRowHyp[1]$ ,Main,HypCall,$v_user_name$,$System:Machine$,NA"
+      }
+     },
+     {
+      "name": "appendTimestamp",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "logOption",
+      "value": {
+       "type": "STRING",
+       "string": "APPEND_FILE"
+      }
+     },
+     {
+      "name": "encodingValue",
+      "value": {
+       "type": "STRING",
+       "string": "ANSI"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "LogToFile/3.0.0-20210504-152939/logToFile.json"
+  },
+  "3.1.0-20210722-144333": {
+   "atributos": {
+    "appendTimestamp": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encodingValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANSI"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "logContent": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "logOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "APPEND_FILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "706211eb-191d-42e7-802d-37db167568d8",
+    "commandName": "logToFile",
+    "packageName": "LogToFile",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$outSnowMsg$"
+      }
+     },
+     {
+      "name": "logContent",
+      "value": {
+       "type": "STRING",
+       "expression": "$task_id$,$snow_msg$"
+      }
+     },
+     {
+      "name": "appendTimestamp",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "logOption",
+      "value": {
+       "type": "STRING",
+       "string": "APPEND_FILE"
+      }
+     },
+     {
+      "name": "encodingValue",
+      "value": {
+       "type": "STRING",
+       "string": "ANSI"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "LogToFile/3.1.0-20210722-144333/logToFile.20261105-154754-706.json"
+  },
+  "3.2.0-20211011-141811": {
+   "atributos": {
+    "appendTimestamp": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encodingValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANSI",
+      "UTF8"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "logContent": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "logOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "APPEND_FILE",
+      "OVERWRITE_FILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 7,
+   "ocorrencias": 85,
+   "botsDistintos": 16,
+   "exemplo": {
+    "uid": "6c6e64f8-d4b6-422a-b7a7-ea5f7079b1cf",
+    "commandName": "logToFile",
+    "packageName": "LogToFile",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///C:/Users/apasciucco/OneDrive%20-%20ViacomCBS/Documents/Automation%20Anywhere%20Files/Challenge4_PDF.csv"
+      }
+     },
+     {
+      "name": "logContent",
+      "value": {
+       "type": "STRING",
+       "expression": "$dFields{\"pdfTitle\"}$,$dFields{\"pdfFilename\"}$,$dFields{\"pdfSubject\"}$,$dFields{\"pdfAuthor\"}$"
+      }
+     },
+     {
+      "name": "appendTimestamp",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "logOption",
+      "value": {
+       "type": "STRING",
+       "string": "APPEND_FILE"
+      }
+     },
+     {
+      "name": "encodingValue",
+      "value": {
+       "type": "STRING",
+       "string": "ANSI"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "LogToFile/3.2.0-20211011-141811/logToFile.json"
+  },
+  "3.4.0-20220118-133817": {
+   "atributos": {
+    "appendTimestamp": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encodingValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANSI",
+      "UTF8"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "logContent": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "logOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "APPEND_FILE",
+      "OVERWRITE_FILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 152,
+   "botsDistintos": 16,
+   "exemplo": {
+    "uid": "34f9c999-94aa-4afa-b59d-a198c8c832b7",
+    "commandName": "logToFile",
+    "packageName": "LogToFile",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$vStrLogFolderFileName$"
+      }
+     },
+     {
+      "name": "logContent",
+      "value": {
+       "type": "STRING",
+       "expression": "$vStrCurrentDateTime$,$vStrRunID$,$vStrAAEnvironment$,INFO,Login Freewheel Taskbot Started,Login Freewheel Taskbot Started,$System:AATaskName$,$vStrProcessName$,$vStrUserName$,$vStrMachineName$,"
+      }
+     },
+     {
+      "name": "appendTimestamp",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "logOption",
+      "value": {
+       "type": "STRING",
+       "string": "APPEND_FILE"
+      }
+     },
+     {
+      "name": "encodingValue",
+      "value": {
+       "type": "STRING",
+       "string": "ANSI"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "LogToFile/3.4.0-20220118-133817/logToFile.json"
+  },
+  "3.5.0-20220416-233918": {
+   "atributos": {
+    "appendTimestamp": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encodingValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANSI"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "logContent": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "id"
+     ]
+    },
+    "logOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "APPEND_FILE",
+      "OVERWRITE_FILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 5,
+   "ocorrencias": 783,
+   "botsDistintos": 74,
+   "exemplo": {
+    "uid": "01ec9fca-46ad-43f5-81fc-d014f168b1a2",
+    "commandName": "logToFile",
+    "packageName": "LogToFile",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file:///D:/Temp/test_$VCurrentDateTime$.csv"
+      }
+     },
+     {
+      "name": "logContent",
+      "value": {
+       "type": "STRING",
+       "expression": "Inside If - Default Value True ,Current Value $Bool.Boolean:toString$"
+      }
+     },
+     {
+      "name": "appendTimestamp",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "logOption",
+      "value": {
+       "type": "STRING",
+       "string": "APPEND_FILE"
+      }
+     },
+     {
+      "name": "encodingValue",
+      "value": {
+       "type": "STRING",
+       "string": "ANSI"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "LogToFile/3.5.0-20220416-233918/logToFile.json"
+  },
+  "3.6.0-20221223-065420": {
+   "atributos": {
+    "appendTimestamp": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encodingValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANSI"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "string"
+     ]
+    },
+    "logContent": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "logOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "APPEND_FILE",
+      "OVERWRITE_FILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 140,
+   "botsDistintos": 11,
+   "exemplo": {
+    "uid": "48137c26-21ca-4a38-92da-7df46ac81881",
+    "commandName": "logToFile",
+    "packageName": "LogToFile",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///D:/Google%20Ad%20manager/final%20repot.csv"
+      }
+     },
+     {
+      "name": "logContent",
+      "value": {
+       "type": "STRING",
+       "string": "Name,Email,Role,Status"
+      }
+     },
+     {
+      "name": "appendTimestamp",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "logOption",
+      "value": {
+       "type": "STRING",
+       "string": "APPEND_FILE"
+      }
+     },
+     {
+      "name": "encodingValue",
+      "value": {
+       "type": "STRING",
+       "string": "ANSI"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "LogToFile/3.6.0-20221223-065420/logToFile.json"
+  },
+  "3.7.0": {
+   "atributos": {
+    "appendTimestamp": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encodingValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANSI"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "logContent": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "logOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "APPEND_FILE",
+      "OVERWRITE_FILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 3,
+   "ocorrencias": 263,
+   "botsDistintos": 26,
+   "exemplo": {
+    "uid": "00b9d04d-9d68-4489-b98d-55588d32bd94",
+    "commandName": "logToFile",
+    "packageName": "LogToFile",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file:///C:/Users/$Username$/OneDrive%20-%20Paramount/PTP%20RPA/Error%20Log%20Files/F-51%20Process/ErrorLog-$CurrentDayString$.txt"
+      }
+     },
+     {
+      "name": "logContent",
+      "value": {
+       "type": "STRING",
+       "expression": "$ErrorMessage$"
+      }
+     },
+     {
+      "name": "appendTimestamp",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     },
+     {
+      "name": "logOption",
+      "value": {
+       "type": "STRING",
+       "string": "APPEND_FILE"
+      }
+     },
+     {
+      "name": "encodingValue",
+      "value": {
+       "type": "STRING",
+       "string": "ANSI"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "LogToFile/3.7.0/logToFile.json"
+  },
+  "3.8.0": {
+   "atributos": {
+    "appendTimestamp": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encodingValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANSI",
+      "UTF8"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "logContent": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Add",
+      "ContentIDs",
+      "Logs",
+      "Stop"
+     ]
+    },
+    "logOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "APPEND_FILE",
+      "OVERWRITE_FILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 14,
+   "ocorrencias": 4674,
+   "botsDistintos": 487,
+   "exemplo": {
+    "uid": "e6428fe1-eeba-4a25-9010-81532f330132",
+    "commandName": "logToFile",
+    "packageName": "LogToFile",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "expression": "file://$strLogFilePath$"
+      }
+     },
+     {
+      "name": "logContent",
+      "value": {
+       "type": "STRING",
+       "expression": "$ProcessStartDateTime$,$RunID$,$Environment$,INFO,Process Started,$ProcessName$,$Username$,$System:Machine$"
+      }
+     },
+     {
+      "name": "appendTimestamp",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "logOption",
+      "value": {
+       "type": "STRING",
+       "string": "APPEND_FILE"
+      }
+     },
+     {
+      "name": "encodingValue",
+      "value": {
+       "type": "STRING",
+       "string": "ANSI"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "LogToFile/3.8.0/logToFile.json"
+  },
+  "3.10.0": {
+   "atributos": {
+    "appendTimestamp": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encodingValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANSI",
+      "UTF8"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "logContent": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "Description"
+     ]
+    },
+    "logOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "APPEND_FILE",
+      "OVERWRITE_FILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 8,
+   "ocorrencias": 4212,
+   "botsDistintos": 306,
+   "exemplo": {
+    "uid": "d34386d3-53ee-4f0c-85a8-ea93bbcce1d6",
+    "commandName": "logToFile",
+    "packageName": "LogToFile",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///D:/OTC-12.2%20CBS%20-%20Network%20-%20Statements/Output.csv"
+      }
+     },
+     {
+      "name": "logContent",
+      "value": {
+       "type": "STRING",
+       "expression": "Single Customer Multiple Email,$HoldingCompanyName$,$CustomerName$,$ToEmailAddressList$"
+      }
+     },
+     {
+      "name": "appendTimestamp",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "logOption",
+      "value": {
+       "type": "STRING",
+       "string": "APPEND_FILE"
+      }
+     },
+     {
+      "name": "encodingValue",
+      "value": {
+       "type": "STRING",
+       "string": "ANSI"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "LogToFile/3.10.0/logToFile.json"
+  },
+  "3.11.1": {
+   "atributos": {
+    "appendTimestamp": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "encodingValue": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ANSI",
+      "UTF8"
+     ]
+    },
+    "filePath": {
+     "tipos": [
+      "FILE"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ]
+    },
+    "logContent": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression",
+      "string"
+     ],
+     "valoresObservados": [
+      "ContentIDs",
+      "Downloaded"
+     ]
+    },
+    "logOption": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "APPEND_FILE",
+      "OVERWRITE_FILE"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 10,
+   "ocorrencias": 1327,
+   "botsDistintos": 113,
+   "exemplo": {
+    "uid": "ae3d20b6-26d6-457f-b37b-d964da94ae79",
+    "commandName": "logToFile",
+    "packageName": "LogToFile",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "filePath",
+      "value": {
+       "type": "FILE",
+       "string": "file:///D:/Sample/Material.txt"
+      }
+     },
+     {
+      "name": "logContent",
+      "value": {
+       "type": "STRING",
+       "expression": "$sJsonData$"
+      }
+     },
+     {
+      "name": "appendTimestamp",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "logOption",
+      "value": {
+       "type": "STRING",
+       "string": "APPEND_FILE"
+      }
+     },
+     {
+      "name": "encodingValue",
+      "value": {
+       "type": "STRING",
+       "string": "ANSI"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "LogToFile/3.11.1/logToFile.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "2.2.0-20201126-165428",
+   "para": "2.2.0-20210118-185320",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "encodingValue +['UTF8']",
+    "logOption +['OVERWRITE_FILE']"
+   ]
+  },
+  {
+   "de": "2.2.0-20210227-025720",
+   "para": "3.0.0-20210504-152939",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "encodingValue +['UNICODE']"
+   ]
+  },
+  {
+   "de": "3.1.0-20210722-144333",
+   "para": "3.2.0-20211011-141811",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "encodingValue +['UTF8']",
+    "logOption +['OVERWRITE_FILE']"
+   ]
+  },
+  {
+   "de": "3.4.0-20220118-133817",
+   "para": "3.5.0-20220416-233918",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "logContent +['id']"
+   ]
+  },
+  {
+   "de": "3.7.0",
+   "para": "3.8.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "encodingValue +['UTF8']",
+    "logContent +['Add', 'ContentIDs', 'Logs', 'Stop']"
+   ]
+  },
+  {
+   "de": "3.8.0",
+   "para": "3.10.0",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "logContent +['Description']"
+   ]
+  },
+  {
+   "de": "3.10.0",
+   "para": "3.11.1",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "logContent +['ContentIDs', 'Downloaded']"
+   ]
+  }
+ ]
+}

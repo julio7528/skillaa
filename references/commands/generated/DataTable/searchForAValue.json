@@ -1,0 +1,668 @@
+{
+ "package": "DataTable",
+ "command": "searchForAValue",
+ "versoes": [
+  "2.6.0-20210118-185831",
+  "2.7.0-20210227-030044",
+  "2.8.0-20210504-153459",
+  "3.0.0-20210722-144817",
+  "4.8.0",
+  "4.10.0",
+  "4.12.1",
+  "4.15.2",
+  "4.18.0"
+ ],
+ "versaoMaisRecente": "4.18.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.6.0-20210118-185831": {
+   "atributos": {
+    "matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 4,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "d758a13e-aec4-403e-8767-a0f789c7f57a",
+    "commandName": "searchForAValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vGlobalCountryHolidayCalendarTable"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vCountry-TodayDate"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vHoliday_Results_Found"
+    }
+   },
+   "exemploArquivo": "DataTable/2.6.0-20210118-185831/searchForAValue.20261105-155231-686.json"
+  },
+  "2.7.0-20210227-030044": {
+   "atributos": {
+    "matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 8,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "474671a7-f3a5-44c9-b06a-7dc44ab99b6a",
+    "commandName": "searchForAValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "IOLineTaxTable"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "IOINPS"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vTaxList"
+    }
+   },
+   "exemploArquivo": "DataTable/2.7.0-20210227-030044/searchForAValue.20261105-154116-732.json"
+  },
+  "2.8.0-20210504-153459": {
+   "atributos": {
+    "matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 10,
+   "botsDistintos": 6,
+   "exemplo": {
+    "uid": "bac8273a-6740-456d-b926-f4f6a357a546",
+    "commandName": "searchForAValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vO_SQL_Query-ResultCol"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vCurrency"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vFoundValue"
+    }
+   },
+   "exemploArquivo": "DataTable/2.8.0-20210504-153459/searchForAValue.20261105-153958-473.json"
+  },
+  "3.0.0-20210722-144817": {
+   "atributos": {
+    "matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "201e82eb-f35b-4a06-b1a1-caa5c00a9133",
+    "commandName": "searchForAValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "INoRegionMap"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "IRegion"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vNoRegion"
+    }
+   },
+   "exemploArquivo": "DataTable/3.0.0-20210722-144817/searchForAValue.20261105-155126-915.json"
+  },
+  "4.8.0": {
+   "atributos": {
+    "matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 17,
+   "botsDistintos": 10,
+   "exemplo": {
+    "uid": "6c726e28-679c-4416-8803-0ed8119df4ce",
+    "commandName": "searchForAValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "RequestorTableData"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "NoItems"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "NoItemsList"
+    }
+   },
+   "exemploArquivo": "DataTable/4.8.0/searchForAValue.20261105-153931-021.json"
+  },
+  "4.10.0": {
+   "atributos": {
+    "matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "5162b4e5-b55f-4a5b-9e81-84a2757bf972",
+    "commandName": "searchForAValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "ValidationDataTable"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "SearchFor_Ref"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "Ref_Location"
+    }
+   },
+   "exemploArquivo": "DataTable/4.10.0/searchForAValue.20261105-154424-205.json"
+  },
+  "4.12.1": {
+   "atributos": {
+    "matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "9d2fba46-8b7d-42c0-91bd-b93044af612b",
+    "commandName": "searchForAValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vO_Collection_Read_Payment_Proposal"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "vListitem"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "vContainsSearchTerm"
+    }
+   },
+   "exemploArquivo": "DataTable/4.12.1/searchForAValue.20261105-154000-140.json"
+  },
+  "4.15.2": {
+   "atributos": {
+    "matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 5,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "26023601-241e-4289-a774-d49a547a0e29",
+    "commandName": "searchForAValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "CurrentWOPOLAdvertisers"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "WOCOrderAdvertiser"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "NewPOLOrders"
+    }
+   },
+   "exemploArquivo": "DataTable/4.15.2/searchForAValue.json"
+  },
+  "4.18.0": {
+   "atributos": {
+    "matchCase": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "table": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    },
+    "value": {
+     "tipos": [
+      "VARIABLE"
+     ],
+     "payload": [
+      "variableName"
+     ]
+    }
+   },
+   "returnTo": [
+    "VARIABLE"
+   ],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "5e9fa22a-fd21-4287-8c2e-46f37d08c583",
+    "commandName": "searchForAValue",
+    "packageName": "DataTable",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "table",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "tblFailedPatchQueueData"
+      }
+     },
+     {
+      "name": "value",
+      "value": {
+       "type": "VARIABLE",
+       "variableName": "strClearedAirtableID"
+      }
+     },
+     {
+      "name": "matchCase",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": true
+      }
+     }
+    ],
+    "returnTo": {
+     "type": "VARIABLE",
+     "variableName": "listOfClearedAirtableIDLocation"
+    }
+   },
+   "exemploArquivo": "DataTable/4.18.0/searchForAValue.20261105-154232-066.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

@@ -1,0 +1,233 @@
+{
+ "package": "Window",
+ "command": "minimizeWindow",
+ "versoes": [
+  "2.4.0-20210118-123115",
+  "3.0.0-20210504-085135",
+  "5.5.0-20220416-235042",
+  "5.7.1-20220804-040754",
+  "5.8.0-20220923-081314",
+  "5.11.0"
+ ],
+ "versaoMaisRecente": "5.11.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.4.0-20210118-123115": {
+   "atributos": {
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 3,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "33c0dfb7-1e96-4ce7-a90a-a385fb4ccb87",
+    "commandName": "minimizeWindow",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-5$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/2.4.0-20210118-123115/minimizeWindow.json"
+  },
+  "3.0.0-20210504-085135": {
+   "atributos": {
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 5,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "31582bfe-97e3-47aa-94d2-a103241f6c00",
+    "commandName": "minimizeWindow",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-5$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/3.0.0-20210504-085135/minimizeWindow.20261105-150017-156.json"
+  },
+  "5.5.0-20220416-235042": {
+   "atributos": {
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 6,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "555fe04b-0788-466c-9c30-99b134d576ff",
+    "commandName": "minimizeWindow",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-1$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/5.5.0-20220416-235042/minimizeWindow.json"
+  },
+  "5.7.1-20220804-040754": {
+   "atributos": {
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "6e1da03b-b2e6-4797-8e25-f61289fb6343",
+    "commandName": "minimizeWindow",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-2$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/5.7.1-20220804-040754/minimizeWindow.20261105-155105-232.json"
+  },
+  "5.8.0-20220923-081314": {
+   "atributos": {
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 2,
+   "exemplo": {
+    "uid": "96433b0a-a768-41ba-8f61-575230a51aa2",
+    "commandName": "minimizeWindow",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$window-2$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/5.8.0-20220923-081314/minimizeWindow.20261105-145754-687.json"
+  },
+  "5.11.0": {
+   "atributos": {
+    "window": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 56,
+   "botsDistintos": 17,
+   "exemplo": {
+    "uid": "ecedc5fc-c7e6-4ff8-93c6-4e723725f673",
+    "commandName": "minimizeWindow",
+    "packageName": "Window",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "window",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$ExcelAppWindow$"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Window/5.11.0/minimizeWindow.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

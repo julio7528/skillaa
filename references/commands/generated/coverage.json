@@ -1,0 +1,12 @@
+{
+ "pacotes": 85,
+ "versoes": 777,
+ "combinacoes": 2931,
+ "comandosDistintos": 458,
+ "arquivosDeComando": 458,
+ "arquivosLidos": 17358,
+ "arquivosIlegiveis": 0,
+ "combinacoesComExemplo": 2924,
+ "combinacoesSemAtributos": 94,
+ "comandosComMaisDeUmaVersao": 189
+}

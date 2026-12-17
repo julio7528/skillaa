@@ -1,0 +1,205 @@
+{
+ "package": "Browser",
+ "command": "Goback",
+ "versoes": [
+  "3.11.0",
+  "4.4.4"
+ ],
+ "versaoMaisRecente": "4.4.4",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.11.0": {
+   "atributos": {
+    "errorThrownForExceedSteps": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "noOfSteps": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 2,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "2a7cae99-b1f0-4fe6-95e1-b04448f0c0d0",
+    "commandName": "Goback",
+    "packageName": "Browser",
+    "disabled": true,
+    "attributes": [
+     {
+      "name": "windowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$Browser3$"
+      }
+     },
+     {
+      "name": "noOfSteps",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "errorThrownForExceedSteps",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/3.11.0/Goback.20261105-150010-396.json"
+  },
+  "4.4.4": {
+   "atributos": {
+    "errorThrownForExceedSteps": {
+     "tipos": [
+      "BOOLEAN"
+     ],
+     "payload": [
+      "boolean"
+     ]
+    },
+    "noOfSteps": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "timeoutValue": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "version": {
+     "tipos": [
+      "NUMBER"
+     ],
+     "payload": [
+      "number"
+     ]
+    },
+    "windowValue": {
+     "tipos": [
+      "WINDOW"
+     ],
+     "payload": [
+      "expression"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "0d787119-33b2-4ea7-829c-f1a8dce7e4b2",
+    "commandName": "Goback",
+    "packageName": "Browser",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "windowValue",
+      "value": {
+       "type": "WINDOW",
+       "expression": "$wJanela$"
+      }
+     },
+     {
+      "name": "noOfSteps",
+      "value": {
+       "type": "NUMBER",
+       "number": "1"
+      }
+     },
+     {
+      "name": "errorThrownForExceedSteps",
+      "value": {
+       "type": "BOOLEAN",
+       "boolean": false
+      }
+     },
+     {
+      "name": "timeoutValue",
+      "value": {
+       "type": "NUMBER",
+       "number": "240"
+      }
+     },
+     {
+      "name": "version",
+      "value": {
+       "type": "NUMBER",
+       "number": "3810"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Browser/4.4.4/Goback.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

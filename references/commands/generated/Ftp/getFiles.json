@@ -1,0 +1,117 @@
+{
+ "package": "Ftp",
+ "command": "getFiles",
+ "versoes": [
+  "2.13.0"
+ ],
+ "versaoMaisRecente": "2.13.0",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "2.13.0": {
+   "atributos": {
+    "dateFilterType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "none"
+     ]
+    },
+    "localDirectory": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "remoteFiles": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "expression"
+     ]
+    },
+    "sessionName": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    },
+    "transferType": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "ascii"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 1,
+   "botsDistintos": 1,
+   "exemplo": {
+    "uid": "db2e97ff-0f74-4be7-b6d5-3dd79813af71",
+    "commandName": "getFiles",
+    "packageName": "Ftp",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "sessionName",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "FtpSession"
+       }
+      }
+     },
+     {
+      "name": "remoteFiles",
+      "value": {
+       "type": "STRING",
+       "expression": "$strRemoteFileDir$*"
+      }
+     },
+     {
+      "name": "localDirectory",
+      "value": {
+       "type": "STRING",
+       "expression": "$strTmpFilePath$"
+      }
+     },
+     {
+      "name": "transferType",
+      "value": {
+       "type": "STRING",
+       "string": "ascii"
+      }
+     },
+     {
+      "name": "dateFilterType",
+      "value": {
+       "type": "STRING",
+       "string": "none"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "Ftp/2.13.0/getFiles.20261105-155005-870.json"
+  }
+ },
+ "diferencasEntreVersoes": []
+}

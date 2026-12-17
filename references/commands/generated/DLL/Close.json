@@ -1,0 +1,583 @@
+{
+ "package": "DLL",
+ "command": "Close",
+ "versoes": [
+  "3.4.0-20210118-185806",
+  "4.0.0-20210227-030019",
+  "5.0.0-20210426-170653",
+  "6.0.0-20210722-144734",
+  "6.1.0-20211011-142122",
+  "6.3.2-20220225-032329",
+  "6.5.0-20220502-073458",
+  "6.6.1-20220617-052638",
+  "6.7.1-20221027-124401",
+  "6.8.2-20230103-110720",
+  "6.9.0",
+  "6.10.2",
+  "6.11.0",
+  "6.12.1"
+ ],
+ "versaoMaisRecente": "6.12.1",
+ "fonte": "uso real lido do Control Room; nao e especificacao",
+ "porVersao": {
+  "3.4.0-20210118-185806": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 17,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "6e9d25f1-b911-4c19-b253-2cbf5cd0a248",
+    "commandName": "Close",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "string": "Default",
+       "type": "STRING"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DLL/3.4.0-20210118-185806/Close.json"
+  },
+  "4.0.0-20210227-030019": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "STRING"
+     ],
+     "payload": [
+      "string"
+     ],
+     "valoresObservados": [
+      "AdvancedStringOperations",
+      "Default"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 4,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "5b0d09a6-5f67-4f55-b512-dd99350bf4a1",
+    "commandName": "Close",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "STRING",
+       "string": "AdvancedStringOperations"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DLL/4.0.0-20210227-030019/Close.20261105-155343-148.json"
+  },
+  "5.0.0-20210426-170653": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 23,
+   "botsDistintos": 17,
+   "exemplo": {
+    "uid": "17467cfd-1ba2-44e8-a66d-bca9a626ef85",
+    "commandName": "Close",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "DefaultSaveEmail"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DLL/5.0.0-20210426-170653/Close.json"
+  },
+  "6.0.0-20210722-144734": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 5,
+   "botsDistintos": 3,
+   "exemplo": {
+    "uid": "45859b7a-3a2a-4316-b16f-4a9a85a8b235",
+    "commandName": "Close",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "FileFolderList"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DLL/6.0.0-20210722-144734/Close.20261105-154436-786.json"
+  },
+  "6.1.0-20211011-142122": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "expression",
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 7,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "27354019-a1c4-45e0-88e4-0a2d0c65d2bf",
+    "commandName": "Close",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "MetricsCalculation"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DLL/6.1.0-20211011-142122/Close.20261105-145755-006.json"
+  },
+  "6.3.2-20220225-032329": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 12,
+   "botsDistintos": 8,
+   "exemplo": {
+    "uid": "75e1199f-3c88-4fbf-9828-83f1fa3a6138",
+    "commandName": "Close",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "WeeklyReportOperativeOne"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DLL/6.3.2-20220225-032329/Close.json"
+  },
+  "6.5.0-20220502-073458": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 7,
+   "botsDistintos": 4,
+   "exemplo": {
+    "uid": "a7f8a2cd-7862-44bc-8e4d-2ebe7b0d4489",
+    "commandName": "Close",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "fileMove"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DLL/6.5.0-20220502-073458/Close.20261105-154137-090.json"
+  },
+  "6.6.1-20220617-052638": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 54,
+   "botsDistintos": 29,
+   "exemplo": {
+    "uid": "a16ad763-5936-4bbe-83b9-8ebfc26a6818",
+    "commandName": "Close",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "BotMetrics"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DLL/6.6.1-20220617-052638/Close.json"
+  },
+  "6.7.1-20221027-124401": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 1,
+   "ocorrencias": 16,
+   "botsDistintos": 13,
+   "exemplo": {
+    "uid": "38f68c84-4713-4804-9571-a9c92a691ea9",
+    "commandName": "Close",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "BotMetrics"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DLL/6.7.1-20221027-124401/Close.20261105-154623-145.json"
+  },
+  "6.8.2-20230103-110720": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 10,
+   "botsDistintos": 7,
+   "exemplo": {
+    "uid": "59752938-8fce-4a94-92ac-33dcdbee5b1b",
+    "commandName": "Close",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DLL/6.8.2-20230103-110720/Close.20261105-145753-535.json"
+  },
+  "6.9.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 20,
+   "botsDistintos": 17,
+   "exemplo": {
+    "uid": "1350c479-29ed-4ffb-b5bb-582cfd6f5b2b",
+    "commandName": "Close",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "BotMetrics"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DLL/6.9.0/Close.20261105-154430-330.json"
+  },
+  "6.10.2": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 98,
+   "botsDistintos": 73,
+   "exemplo": {
+    "uid": "257eba3f-c634-4a85-9db5-589d5c230e84",
+    "commandName": "Close",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DLL/6.10.2/Close.json"
+  },
+  "6.11.0": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 119,
+   "botsDistintos": 82,
+   "exemplo": {
+    "uid": "408eba39-5883-4afc-a903-ea0694f28bc6",
+    "commandName": "Close",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "sessionName": {
+        "string": "Default",
+        "type": "STRING"
+       },
+       "type": "SESSION"
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DLL/6.11.0/Close.json"
+  },
+  "6.12.1": {
+   "atributos": {
+    "session": {
+     "tipos": [
+      "SESSION"
+     ],
+     "payload": [
+      "sessionName"
+     ]
+    }
+   },
+   "returnTo": [],
+   "returns": [],
+   "composto": false,
+   "ramos": [],
+   "camposExtras": [],
+   "variantesDeFormato": 2,
+   "ocorrencias": 75,
+   "botsDistintos": 63,
+   "exemplo": {
+    "uid": "98ff2c87-f2ac-42b9-a1dc-7b56b197dd61",
+    "commandName": "Close",
+    "packageName": "DLL",
+    "disabled": false,
+    "attributes": [
+     {
+      "name": "session",
+      "value": {
+       "type": "SESSION",
+       "sessionName": {
+        "type": "STRING",
+        "string": "BotMetrics"
+       }
+      }
+     }
+    ]
+   },
+   "exemploArquivo": "DLL/6.12.1/Close.json"
+  }
+ },
+ "diferencasEntreVersoes": [
+  {
+   "de": "3.4.0-20210118-185806",
+   "para": "4.0.0-20210227-030019",
+   "atributosNovos": [],
+   "atributosAusentes": [],
+   "valoresNovos": [
+    "session +['AdvancedStringOperations']"
+   ]
+  }
+ ]
+}
